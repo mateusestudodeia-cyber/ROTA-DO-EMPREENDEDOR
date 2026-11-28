@@ -5,6 +5,11 @@
 > Economize tokens: leia arquivos grandes por partes, use `rtk`/`tl-symbols` (ver `CLAUDE.md`) e responda com relatório curto.
 
 ## 0. O que fazer HOJE (decida pela data, fuso America/Sao_Paulo)
+0. **Primeiro comando de TODA execução (economia de tokens):** `bash motor/instalar_rtk.sh; export PATH=$HOME/.local/bin:$PATH`
+   (instala o RTK, repo `rtk-ai/rtk`, se faltar; nunca falha a rotina). Depois, **todo comando de shell que gera saída passa pelo RTK**:
+   `rtk git pull`, `rtk git status`, `rtk git log`, `rtk grep`, `rtk ls`, `rtk json arquivo --keys-only`, `rtk err <comando>` (só erros) e `rtk log <arquivo>`.
+   Scripts do projeto (`python3 motor/agenda_hoje.py`, `./motor/produzir.sh`) rodam normalmente, mas envolva os longos em `rtk err`.
+   Se o RTK não instalar, siga sem ele. Não instale ganchos (bloqueados); chame sempre o `rtk` diretamente.
 1. **Todo dia:** execute a **Seção 3 — Postagem do dia**.
 2. **Se hoje for domingo — ou segunda-feira e a semana seguinte ainda não estiver completa na agenda (retomada):** depois da postagem, execute a **Seção 4C** (números) e a **Seção 4 — Produção da semana seguinte**, aplicando a **Seção 4B** (retenção) e a **Seção 4D** (fala) em tudo.
 3. Termine com o **relatório curto** (Seção 6).

@@ -1,6 +1,7 @@
 #!/bin/bash
 # Prepara uma máquina nova para produzir episódios. Idempotente.
 set -e
+bash "$(dirname "$0")/instalar_rtk.sh" || true
 REPO=$(cd "$(dirname "$0")/.." && pwd)
 [ -e /home/user/estudio ] || ln -s "$REPO" /home/user/estudio      # scripts usam /home/user/estudio
 cd /home/user/estudio
