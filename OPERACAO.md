@@ -8,7 +8,9 @@
 0. **Primeiro comando de TODA execução (economia de tokens):** `bash motor/instalar_rtk.sh; export PATH=$HOME/.local/bin:$PATH`
    (instala o RTK, repo `rtk-ai/rtk`, se faltar; nunca falha a rotina). Depois, **todo comando de shell que gera saída passa pelo RTK**:
    `rtk git pull`, `rtk git status`, `rtk git log`, `rtk grep`, `rtk ls`, `rtk json arquivo --keys-only`, `rtk err <comando>` (só erros) e `rtk log <arquivo>`.
-   Scripts do projeto (`python3 motor/agenda_hoje.py`, `./motor/produzir.sh`) rodam normalmente, mas envolva os longos em `rtk err`.
+   **Regra de ouro:** todo comando do projeto roda por `motor/r.sh <comando>` (= `rtk err`, só mostra erros e o resultado final, mantém o código de saída) — render, narração, mixagem, cortes, thumbs, capítulos, preparar ambiente.
+   Exceções (preciso da saída inteira, ela é curta): `python3 motor/agenda_hoje.py`, `python3 motor/titulos.py …` e `python motor/cortes.py …`.
+   Para ler arquivos use `rtk read arquivo` (ou `rtk json --keys-only`), nunca `cat`.
    Se o RTK não instalar, siga sem ele. Não instale ganchos (bloqueados); chame sempre o `rtk` diretamente.
 1. **Todo dia:** execute a **Seção 3 — Postagem do dia**.
 2. **Se hoje for domingo — ou segunda-feira e a semana seguinte ainda não estiver completa na agenda (retomada):** depois da postagem, execute a **Seção 4C** (números) e a **Seção 4 — Produção da semana seguinte**, aplicando a **Seção 4B** (retenção) e a **Seção 4D** (fala) em tudo.
@@ -64,7 +66,7 @@ Próxima terça = T. Se `agenda.json` já tem itens com data ≥ T, registre "se
 - Economia: leia só o necessário, não repita renders já feitos, use as contact sheets em vez de olhar vídeos.
 
 ### 4.1 Ambiente
-`git pull` e `./motor/preparar_ambiente.sh` (cria o link `/home/user/estudio` → repositório, o `.venv`, baixa o Kokoro do GitHub).
+`rtk git pull` e `motor/r.sh ./motor/preparar_ambiente.sh` (cria o link `/home/user/estudio` → repositório, o `.venv`, baixa o Kokoro do GitHub).
 Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados.
 
 ### 4.2 Roteiros (EP n e EP n+1; n = maior `episodios/epXX` + 1)
@@ -90,7 +92,7 @@ Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados
 - Atualize `canal/personagem.json` (seção `episodios`) com o resumo dos 2 novos.
 
 ### 4.3 Vídeos (para cada episódio)
-1. `python motor/narrar_ep.py epNN` (Kokoro). Liste os trechos por cena a partir de `build/timeline.json`.
+1. `motor/r.sh python motor/narrar_ep.py epNN` (Kokoro). Liste os trechos por cena a partir de `build/timeline.json`.
 2. Escreva `episodios/epNN/cenas.js` (veja `episodios/ep02/cenas.js` como modelo; use `T(c,i)` para sincronizar com a fala).
    Use só `biblioteca/` (personagens.js, cenarios.js, objetos.js, **efeitos.js**). Novos objetos → `biblioteca/cenarios.js`.
    Novo efeito sonoro: `earshot make "descrição" -o sfx/nome.wav`.
@@ -121,10 +123,10 @@ Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados
    - Legendas automáticas embaixo; trechos marcados com [ÊNFASE] saem em amarelo.
    - Textos e balões nunca cortados na borda nem cobrindo rostos (confira na contact sheet).
    - Final de todo episódio: cartão "PRÓXIMO EP." no canto, com o dia (terça/quinta).
-3. QA antes do render: `node motor/render.js epNN --quadros t1,t2,…` (2 quadros por cena) → contact sheet 4x4 a 480x270
-   (`ffmpeg … tile=4x4`). Olhe só a contact sheet; corrija sobreposições e textos cortados.
-4. `./motor/produzir.sh epNN` → `episodios/epNN/epNN.mp4`. Confira duração e volume (−14 LUFS ±1).
-5. Thumbnail: nova entrada em `motor/thumb.js`; `node motor/thumb.js epNN`. Regras (pesquisa: emoção forte na thumb
+3. QA antes do render: `motor/r.sh node motor/render.js epNN --quadros t1,t2,…` (2 quadros por cena) → contact sheet 4x4 a 480x270
+   (`motor/r.sh ffmpeg -loglevel error … tile=4x4`). Olhe só a contact sheet; corrija sobreposições e textos cortados.
+4. `motor/r.sh ./motor/produzir.sh epNN` (o próprio script já passa cada etapa pelo RTK) → `episodios/epNN/epNN.mp4`. Confira duração e volume (−14 LUFS ±1).
+5. Thumbnail: nova entrada em `motor/thumb.js`; `motor/r.sh node motor/thumb.js epNN`. Regras (pesquisa: emoção forte na thumb
    ↑ views — J. Business Research 2024; rostos e destaque do fundo são comuns nos vídeos que mais explodem — vidIQ 2026):
    - O momento MAIS CHOCANTE e verdadeiro do episódio, o mesmo da virada do título (título e thumb se completam, não repetem).
    - **Carlos grande, com expressão extrema** (desespero, choque, raiva, euforia), ocupando ~40% da imagem.
@@ -135,7 +137,7 @@ Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados
    - **Lacuna:** mostre o problema (o "o quê"), nunca a solução (o "porquê").
    - 1 elemento de contexto no máximo (marmita, celular, conta), nada de poluição visual.
 6. `episodios/epNN/publicacao.json` no formato do ep02: título, descrição com capítulos e tags.
-   Depois `python motor/capitulos.py epNN <cenas que abrem capítulos>`.
+   Depois `motor/r.sh python motor/capitulos.py epNN <cenas que abrem capítulos>`.
    **TÍTULO DO YOUTUBE (regra do usuário):** no máximo **60 caracteres** (confira com `python3 -c "print(len('título'))"`).
    O título precisa: dar um **choque**, criar **curiosidade**, mostrar que aquilo é de **extrema importância**,
    **chamar a atenção** e ser **interessante de ver**. Escreva 10 opções, dê nota de 0 a 10 em cada um desses 5 critérios
@@ -158,8 +160,8 @@ Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados
    "Faturou R$ 5.700 numa MANHÃ… e PERDEU DINHEIRO no mesmo dia" (59).
 
 ### 4.4 Partes verticais (TikTok/Facebook)
-- 1º ep da semana: `python motor/cortes.py epNN 8` e `python motor/vertical.py epNN <número do ep>`.
-- 2º ep da semana: `python motor/cortes.py epNN 6 96` e `python motor/vertical.py epNN <número do ep>`.
+- 1º ep da semana: `python motor/cortes.py epNN 8` (saída completa: preciso dela para as legendas) e `motor/r.sh python motor/vertical.py epNN <número do ep>`.
+- 2º ep da semana: `python motor/cortes.py epNN 6 96` (saída completa) e `motor/r.sh python motor/vertical.py epNN <número do ep>`.
 
 ### 4.5 Agenda (acrescente em `agenda.json`, sem mexer nos itens antigos)
 - YouTube: 1º ep na terça T 18:00; 2º ep na quinta T+2 18:00 (`texto` = descrição; `titulo` do publicacao.json).
@@ -172,7 +174,7 @@ Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados
 - Ids: `epNN-youtube`, `epNN-pX-tiktok`, `epNN-pX-facebook`.
 
 ### 4.6 Publicar
-`git add -A`, commit e `git push` na `main`. Confirme que um vídeo novo responde pela URL raw (HTTP 200/206).
+`rtk git add -A`, `rtk git commit` e `rtk git push` na `main`. Confirme que um vídeo novo responde pela URL raw (HTTP 200/206).
 
 ## 4B. Retenção e viralização (psicologia da atenção — aplicar em TODO roteiro, edição, título, thumb e parte)
 Base: lacuna de curiosidade (Loewenstein: a mente quer fechar uma pergunta aberta), ciclos abertos (efeito Zeigarnik),
@@ -224,7 +226,7 @@ A narração é um instrumento de atenção. Escreva o texto para o OUVIDO, não
     Use isso de propósito: a pontuação é a direção de voz do Kokoro.
 
 ## 4C. Aprender com os números (todo domingo, antes de escrever os roteiros)
-- Rode `python3 motor/pesquisa_titulos.py` (lógica do HookLab: vídeos que explodiram em canais BR de negócios/dinheiro,
+- Rode `motor/r.sh python3 motor/pesquisa_titulos.py` (a tabela fica em `canal/titulos_referencia.md`; leia o arquivo com `rtk read`) (lógica do HookLab: vídeos que explodiram em canais BR de negócios/dinheiro,
   outlier = views ÷ mediana do canal, só feeds públicos e gratuitos do YouTube). Leia a tabela de `canal/titulos_referencia.md`
   e anote 3 padrões de título/tema que estão funcionando (nunca copie títulos de outros canais).
 - Se o Buffer permitir, consulte as métricas da semana anterior (`get_aggregated_post_metrics` e posts com mais alcance).
