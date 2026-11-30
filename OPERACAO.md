@@ -195,6 +195,8 @@ Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados
   comparando com a versão anterior. **Máximo 2 rodadas automáticas por vídeo.** Não mexa no que já funciona.
 - **Alerta de pronúncia:** palavra mal transcrita é sinal para ouvir o trecho, não prova de erro da voz.
 
+Estética padrão do canal: ver `canal/estetica.md` (abertura de choque, Kokoro, trilhas originais, efeitos automáticos, quadros explicativos). Vale para todo episódio.
+
 ## 4B. Retenção e viralização (psicologia da atenção — aplicar em TODO roteiro, edição, título, thumb e parte)
 Base: lacuna de curiosidade (Loewenstein: a mente quer fechar uma pergunta aberta), ciclos abertos (efeito Zeigarnik),
 novidade/surpresa prendem a atenção, emoção aumenta memória e compartilhamento, e os primeiros 15–30 s decidem quem fica.
