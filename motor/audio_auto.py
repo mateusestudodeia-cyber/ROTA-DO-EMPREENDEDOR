@@ -1,0 +1,76 @@
+"""Decide QUANDO e COM QUAL som: trilha por emoção da cena + efeitos sonoros pelas palavras da fala.
+Entra no meio da produção: lê roteiro.md, timeline.json e cues.json, e reescreve cues.json. Uso: python motor/audio_auto.py ep03
+Regras (ver OPERACAO.md, Seção 4.3 'Áudio'):
+ - Trilha: 1ª palavra-chave encontrada na linha **Emoção:** da cena (tabela TRILHA). Silêncios da cena são mantidos.
+ - Efeito: cada fala procura palavras-chave (tabela SFX). No máximo 1 efeito a cada 2,5 s, e nunca em cima de um efeito manual.
+ - Revelação: fala que vem depois de pausa longa (≥ 0,9 s) ganha um impacto, como a pausa dramática anuncia.
+ - Fala com '?' ganha um clique de dúvida; com '!' um sucesso leve, só se nada mais tocar.
+"""
+import re, sys, json, unicodedata
+ep=sys.argv[1]; B=f'/home/user/estudio/episodios/{ep}'
+def norm(s): return unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()
+# Trilha: (palavras-chave na linha Emoção, faixa)
+TRILHA=[
+ (['choque','medo','tens','ansied','desesper','pressao','angustia','panico'],'suspense'),
+ (['urgen','pressa','corrida','caos','acelera'],'urgencia'),
+ (['virada','revela','descoberta','choque de','reviravolta'],'virada_epica'),
+ (['orgulho','euforia','vitoria','conquista','comemor','alegria','celebr','triunf'],'triunfo'),
+ (['dinheiro','negocio','vend','lucro','conta','contas'],'dinheiro_groove'),
+ (['ternura','intimo','familia','saudade','carinho','afeto'],'pad_intimo'),
+ (['tristeza','cansaco','melancol','culpa','vergonha','derrota','perda'],'melancolia'),
+ (['esperanca','desejo','ideia','determina','inspira','licao','sonho'],'esperanca'),
+ (['duvida','mistério','misterio','curiosidade','pergunta','intriga'],'misterio'),
+ (['humor','ironia','ingenu','leve','divertid','piada'],'comedia'),
+]
+DEFAULT='leve_otimista'
+# Efeitos: (palavras-chave na fala, efeito, volume)
+SFX=[
+ (['reais','real ','r$','mil ','centavo','dinheiro','lucro','faturou','entrou','entraram','sobraram'],'moeda_caixa',.55),
+ (['pagou','pagar','pix','paga ','paga,','cobrar','cobrou'],'cha_ching',.5),
+ (['perdeu','prejuizo','vermelho','faltaram','sumiu','sobrou zero','nada.','quebr'],'wah_triste',.45),
+ (['explodi','escorreg','batida','bateu','caiu','impacto'],'boom_grave',.6),
+ (['porta','bateu na porta','batem na porta','bater na porta'],'porta_bater',.45),
+ (['celular','telefone','ligou','ligacao','tocou','toque'],'toque_celular',.4),
+ (['postou','video','curtid','corac','mensagem','comentario','comentarios','escreveu'],'notificacao',.4),
+ (['relogio','cinco da manha','quatro da manha','seis da manha','meia-noite','horas'],'relogio_tic',.35),
+ (['sucesso','esgotou','esgotaram','entregue','vitoria','deu certo','acertou'],'sino_vitoria',.5),
+ (['aplaus','todo mundo','trezentos','cem pedidos','pedidos'],'aplausos',.35),
+ (['medo','pesad','silencio','ninguem','vazio'],'coracao',.35),
+]
+MIN_GAP=2.5
+def main():
+    md=open(f'{B}/roteiro.md',encoding='utf-8').read()
+    cenas_md=re.split(r'\n## CENA ',md)[1:]
+    tl=json.load(open(f'{B}/build/timeline.json'))['falas']
+    cu=json.load(open(f'{B}/build/cues.json'))
+    # 1) trilha por cena
+    faixas=[]
+    for bloco in cenas_md:
+        m=re.search(r'\*\*Emoção:\*\*\s*([^\n·]*)',bloco); txt=norm(m.group(1) if m else '')
+        f=DEFAULT
+        for chaves,nome in TRILHA:
+            if any(k in txt for k in chaves): f=nome; break
+        faixas.append(f)
+    for i,c in enumerate(cu['trilha']):
+        if i<len(faixas):
+            c['faixa']=faixas[i]; c['vol']=1
+    # 2) efeitos por fala
+    manuais=[s['t'] for s in cu['sfx']]
+    novos=[]; ultimo=-99
+    for k,f in enumerate(tl):
+        t=f['ini']; txt=norm(f['texto']); escolhido=None
+        ant=tl[k-1]['fim'] if k else 0
+        if t-ant>=.9 and k>0:
+            escolhido=('impacto_seco',.5)
+        else:
+            for chaves,nome,v in SFX:
+                if any(c in txt for c in chaves): escolhido=(nome,v); break
+            if not escolhido and txt.rstrip().endswith('?'): escolhido=('clique',.35)
+        if not escolhido: continue
+        if t-ultimo<MIN_GAP: continue
+        if any(abs(t-m)<.4 for m in manuais): continue
+        novos.append({'t':round(t,3),'n':escolhido[0],'v':escolhido[1]}); ultimo=t
+    cu['sfx']=[s for s in cu['sfx']]+novos
+    json.dump(cu,open(f'{B}/build/cues.json','w'),ensure_ascii=False,indent=1)
+    print(f'{ep}: trilhas {faixas}; efeitos automáticos: {len(novos)}')
+if __name__=='__main__': main()

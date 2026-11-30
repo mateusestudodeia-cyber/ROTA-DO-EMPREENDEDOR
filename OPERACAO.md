@@ -110,6 +110,15 @@ Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados
      dúvida → `reacao('?')`; nervoso → `reacao('suor')`; carinho → `reacao('coracao')`; briga → `reacao('raiva')`;
      número/detalhe → `circulo`/`seta`; pressa/tempo → `velocidade`.
    - O dinamismo mostra o que a narração diz — nunca coisas soltas.
+   **ÁUDIO (automático — não precisa escrever nada no cenas.js):** `produzir.sh` roda `motor/audio_auto.py epNN` depois do `--cues`.
+   - **Trilha por cena:** a linha `**Emoção:**` do roteiro escolhe a faixa (tabela `TRILHA` em `motor/audio_auto.py`):
+     choque/medo → `suspense`; urgência → `urgencia`; virada → `virada_epica`; orgulho/vitória → `triunfo`; dinheiro/negócio → `dinheiro_groove`;
+     ternura/família → `pad_intimo`; tristeza/derrota → `melancolia`; esperança/ideia/lição → `esperanca`; mistério/dúvida → `misterio`; humor → `comedia`.
+     Sem palavra conhecida → `leve_otimista`. Biblioteca: `musica/biblioteca.py` (12 faixas originais de 64 s, geradas por código).
+   - **Efeitos pela fala:** palavras-chave viram efeito (dinheiro → `moeda_caixa`; pagar → `cha_ching`; perda → `wah_triste`; choque → `boom_grave`;
+     telefone → `toque_celular`; pedidos/aplausos → `aplausos`; pergunta → `clique`; revelação depois de pausa ≥ 0,9 s → `impacto_seco`).
+     No máximo 1 a cada 2,5 s, sem colar em efeito manual. Biblioteca: `sfx/` (54 sons, gerados com o earshot por `motor/gerar_sfx.sh`).
+   - Para mudar uma regra, edite só as tabelas no topo de `motor/audio_auto.py`.
    **ESTILO E EDIÇÃO — checklist completo (tudo já combinado com o usuário):**
    - Tudo no traço palito: Carlos, elenco, personagens novos, objetos e cenários (contorno preto grosso, fundo creme,
      1 cor de destaque). Nada de foto, nada de outro estilo.
@@ -118,8 +127,7 @@ Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados
    - Números importantes em texto grande com slam + tremida de tela; perdas em vermelho, ganhos em verde.
    - Virada da história: freeze em preto e branco + arranhão de disco (`risco`) ou glitch.
    - Flashback: filtro sépia + cartão "X ANOS ANTES" (curto e anunciado).
-   - Trilha por emoção da cena (`leve`, `leve_lenta`, `tensa`, `pad`) e **silêncio** no momento de maior tensão do clímax
-     (`silencios` na cena). A música abaixa sozinha sob a voz (mixer).
+   - Trilha: automática pela emoção (ver ÁUDIO acima). Use **silêncio** no momento de maior tensão do clímax (`silencios` na cena).
    - Legendas automáticas embaixo; trechos marcados com [ÊNFASE] saem em amarelo.
    - Textos e balões nunca cortados na borda nem cobrindo rostos (confira na contact sheet).
    - Final de todo episódio: cartão "PRÓXIMO EP." no canto, com o dia (terça/quinta).

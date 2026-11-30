@@ -7,3 +7,9 @@ __pycache__/
 testes_voz/*.wav
 testes_voz/*.mp3
 .venv-piper/
+# trilhas geradas por musica/biblioteca.py (regeradas no preparar_ambiente); só as 4 originais vão ao git
+musica/*.wav
+!musica/leve.wav
+!musica/leve_lenta.wav
+!musica/pad.wav
+!musica/tensa.wav

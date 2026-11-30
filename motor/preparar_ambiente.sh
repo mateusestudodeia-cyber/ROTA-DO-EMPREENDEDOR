@@ -11,3 +11,4 @@ pip install -q kokoro-onnx soundfile numpy scipy "git+https://github.com/Leonxln
 mkdir -p modelos
 for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -s modelos/$f ] || curl -sL -o modelos/$f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
 python -c "import kokoro_onnx, earshot; print('ambiente ok')"
+.venv/bin/python musica/biblioteca.py >/dev/null && echo 'trilhas ok'
