@@ -185,8 +185,8 @@ Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados
 `rtk git add -A`, `rtk git commit` e `rtk git push` na `main`. Confirme que um vídeo novo responde pela URL raw (HTTP 200/206).
 
 ## 4E. Avaliação de experiência (após render; sem API paga)
-- Percepção: `motor/r.sh node motor/percepcao/percebe.mjs epNN 60` → `episodios/epNN/build/avaliacao/` (quadros + transcrição com tempo).
-  Requer Node 24 no PATH e `whisper-cli` + modelo `ggml-base.bin` (ver `canal/avaliacao_psicologica.md`).
+- Percepção: `motor/percepcao/avaliar.sh epNN 40` → `episodios/epNN/build/avaliacao/` (quadros uniformes + transcrição em português).
+  Requer `whisper-cli` em `~/.local/bin` e `modelos/ggml-base.bin` (instalação em `motor/percepcao/INSTALACAO.md`). Abra os quadros com Read.
 - Leia a rubrica `canal/avaliacao_psicologica.md` e escreva `canal/avaliacoes/epNN.md` no mesmo formato de `ep01.md`
   (fato observado × interpretação, minuto em cada problema). Máximo 2 rodadas de correção; não mexer no que funciona.
 - Se a transcrição mostrar palavras mal ouvidas, trate como alerta de pronúncia e revise o áudio antes de publicar.

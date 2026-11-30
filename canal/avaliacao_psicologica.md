@@ -3,6 +3,9 @@
 Pergunta central: **"Se uma pessoa encontrasse este vídeo no YouTube, teria motivos para querer assisti-lo, continuar e descobrir o que acontece depois?"**
 Avalia-se a experiência de quem assiste, não só a qualidade técnica. Cada juízo cita o minuto aproximado (quadros a cada 15 s; transcrição com tempo exato).
 
+## Ferramenta
+Quadros e transcrição: `motor/percepcao/avaliar.sh epNN` (ver `motor/percepcao/INSTALACAO.md`). A interpretação é feita pelo Claude ao abrir os quadros.
+
 ## Fundamentos (só teorias conhecidas; nada de evidência inventada)
 - **Atenção e carga cognitiva** — Sweller (teoria da carga cognitiva): informação demais ao mesmo tempo sobrecarrega a memória de trabalho.
 - **Princípios multimídia** — Mayer (aprendizagem multimídia): coerência (cortar o que não ajuda), sinalização (destacar o essencial),

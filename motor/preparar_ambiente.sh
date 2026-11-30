@@ -12,3 +12,6 @@ mkdir -p modelos
 for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -s modelos/$f ] || curl -sL -o modelos/$f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
 python -c "import kokoro_onnx, earshot; print('ambiente ok')"
 .venv/bin/python musica/biblioteca.py >/dev/null && echo 'trilhas ok'
+# transcrição local (whisper.cpp): modelo multilíngue para a avaliação de experiência
+[ -s modelos/ggml-base.bin ] || curl -sL -o modelos/ggml-base.bin https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.bin
+command -v whisper-cli >/dev/null 2>&1 || echo 'AVISO: whisper-cli ausente (ver motor/percepcao/INSTALACAO.md)'
