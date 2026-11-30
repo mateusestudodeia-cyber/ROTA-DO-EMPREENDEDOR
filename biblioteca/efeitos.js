@@ -65,11 +65,12 @@ const textoVivo=(txt,x,y,t0,{dur=2,sz=90,cor=INK,anim='quica'}={})=>svg(t0,dur,(
 // Reações ('!','?','suor','coracao','raiva','ideia') vão na cabeça do Carlos da cena (CX[c]=[x,escala]); x/y opcionais.
 // impacto → atrás dos itens; onda/glitch/velocidade/confete/chuvaDinheiro/brilho/circulo/seta/textoVivo → camada fixa.
 // Cada efeito ganha seu efeito sonoro e os choques (impacto/glitch) ganham flash + tremida.
-const SOM={reacao:['pop',.35],velocidade:['whoosh',.5],glitch:['risco',.45],confete:['ding',.5],chuvaDinheiro:['moeda',.5],circulo:['caneta',.45],seta:['caneta',.4],impacto:['impact',.7],brilho:['ding',.3],textoVivo:['pop',.4]};
+const SOM_REA={'!':['impacto_seco',.5],'?':['clique',.35],suor:['coracao',.35],coracao:['suspiro',.4],raiva:['erro_buzz',.4],ideia:['ding',.45]};
+const SOM={velocidade:['whoosh',.5],glitch:['risco',.45],confete:['ding',.5],chuvaDinheiro:['moeda',.5],circulo:['caneta',.45],seta:['caneta',.4],impacto:['impact',.7],brilho:['ding',.3],textoVivo:['clique',.4]};
 const REA=['!','?','suor','coracao','raiva','ideia'];
 function dinamizar(cenas,T,CX,lista){lista.forEach(([c,i,dt,k,x,y,o={}])=>{const a=cenas[c-1];if(!a)return;const t=T(c,i,dt||0);
   a.fixos=a.fixos||[];a.sfx=a.sfx||[];let el,camada='fixos',som;
-  if(REA.includes(k)){const [cx,s]=CX[c]||[960,1.35];el=reacao(k,x??cx+95*s,y??910-252*s-125*s,t,o);camada='itens';som=SOM.reacao}
+  if(REA.includes(k)){const [cx,s]=CX[c]||[960,1.35];el=reacao(k,x??cx+95*s,y??910-252*s-125*s,t,o);camada='itens';som=SOM_REA[k]}
   else if(k==='impacto'){el=impacto(x,y,t,o);camada='atras';som=SOM.impacto;a.flash=(a.flash||[]).concat([t]);a.shake=(a.shake||[]).concat([{t,amp:14}])}
   else if(k==='glitch'){el=glitch(t,o);som=SOM.glitch;a.flash=(a.flash||[]).concat([t])}
   else if(k==='velocidade'||k==='chuvaDinheiro'){el=({velocidade,chuvaDinheiro})[k](t,o);som=SOM[k]}

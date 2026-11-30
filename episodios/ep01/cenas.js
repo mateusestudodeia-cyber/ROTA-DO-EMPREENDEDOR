@@ -14,13 +14,13 @@ const cenas=[];
  const d=i=>F(c,i)-T(c,i);
  a.itens.push(fig('carlos',700,1.45,ini(c),{anim:'none',mov:[{t:ini(c),x:-200},{t:ini(c)+.05,x:700,dur:1.6}],andar:[ini(c),ini(c)+1.65],
    estados:[{t:ini(c)+1.7,pose:'acenando',expr:'feliz'},{t:T(c,1),pose:'em_pe',expr:'surpreso'},{t:T(c,1,d(1)*.6),expr:'determinado'},{t:T(c,2),pose:'apontando',expr:'feliz'},{t:T(c,3),pose:'comemorando',expr:'rindo'},{t:T(c,4),pose:'desespero',expr:'desesperado'},{t:T(c,5),pose:'pensando',expr:'pensativo'},{t:T(c,6),pose:'triste',expr:'triste'}]}));
- a.itens.push(txt('CARLOS, 26 ANOS',700,230,64,T(c,0,.8),{t1:T(c,1),anim:'pop',cor:TEAL}));a.sfx.push(S(T(c,0,.8),'pop',.5));
+ a.itens.push(txt('CARLOS, 26 ANOS',700,230,64,T(c,0,.8),{t1:T(c,1),anim:'pop',cor:TEAL}));a.sfx.push(null);
  a.itens.push({tipo:'svg',t0:T(c,1),t1:T(c,2),anim:'pop',x:1300,y:480,svg:`<rect x="-120" y="-150" width="240" height="300" rx="18" fill="#fff" stroke="#1A1A1A" stroke-width="8"/><circle cx="0" cy="-50" r="45" fill="#ddd" stroke="#1A1A1A" stroke-width="6"/><text y="80" font-family="DejaVu Sans" font-weight="800" font-size="40" text-anchor="middle">CRACHÁ</text><line x1="-150" y1="-180" x2="150" y2="180" stroke="${RED}" stroke-width="22"/><line x1="150" y1="-180" x2="-150" y2="180" stroke="${RED}" stroke-width="22"/>`});
  a.itens.push(txt('DEMITIDO',1300,230,90,T(c,1,.6),{t1:T(c,2),cor:RED}));a.sfx.push(S(T(c,1,.6),'carimbo',.7));
  a.itens.push(prop('isopor',1180,910,1,T(c,2),{t1:T(c,4)}),fig('lucia',1550,1.3,T(c,2,.4),{t1:T(c,4),estados:[{t:0,pose:'mexendo',expr:'feliz'}]}),txt('AS MARMITAS DA MÃE',1350,230,64,T(c,2,.2),{t1:T(c,3),anim:'pop'}));
- a.sfx.push(S(T(c,2),'pop',.5),S(T(c,2,.4),'pop',.5));
+ a.sfx.push(null,null);
  a.itens.push({tipo:'contador',de:0,ate:200,suf:' MARMITAS',x:1300,y:230,sz:100,cor:GREEN,t0:T(c,3),t1:T(c,4),dur:d(3),anim:'pop'});
- for(let k=0;k<8;k++)a.sfx.push(S(T(c,3)+k*d(3)/8,'tick',.35));
+ for(let k=0;k<8;k++)a.sfx.push(null);
  a.fundos=[{t:ini(c),cor:'#FAF7F0'},{t:T(c,4),cor:'#F6D9D2'},{t:T(c,5),cor:'#FAF7F0'}];
  a.itens.push(txt('SOBROU: R$ 0',1300,300,120,T(c,4,.6),{t1:T(c,5),cor:RED}));a.sfx.push(S(T(c,4,.6),'impact',.9));a.shake=[{t:T(c,4,.6),amp:20}];
  a.itens.push(txt('PRA ONDE FOI O DINHEIRO?',960,190,84,T(c,5)));a.sfx.push(S(T(c,5),'slam',.6));
@@ -75,9 +75,9 @@ const cenas=[];
  a.itens.push(fig('lucia',420,1.2,pl,{t1:g,estados:[{t:0,pose:'mexendo',expr:'feliz'}]}),txt('MÃE COZINHA',420,300,48,pl,{t1:g,anim:'pop'}));
  a.itens.push(txt('→',760,600,120,pl+.8,{t1:g,anim:'pop'}),fig('carlos',1000,1.2,pl+.8,{t1:g,estados:[{t:0,pose:'acenando',expr:'feliz'}]}),txt('CARLOS VENDE',1000,300,48,pl+.8,{t1:g,anim:'pop'}));
  a.itens.push(txt('→',1300,600,120,pl+1.6,{t1:g,anim:'pop'}),prop('fabrica',1640,910,.45,pl+1.6,{t1:g}),txt('NA FÁBRICA',1640,300,48,pl+1.6,{t1:g,anim:'pop'}));
- [pl,pl+.8,pl+1.6].forEach(t=>a.sfx.push(S(t,'pop',.5)));
+ [pl,pl+.8,pl+1.6].forEach(t=>a.sfx.push(null));
  a.itens.push(prop('isopor',600,910,1.1,g),prop('cartaz',1350,910,1,g+.5,{args:{t:'MARMITA R$ ?'}}),fig('carlos',960,1.4,g,{estados:[{t:0,pose:'comemorando',expr:'rindo'}]}));
- a.sfx.push(S(g,'pop',.5),S(g+.5,'pop',.5));
+ a.sfx.push(null,null);
  cenas.push(a);}
 
 // 5 — O PREÇO NO CHUTE
@@ -85,7 +85,7 @@ const cenas=[];
  a.itens.push(fig('carlos',420,1.4,ini(c),{anim:'none',estados:[{t:ini(c),pose:'pensando',expr:'pensativo'},{t:T(c,3),pose:'apontando',expr:'feliz'},{t:T(c,5),pose:'comemorando',expr:'rindo'},{t:T(c,6),pose:'em_pe',expr:'neutro'}]}));
  a.itens.push(prop('lanchonete',1350,910,.95,T(c,1)),fig('bigode',1720,1.15,T(c,2),{estados:[{t:T(c,2),pose:'bracos_cruzados',expr:'feliz'}]}));
  a.cam=[{t:ini(c),s:1,x:960,y:540},{t:T(c,2),s:1.35,x:1300,y:560,dur:.8},{t:T(c,3),s:1,x:960,y:540,dur:.5}];
- a.itens.push(prop('cartaz',720,910,.9,T(c,3,.8),{args:{t:'MARMITA R$ 12'}}));a.itens.push(bal('Se eu cobrar 12,\neu ganho no preço.',460,440,T(c,3),F(c,3,.6)));a.sfx.push(S(T(c,3,.8),'pop',.5));
+ a.itens.push(prop('cartaz',720,910,.9,T(c,3,.8),{args:{t:'MARMITA R$ 12'}}));a.itens.push(bal('Se eu cobrar 12,\neu ganho no preço.',460,440,T(c,3),F(c,3,.6)));a.sfx.push(null);
  const p0=T(c,4);a.cam.push({t:p0,s:1,x:960,y:-1460,dur:.35});a.sfx.push(S(p0,'whoosh',.5));
  a.itens.push({tipo:'painel',estilo:'papel',titulo:'CADERNO DO CARLOS',x:960,y:-1980,s:1.25,t0:p0,anim:'none',w:900,linhas:['Arroz, feijão, carne, salada','≈ R$ 6 por marmita',{t:'R$ 12 − R$ 6 = R$ 6 ✓',c:GREEN,b:1},{t:'× 200 = R$ 1.200 "limpos" ✓',c:GREEN,b:1}],linhasT:[p0+.6,F(c,4,-.6),T(c,5),T(c,5,2.2)]});
  [p0+.6,F(c,4,-.6),T(c,5),T(c,5,2.2)].forEach(t=>a.sfx.push(S(t,'caneta',.5)));
@@ -99,7 +99,7 @@ const cenas=[];
  a.itens.push(fig('carlos',430,1.35,ini(c),{anim:'none',t1:noite,estados:[{t:ini(c),pose:'acenando',expr:'rindo'},{t:T(c,2),pose:'em_pe',expr:'falando'},{t:T(c,4),pose:'apontando',expr:'feliz'}]}));
  [0,1,2,3].forEach(k=>a.itens.push(fig('operario',1000+k*190,1.15,T(c,0,k*.25),{espelhar:true,t1:noite,estados:[{t:0,expr:k%2?'feliz':'neutro'}]})));
  a.itens.push(txt('DIA 1 · 20 MARMITAS · 15 MIN',960,170,64,T(c,0),{t1:T(c,1)}),txt('DIA 2 · 25',960,170,72,T(c,1),{t1:T(c,1,1.6)}),txt('DIA 3 · ENCOMENDAS',960,170,72,T(c,1,1.6),{t1:T(c,3)}));
- a.sfx.push(S(T(c,0),'slam',.5),S(T(c,1),'pop',.5),S(T(c,1,1.6),'pop',.5));
+ a.sfx.push(S(T(c,0),'slam',.5),null,null);
  a.itens.push(fig('marcao',820,1.2,T(c,3),{espelhar:true,t1:noite,estados:[{t:0,expr:'envergonhado'}]}));
  a.itens.push(bal('Esqueci a carteira...',860,440,T(c,3,1),T(c,4)),bal('Paga na sexta, campeão.',470,420,T(c,4),noite));
  a.cam=[{t:ini(c),s:1,x:960,y:540},{t:T(c,3),s:1.3,x:650,y:600,dur:.4}];
@@ -125,7 +125,7 @@ const cenas=[];
  a.itens.push({tipo:'prop',nome:'relogio',x:4000,y:260,s:1,t0:m,anim:'fade',args:t=>({txt:t<T(c,7)?'05:00':'04:30'})});
  a.itens.push(fig('lucia',4000,1.3,m+.4,{y:960,anim:'fade',estados:[{t:m,pose:'mexendo',expr:'cansado'}]}));
  a.itens.push({tipo:'svg',t0:m+.3,anim:'fade',svg:`<path d="M4000,380 L3640,980 L4360,980 Z" fill="#FFE7A8" opacity=".18"/>`});
- a.sfx.push(S(m,'interruptor',.6),S(T(c,7),'tick',.5));
+ a.sfx.push(S(m,'interruptor',.6),null);
  cenas.push(a);}
 
 // 8 — O ERRO
@@ -143,7 +143,7 @@ const cenas=[];
  const r=T(c,6);a.fundos=[{t:r,cor:'#2A2F45'}];
  a.itens.push({tipo:'prop',nome:'relogio',x:960,y:300,s:1,t0:r,anim:'fade',args:{txt:'05:10'}},prop('fogao',960,910,1.2,r,{anim:'fade'}),prop('panelaPressao',960,630,1,r,{anim:'fade'}));
  a.cam=[{t:ini(c),s:1,x:960,y:540},{t:r,s:1.6,x:960,y:600,dur:F(c,6)-r}];
- for(let k=0;k<6;k++)a.sfx.push(S(r+k*.5,'tick',.45));
+ for(let k=0;k<6;k++)a.sfx.push(null);
  cenas.push(a);}
 
 // 9 — A MÃO
@@ -203,7 +203,7 @@ const cenas=[];
  a.itens.push(prop('mesa',960,780,1.2,ini(c),{anim:'none',t1:T(c,1)}),fig('lucia',560,1.3,ini(c),{anim:'none',t1:T(c,1),estados:[{t:0,pose:'segurando',expr:'neutro'}]}),fig('carlos',960,1.3,ini(c),{anim:'none',t1:T(c,1),estados:[{t:0,pose:'pensando',expr:'determinado'}]}),fig('tiago',1360,1.3,ini(c),{anim:'none',t1:T(c,1),espelhar:true,estados:[{t:0,pose:'apontando',expr:'neutro'}]}));
  const r=[T(c,1),T(c,2),T(c,3),T(c,4),T(c,5)];
  a.itens.push({tipo:'painel',estilo:'quadro',titulo:'A CONTA CERTA',x:960,y:90,s:1,w:1300,t0:T(c,1),t1:T(c,6),anim:'pop',linhas:['1. Custo por marmita (atacado): R$ 7,90','2. Fixos/mês: gás + luz + transporte',{t:'    + SALÁRIO DA MÃE: R$ 800 → total R$ 1.286',c:'#1E88A8',b:1},'3. Pedido até 10h → zero sobra','4. Pix antes → zero fiado'],linhasT:r});
- r.forEach(t=>a.sfx.push(S(t,'tick',.5)));a.sfx.push(S(T(c,1),'whoosh',.4));
+ r.forEach(t=>a.sfx.push(null));a.sfx.push(S(T(c,1),'whoosh',.4));
  a.itens.push(txt('R$ 19',960,560,300,T(c,7),{t1:T(c,9),cor:'#1E88A8'}));a.sfx.push(S(T(c,7),'impact',.8));a.shake=[{t:T(c,7),amp:18}];
  a.itens.push(txt('+7 que antes · +4 que o Bigode',960,760,56,T(c,8),{t1:T(c,9),anim:'pop'}));
  const g=T(c,9);
@@ -231,14 +231,14 @@ const cenas=[];
    {tipo:'prop',nome:'placa',x:960,y:540,s:1.4,t0:ins+1.6,t1:ins+2.4,anim:'none'}];
  a.flash=[ins,ins+.8,ins+1.6];[ins,ins+.8,ins+1.6].forEach(t=>a.sfx.push(S(t,'whoosh',.5)));
  a.itens.push(bal('Marcão... por 12, eu pagava\npra você almoçar.',420,420,T(c,6),T(c,7)),bal('E quem pagava essa conta\nera a minha mãe.',420,420,T(c,7),F(c,7,.8)));
- for(let k=0;k<8;k++)a.sfx.push(S(T(c,4)+k*.6,'tick',.35));
+ for(let k=0;k<8;k++)a.sfx.push(null);
  cenas.push(a);}
 
 // 14 — O PRIMEIRO LUCRO
 {const c=14,a=C(c,{trilha:'leve_lenta',trans:'preto'});
  const lt=[T(c,0),T(c,1),T(c,1,2.6),T(c,1,5.5),T(c,2)];
  a.itens.push({tipo:'painel',estilo:'cortica',titulo:'SEMANA 1 · PREÇO NOVO',x:960,y:80,s:1,w:1300,t0:ini(c),t1:T(c,5),anim:'pop',linhas:['31 marmitas × R$ 19 = R$ 589','− ingrediente e embalagem: R$ 244,90','− parte da semana dos fixos: R$ 321,50','  (com o salário da mãe dentro)',{t:'= LUCRO: R$ 22,60',c:'#3FA34D',b:1}],linhasT:lt});
- lt.forEach(t=>a.sfx.push(S(t,'tick',.4)));a.sfx.push(S(T(c,2),'caixa',.4));
+ lt.forEach(t=>a.sfx.push(null));a.sfx.push(S(T(c,2),'caixa',.4));
  a.itens.push(txt('R$ 22,60',960,760,200,T(c,3),{t1:T(c,5),cor:'#3FA34D'}));
  const d=T(c,5);
  a.itens.push({tipo:'prop',nome:'relogio',x:1500,y:250,s:.8,t0:d,t1:T(c,6),anim:'pop',args:{txt:'09:00'}},prop('maquinaCostura',600,910,.9,d,{t1:T(c,6)}),fig('lucia',1000,1.4,d,{t1:T(c,6),y:960,estados:[{t:d,pose:'sentado',expr:'cansado',inclinar:-12}]}),txt('Zzz',1150,420,80,d+.6,{t1:T(c,6),anim:'pop',cor:'#1E88A8'}));
@@ -253,7 +253,7 @@ const cenas=[];
  a.itens.push(fig('carlos',300,1.35,ini(c),{anim:'none',estados:[{t:0,pose:'apontando',expr:'determinado'}]}));
  const r=[T(c,1),T(c,2),T(c,3)];
  a.itens.push({tipo:'painel',estilo:'quadro',titulo:'ANTES DE ESCOLHER O PREÇO',x:1100,y:120,s:1,w:1300,t0:ini(c),t1:T(c,4),anim:'pop',linhas:['1. Tudo que cada venda gasta','   (inclusive o que parece "de graça")','2. O que sai todo mês + o SEU salário',{t:'3. Só então: o preço',c:'#1E88A8',b:1}],linhasT:[r[0],r[0]+.8,r[1],r[2]]});
- r.forEach(t=>a.sfx.push(S(t,'tick',.5)));
+ r.forEach(t=>a.sfx.push(null));
  a.itens.push(txt('VENDER MUITO COM PREJUÍZO',960,300,84,T(c,4)),txt('= QUEBRAR MAIS RÁPIDO',960,430,96,T(c,5),{cor:'#E4572E'}));
  a.sfx.push(S(T(c,4),'slam',.6),S(T(c,5),'impact',.7));a.shake=[{t:T(c,5),amp:14}];
  cenas.push(a);}

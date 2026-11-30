@@ -105,7 +105,7 @@ ${legenda(t)}</svg>`;
 // ---------- saídas ----------
 const modo=process.argv[3];
 if(modo==='--cues'){ // efeitos sonoros e trilha por cena, para o mixer
-  const sfx=[],trilha=[];CENAS.forEach(c=>{(c.sfx||[]).forEach(s=>sfx.push(s));trilha.push({t0:c.t0,t1:c.t1,faixa:c.trilha??null,vol:c.vol??1,silencios:c.silencios||[]})});
+  const sfx=[],trilha=[];CENAS.forEach(c=>{(c.sfx||[]).forEach(s=>{if(s)sfx.push(s)});trilha.push({t0:c.t0,t1:c.t1,faixa:c.trilha??null,vol:c.vol??1,silencios:c.silencios||[]})});
   fs.writeFileSync(`${BUILD}/cues.json`,JSON.stringify({duracao:TL.duracao,sfx,trilha},null,1));console.log('cues ok',sfx.length,'sfx');process.exit(0);
 }
 (async()=>{
