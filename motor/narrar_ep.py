@@ -2,8 +2,8 @@
 Voz: VOZ=faber (padrão, Piper) ou kokoro. Saída: episodios/epXX/build/audio/cNN_II.wav + timeline.json (tempos absolutos)."""
 import re, sys, json, os, soundfile as sf, numpy as np
 from kokoro_onnx import Kokoro
-# Voz escolhida: VOZ=faber (Piper pt_BR-faber-medium, CC0) ou kokoro (pm_alex). Padrão: faber.
-VOZ=os.environ.get('VOZ','faber')
+# Voz escolhida: VOZ=kokoro (pm_alex, padrão) ou faber / cadu / jeff (Piper, CC0).
+VOZ=os.environ.get('VOZ','kokoro')
 ep=sys.argv[1]; base=f'/home/user/estudio/episodios/{ep}'; out=f'{base}/build'; os.makedirs(f'{out}/audio',exist_ok=True)
 md=open(f'{base}/roteiro.md',encoding='utf-8').read()
 cenas=re.split(r'\n## CENA ',md)[1:]
