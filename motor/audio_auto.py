@@ -8,6 +8,7 @@ Regras (ver OPERACAO.md, Seção 4.3 'Áudio'):
 """
 import re, sys, json, unicodedata
 ep=sys.argv[1]; B=f'/home/user/estudio/episodios/{ep}'
+SO_MUSICA='--so-musica' in sys.argv  # só trilhas, sem efeitos novos (versões que já estavam aprovadas)
 def norm(s): return unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()
 # Trilha: (palavras-chave na linha Emoção, faixa)
 TRILHA=[
@@ -54,6 +55,8 @@ def main():
     for i,c in enumerate(cu['trilha']):
         if i<len(faixas):
             c['faixa']=faixas[i]; c['vol']=1
+    if SO_MUSICA:
+        json.dump(cu,open(f'{B}/build/cues.json','w'),ensure_ascii=False,indent=1); print(f'{ep}: só trilhas {faixas}'); return
     # 2) efeitos por fala
     manuais=[s['t'] for s in cu['sfx']]
     novos=[]; ultimo=-99

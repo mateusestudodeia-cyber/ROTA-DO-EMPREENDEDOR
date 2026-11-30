@@ -5,7 +5,7 @@ RK=$(dirname "$(readlink -f "$0")")/r.sh   # tudo passa pelo RTK (só erros/avis
 EP=$1; R=/home/user/estudio; B=$R/episodios/$EP/build; cd $R; . .venv/bin/activate
 [ -f $B/timeline.json ] || $RK python motor/narrar_ep.py $EP
 $RK node motor/render.js $EP --cues
-$RK .venv/bin/python motor/audio_auto.py $EP   # trilha por emoção + efeitos pelas palavras (ver motor/audio_auto.py)
+$RK .venv/bin/python motor/audio_auto.py $EP ${AUDIO_OPTS:-}   # trilha por emoção + efeitos pelas palavras (ver motor/audio_auto.py)
 N=$(node -e "console.log(Math.ceil(require('$B/timeline.json').duracao*30))"); P=3; S=$(( (N+P-1)/P ))
 for k in $(seq 0 $((P-1))); do $RK node motor/render.js $EP $((k*S)) $(( (k+1)*S<N ? (k+1)*S : N )) $B/parte$k.mp4 & done; wait
 printf "file '%s'\n" $B/parte0.mp4 $B/parte1.mp4 $B/parte2.mp4 > $B/partes.txt
