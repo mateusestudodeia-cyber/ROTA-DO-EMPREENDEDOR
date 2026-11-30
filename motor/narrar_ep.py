@@ -1,13 +1,26 @@
 """Lê episodios/epXX/roteiro.md, quebra a narração de cada cena nas pausas e gera a voz (Kokoro, CPU).
-Saída: episodios/epXX/build/audio/cNN_II.wav + timeline.json (tempos absolutos)."""
+Voz: VOZ=faber (padrão, Piper) ou kokoro. Saída: episodios/epXX/build/audio/cNN_II.wav + timeline.json (tempos absolutos)."""
 import re, sys, json, os, soundfile as sf, numpy as np
 from kokoro_onnx import Kokoro
+# Voz escolhida: VOZ=faber (Piper pt_BR-faber-medium, CC0) ou kokoro (pm_alex). Padrão: faber.
+VOZ=os.environ.get('VOZ','faber')
 ep=sys.argv[1]; base=f'/home/user/estudio/episodios/{ep}'; out=f'{base}/build'; os.makedirs(f'{out}/audio',exist_ok=True)
 md=open(f'{base}/roteiro.md',encoding='utf-8').read()
 cenas=re.split(r'\n## CENA ',md)[1:]
 DIN=True  # modo dinâmico em todos os episódios (refeitos EP01/EP02 também): pausas menores, fala mais viva
 PAUSA={'CURTA':.3,'LONGA':.7,'DRAMÁTICA':1.0} if DIN else {'CURTA':.5,'LONGA':1.1,'DRAMÁTICA':1.3}; GAP_CENA=.4 if DIN else .7
-k=Kokoro('/home/user/estudio/modelos/kokoro-v1.0.onnx','/home/user/estudio/modelos/voices-v1.0.bin')
+if VOZ=='faber':
+    import wave, io, unicodedata
+    from piper import PiperVoice, SynthesisConfig
+    pv=PiperVoice.load('/home/user/estudio/modelos/piper/pt_BR-faber-medium.onnx'); SR_PIPER=pv.config.sample_rate
+    def gera(txt,speed):
+        buf=io.BytesIO()
+        with wave.open(buf,'wb') as w: pv.synthesize_wav(unicodedata.normalize('NFC',txt),w,SynthesisConfig(length_scale=1/speed))
+        buf.seek(0); a,sr=sf.read(buf,dtype='float32'); return a,sr
+else:
+    k=Kokoro('/home/user/estudio/modelos/kokoro-v1.0.onnx','/home/user/estudio/modelos/voices-v1.0.bin')
+    def gera(txt,speed):
+        return k.create(txt,voice='pm_alex',speed=speed,lang='pt-br')
 tl=[]; t=0.0; SR=24000
 for ci,bloco in enumerate(cenas,1):
     m=re.search(r'\*\*Narração\*\*\n((?:> .*\n?)+)',bloco)
@@ -35,7 +48,7 @@ for ci,bloco in enumerate(cenas,1):
             if buf: blocos.append(buf)
             pedacos=[]
             for b in blocos:
-                a,sr=k.create(b,voice='pm_alex',speed=sp,lang='pt-br'); nz=np.where(np.abs(a)>.01)[0]
+                a,sr=gera(b,sp); nz=np.where(np.abs(a)>.01)[0]
                 if len(nz): a=a[max(0,nz[0]-240):nz[-1]+2400]
                 pedacos+= [a,np.zeros(int(.22*sr),dtype=a.dtype)]
             a=np.concatenate(pedacos[:-1])

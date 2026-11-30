@@ -92,7 +92,7 @@ Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados
 - Atualize `canal/personagem.json` (seção `episodios`) com o resumo dos 2 novos.
 
 ### 4.3 Vídeos (para cada episódio)
-1. `motor/r.sh python motor/narrar_ep.py epNN` (Kokoro). Liste os trechos por cena a partir de `build/timeline.json`.
+1. `motor/r.sh python motor/narrar_ep.py epNN` (voz **faber**: Piper pt_BR-faber-medium, licença CC0; padrão do canal a partir desta data). Para voltar ao Kokoro (pm_alex): `VOZ=kokoro motor/r.sh python motor/narrar_ep.py epNN`. Modelo em `modelos/piper/` (baixar de `huggingface.co/rhasspy/piper-voices`, arquivos `pt/pt_BR/faber/medium/`). Liste os trechos por cena a partir de `build/timeline.json`.
 2. Escreva `episodios/epNN/cenas.js` (veja `episodios/ep02/cenas.js` como modelo; use `T(c,i)` para sincronizar com a fala).
    Use só `biblioteca/` (personagens.js, cenarios.js, objetos.js, **efeitos.js**). Novos objetos → `biblioteca/cenarios.js`.
    Novo efeito sonoro: `earshot make "descrição" -o sfx/nome.wav`.
