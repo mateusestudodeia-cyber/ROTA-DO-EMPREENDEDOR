@@ -181,7 +181,16 @@ Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados
 - URL dos vídeos: `https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/main/<caminho>`.
 - Ids: `epNN-youtube`, `epNN-pX-tiktok`, `epNN-pX-facebook`.
 
-### 4.6 Publicar
+### 4.6 Publicar (somente depois do QA)
+**Portão de qualidade obrigatório antes de qualquer postagem ou agendamento** (vale para todo vídeo, a partir do EP01 final):
+1. `motor/finalizar.sh epNN` (áudio em duas passagens e limitador de pico).
+2. `python3 motor/qa_video.py epNN` → `canal/qa/epNN.md`. Reprovado = não publicar. Corrija e refaça.
+   Checa formato, loudness (−16 a −13 LUFS), pico, textos com menos de 0,8 s (`motor/auditar_textos.js`) e compreensão da narração
+   (transcrição em blocos de 120 s; abaixo de 50% reprova, entre 50% e 75% vira atenção e a lista de trechos deve ser ouvida).
+3. **Revisão visual obrigatória:** abra as folhas `episodios/epNN/build/qa/folha_*.jpg` com Read. Confira texto legível e no tempo da fala,
+   nada cortado na borda, nada cobrindo o rosto do Carlos, quadro vazio sem motivo, cena repetida sem avanço.
+4. Só então: `rtk git add`, commit e push; depois a agenda.
+
 `rtk git add -A`, `rtk git commit` e `rtk git push` na `main`. Confirme que um vídeo novo responde pela URL raw (HTTP 200/206).
 
 ## 4E. Avaliação de experiência e ciclo de melhoria (após cada render; sem API paga)
