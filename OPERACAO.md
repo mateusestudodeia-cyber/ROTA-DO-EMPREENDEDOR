@@ -184,12 +184,16 @@ Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados
 ### 4.6 Publicar
 `rtk git add -A`, `rtk git commit` e `rtk git push` na `main`. Confirme que um vídeo novo responde pela URL raw (HTTP 200/206).
 
-## 4E. Avaliação de experiência (após render; sem API paga)
-- Percepção: `motor/percepcao/avaliar.sh epNN 40` → `episodios/epNN/build/avaliacao/` (quadros uniformes + transcrição em português).
-  Requer `whisper-cli` em `~/.local/bin` e `modelos/ggml-base.bin` (instalação em `motor/percepcao/INSTALACAO.md`). Abra os quadros com Read.
-- Leia a rubrica `canal/avaliacao_psicologica.md` e escreva `canal/avaliacoes/epNN.md` no mesmo formato de `ep01.md`
-  (fato observado × interpretação, minuto em cada problema). Máximo 2 rodadas de correção; não mexer no que funciona.
-- Se a transcrição mostrar palavras mal ouvidas, trate como alerta de pronúncia e revise o áudio antes de publicar.
+## 4E. Avaliação de experiência e ciclo de melhoria (após cada render; sem API paga)
+- **Percepção:** `motor/percepcao/avaliar.sh epNN 40` → `episodios/epNN/build/avaliacao/` (quadros em `frames/` com `t=` e
+  transcrição local em `report.md`). Usa o watch-skill (gAmUssA, MIT), transcrição whisper.cpp local, sem GPU e sem API.
+  Pré-requisitos: `whisper-cli` em `~/.local/bin` e `modelos/ggml-base.bin` (ver `motor/percepcao/INSTALACAO.md`).
+- **Assistir:** abra os quadros com Read (em lotes, ou em folhas `tile` de 20–40 quadros) e leia a transcrição com tempos.
+- **Avaliar:** siga `canal/avaliacao_psicologica.md` e escreva `canal/avaliacoes/epNN.md`: fato observado × interpretação,
+  minuto em cada problema, princípio psicológico (atenção, carga cognitiva, Gestalt, curiosidade, emoção). Não avalie por duração ou número de cortes.
+- **Melhorar:** para cada problema, mude o código ou o roteiro responsável (trecho exato), renderize de novo e assista de novo,
+  comparando com a versão anterior. **Máximo 2 rodadas automáticas por vídeo.** Não mexa no que já funciona.
+- **Alerta de pronúncia:** palavra mal transcrita é sinal para ouvir o trecho, não prova de erro da voz.
 
 ## 4B. Retenção e viralização (psicologia da atenção — aplicar em TODO roteiro, edição, título, thumb e parte)
 Base: lacuna de curiosidade (Loewenstein: a mente quer fechar uma pergunta aberta), ciclos abertos (efeito Zeigarnik),
