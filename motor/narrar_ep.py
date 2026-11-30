@@ -9,15 +9,16 @@ md=open(f'{base}/roteiro.md',encoding='utf-8').read()
 cenas=re.split(r'\n## CENA ',md)[1:]
 DIN=True  # modo dinâmico em todos os episódios (refeitos EP01/EP02 também): pausas menores, fala mais viva
 # Faber (padrão): fala em ritmo natural (um pouco mais lenta) e pausas maiores entre frases.
-FABER=VOZ=='faber'
+FABER=VOZ in ('faber','cadu','jeff')  # vozes Piper: mesma calibração de ritmo e pausas
 PAUSA={'CURTA':.45,'LONGA':.95,'DRAMÁTICA':1.1} if FABER else ({'CURTA':.3,'LONGA':.7,'DRAMÁTICA':1.0} if DIN else {'CURTA':.5,'LONGA':1.1,'DRAMÁTICA':1.3})
 GAP_CENA=.6 if FABER else (.4 if DIN else .7)
 RESPIRO=.35 if FABER else .22
 VEL_BASE=.94 if FABER else 1.0  # 1,0 = velocidade normal do Piper
-if VOZ=='faber':
+PIPER_MODELOS={'faber':'pt_BR-faber-medium','cadu':'pt_BR-cadu-medium','jeff':'pt_BR-jeff-medium'}
+if VOZ in PIPER_MODELOS:
     import wave, io, unicodedata
     from piper import PiperVoice, SynthesisConfig
-    pv=PiperVoice.load('/home/user/estudio/modelos/piper/pt_BR-faber-medium.onnx'); SR_PIPER=pv.config.sample_rate
+    pv=PiperVoice.load(f'/home/user/estudio/modelos/piper/{PIPER_MODELOS[VOZ]}.onnx'); SR_PIPER=pv.config.sample_rate
     def gera(txt,speed):
         buf=io.BytesIO()
         with wave.open(buf,'wb') as w: pv.synthesize_wav(unicodedata.normalize('NFC',txt),w,SynthesisConfig(length_scale=1/speed))
