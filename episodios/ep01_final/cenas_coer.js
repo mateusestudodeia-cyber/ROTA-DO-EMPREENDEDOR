@@ -226,9 +226,9 @@ const cenas=[];
  a.itens.push(bal('Dezenove? Tá doido, Carlos?\nO Bigode cobra quinze.',1000,420,T(c,3),F(c,3,.5)));
  a.cam=[{t:ini(c),s:1,x:960,y:540},{t:T(c,2),s:1.4,x:900,y:560,dur:.5},{t:T(c,4),s:2,x:560,y:640,dur:2.5},{t:T(c,6),s:1.2,x:700,y:560,dur:.4},{t:sai,s:1,x:960,y:540,dur:1}];
  const ins=T(c,5);
- a.fixos=[{tipo:'painel',estilo:'guardanapo',x:960,y:260,s:.8,w:900,t0:ins,t1:ins+.7,anim:'none',linhas:[{t:'RESULTADO ..... −R$ 303',c:'#E4572E',b:1}]},
+ a.fixos=[{tipo:'painel',estilo:'guardanapo',x:960,y:260,s:.8,w:900,t0:ins,t1:ins+1.6,anim:'none',linhas:[{t:'RESULTADO ..... −R$ 303',c:'#E4572E',b:1}]},
    {tipo:'svg',t0:ins+.8,t1:ins+1.5,anim:'none',svg:require('../../biblioteca/personagens').figura({tipo:'lucia',soCabeca:true,x:960,y:540,s:3,expr:'cansado'})},
-   {tipo:'prop',nome:'placa',x:960,y:540,s:1.4,t0:ins+1.6,t1:ins+2.4,anim:'none'}];
+   {tipo:'prop',nome:'placa',x:960,y:540,s:1.4,t0:ins+1.6,t1:ins+3.0,anim:'none'}];
  a.flash=[ins,ins+.8,ins+1.6];[ins,ins+.8,ins+1.6].forEach(t=>a.sfx.push(S(t,'whoosh',.5)));
  a.itens.push(bal('Marcão... por 12, eu pagava\npra você almoçar.',420,420,T(c,6),T(c,7)),bal('E quem pagava essa conta\nera a minha mãe.',420,420,T(c,7),F(c,7,.8)));
  for(let k=0;k<8;k++)a.sfx.push(S(T(c,4)+k*.6,'tick',.35));

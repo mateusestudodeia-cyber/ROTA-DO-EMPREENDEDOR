@@ -27,8 +27,8 @@ const cenas=[];
  a.itens.push(fig('carlos',960,1.5,t2,{t1:T(c,4),anim:'none',estados:[{t:t2,pose:'bracos_cruzados',expr:'determinado'},{t:t3+.3,pose:'triste',expr:'surpreso'}]}));
  a.itens.push({tipo:'prop',nome:'pensamento',x:1330,y:400,s:.9,t0:t2+.4,t1:t3+.3,args:{txt:'RICO!'},anim:'pop'});
  a.cam=[{t:ini(c),s:1,x:960,y:540},{t:t2,s:1.25,x:1060,y:560,dur:2},{t:t3+.3,s:1,x:960,y:540,dur:.01}];
- a.filtros=[{t0:t3,t1:t3+.3,tipo:'pb'}]; a.itens.push(txt('ESPERA…',960,150,90,t3,{t1:t3+.3,anim:'none'}));a.sfx.push(S(t3,'risco',.9));
- [['GÁS','R$ ???'],['EMBALAGEM','R$ ???'],['FIADO','R$ ???']].forEach(([n,v],k)=>{a.itens.push({tipo:'prop',nome:'conta',x:420+k*540,y:[260,230,260][k],s:.8,rot:(k-1)*9,t0:t3+.5+k*.45,t1:T(c,4),anim:'cair',args:{titulo:n,valor:v}});a.sfx.push(S(t3+.5+k*.45+.35,'papel',.5))});
+ a.filtros=[{t0:t3,t1:t3+.3,tipo:'pb'}]; a.itens.push(txt('ESPERA…',960,150,90,t3,{t1:t3+1.7,anim:'none'}));a.sfx.push(S(t3,'risco',.9));
+ [['GÁS','R$ ???'],['EMBALAGEM','R$ ???'],['FIADO','R$ ???']].forEach(([n,v],k)=>{a.itens.push({tipo:'prop',nome:'conta',x:420+k*540,y:[260,230,260][k],s:.8,rot:(k-1)*9,t0:t3+.5+k*.45,t1:T(c,4)+.9,anim:'cair',args:{titulo:n,valor:v}});a.sfx.push(S(t3+.5+k*.45+.35,'papel',.5))});
  // R$ 0
  const t4=T(c,4);
  a.fundos=[{t:ini(c),cor:'#FAF7F0'},{t:t4+.55,cor:'#F6D9D2'},{t:T(c,5),cor:'#FAF7F0'}];
