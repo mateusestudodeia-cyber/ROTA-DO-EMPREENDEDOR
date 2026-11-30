@@ -8,7 +8,12 @@ ep=sys.argv[1]; base=f'/home/user/estudio/episodios/{ep}'; out=f'{base}/build'; 
 md=open(f'{base}/roteiro.md',encoding='utf-8').read()
 cenas=re.split(r'\n## CENA ',md)[1:]
 DIN=True  # modo dinâmico em todos os episódios (refeitos EP01/EP02 também): pausas menores, fala mais viva
-PAUSA={'CURTA':.3,'LONGA':.7,'DRAMÁTICA':1.0} if DIN else {'CURTA':.5,'LONGA':1.1,'DRAMÁTICA':1.3}; GAP_CENA=.4 if DIN else .7
+# Faber (padrão): fala em ritmo natural (um pouco mais lenta) e pausas maiores entre frases.
+FABER=VOZ=='faber'
+PAUSA={'CURTA':.45,'LONGA':.95,'DRAMÁTICA':1.1} if FABER else ({'CURTA':.3,'LONGA':.7,'DRAMÁTICA':1.0} if DIN else {'CURTA':.5,'LONGA':1.1,'DRAMÁTICA':1.3})
+GAP_CENA=.6 if FABER else (.4 if DIN else .7)
+RESPIRO=.35 if FABER else .22
+VEL_BASE=.94 if FABER else 1.0  # 1,0 = velocidade normal do Piper
 if VOZ=='faber':
     import wave, io, unicodedata
     from piper import PiperVoice, SynthesisConfig
@@ -27,12 +32,12 @@ for ci,bloco in enumerate(cenas,1):
     if not m: continue
     txt=' '.join(l[2:] for l in m.group(1).strip().split('\n'))
     partes=re.split(r'\[PAUSA (CURTA|LONGA|DRAMÁTICA)\]',txt)   # [texto, tipo, texto, tipo, ...]
-    vel_base=1.0 if DIN else .92; i=0
+    vel_base=VEL_BASE if FABER else (1.0 if DIN else .92); i=0
     for j in range(0,len(partes),2):
         seg=partes[j]; pausa=PAUSA.get(partes[j+1],0) if j+1<len(partes) else 0
-        if 'RITMO: ACELERADO' in seg: vel_base=1.08 if DIN else 1.02
-        if 'RITMO: LENTO' in seg: vel_base=.9 if DIN else .85
-        if 'RITMO: NORMAL' in seg: vel_base=1.0 if DIN else .92
+        if 'RITMO: ACELERADO' in seg: vel_base=(VEL_BASE*1.06 if FABER else (1.08 if DIN else 1.02))
+        if 'RITMO: LENTO' in seg: vel_base=(VEL_BASE*.92 if FABER else (.9 if DIN else .85))
+        if 'RITMO: NORMAL' in seg: vel_base=(VEL_BASE if FABER else (1.0 if DIN else .92))
         vel=vel_base*(.92 if 'ÊNFASE' in seg else 1)*(.96 if 'ÍNTIMA' in seg else 1)*(.97 if 'TENSA' in seg else 1)*(1.03 if 'INSPIRADORA' in seg else 1)
         limpo=re.sub(r'\[[^\]]*\]','',seg).strip()
         if DIN and len(limpo.split())>22: print(f'AVISO clareza: cena {ci} trecho com {len(limpo.split())} palavras (ideal ≤ 18): '+limpo[:60])
@@ -50,7 +55,7 @@ for ci,bloco in enumerate(cenas,1):
             for b in blocos:
                 a,sr=gera(b,sp); nz=np.where(np.abs(a)>.01)[0]
                 if len(nz): a=a[max(0,nz[0]-240):nz[-1]+2400]
-                pedacos+= [a,np.zeros(int(.22*sr),dtype=a.dtype)]
+                pedacos+= [a,np.zeros(int(RESPIRO*sr),dtype=a.dtype)]
             a=np.concatenate(pedacos[:-1])
             nz=np.where(np.abs(a)>.01)[0]; a=a[max(0,nz[0]-240):nz[-1]+2400] if len(nz) else a  # apara silêncio das pontas
             p=f'{out}/audio/c{ci:02d}_{i:02d}.wav'; sf.write(p,a,sr); d=len(a)/sr
