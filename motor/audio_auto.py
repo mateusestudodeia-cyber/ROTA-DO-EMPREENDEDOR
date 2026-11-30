@@ -52,6 +52,11 @@ def main():
         for chaves,nome in TRILHA:
             if any(k in txt for k in chaves): f=nome; break
         faixas.append(f)
+    import os
+    if os.environ.get('TRILHAS')=='orig':   # trilhas originais (leve, leve_lenta, tensa, pad) para comparação
+        ORIG={'suspense':'tensa','urgencia':'tensa','virada_epica':'tensa','triunfo':'leve','leve_otimista':'leve','dinheiro_groove':'leve',
+              'pad_intimo':'pad','melancolia':'pad','esperanca':'leve_lenta','misterio':'leve_lenta','comedia':'leve','calma':'leve_lenta','pulso_tenso':'tensa'}
+        faixas=[ORIG.get(f,'leve') for f in faixas]
     for i,c in enumerate(cu['trilha']):
         if i<len(faixas):
             c['faixa']=faixas[i]; c['vol']=1
