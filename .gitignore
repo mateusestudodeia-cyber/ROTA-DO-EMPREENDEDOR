@@ -6,3 +6,4 @@ __pycache__/
 .venv-cb/
 testes_voz/*.wav
 testes_voz/*.mp3
+.venv-piper/
