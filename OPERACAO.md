@@ -184,6 +184,13 @@ Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados
 ### 4.6 Publicar
 `rtk git add -A`, `rtk git commit` e `rtk git push` na `main`. Confirme que um vídeo novo responde pela URL raw (HTTP 200/206).
 
+## 4E. Avaliação de experiência (após render; sem API paga)
+- Percepção: `motor/r.sh node motor/percepcao/percebe.mjs epNN 60` → `episodios/epNN/build/avaliacao/` (quadros + transcrição com tempo).
+  Requer Node 24 no PATH e `whisper-cli` + modelo `ggml-base.bin` (ver `canal/avaliacao_psicologica.md`).
+- Leia a rubrica `canal/avaliacao_psicologica.md` e escreva `canal/avaliacoes/epNN.md` no mesmo formato de `ep01.md`
+  (fato observado × interpretação, minuto em cada problema). Máximo 2 rodadas de correção; não mexer no que funciona.
+- Se a transcrição mostrar palavras mal ouvidas, trate como alerta de pronúncia e revise o áudio antes de publicar.
+
 ## 4B. Retenção e viralização (psicologia da atenção — aplicar em TODO roteiro, edição, título, thumb e parte)
 Base: lacuna de curiosidade (Loewenstein: a mente quer fechar uma pergunta aberta), ciclos abertos (efeito Zeigarnik),
 novidade/surpresa prendem a atenção, emoção aumenta memória e compartilhamento, e os primeiros 15–30 s decidem quem fica.
