@@ -34,3 +34,12 @@ Data: 01/12/2026. Só entram fontes conferidas nesta pesquisa. Afirmações sem 
 2. Pergunta central cedo, resposta no fim (lacuna de informação).
 3. Uma ideia por tela, destaque do essencial (princípios de Mayer; QA automática).
 4. Medir depois da publicação: retenção no início e momentos-chave do YouTube, comparando episódios. É a única prova real de desempenho.
+
+## Estética (checado em 01/12/2026)
+- **Artigo de referência:** Ling et al., "Slapping Cats, Bopping Heads, and Oreo Shakes" (arXiv 2111.02452; WebSci 2022). 400 vídeos do TikTok,
+  medida = curtidas. Achados: legendas (texto) associadas a mais viralidade; planos próximos (close-up e médio) aparecem mais em vídeos virais.
+  O fator mais forte foi o **número de seguidores do criador**. Hashtags em excesso tiveram pouco efeito.
+  Limite: é associação em uma amostra pequena, não prova causal. Não existe estudo que mostre que "close-up causa viralização".
+- **Fontes do texto colado que são guias de anúncio do TikTok** (ads.tiktok.com): são material de venda, não pesquisa.
+- **Aplicação ao canal:** o EP01 final já usa textos grandes e cenas com foco. O personagem de palito pode ter close-up de expressão
+  (no lugar do rosto humano). Vertical 9:16 nas partes de TikTok/Facebook já está no processo.
