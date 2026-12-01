@@ -181,6 +181,13 @@ Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados
 - URL dos vídeos: `https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/main/<caminho>`.
 - Ids: `epNN-youtube`, `epNN-pX-tiktok`, `epNN-pX-facebook`.
 
+### 4.5b Ciclo de automelhoria (depois de cada render, antes do QA)
+1. `.venv/bin/python motor/ciclo_melhoria.py epNN <rodada>` → `canal/melhorias/epNN_rodadaN.md` (pontos com minuto: quadros vazios, escuros, cinza, parados).
+2. O Claude confere cada ponto **com os quadros** (o detector erra: ver `canal/melhorias/`). Falso positivo não se corrige.
+3. Corrige só os pontos reais, no trecho exato (cenas ou roteiro), renderiza e registra antes/depois no mesmo relatório.
+4. Máximo 2 rodadas por vídeo. Depois, QA (4.6).
+5. Métricas reais do YouTube (retenção) entram no ciclo quando o dono do canal enviar as curvas.
+
 ### 4.6 Publicar (somente depois do QA)
 **Portão de qualidade obrigatório antes de qualquer postagem ou agendamento** (vale para todo vídeo, a partir do EP01 final):
 1. `motor/finalizar.sh epNN` (áudio em duas passagens e limitador de pico).

@@ -1,0 +1,2 @@
+- ep01_final rodada 1: 1 pontos automáticos (1 vazios, 0 escuros, 0 parados)
+- ep01_final rodada 1: 1 pontos automáticos (1 vazios, 0 escuros, 0 cinza, 0 parados)
