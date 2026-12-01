@@ -1,59 +1,22 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Vendedor</title>
+<title>Vendedor</title><meta name="theme-color" content="#16a34a">
 <style>
-:root{--bg:#f6f7f9;--fg:#1a1d23;--card:#fff;--ac:#16a34a;--mut:#6b7280;--bd:#e5e7eb}
-@media(prefers-color-scheme:dark){:root{--bg:#0f1115;--fg:#e8eaee;--card:#181b21;--mut:#9aa1ad;--bd:#2a2f38}}
-*{box-sizing:border-box}body{margin:0;font:16px system-ui;background:var(--bg);color:var(--fg);padding:16px;max-width:760px;margin:auto}
-h1{font-size:22px}h2{font-size:17px;margin:0 0 8px}.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin-bottom:14px}
-input,textarea,select{width:100%;padding:10px;margin:4px 0 8px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit}
-button{background:var(--ac);color:#fff;border:0;border-radius:8px;padding:10px 14px;font:inherit;cursor:pointer;margin:2px 4px 2px 0}button.s{background:var(--bd);color:var(--fg)}
-.row{display:flex;gap:8px}.row>*{flex:1}.mut{color:var(--mut);font-size:14px}pre{white-space:pre-wrap;background:var(--bg);padding:10px;border-radius:8px;border:1px solid var(--bd);margin:4px 0}
-.ph img{height:70px;border-radius:6px;margin:2px}.tag{display:inline-block;padding:2px 8px;border-radius:99px;background:var(--bd);font-size:13px}
-.big{font-size:26px;font-weight:700;color:var(--ac)}.due{color:#d97706;font-weight:600}
-</style></head><body>
-<h1>🛒 Vendedor</h1>
-<div class="card"><div class="mut">Lucro acumulado (sua escada)</div><div class="big" id="lucro">R$ 0,00</div><div class="mut" id="escada"></div></div>
-<div class="card"><h2>Novo produto</h2>
-<input id="n" placeholder="Nome (ex: Samsung Galaxy A12 64GB)">
-<div class="row"><input id="cost" type="number" placeholder="Quanto paguei + reforma (R$)"><input id="price" type="number" placeholder="Preço anúncio (R$)"><input id="min" type="number" placeholder="Preço mínimo (R$)"></div>
-<input id="cond" placeholder="Estado (ex: reformado, bateria nova, sem marcas)">
-<textarea id="desc" rows="3" placeholder="Descrição (cole as especificações do produto aqui — copie do site do fabricante/ML)"></textarea>
-<input id="city" placeholder="Cidade/bairro"><label><input type="checkbox" id="trade" style="width:auto"> Aceito troca</label>
-<input id="ph" type="file" accept="image/*" multiple><button onclick="add()">Criar anúncios</button></div>
-<div class="card"><h2>Meus grupos (um por linha)</h2><textarea id="groups" rows="3" placeholder="Nome do grupo de Facebook / OLX / etc."></textarea>
-<div class="mut">Repostar a cada <b>2 dias</b>: o app te avisa quando cada grupo está na hora.</div><button class="s" onclick="saveG()">Salvar grupos</button></div>
-<div id="list"></div>
-<script>
-const $=id=>document.getElementById(id),brl=n=>'R$ '+Number(n||0).toFixed(2).replace('.',',');
-const api=(u,m='GET',b)=>fetch(u,{method:m,body:b&&JSON.stringify(b)}).then(r=>r.json());
-const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-let S;
-async function load(){S=await api('/api/state');render()}
-async function add(){
- const p=await api('/api/products','POST',{name:$('n').value,cost:+$('cost').value,price:+$('price').value,minPrice:+$('min').value||undefined,condition:$('cond').value,description:$('desc').value,city:$('city').value,acceptsTrade:$('trade').checked});
- for(const f of $('ph').files) await fetch(`/api/products/${p.id}/photo`,{method:'POST',body:f});
- ['n','cost','price','min','cond','desc','city','ph'].forEach(i=>$(i).value='');load()}
-async function saveG(){await api('/api/groups','POST',$('groups').value.split('\n').map(s=>s.trim()).filter(Boolean));load()}
-function dueGroups(p){const D=2*864e5;return S.groups.filter(g=>{const l=p.posts.filter(x=>x.group===g).pop();return !l||Date.now()-l.at>D})}
-async function posted(id,g){await api(`/api/products/${id}/posted`,'POST',{group:g});load()}
-async function sold(id){const v=prompt('Vendido por quanto (R$)?');if(v){await api(`/api/products/${id}/sold`,'POST',{price:v});load()}}
-async function lead(id){const w=$('w'+id).value,m=$('m'+id).value;await api(`/api/products/${id}/lead`,'POST',{who:w,msg:m});
- const r=await api(`/api/products/${id}/reply`,'POST',{msg:m});$('r'+id).textContent=r.text}
-function cp(t){navigator.clipboard.writeText(t)}
-function render(){
- $('groups').value=S.groups.join('\n');$('lucro').textContent=brl(S.lucro);
- const sv=S.products.filter(p=>p.status==='vendido');$('escada').textContent=sv.length?`${sv.length} venda(s) fechada(s). Reinvista o lucro num produto mais caro!`:'Nenhuma venda ainda.';
- $('list').innerHTML=S.products.map(p=>{const a=S.ads[p.id],due=p.status==='ativo'?dueGroups(p):[];
- return `<div class="card"><h2>${esc(p.name)} <span class="tag">${p.status}</span></h2>
- <div class="mut">Custo ${brl(p.cost)} · Anúncio ${brl(p.price)} · Mínimo ${brl(p.minPrice||p.price*.85)} · Lucro previsto ${brl(p.price-p.cost)}</div>
- <div class="ph">${p.photos.map(f=>`<a href="/photos/${f}" download><img src="/photos/${f}"></a>`).join('')}</div>
- ${p.status==='vendido'?`<p>✅ Vendido por ${brl(p.soldPrice)} — lucro ${brl(p.soldPrice-p.cost)}</p>`:`
- ${Object.entries(a).map(([k,t])=>`<div class="mut">${k}</div><pre>${esc(t)}</pre><button class="s" onclick='cp(${JSON.stringify(t)})'>Copiar</button>`).join('')}
- <h2 style="margin-top:12px">📣 Hora de postar ${due.length?`<span class="due">(${due.length} pendente)</span>`:''}</h2>
- ${S.groups.length?S.groups.map(g=>{const l=p.posts.filter(x=>x.group===g).pop();return `<div class="row" style="align-items:center"><span>${esc(g)} <span class="mut">${l?'postado '+new Date(l.at).toLocaleDateString('pt-BR'):'nunca'}</span></span><button class="${due.includes(g)?'':'s'}" onclick='posted("${p.id}",${JSON.stringify(g)})'>Já postei</button></div>`}).join(''):'<div class="mut">Cadastre seus grupos acima.</div>'}
- <h2 style="margin-top:12px">💬 Chegou mensagem de comprador</h2>
- <input id="w${p.id}" placeholder="Nome do comprador"><textarea id="m${p.id}" rows="2" placeholder="Cole a mensagem dele (ex: faz por 300?)"></textarea>
- <button onclick="lead('${p.id}')">Sugerir resposta</button><pre id="r${p.id}" class="mut">A resposta aparece aqui</pre><div class="mut">${p.leads.length} contato(s)</div>
- <button onclick="sold('${p.id}')">✅ Vendi!</button>`}</div>`}).join('')}
-load();
-</script></body></html>
+:root{--bg:#f4f6f8;--fg:#15181e;--card:#fff;--ac:#16a34a;--ac2:#0f7a37;--mut:#667085;--bd:#e4e7ec;--warn:#d97706;--bad:#dc2626}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1013;--fg:#e9ecf1;--card:#171a20;--mut:#98a1b0;--bd:#272c35}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.4 system-ui,sans-serif;background:var(--bg);color:var(--fg);padding-bottom:80px}
+main{max-width:780px;margin:auto;padding:14px}h1{font-size:20px;margin:6px 0 12px}h2{font-size:17px;margin:0 0 8px}h3{font-size:15px;margin:12px 0 6px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin-bottom:12px}
+input,textarea,select{width:100%;padding:10px;margin:3px 0 8px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--fg);font:inherit}
+label{font-size:13px;color:var(--mut)}button,.btn{display:inline-block;background:var(--ac);color:#fff;border:0;border-radius:10px;padding:9px 13px;font:inherit;font-size:15px;cursor:pointer;margin:2px 4px 2px 0;text-decoration:none}
+button:hover{background:var(--ac2)}.s{background:var(--bd);color:var(--fg)}.s:hover{background:var(--bd);filter:brightness(.95)}.d{background:var(--bad)}.sm{padding:5px 10px;font-size:13px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1;min-width:110px}.mut{color:var(--mut);font-size:14px}.tag{display:inline-block;padding:1px 9px;border-radius:99px;background:var(--bd);font-size:12px;margin-right:4px}
+.ok{background:#16a34a22;color:var(--ac)}.big{font-size:28px;font-weight:700;color:var(--ac)}pre{white-space:pre-wrap;word-break:break-word;background:var(--bg);padding:10px;border-radius:10px;border:1px solid var(--bd);margin:6px 0;font:14px/1.4 system-ui}
+.photos img{height:84px;width:84px;object-fit:cover;border-radius:10px;margin:3px}.bar{height:12px;border-radius:99px;background:var(--bd);overflow:hidden}.bar i{display:block;height:100%;background:var(--ac)}
+nav{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--bd);display:flex;justify-content:space-around;padding:6px 0 10px}
+nav a{flex:1;text-align:center;color:var(--mut);text-decoration:none;font-size:12px;padding:4px}nav a b{display:block;font-size:20px;font-weight:400}nav a.on{color:var(--ac);font-weight:600}
+.task{display:flex;gap:8px;align-items:center;justify-content:space-between;border-top:1px solid var(--bd);padding:8px 0}.task:first-of-type{border:0}.task span{flex:1}
+.ch{border:1px solid var(--bd);border-radius:12px;padding:10px;margin:8px 0}.stars{color:var(--warn);letter-spacing:1px}.warn{color:var(--warn)}.hide{display:none}
+details summary{cursor:pointer;font-weight:600}#toast{position:fixed;top:10px;left:50%;transform:translateX(-50%);background:#111;color:#fff;padding:8px 16px;border-radius:99px;opacity:0;transition:.3s;pointer-events:none;z-index:9}#toast.on{opacity:1}
+</style></head><body><main id="app"></main>
+<nav><a href="#hoje" id="n-hoje"><b>✅</b>Hoje</a><a href="#produtos" id="n-produtos"><b>📦</b>Produtos</a><a href="#escada" id="n-escada"><b>🪜</b>Escada</a><a href="#config" id="n-config"><b>⚙️</b>Config</a></nav>
+<div id="toast"></div><script src="app.js"></script></body></html>
