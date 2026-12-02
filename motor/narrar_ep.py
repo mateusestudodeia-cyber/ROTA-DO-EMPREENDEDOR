@@ -14,6 +14,12 @@ PAUSA={'CURTA':.45,'LONGA':.95,'DRAMÁTICA':1.1} if FABER else ({'CURTA':.3,'LON
 GAP_CENA=.6 if FABER else (.4 if DIN else .7)
 RESPIRO=.35 if FABER else .22
 VEL_BASE=.94 if FABER else 1.0  # 1,0 = velocidade normal do Piper
+# Ritmo v2 (a partir do EP03, voz Kokoro): ~175 palavras/min, mini pausa de 0,3 s entre frases, pausa de bloco de 0,5 s,
+# pausa dramática de 0,9 s (no máximo 3 por episódio). Medido no vídeo de referência (canal/referencias_video).
+_m=re.match(r'ep(\d+)',ep); V2=(int(_m.group(1))>=3 if _m else False) if not os.environ.get('RITMO_V2') else os.environ['RITMO_V2']=='1'
+if V2 and not FABER:
+    PAUSA={'CURTA':.3,'LONGA':.5,'DRAMÁTICA':.9}; GAP_CENA=.35; VEL_BASE=1.08
+    print('ritmo v2 (EP>=3): fala ~175 palavras/min, pausas curta .3 / longa .5 / dramática .9')
 PIPER_MODELOS={'faber':'pt_BR-faber-medium','cadu':'pt_BR-cadu-medium','jeff':'pt_BR-jeff-medium'}
 if VOZ in PIPER_MODELOS:
     import wave, io, unicodedata
@@ -33,12 +39,12 @@ for ci,bloco in enumerate(cenas,1):
     if not m: continue
     txt=' '.join(l[2:] for l in m.group(1).strip().split('\n'))
     partes=re.split(r'\[PAUSA (CURTA|LONGA|DRAMÁTICA)\]',txt)   # [texto, tipo, texto, tipo, ...]
-    vel_base=VEL_BASE if FABER else (1.0 if DIN else .92); i=0
+    vel_base=VEL_BASE if (FABER or V2) else (1.0 if DIN else .92); i=0
     for j in range(0,len(partes),2):
         seg=partes[j]; pausa=PAUSA.get(partes[j+1],0) if j+1<len(partes) else 0
-        if 'RITMO: ACELERADO' in seg: vel_base=(VEL_BASE*1.06 if FABER else (1.08 if DIN else 1.02))
-        if 'RITMO: LENTO' in seg: vel_base=(VEL_BASE*.92 if FABER else (.9 if DIN else .85))
-        if 'RITMO: NORMAL' in seg: vel_base=(VEL_BASE if FABER else (1.0 if DIN else .92))
+        if 'RITMO: ACELERADO' in seg: vel_base=(VEL_BASE*1.06 if (FABER or V2) else (1.08 if DIN else 1.02))
+        if 'RITMO: LENTO' in seg: vel_base=(VEL_BASE*.92 if (FABER or V2) else (.9 if DIN else .85))
+        if 'RITMO: NORMAL' in seg: vel_base=(VEL_BASE if (FABER or V2) else (1.0 if DIN else .92))
         vel=vel_base*(.92 if 'ÊNFASE' in seg else 1)*(.96 if 'ÍNTIMA' in seg else 1)*(.97 if 'TENSA' in seg else 1)*(1.03 if 'INSPIRADORA' in seg else 1)
         limpo=re.sub(r'\[[^\]]*\]','',seg).strip()
         if DIN and len(limpo.split())>22: print(f'AVISO clareza: cena {ci} trecho com {len(limpo.split())} palavras (ideal ≤ 18): '+limpo[:60])

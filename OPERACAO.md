@@ -69,7 +69,8 @@ Próxima terça = T. Se `agenda.json` já tem itens com data ≥ T, registre "se
 `rtk git pull` e `motor/r.sh ./motor/preparar_ambiente.sh` (cria o link `/home/user/estudio` → repositório, o `.venv`, baixa o Kokoro do GitHub).
 Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados.
 
-### 4.2 Roteiros (EP n e EP n+1; n = maior `episodios/epXX` + 1)
+### 4.2 Roteiros (EP n e EP n+1; n = maior NN entre as pastas `episodios/epNN` com nome exato `ep` + dígitos, ignorando `ep01_final`, `ep01_teste*` e outras de teste, + 1)
+Modelo vivo do estilo v2 (cartão, missão, selo, relógio, checklist): `canal/exemplos/estilo_v2/` (roteiro, cenas e vídeo demo de 27 s). Copie a estrutura, não o conteúdo.
 - Leia `canal/arco.md` inteiro na 1ª vez; depois só a seção da temporada/arco atual + "O passado da escola". Meta do dono: o MELHOR canal de empreendedorismo em histórias — Carlos constrói um império, narrativa emocional (escola, rejeição, quem o humilhou e depois pede emprego, resolvido com caráter, não vingança).
 - Leia `canal/arco.md` (direção do dono: Carlos empreendedor em série, Claude Code, livros reais, mentores FICTÍCIOS, evolução). Nunca pessoas reais como personagens com falas inventadas.
 - Leia `canal/personagem.json` e só o **final** do último `roteiro.md` (o gancho de continuação).
@@ -119,7 +120,28 @@ Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados
      telefone → `toque_celular`; pedidos/aplausos → `aplausos`; pergunta → `clique`; revelação depois de pausa ≥ 0,9 s → `impacto_seco`).
      No máximo 1 a cada 2,5 s, sem colar em efeito manual. Biblioteca: `sfx/` (54 sons, gerados com o earshot por `motor/gerar_sfx.sh`).
    - Para mudar uma regra, edite só as tabelas no topo de `motor/audio_auto.py`.
-   **ESTILO E EDIÇÃO — checklist completo (tudo já combinado com o usuário):**
+   **ESTILO V2 — OBRIGATÓRIO A PARTIR DO EP03** (técnicas de vídeo de referência analisado em `canal/referencias_video/ref_dia1_30dias.md`; nunca copiar personagem, nome, marca ou texto de outro criador).
+O render liga o estilo v2 sozinho para `epNN` com NN ≥ 3 (`ESTILO=v1|v2` força). Já vêm prontos em `biblioteca/serie.js` (`const S2=require('../../biblioteca/serie')`):
+   - **Cartão de série nos 3 primeiros segundos** do episódio: `a.fixos.push(S2.cartaoSerie(ini(c),ini(c)+3,{ep:N,pago,total,meses,frase,placar}))`.
+     Lê o estado de `canal/placar.json`. Use `placar:false` até a cena em que a dívida é revelada (EP03); depois, `true`.
+     Em seguida entra a abertura de choque (número em destaque, "RICO!", "SOBROU: R$ 0").
+   - **Placar da dívida fixo no canto** nas cenas depois da revelação: `S2.placarCanto(t0,t1,{pago,total,meses})` em `a.fixos`.
+   - **Legenda automática v2:** maiúsculas, contorno preto, no terço inferior, com a palavra-chave colorida por significado
+     (vermelho = perda/erro/dívida/zero; verde = ganho/lucro/venda; amarelo = número e valor). Não precisa escrever nada.
+   - **Fundo animado nas cenas explicativas** (quadro, balança, gráfico, conta): `C(c,{fundo:'#22293D',fundoAnimado:{cor:'rgba(255,255,255,.17)'}})`.
+   - **Título de topo e missões:** `S2.tituloTopo(txt,t0,t1)` e `S2.missao(n,'META MENSURÁVEL',t0,t1)` (`a.fixos.push(...S2.missao(...))`). Lição final em "missões" numeradas, cada uma com meta numérica.
+   - **Selos de texto com fundo colorido** perto do objeto descrito, 1 a 3 palavras: `S2.selo('R$ 19',x,y,t0,t1,{rot:-4})`.
+   - **Ícone animado** por ideia explicativa: `S2.relogioAnimado(x,y,t0,t1,{de:[22,0],ate:[6,0]})`; `chuvaDinheiro`, `contador` e `circulo` de `efeitos.js`. Um ícone por ideia.
+   - **Checklist final animado:** `S2.checklist(['ITEM 1','ITEM 2','ITEM 3'],t0,{titulo:'CHECKLIST DO DIA'})` na cena de fechamento.
+   - **Marca do canal fixa** no canto (automática). **Zoom leve contínuo** e troca de expressão a cada frase (já no modo dinâmico).
+   - **Ritmo da fala v2 (automático, Kokoro):** ~175 a 190 palavras por minuto, pausa curta 0,3 s entre frases, pausa longa 0,5 s só em mudança de bloco,
+     pausa dramática 0,9 s só em até 3 revelações. No roteiro continue marcando [PAUSA CURTA]/[PAUSA LONGA]/[PAUSA DRAMÁTICA]; a duração vem do motor.
+   - **Roteiro v2:** abrir com frase contraintuitiva ("o problema nunca foi vender pouco"); frases de até 12 palavras, uma ideia por frase, **palavra-chave no fim**;
+     cada bloco tem 1 problema, 1 solução e 1 meta numérica; fechar com checklist e gancho do próximo episódio com o placar atualizado.
+   - **Áudio v2:** trilhas originais (`leve`, `leve_lenta`, `tensa`, `pad`) por emoção da cena; trilha constante sob a voz; pico abaixo de −1 dBTP (QA confere).
+   - **Partes verticais (TikTok/Facebook):** mesmo ritmo, legenda no terço inferior com palavra-chave colorida, sem marca d'água de outras plataformas.
+   - **Verificação:** `motor/qa_video.py` e a revisão visual conferem que o cartão, o placar, a legenda colorida e os selos aparecem e não cobrem o rosto do Carlos.
+**ESTILO E EDIÇÃO — checklist completo (tudo já combinado com o usuário):**
    - Tudo no traço palito: Carlos, elenco, personagens novos, objetos e cenários (contorno preto grosso, fundo creme,
      1 cor de destaque). Nada de foto, nada de outro estilo.
    - Personagem que aparece pela primeira vez entra com **plaquinha do nome** ("DONA LÚCIA · MÃE").

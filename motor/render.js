@@ -8,6 +8,10 @@ const TL=JSON.parse(fs.readFileSync(`${BUILD}/timeline.json`));
 const FPS=30, W=1920, H=1080, CREAM='#FAF7F0';
 // Episódios a partir do EP03 usam o modo dinâmico (câmera automática e personagens sempre em movimento).
 const DINAMICO=process.env.DINAMICO!=='0'; // padrão: modo dinâmico (DINAMICO=0 desliga: versão 1 do EP01)
+// Estilo v2 (a partir do EP03): legenda com palavra-chave colorida, marca fixa e fundo animado nas cenas que pedem. ESTILO=v1|v2 força.
+const NUMEP=(EP.match(/^ep(\d+)/)||[])[1];
+const V2=process.env.ESTILO?process.env.ESTILO==='v2':(NUMEP?parseInt(NUMEP,10)>=3:false);
+const S2=require('../biblioteca/serie');
 // ---------- API de tempo para a planilha ----------
 const porCena={}; TL.falas.forEach(f=>(porCena[f.cena]=porCena[f.cena]||[]).push(f));
 const cenasIds=Object.keys(porCena).map(Number).sort((a,b)=>a-b);
@@ -70,12 +74,22 @@ function desenha(el,t){
   return wrap(body);
 }
 // ---------- quadro ----------
+const SEM=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const VERM=new Set('perdeu perda perdas prejuizo erro errou erros quebrou quebrar divida dividas zero caro fiado vermelho faltaram falta problema medo risco sumiu pior culpa'.split(' '));
+const VERD=new Set('lucro ganhou ganho ganhar venda vendas sobrou sobraram acertou acerto economizou pagou pix entrou entraram certo certa conta'.split(' '));
+const NUMW=new Set('dois tres quatro cinco seis sete oito nove dez onze doze treze quatorze quinze dezesseis dezessete dezoito dezenove vinte trinta quarenta cinquenta sessenta setenta oitenta noventa cem cento duzentos duzentas trezentos trezentas quatrocentos quatrocentas quinhentos seiscentos setecentos oitocentos novecentos mil reais real centavos'.split(' '));
+function corPalavra(w){const k=SEM(w.replace(/[^\p{L}\p{N}$]/gu,''));if(!k)return null;if(/\d/.test(k)||k==='r$'||NUMW.has(k))return '#F6D776';if(VERM.has(k))return '#FF5A3C';if(VERD.has(k))return '#5BD66B';return null;}
+const esc2=x=>x.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 function legenda(t){
   const f=TL.falas.find(x=>t>=x.ini-.05&&t<=x.fim+.15); if(!f) return '';
-  let txt=f.texto.replace(/^—\s*/,'— '); const MAX=46;
+  let txt=f.texto.replace(/^—\s*/,'— '); const MAX=V2?38:46;
   if(txt.length>MAX){const pcs=[];let acc='';for(const w of txt.split(' ')){if((acc+' '+w).trim().length>MAX&&acc){pcs.push(acc.trim());acc=w}else acc+=' '+w}pcs.push(acc.trim());
     const fr=cl((t-f.ini)/(f.fim-f.ini));let soma=0,tot=pcs.reduce((a,b)=>a+b.length,0);txt=pcs[pcs.length-1];for(const pc of pcs){soma+=pc.length;if(fr<=soma/tot){txt=pc;break}}}
-  const k=cl((t-f.ini)/.1), cor=f.enfase?'#F6D776':'#FFFFFF', w=Math.min(1840,txt.length*25+80);
+  const k=cl((t-f.ini)/.1);
+  if(V2){ // maiúsculas, negrito, contorno preto grosso, palavra-chave colorida por significado, terço inferior
+    const T=txt.toUpperCase(), ts=T.split(' ').map(w=>{const c=corPalavra(w);return `<tspan fill="${c||(f.enfase?'#F6D776':'#FFFFFF')}">${esc2(w)}</tspan>`}).join('<tspan> </tspan>');
+    return `<g transform="translate(960,960)" opacity="${k}"><text y="0" font-family="DejaVu Sans Condensed,DejaVu Sans,sans-serif" font-weight="900" font-size="64" text-anchor="middle" stroke="#1A1A1A" stroke-width="10" stroke-linejoin="round" paint-order="stroke" fill="#FFFFFF" letter-spacing="1">${ts}</text></g>`;}
+  const cor=f.enfase?'#F6D776':'#FFFFFF', w=Math.min(1840,txt.length*25+80);
   return `<g transform="translate(960,1010)" opacity="${k}"><rect x="${-w/2}" y="-50" width="${w}" height="70" rx="14" fill="#1A1A1A" opacity=".82"/><text y="-2" font-family="DejaVu Sans" font-weight="800" font-size="42" text-anchor="middle" fill="${cor}">${txt.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</text></g>`;
 }
 function quadro(t){
@@ -98,9 +112,10 @@ function quadro(t){
 <filter id="pb"><feColorMatrix type="saturate" values="0"/></filter>
 <filter id="sepia"><feColorMatrix type="matrix" values=".39 .77 .19 0 0 .35 .69 .17 0 0 .27 .53 .13 0 0 0 0 0 1 0"/></filter></defs>
 <rect width="${W}" height="${H}" fill="${fundo}"/>
+${c.fundoAnimado?`<g>${S2.gradeAnimada(t,typeof c.fundoAnimado==='object'?c.fundoAnimado:{})}</g>`:''}
 <g ${ftag}><g transform="${tr}"><g transform="translate(${960+sx},${540+sy}) scale(${(cam.s*drift).toFixed(4)}) translate(${-cam.x},${-cam.y})">${chao}${itens}</g>${fixos}</g></g>
 ${flash?`<rect width="${W}" height="${H}" fill="#fff" opacity="${flash.toFixed(2)}"/>`:''}${preto?`<rect width="${W}" height="${H}" fill="#000" opacity="${preto.toFixed(2)}"/>`:''}
-${legenda(t)}</svg>`;
+${legenda(t)}${V2?S2.marca():''}</svg>`;
 }
 // ---------- saídas ----------
 const modo=process.argv[3];
