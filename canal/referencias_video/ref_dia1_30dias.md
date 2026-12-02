@@ -73,3 +73,29 @@ Medido ou visto nos quadros e no áudio do vídeo de referência. O que é infer
 23. **Checklist final animado** e **missões numeradas** na lição.
 24. **Contador de progresso** (dívida/meses) como elemento fixo de série.
 25. **Cortes secos** entre tipos de cena (personagem e infográfico), sem fade, a cada 3 a 6 s.
+
+---
+# Terceira análise (02/12/2026): ritmo e pausas da fala (medido no som, mesma regra nos dois vídeos)
+Método: energia da faixa de voz (150–3800 Hz), janelas de 10 ms; pausa = queda de 14 dB abaixo do nível da fala por pelo menos 60 ms.
+Limite: a trilha de fundo pode esconder pausas curtas; precisão estimada de 20 a 30 ms. As marcações por palavra do Whisper não servem para isso (ele cola as palavras).
+
+| Medida | Referência (64 s) | Nosso EP01 final |
+|---|---|---|
+| Palavras por minuto | ~181 | ~162 |
+| Palavras por frase (mediana) | 9 | 10 |
+| Quedas curtas de ~100 ms entre palavras | ~77 por minuto | ~92 por minuto |
+| Pausas de 250 a 500 ms (entre frases) | ~14 por minuto, típicas de 0,3 a 0,45 s | ~12 por minuto, típicas de 0,25 a 0,45 s |
+| Pausas de 500 ms ou mais | 3 em 64 s, a maior de 0,52 s no meio do conteúdo | 1 por energia; pelo relógio exato do roteiro, 31% das pausas entre trechos têm 0,6 s ou mais |
+
+## O que a referência faz
+1. **Mini pausa constante entre frases (0,3 a 0,45 s).** Frases curtas e coladas, sem silêncio de respiro.
+2. **Pausa de verdade só em mudança de bloco, e mesmo assim de ~0,45 a 0,52 s:** depois do cartão de abertura, antes de "Dica extra", antes de "Meta: 2 litros" e antes do checklist. Nunca pausa de 1 segundo no meio do conteúdo.
+3. **Frase curta, com a palavra-chave no fim** ("Deite e acorde na mesma hora.", "A luz da tela engana o cérebro."). A clareza vem da estrutura, não de falar devagar.
+4. **Ritmo ~180 palavras por minuto**, que continua claro porque cada frase tem uma ideia só.
+5. **Silêncio só no final** (2 a 3 s depois do último "segue pra não perder").
+
+## O que muda para nós
+- Nossa pausa LONGA (0,7 s, ou 0,95 s com a voz faber) é maior que a maior pausa da referência (0,52 s) e aparece muito mais. Proposta: LONGA = 0,5 s; CURTA = 0,3 s; DRAMÁTICA = 0,9 s só em até 3 reveladas por episódio.
+- Mini pausa de 0,3 s como padrão entre frases (já é a CURTA do Kokoro).
+- Fala do Kokoro de 1,0 para ~1,08 (≈ 175 palavras por minuto), testando a clareza com o portão de compreensão do QA.
+- Reduzir o silêncio entre cenas (hoje 0,4 s) só quando a cena seguinte continua a mesma ideia.
