@@ -293,6 +293,8 @@ A narração é um instrumento de atenção. Escreva o texto para o OUVIDO, não
 - Use isso para escolher os temas, títulos e ganchos da nova semana. Se não houver métricas, registre "sem dados".
 
 ## 5. Regras gerais
+- **EP01 e EP02 não mudam nas redes** (agenda e vídeos já agendados ficam como estão; não trocar arquivos nem textos). O estilo v2 e todas as melhorias valem a partir do **EP03 e EP04**, produzidos no domingo 06/12; as partes de TikTok e Facebook deles saem a partir da terça 08/12 já com tudo (ritmo, legenda colorida, cartão e placar, selos, fundo animado, checklist, trilhas e efeitos).
+- Partes verticais do EP03 em diante: continuam no quadro vertical da marca (vídeo 16:9 no centro), mas já carregam o estilo v2 dentro do vídeo. Vídeo vertical nativo (1080×1920) é uma melhoria futura, só com aprovação do dono do canal.
 - Nada pago. Nada inventado como fato real (histórias e valores são fictícios e ilustrativos).
 - Não alterar episódios já publicados. Não mexer em posts já agendados.
 - Se algo falhar, não improvise outra solução arriscada: registre no relatório o que falhou e onde.
