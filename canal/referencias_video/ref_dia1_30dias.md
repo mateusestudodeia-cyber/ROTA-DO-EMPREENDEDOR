@@ -33,3 +33,43 @@ K. **Marca da série fixa** no canto (nome do canal), pequena e consistente.
 - Personagem (cabeça grande, olhos arregalados, camisa laranja), cenário de quarto, nome "Chad" e a estrutura "30 dias para virar ___".
 - Texto das legendas, dicas de saúde e roteiro.
 - A marca d'água do TikTok (aparece no vídeo de referência).
+
+---
+# Segunda análise (02/12/2026): fundo animado, selos de texto, introdução e áudio
+Medido ou visto nos quadros e no áudio do vídeo de referência. O que é inferência está marcado.
+
+## Fundo animado nas cenas explicativas
+- Cenas de infográfico usam um fundo escuro azul com grade quadriculada **em movimento contínuo**. Medido: na região só de fundo, a diferença média entre quadros fica em torno de 2 a 3 níveis de cinza por quadro; fundo parado ficaria perto de 0.
+- O ícone central é animado, não estático: ponteiros do relógio entram e param em 22:30 e 06:30; garrafa enche e o número sobe ("814 ml"); ondas saem do celular; sol vira lua; anel de progresso gira até 30 e volta para 1/30.
+- Nas cenas do personagem, o quarto é fixo, mas há movimento na janela (barras que variam) e zoom leve no personagem (plano "respira").
+
+## Textos com fundo colorido e posição estratégica
+- **Selo com fundo e borda:** "10 MIN" em pílula azul-escura com borda dourada ao lado do sol; "RECUPERAÇÃO" como título de caixa; "− 1 HORA"; etiqueta de preço riscada.
+- **Título pequeno no topo** da cena ("MISSÃO 1", "PELE", "DIA") em cor viva, separado da legenda do rodapé.
+- **Legenda principal:** maiúsculas, fonte condensada em negrito, contorno preto grosso, duas linhas, no terço inferior, com a **palavra-chave em cor sólida** (vermelho = problema, verde/amarelo = solução, azul = tema).
+- Cada texto curto (1 a 3 palavras) aparece no momento da fala; o rodapé nunca tem mais de duas linhas.
+
+## Introdução e gancho
+- 0 a 3 s: cartão de série com contador animado (anel que gira, número do dia, "n/30") + título escrito e falado. Depois, frase contraintuitiva ("Esqueça o espelho… O primeiro passo não é produto caro").
+- Marca da série (nome de usuário) fixa no canto durante todo o vídeo.
+
+## Áudio (medido; música é inferência)
+- Voz contínua e rápida: cerca de 190 palavras por minuto no vídeo de referência (transcrição pode estar incompleta, então é piso). O nosso EP01 final tem ~160.
+- Só 2 pausas acima de 0,4 s em 64 s: o áudio é praticamente contínuo (provável trilha de fundo constante; não medi a música separada).
+- Loudness −16,4 LUFS, variação baixa (LRA 3,3) e pico em −0,02 dBTP. Pico no limite do estouro: não copiar; nosso portão exige abaixo de −1 dBTP.
+
+## Lista completa do que podemos aplicar (novos itens além dos 11 da primeira análise)
+12. **Fundo animado** nas cenas de quadro explicativo (grade ou padrão com deriva lenta), com cor própria do canal (creme/azul-noite), não azul-grade copiado.
+13. **Ícone central animado** em cada cena explicativa (relógio girando, copo enchendo com número subindo, dinheiro contando), um ícone por ideia.
+14. **Selos de texto com fundo colorido e borda** perto do objeto descrito (pílula "R$ 19", "−R$ 303", "DIA 3").
+15. **Título pequeno no topo** da cena explicativa; legenda grande embaixo. Hoje usamos só uma camada de texto.
+16. **Zoom leve contínuo** no personagem ("respiração") e troca de expressão a cada frase.
+17. **Cartão de abertura da série** com anel de progresso animado (dívida e meses) nos primeiros 3 s, antes ou junto da abertura de choque.
+18. **Frase contraintuitiva de abertura** em todo episódio ("o problema nunca foi vender pouco").
+19. **Marca do canal fixa** pequena no canto (identidade de série).
+20. **Fala mais rápida nas partes verticais** (170 a 190 palavras por minuto) sem perder clareza; testar com o portão de compreensão.
+21. **Áudio contínuo com trilha de fundo constante** nas partes verticais, com pico abaixo de −1 dBTP.
+22. **Legenda no terço inferior** com a palavra-chave em cor por significado (vermelho perda, verde ganho, amarelo número).
+23. **Checklist final animado** e **missões numeradas** na lição.
+24. **Contador de progresso** (dívida/meses) como elemento fixo de série.
+25. **Cortes secos** entre tipos de cena (personagem e infográfico), sem fade, a cada 3 a 6 s.
