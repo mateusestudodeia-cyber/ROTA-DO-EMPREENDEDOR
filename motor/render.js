@@ -12,6 +12,9 @@ const DINAMICO=process.env.DINAMICO!=='0'; // padrão: modo dinâmico (DINAMICO=
 const NUMEP=(EP.match(/^ep(\d+)/)||[])[1];
 const V2=process.env.ESTILO?process.env.ESTILO==='v2':(NUMEP?parseInt(NUMEP,10)>=3:false);
 const S2=require('../biblioteca/serie');
+// CAMADAS=base: o render NÃO desenha textos de destaque, contadores, legenda nem marca. Esses itens vão para a camada de edição (HyperFrames),
+// gerada do MESMO cenas.js por motor/hf_edicao.js. Cada elemento é desenhado em um lugar só (nada em duplicidade).
+const BASE_ONLY=process.env.CAMADAS==='base';
 // ---------- API de tempo para a planilha ----------
 const porCena={}; TL.falas.forEach(f=>(porCena[f.cena]=porCena[f.cena]||[]).push(f));
 const cenasIds=Object.keys(porCena).map(Number).sort((a,b)=>a-b);
@@ -44,6 +47,7 @@ function saida(el,t){if(el.t1==null||el.sai==null)return 1;const u=(el.t1-t);ret
 // ---------- desenho de elementos ----------
 function desenha(el,t){
   if(t<el.t0||(el.t1!=null&&t>=el.t1)) return '';
+  if(BASE_ONLY&&(el.tipo==='txt'||el.tipo==='contador')) return '';
   const e=entrada(el,t), mv=tween(el.mov,t,{x:el.x||0,y:el.y||0,s:el.s||1,rot:el.rot||0});
   let body='';
   if(el.tipo==='fig'){
@@ -115,7 +119,7 @@ function quadro(t){
 ${c.fundoAnimado?`<g>${S2.gradeAnimada(t,typeof c.fundoAnimado==='object'?c.fundoAnimado:{})}</g>`:''}
 <g ${ftag}><g transform="${tr}"><g transform="translate(${960+sx},${540+sy}) scale(${(cam.s*drift).toFixed(4)}) translate(${-cam.x},${-cam.y})">${chao}${itens}</g>${fixos}</g></g>
 ${flash?`<rect width="${W}" height="${H}" fill="#fff" opacity="${flash.toFixed(2)}"/>`:''}${preto?`<rect width="${W}" height="${H}" fill="#000" opacity="${preto.toFixed(2)}"/>`:''}
-${legenda(t)}${V2?S2.marca():''}</svg>`;
+${BASE_ONLY?'':legenda(t)}${V2&&!BASE_ONLY?S2.marca():''}</svg>`;
 }
 // ---------- saídas ----------
 const modo=process.argv[3];

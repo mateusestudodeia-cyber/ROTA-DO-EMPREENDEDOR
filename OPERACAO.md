@@ -189,6 +189,13 @@ O render liga o estilo v2 sozinho para `epNN` com NN ≥ 3 (`ESTILO=v1|v2` forç
    Exemplos aprovados: "DEMITIDO, arriscou R$ 3.100 num negócio… e PERDEU DINHEIRO" (57) ·
    "Faturou R$ 5.700 numa MANHÃ… e PERDEU DINHEIRO no mesmo dia" (59).
 
+### 4.3b Camada de edição profissional (HyperFrames) — OPCIONAL, animação e edição lado a lado
+Por padrão o render do motor já desenha tudo (v2). A camada HyperFrames troca o desenho de textos de destaque, contadores, legenda e marca por HTML+GSAP, mais nítido e animado.
+- **Regra de ouro: cada elemento é desenhado em UM lugar só.** O render roda com `CAMADAS=base` (sem `txt`, `contador`, legenda e marca) e `motor/hf_edicao.js` gera a camada de edição do MESMO `cenas.js`. Nunca somar um texto da animação com um texto da edição.
+- Comando: `motor/hf_edicao.sh epNN [ini_s fim_s]` → `episodios/epNN/build/video_hf.mp4` (sem áudio). Depois: `HF_VIDEO=episodios/epNN/build/video_hf.mp4 motor/finalizar.sh epNN`.
+- Licença e limites: `motor/hf_modelo/LEIAME.md` (GSAP "no charge", não MIT). Roda em CPU; custa tempo extra de render (cerca de 1 a 2 vezes). Só ligar quando o dono do canal aprovar.
+- O portão de qualidade (4.6) e a revisão visual valem igual para o vídeo com a camada de edição.
+
 ### 4.4 Partes verticais (TikTok/Facebook)
 - 1º ep da semana: `python motor/cortes.py epNN 8` (saída completa: preciso dela para as legendas) e `motor/r.sh python motor/vertical.py epNN <número do ep>`.
 - 2º ep da semana: `python motor/cortes.py epNN 6 96` (saída completa) e `motor/r.sh python motor/vertical.py epNN <número do ep>`.
