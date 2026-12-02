@@ -302,3 +302,4 @@ A narração é um instrumento de atenção. Escreva o texto para o OUVIDO, não
 ## 6. Relatório curto (no fim de toda execução)
 - Postagem: o que foi agendado hoje (rede, horário) ou "nada para hoje"; erros.
 - Domingo: títulos dos 2 episódios, durações, nº de itens adicionados à agenda; problemas.
+- Domingo (thumbs): liste, para cada episódio de YouTube, o título escolhido e o link da thumbnail (`https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/main/episodios/epNN/thumb.png`), para o dono do canal baixar e subir à mão no YouTube.
