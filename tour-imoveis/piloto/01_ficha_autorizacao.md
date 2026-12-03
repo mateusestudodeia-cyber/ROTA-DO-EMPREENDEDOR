@@ -1,4 +1,4 @@
-# Ficha de autorização e recebimento de fotos
+# Ficha de autorização e recebimento de fotos (OPCIONAL — para clientes individuais use 04_confirmacao_por_mensagem.md)
 
 **Projeto:** tour cinematográfico — vídeo gerado por IA a partir das fotos do imóvel
 **Data:** ___/___/_____  **Pedido nº:** ______

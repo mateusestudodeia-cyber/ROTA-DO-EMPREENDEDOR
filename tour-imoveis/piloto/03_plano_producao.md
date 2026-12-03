@@ -46,8 +46,8 @@ onde a planta não é comprovada, usar corte seco. Rampas: 0,3 s de transição 
 5. Trilha: escolher ANTES, com licença comercial para o cliente; guardar comprovante.
 
 ## E. Checklist de entrega
-- [ ] Fotos autorizadas por escrito (ficha 01)
-- [ ] Aceite escrito: pacote, valor R$ 120, prazo (confirmado por você), fotos e rodadas
+- [ ] Fotos autorizadas por mensagem (ou ficha 01)
+- [ ] Aceite por mensagem: pacote, valor R$ 120, prazo (confirmado por você), fotos e rodadas
 - [ ] Plano de cenas e custo aprovados por você
 - [ ] Geometria fiel (portas, janelas, móveis); nenhuma passagem inventada
 - [ ] Rampas suaves; destaques legíveis; nada importante cortado
