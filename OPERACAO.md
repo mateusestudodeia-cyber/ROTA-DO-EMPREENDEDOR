@@ -70,6 +70,11 @@ Próxima terça = T. Se `agenda.json` já tem itens com data ≥ T, registre "se
 Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados.
 
 ### 4.2 Roteiros (EP n e EP n+1; n = maior NN entre as pastas `episodios/epNN` com nome exato `ep` + dígitos, ignorando `ep01_final`, `ep01_teste*` e outras de teste, + 1)
+
+**MÉTODO DE ROTEIRO (obrigatório a partir do EP03):** siga `canal/roteiro_craft.md` (premissa e ideia de controle, motor da série, atos com act-outs, cena como virada de valor, diálogo como ação, cliffhanger que nasce do personagem).
+Etapas, salvando cada uma: 1) premissa, ideia de controle e pergunta do episódio (5 linhas); 2) estrutura em teaser + 3 a 4 atos com os act-outs; 3) cena a cena com "Quer/se opõe" e "Valor: abertura → fechamento"; 4) narração no formato do EP03; 5) `python3 motor/qa_roteiro.py episodios/epNN/roteiro.md` (deve APROVAR); 6) diagnóstico escrito das 12 perguntas (Seção 9 do guia) em `episodios/epNN/diagnostico.md`, listando os pontos fracos; 7) corrigir e só então narrar.
+**Roteiros já prontos:** se existir `canal/roteiros_prontos/epNN.md`, use-o como base (copie para `episodios/epNN/roteiro.md`); se for `epNN_esboco.md`, escreva a narração completa a partir do esboço, no formato de `canal/roteiros_prontos/ep03.md`, e rode o QA. Não reescreva o que já está aprovado.
+Aprofundamento (só por seção, quando precisar): `biblioteca/roteiro_skills/` (MIT) e a pesquisa em `canal/pesquisa_roteiro.md`.
 Modelo vivo do estilo v2 (cartão, missão, selo, relógio, checklist): `canal/exemplos/estilo_v2/` (roteiro, cenas e vídeo demo de 27 s). Copie a estrutura, não o conteúdo.
 - Leia `canal/arco.md` inteiro na 1ª vez; depois só a seção da temporada/arco atual + "O passado da escola". Meta do dono: o MELHOR canal de empreendedorismo em histórias — Carlos constrói um império, narrativa emocional (escola, rejeição, quem o humilhou e depois pede emprego, resolvido com caráter, não vingança).
 - Leia `canal/arco.md` (direção do dono: Carlos empreendedor em série, Claude Code, livros reais, mentores FICTÍCIOS, evolução). Nunca pessoas reais como personagens com falas inventadas.
