@@ -54,7 +54,7 @@ onde a planta não é comprovada, usar corte seco. Rampas: 0,3 s de transição 
 - [ ] Música licenciada, sem corte abrupto; sem voz/texto/logo
 - [ ] MP4 H.264 + AAC, 1080×1920, 25–35 s, reproduz bem
 - [ ] **Vídeo final sem marca d'água** (ferramenta, minha ou de terceiros)
-- [ ] Prévia aprovada; MP4 final liberado só após pagamento confirmado
+- [ ] Mateus confirmou que o Pix caiu ANTES de produzir o completo; vídeo e ajustes entregues em seguida
 - [ ] Texto de entrega: "vídeo gerado por IA a partir das fotos do imóvel"
 - [ ] Portfólio só com autorização marcada na ficha
 - [ ] Registro: tempo, custo de geração, ajustes, valor recebido

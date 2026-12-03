@@ -24,12 +24,18 @@ varanda, piscina... Gostou?"
 ## 4. Fechamento (ele gostou)
 "Que bom! Fica assim: vídeo de [30 s] com música, usando até [15] fotos, 1 ajuste
 se quiser mudar algo, por R$ [120]. Fica pronto em [prazo]. Posso usar as fotos do
-seu anúncio? Se sim, me diz 'pode' e te passo o Pix. Você vê a prévia, aprova, e assim
-que o Pix cair te mando o vídeo final, sem marca d'água."
+seu anúncio? Se sim, me diz 'pode' e te passo o Pix. Assim que o pagamento cair, eu faço o vídeo e te
+mando o final, sem marca d'água, com 1 ajuste incluso."
 
 ## 5. Quando ele diz "quero" / "faz pra mim"
-"Fechado! Valor: R$ [valor]. Pix: [chave]. Assim que confirmar, já começo e te mando a
-prévia em [prazo]. Qualquer ajuste, é só falar."
+"Fechado! Valor: R$ [valor]. Pix (chave aleatória): 9c9bf8d1-1277-466a-b061-6419a89c22e0
+Me manda o comprovante quando pagar! Assim que eu confirmar que caiu, começo e te
+entrego em [prazo]. Qualquer ajuste, é só falar."
+
+### 5b. Quando ele disser "paguei"
+"Recebi o aviso, obrigado! Só vou confirmar aqui se o valor entrou e já começo."
+(INTERNO: avisar o Mateus para conferir no banco. Só produzir depois que ele disser
+que o dinheiro caiu. Depois: "Caiu! Já estou fazendo, te aviso quando estiver pronto.")
 
 ## 6. Objeções
 - **"Tá caro."** → "Entendo! Posso fazer a versão enxuta: R$ 100 com até 10 fotos e

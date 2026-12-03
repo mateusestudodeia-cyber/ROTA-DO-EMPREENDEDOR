@@ -16,7 +16,8 @@ marca d'água, vai logo após o Pix. Você pode usar o vídeo no seu anúncio e 
 suas redes. É um vídeo gerado por IA a partir das fotos do imóvel."
 
 ## Regras
-- Pix confirmado antes de enviar o MP4 final (a prévia pode ser enviada antes).
+- Quando o cliente disser que pagou: peço ao Mateus para conferir se o dinheiro caiu. Só começo a produzir o completo, e só envio o vídeo, depois da confirmação dele.
+- Chave Pix: 9c9bf8d1-1277-466a-b061-6419a89c22e0 (aleatória). Pedir o comprovante ao cliente.
 - Não prometer "cessão de direitos"; só autorização de uso no anúncio e nas redes.
 - Portfólio: perguntar à parte e registrar a resposta.
 - Cliente maior (imobiliária, pacote mensal): aí vale um contrato simples.
