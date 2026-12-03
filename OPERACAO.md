@@ -201,7 +201,12 @@ Por padrão o render do motor já desenha tudo (v2). A camada HyperFrames troca 
 - Licença e limites: `motor/hf_modelo/LEIAME.md` (GSAP "no charge", não MIT). Roda em CPU; custa tempo extra de render (cerca de 1 a 2 vezes). Só ligar quando o dono do canal aprovar.
 - O portão de qualidade (4.6) e a revisão visual valem igual para o vídeo com a camada de edição.
 
-### 4.4 Partes verticais (TikTok/Facebook)
+### 4.4 Partes verticais (TikTok/Facebook): regra do dono
+**As partes são o próprio episódio, em sequência, até completá-lo. Nunca trechos aleatórios, nunca resumo, nunca um "melhores momentos".**
+- Parte 1 começa em 0:00; cada parte começa exatamente onde a anterior terminou; a última vai até o fim. Postar na ordem (Parte 1, 2, 3…) até o episódio completo.
+- Cada corte cai numa pausa entre falas, em momento de suspense (nunca no meio de frase). Cada parte começa numa frase nova e termina em frase completa.
+- Depois de `cortes.py` e `vertical.py`, rode `python3 motor/qa_partes.py epNN`: confere cobertura de 100%, sem lacuna nem sobreposição, corte em pausa, duração dos arquivos e máximo de 96 s. Reprovado = não agendar.
+- Na agenda, o número da parte tem que crescer com a data (`epNN-p1` na primeira data, `p2` na seguinte…). Conferir antes de dar push.
 - 1º ep da semana: `python motor/cortes.py epNN 8` (saída completa: preciso dela para as legendas) e `motor/r.sh python motor/vertical.py epNN <número do ep>`.
 - 2º ep da semana: `python motor/cortes.py epNN 6 96` (saída completa) e `motor/r.sh python motor/vertical.py epNN <número do ep>`.
 

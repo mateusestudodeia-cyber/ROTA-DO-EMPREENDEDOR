@@ -14,4 +14,7 @@ for k in range(N):
     a,b=cortes[k],cortes[k+1]; txt=[x['texto'] for x in f if x['ini']>=a and x['fim']<=b]
     partes.append(dict(parte=k+1,ini=round(a,2),fim=round(b,2),dur=round(b-a,1),abre=txt[0][:70],fecha=txt[-1][:70]))
 json.dump(partes,open(f'{B}/cortes.json','w'),ensure_ascii=False,indent=1)
+import hashlib   # impressão digital da linha do tempo usada nos cortes (motor/qa_partes.py confere)
+dig=hashlib.md5(json.dumps([(x['texto'],round(x['ini'],2),round(x['fim'],2)) for x in f],ensure_ascii=False).encode()).hexdigest()
+json.dump({'duracao':round(D,2),'digital':dig},open(f'{B}/cortes_meta.json','w'),indent=1)
 for p in partes: print(f"P{p['parte']} {p['dur']}s | {p['abre']} ... {p['fecha']}")
