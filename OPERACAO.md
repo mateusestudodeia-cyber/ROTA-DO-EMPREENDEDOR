@@ -50,7 +50,8 @@ Agende no Buffer **somente** os posts de HOJE. Nunca agende dias futuros (o plan
    - youtube: `metadata.youtube = {type:'regularVideo', title: titulo, categoryId:'27', privacy:'public', madeForKids:false}`
    - facebook: `metadata.facebook = {type: facebook_tipo}` ('reel' até 90 s; 'post' acima disso)
    - tiktok: `metadata.tiktok = {title: titulo, isAiGenerated: true}` (o usuário pediu a marcação de IA)
-5. Não edite nem apague posts existentes. Não poste nada fora da agenda. (Thumbnail do YouTube o usuário coloca à mão.)
+5. Não edite nem apague posts existentes. Não poste nada fora da agenda. (Thumbnail do YouTube: ver regra abaixo, é colocada via Composio.)
+6. **Thumbnail do YouTube via Composio:** após o vídeo ir ao ar (Buffer publicou o YouTube do dia), use `COMPOSIO_SEARCH_TOOLS` (toolkit youtube) → `YOUTUBE_LIST_CHANNEL_VIDEOS` (`mine:true`, conta `youtube_chora-topped`) para achar o `videoId` pelo título → `YOUTUBE_UPDATE_THUMBNAIL` com `thumbnailUrl` = `https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/main/episodios/epNN/thumb.png` (1280x720, <2 MB, já commitada na main). Confirme que o vídeo escolhido é o do episódio certo. Falhou? Registre no relatório; não repita em loop.
 
 ## 4. Produção da semana seguinte (somente aos domingos)
 ### 4.0 Precisa produzir?
@@ -319,4 +320,4 @@ A narração é um instrumento de atenção. Escreva o texto para o OUVIDO, não
 ## 6. Relatório curto (no fim de toda execução)
 - Postagem: o que foi agendado hoje (rede, horário) ou "nada para hoje"; erros.
 - Domingo: títulos dos 2 episódios, durações, nº de itens adicionados à agenda; problemas.
-- Domingo (thumbs): liste, para cada episódio de YouTube, o título escolhido e o link da thumbnail (`https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/main/episodios/epNN/thumb.png`), para o dono do canal baixar e subir à mão no YouTube.
+- Domingo (thumbs): a thumb de cada episódio novo é aplicada via Composio assim que o vídeo for ao ar (regra 5.6); no relatório, só diga qual thumb foi aplicada e em qual vídeo (ou o erro).
