@@ -40,6 +40,7 @@
 
 ## 3. Postagem do dia (Buffer)
 Agende no Buffer **somente** os posts de HOJE. Nunca agende dias futuros (o plano gratuito permite só 10 agendados).
+0. **Checagem de erros (antes de agendar):** `list_posts` dos últimos 3 dias, todos os canais. Para cada post com status `error`: reenvie UMA vez, nunca fora de ordem de parte (se a parte seguinte já saiu, reenvie mesmo assim e conte no relatório). Use `edit_post` com `mode: shareNow`. Confirme depois com `get_post` (status `sent`). Se falhar de novo, não insista: registre post, canal e a mensagem de erro no relatório. Posts `sent` ou `scheduled` não se tocam. Também confira se as partes de ontem de cada rede saíram nos 2 horários (12h e 18h) e conte as que faltaram.
 1. `get_account` → `currentTime` = data de hoje. Organização e canais estão em `agenda.json` (`organizacao`, `canais`).
 2. **Não leia `agenda.json` inteiro.** Rode `python3 motor/agenda_hoje.py` (mostra só os posts de hoje, com organização
    e canais) e use os itens cujo `quando` ainda está no futuro.
@@ -51,7 +52,7 @@ Agende no Buffer **somente** os posts de HOJE. Nunca agende dias futuros (o plan
    - facebook: `metadata.facebook = {type: facebook_tipo}` ('reel' até 90 s; 'post' acima disso)
    - tiktok: `metadata.tiktok = {title: titulo, isAiGenerated: true}` (o usuário pediu a marcação de IA)
 5. Não edite nem apague posts existentes. Não poste nada fora da agenda. (Thumbnail do YouTube: ver regra abaixo, é colocada via Composio.)
-6. **Thumbnail do YouTube via Composio (automático, todo dia, ao começar a rotina):** o YouTube sobe às 18h, depois da rotina das 07:41, então a thumb é aplicada na rodada seguinte. Para cada item `*-youtube` da `agenda.json` com `quando` já passado e o episódio ausente de `canal/thumbs_aplicadas.json`: `COMPOSIO_SEARCH_TOOLS` (youtube) → `YOUTUBE_LIST_CHANNEL_VIDEOS` (`mine:true`, conta `youtube_chora-topped`) → ache o `videoId` pelo título exato (se o vídeo ainda não aparece, deixe para o dia seguinte) → `YOUTUBE_UPDATE_THUMBNAIL` com `thumbnailUrl` = `https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/main/episodios/epNN/thumb.png` (1280x720, <2 MB, na main). Sucesso: registre `{"epNN": {"videoId", "aplicada_em"}}` em `canal/thumbs_aplicadas.json` e faça commit/push. Falhou: conte no relatório, sem loop.
+6. **Thumbnail do YouTube via Composio (tarefa agendada separada, terça e quinta às 18:40, depois do vídeo ir ao ar; a rotina diária das 07:41 NÃO tem o conector Composio e não faz esta etapa):** Para cada item `*-youtube` da `agenda.json` com `quando` já passado e o episódio ausente de `canal/thumbs_aplicadas.json`: `COMPOSIO_SEARCH_TOOLS` (youtube) → `YOUTUBE_LIST_CHANNEL_VIDEOS` (`mine:true`, conta `youtube_chora-topped`) → ache o `videoId` pelo título exato (se o vídeo ainda não aparece, termine e a próxima execução tenta de novo) → `YOUTUBE_UPDATE_THUMBNAIL` com `thumbnailUrl` = `https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/main/episodios/epNN/thumb.png` (1280x720, <2 MB, na main). Sucesso: registre `{"epNN": {"videoId", "aplicada_em"}}` em `canal/thumbs_aplicadas.json` e faça commit/push. Falhou: conte no relatório, sem loop.
 
 ## 4. Produção da semana seguinte (somente aos domingos)
 ### 4.0 Precisa produzir?
@@ -320,4 +321,4 @@ A narração é um instrumento de atenção. Escreva o texto para o OUVIDO, não
 ## 6. Relatório curto (no fim de toda execução)
 - Postagem: o que foi agendado hoje (rede, horário) ou "nada para hoje"; erros.
 - Domingo: títulos dos 2 episódios, durações, nº de itens adicionados à agenda; problemas.
-- Domingo (thumbs): a thumb de cada episódio novo é aplicada via Composio assim que o vídeo for ao ar (regra 5.6); no relatório, só diga qual thumb foi aplicada e em qual vídeo (ou o erro).
+- Domingo (thumbs): a thumb de cada episódio novo é aplicada pela tarefa separada de terça e quinta 18:40 (regra 3.6); no relatório, só diga qual thumb foi aplicada e em qual vídeo (ou o erro).
