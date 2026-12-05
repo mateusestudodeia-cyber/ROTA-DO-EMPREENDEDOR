@@ -20,6 +20,7 @@ _m=re.match(r'ep(\d+)',ep); V2=(int(_m.group(1))>=3 if _m else False) if not os.
 if V2 and not FABER:
     PAUSA={'CURTA':.3,'LONGA':.5,'DRAMÁTICA':.9}; GAP_CENA=.35; VEL_BASE=1.08
     print('ritmo v2 (EP>=3): fala ~175 palavras/min, pausas curta .3 / longa .5 / dramática .9')
+if os.environ.get('GAP_CENA'): GAP_CENA=float(os.environ['GAP_CENA'])  # cérebro do estilo: cortes secos, quase sem respiro entre planos
 PIPER_MODELOS={'faber':'pt_BR-faber-medium','cadu':'pt_BR-cadu-medium','jeff':'pt_BR-jeff-medium'}
 if VOZ in PIPER_MODELOS:
     import wave, io, unicodedata

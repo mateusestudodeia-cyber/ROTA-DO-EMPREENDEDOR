@@ -88,11 +88,12 @@ const NUMW=new Set('dois tres quatro cinco seis sete oito nove dez onze doze tre
 const AZUL=new Set('custo custos preco precos margem caixa cnpj cpf contrato contratos juros estoque fluxo cliente clientes fornecedor nota fiscal capacidade gargalo processo planilha meta prazo banco credito cartao aluguel salario imposto impostos marmita marmitas'.split(' '));
 const COR_V2={verm:'#F84038',amar:'#F8D008',verd:'#30C850',azul:'#40C0F8'};
 function corPalavra(w){const k=SEM(w.replace(/[^\p{L}\p{N}$]/gu,''));if(!k)return null;
+  const X=global.__CORES_EXTRA;if(X)for(const w0 in X)if(SEM(w0)===k)return COR_V2[X[w0]]||X[w0];
   if(/\d/.test(k)||k==='r$'||NUMW.has(k))return V2?COR_V2.amar:'#F6D776';if(VERM.has(k))return V2?COR_V2.verm:'#FF5A3C';if(VERD.has(k))return V2?COR_V2.verd:'#5BD66B';if(V2&&AZUL.has(k))return COR_V2.azul;return null;}
 const esc2=x=>x.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 function legenda(t){
   const f=TL.falas.find(x=>t>=x.ini-.05&&t<=x.fim+.15); if(!f) return '';
-  let txt=f.texto.replace(/^—\s*/,'— '); const MAX=V2?38:46;
+  let txt=f.texto.replace(/^—\s*/,'— '); const MAX=V2?52:46; // v2: até 2 linhas de ~26 caracteres, como na referência
   if(txt.length>MAX){const pcs=[];let acc='';for(const w of txt.split(' ')){if((acc+' '+w).trim().length>MAX&&acc){pcs.push(acc.trim());acc=w}else acc+=' '+w}pcs.push(acc.trim());
     const fr=cl((t-f.ini)/(f.fim-f.ini));let soma=0,tot=pcs.reduce((a,b)=>a+b.length,0);txt=pcs[pcs.length-1];var ini=f.ini;
     for(const pc of pcs){const ant=soma;soma+=pc.length;if(fr<=soma/tot){txt=pc;ini=f.ini+(f.fim-f.ini)*ant/tot;break}}}
@@ -101,7 +102,13 @@ function legenda(t){
     const T=txt.toUpperCase(), ts=T.split(' ').map(w=>{const c=corPalavra(w);return `<tspan fill="${c||(f.enfase?'#F6D776':'#FFFFFF')}">${esc2(w)}</tspan>`}).join('<tspan> </tspan>');
     // padrão da referência: fonte condensada (Anton), contorno preto grosso + sombra, pop de 40%→100% em 4 quadros a cada pedaço novo
     const sc=M.popLegenda(t,t0leg);
-    return `<g transform="translate(960,905) scale(${sc.toFixed(3)})"><text y="6" x="5" font-family="Anton,DejaVu Sans Condensed,sans-serif" font-size="82" text-anchor="middle" fill="#000" opacity=".35" letter-spacing="1.5">${esc2(T)}</text><text y="0" font-family="Anton,DejaVu Sans Condensed,sans-serif" font-size="82" text-anchor="middle" stroke="#000" stroke-width="13" stroke-linejoin="round" paint-order="stroke" fill="#FFFFFF" letter-spacing="1.5">${ts}</text></g>`;}
+    // quebra em 2 linhas equilibradas quando passa de 26 caracteres
+    const ws=T.split(' '); let linhas=[T];
+    if(T.length>26){let best=null;for(let i=1;i<ws.length;i++){const a=ws.slice(0,i).join(' '),b=ws.slice(i).join(' '),d=Math.max(a.length,b.length);if(!best||d<best[0])best=[d,a,b]}linhas=[best[1],best[2]]}
+    const lin=(L,y)=>{const sp=L.split(' ').map(w=>{const c=corPalavra(w);return `<tspan fill="${c||(f.enfase?COR_V2.amar:'#FFFFFF')}">${esc2(w)}</tspan>`}).join('<tspan> </tspan>');
+      return `<text y="${y+6}" x="5" font-family="Anton,DejaVu Sans Condensed,sans-serif" font-size="82" text-anchor="middle" fill="#000" opacity=".35" letter-spacing="1.5">${esc2(L)}</text><text y="${y}" font-family="Anton,DejaVu Sans Condensed,sans-serif" font-size="82" text-anchor="middle" stroke="#000" stroke-width="13" stroke-linejoin="round" paint-order="stroke" fill="#FFFFFF" letter-spacing="1.5">${sp}</text>`};
+    const ys=linhas.length>1?[-46,46]:[0];
+    return `<g transform="translate(960,${linhas.length>1?880:905}) scale(${sc.toFixed(3)})">${linhas.map((L,i)=>lin(L,ys[i])).join('')}</g>`;}
   const cor=f.enfase?'#F6D776':'#FFFFFF', w=Math.min(1840,txt.length*25+80);
   return `<g transform="translate(960,1010)" opacity="${k}"><rect x="${-w/2}" y="-50" width="${w}" height="70" rx="14" fill="#1A1A1A" opacity=".82"/><text y="-2" font-family="DejaVu Sans" font-weight="800" font-size="42" text-anchor="middle" fill="${cor}">${txt.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</text></g>`;
 }
