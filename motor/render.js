@@ -109,18 +109,22 @@ function quadro(t){
   if(c.trans==='whoosh'&&u<.3) tr=`translate(${(1-io(u/.3))*W},0)`;
   const itens=c.itens.map(el=>desenha(el,t)).join('');
   const fixos=(c.fixos||[]).map(el=>desenha(el,t)).join('');
-  const chao=c.chao===null?'':`<line x1="-3000" y1="${c.chao||910}" x2="5000" y2="${c.chao||910}" stroke="#1A1A1A" stroke-width="6"/>`;
+  const chao=(c.chao===null||(c.fundo3d&&c.chao===undefined))?'':`<line x1="-3000" y1="${c.chao||910}" x2="5000" y2="${c.chao||910}" stroke="#1A1A1A" stroke-width="6"/>`;
   let flash=0;(c.flash||[]).forEach(ft=>{if(t>=ft&&t<ft+.1)flash=1-(t-ft)/.1});
   const preto=c.trans==='preto'&&u<.35?1-u/.35:0;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><defs>
 <filter id="pb"><feColorMatrix type="saturate" values="0"/></filter>
 <filter id="sepia"><feColorMatrix type="matrix" values=".39 .77 .19 0 0 .35 .69 .17 0 0 .27 .53 .13 0 0 0 0 0 1 0"/></filter></defs>
-<rect width="${W}" height="${H}" fill="${fundo}"/>
-${c.fundoAnimado?`<g>${S2.gradeAnimada(t,typeof c.fundoAnimado==='object'?c.fundoAnimado:{})}</g>`:''}
+${c.fundo3d?'':`<rect width="${W}" height="${H}" fill="${fundo}"/>`}
+${c.fundoAnimado&&!c.fundo3d?`<g>${S2.gradeAnimada(t,typeof c.fundoAnimado==='object'?c.fundoAnimado:{})}</g>`:''}
 <g ${ftag}><g transform="${tr}"><g transform="translate(${960+sx},${540+sy}) scale(${(cam.s*drift).toFixed(4)}) translate(${-cam.x},${-cam.y})">${chao}${itens}</g>${fixos}</g></g>
 ${flash?`<rect width="${W}" height="${H}" fill="#fff" opacity="${flash.toFixed(2)}"/>`:''}${preto?`<rect width="${W}" height="${H}" fill="#000" opacity="${preto.toFixed(2)}"/>`:''}
 ${BASE_ONLY?'':legenda(t)}${V2&&!BASE_ONLY?S2.marca():''}</svg>`;
 }
+// Cenário 3D por trás dos personagens 2D (biblioteca/cenario3d.js): c.fundo3d={cena:'cozinha'|'quarto',mov:'dolly'|'pan'|'orbita'|'sobe'|'parado',luz:'dia'|'noite'}.
+function g3d(t){const c=CENAS.find(s=>t>=s.t0&&t<s.t1)||CENAS[CENAS.length-1]; if(!c.fundo3d) return null;
+  return {...c.fundo3d,u:t-c.t0,dur:c.fundo3d.dur||(c.t1-c.t0)};}
+const USA3D=CENAS.some(c=>c.fundo3d);
 // ---------- saídas ----------
 const modo=process.argv[3];
 if(modo==='--cues'){ // efeitos sonoros e trilha por cena, para o mixer
@@ -129,8 +133,9 @@ if(modo==='--cues'){ // efeitos sonoros e trilha por cena, para o mixer
 }
 (async()=>{
   const {chromium}=require('playwright'); const b=await chromium.launch(); const p=await b.newPage({viewport:{width:W,height:H}});
-  await p.setContent(`<body style="margin:0;background:#000"><div id="r"></div></body>`);
-  const shot=async t=>{await p.evaluate(s=>{document.getElementById('r').innerHTML=s},quadro(t));return p.screenshot({type:'jpeg',quality:92});};
+  await p.setContent(`<body style="margin:0;background:#000"><canvas id="c3" width="${W}" height="${H}" style="position:absolute;left:0;top:0;display:none"></canvas><div id="r" style="position:absolute;left:0;top:0"></div></body>`);
+  if(USA3D){await p.addScriptTag({path:path.join(__dirname,'../biblioteca/vendor/three-0.158.0.min.js')});await p.addScriptTag({path:path.join(__dirname,'../biblioteca/cenario3d.js')});}
+  const shot=async t=>{await p.evaluate(([s,g])=>{const c3=document.getElementById('c3');if(g){c3.style.display='block';window.C3D.desenhar(g)}else c3.style.display='none';document.getElementById('r').innerHTML=s},[quadro(t),g3d(t)]);return p.screenshot({type:'jpeg',quality:92});};
   if(modo==='--quadros'){ // contact sheet de QA
     const ts=process.argv[4].split(',').map(Number); for(const [i,t] of ts.entries()) fs.writeFileSync(`${BUILD}/qa_${String(i).padStart(2,'0')}.jpg`,await shot(t)); await b.close(); return; }
   const N=Math.ceil(TL.duracao*FPS), f0=+(process.argv[3]||0), f1=+(process.argv[4]||N), out=process.argv[5]||`${BUILD}/video.mp4`;

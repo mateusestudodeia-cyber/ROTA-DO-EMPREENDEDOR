@@ -65,4 +65,51 @@ const gradeAnimada=(t,{cor='rgba(255,255,255,.17)',esp=96,vx=16,vy=10}={})=>{con
 // Marca fixa do canal (canto), sempre visível a partir do EP03.
 const marca=()=>`<text x="1890" y="1050" font-family="${FONTE}" font-weight="800" font-size="24" fill="#1A1A1A" opacity=".45" text-anchor="end">ROTA DO EMPREENDEDOR</text>`;
 
-module.exports={selo,tituloTopo,anel,cartaoSerie,placarCanto,missao,checklist,relogioAnimado,gradeAnimada,marca,brl};
+// ===== Elementos da referência "Dia 1/30" (biblioteca/referencias/dia1_30dias) =====
+// pop: nasce pequeno e cresce, passando um pouco do tamanho final (0 → 1,12 → 1 em ~0,2 s).
+const pop=(t,t0,d=.2)=>{const u=cl((t-t0)/d);return u<.7?1.12*io(u/.7):1.12-.12*io((u-.7)/.3)};
+
+// Etiqueta de preço riscada: "o caro não é a resposta". riscar=atraso do X (s).
+const etiquetaRiscada=(txt,x,y,t0,t1,{rot=-8,riscar=.35,cor=GOLD}={})=>item(t0,t1,(t)=>{const e=pop(t,t0), k=cl((t-t0-riscar)/.25), w=String(txt).length*44+120;
+  return `<g transform="translate(${x},${y}) rotate(${rot}) scale(${e.toFixed(3)})"><path d="M${-w/2},-60 L${w/2},-60 L${w/2},60 L${-w/2},60 L${-w/2-50},0 Z" fill="${cor}" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/><circle cx="${-w/2-10}" cy="0" r="12" fill="${INK}"/>
+  <text x="20" y="26" font-family="${FONTE}" font-weight="900" font-size="74" fill="${INK}" text-anchor="middle">${esc(txt)}</text>
+  ${k>0?`<line x1="${-w/2+10}" y1="-46" x2="${-w/2+10+(w-20)*k}" y2="${-46+92*k}" stroke="${RED}" stroke-width="14" stroke-linecap="round"/>`:''}${k>=1?`<line x1="${w/2-10}" y1="-46" x2="${-w/2+10}" y2="46" stroke="${RED}" stroke-width="14" stroke-linecap="round" opacity="${cl((t-t0-riscar-.25)/.1)}"/>`:''}</g>`});
+
+// Card com gráfico de barras que cresce barra por barra; a última pode ganhar destaque (verde ou vermelho).
+const cardBarras=(titulo,valores,x,y,t0,t1,{w=620,h=420,destaque=GREEN,base='#4F8FA8',passo=.18,rotulos=null}={})=>item(t0,t1,(t)=>{const e=pop(t,t0), mx=Math.max(...valores), n=valores.length, bw=(w-80)/n*.68;
+  let s=`<rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="26" fill="#0B3B6D" stroke="#7FD3F7" stroke-width="6"/><text y="${-h/2+62}" font-family="${FONTE}" font-weight="900" font-size="44" fill="#FFFFFF" text-anchor="middle">${esc(titulo)}</text>`;
+  valores.forEach((v,i)=>{const k=io(cl((t-t0-.15-i*passo)/.3)), bh=(h-150)*v/mx*k, bx=-w/2+40+i*(w-80)/n+((w-80)/n-bw)/2, ult=i===n-1;
+    s+=`<rect x="${bx}" y="${h/2-30-bh}" width="${bw}" height="${bh}" rx="8" fill="${ult?destaque:base}"/>`;
+    if(rotulos&&k>.9) s+=`<text x="${bx+bw/2}" y="${h/2-40-bh}" font-family="${FONTE}" font-weight="800" font-size="30" fill="#FFFFFF" text-anchor="middle">${esc(rotulos[i])}</text>`});
+  return `<g transform="translate(${x},${y}) scale(${e.toFixed(3)})">${s}</g>`});
+
+// Calendário com dia marcado (círculo que se desenha) e estrela pulsando. Prazo da dívida, dia da série.
+const calendario=(titulo,dia,x,y,t0,t1,{dias=31,cor=RED,marcados=[]}={})=>item(t0,t1,(t)=>{const e=pop(t,t0), k=cl((t-t0-.35)/.35), p=1+.12*Math.sin((t-t0)*6);
+  let s=`<rect x="-300" y="-250" width="600" height="500" rx="26" fill="#F5F4F7" stroke="${INK}" stroke-width="6"/><path d="M-300,-160 L-300,-224 Q-300,-250 -274,-250 L274,-250 Q300,-250 300,-224 L300,-160 Z" fill="${cor}" stroke="${INK}" stroke-width="6"/><text y="-187" font-family="${FONTE}" font-weight="900" font-size="48" fill="#FFFFFF" text-anchor="middle">${esc(titulo)}</text>`;
+  for(let d=1;d<=dias;d++){const c=(d-1)%7, r=Math.floor((d-1)/7), dx=-240+c*80, dy=-100+r*72;
+    s+=`<text x="${dx}" y="${dy}" font-family="${FONTE}" font-weight="800" font-size="34" fill="${marcados.includes(d)?GREEN:INK}" text-anchor="middle">${d}</text>`;
+    if(d===dia&&k>0){const L=2*Math.PI*30; s+=`<circle cx="${dx}" cy="${dy-12}" r="30" fill="none" stroke="${cor}" stroke-width="6" stroke-dasharray="${L}" stroke-dashoffset="${L*(1-k)}" transform="rotate(-90 ${dx} ${dy-12})"/>`}}
+  const est=(ex,ey,sz)=>`<path transform="translate(${ex},${ey}) scale(${(sz*p).toFixed(3)})" d="M0,-40 L10,-10 L40,0 L10,10 L0,40 L-10,10 L-40,0 L-10,-10 Z" fill="${GOLD}" stroke="${INK}" stroke-width="3"/>`;
+  return `<g transform="translate(${x},${y}) scale(${e.toFixed(3)})">${s}${est(-285,-235,1.3)}${est(270,215,.9)}</g>`});
+
+// "Proibido": círculo vermelho cortado sobre qualquer desenho (svg de um objeto já posicionado em 0,0).
+const proibido=(svgObjeto,x,y,t0,t1,{r=170}={})=>item(t0,t1,(t)=>{const e=pop(t,t0), k=cl((t-t0-.25)/.25);
+  return `<g transform="translate(${x},${y}) scale(${e.toFixed(3)})">${svgObjeto}${k>0?`<g opacity="${k}"><circle r="${r}" fill="none" stroke="${RED}" stroke-width="${r*.14}"/><line x1="${-r*.7}" y1="${-r*.7}" x2="${r*.7}" y2="${r*.7}" stroke="${RED}" stroke-width="${r*.14}" stroke-linecap="round"/></g>`:''}</g>`});
+
+// Zs de sono subindo em diagonal (loop contínuo).
+const zzz=(x,y,t0,t1,{cor='#FFFFFF',sz=70}={})=>item(t0,t1,(t)=>{let s='';for(let i=0;i<3;i++){const u=((t-t0)/2.1+i/3)%1;
+  s+=`<text x="${x+u*110}" y="${y-u*170}" opacity="${(Math.sin(u*Math.PI)).toFixed(2)}" font-family="${FONTE}" font-weight="900" font-size="${sz*(.55+u*.6)}" fill="${cor}" stroke="${INK}" stroke-width="4" paint-order="stroke">Z</text>`}return s});
+
+// Bolhas que se multiplicam com brilhos piscando (células, clientes, pedidos chegando).
+const bolhas=(x,y,t0,t1,{n=9,cor='#E9A3A8',raio=60,passo=.12}={})=>item(t0,t1,(t)=>{let s='';
+  for(let i=0;i<n;i++){const a=i*2.4, d=i?raio*1.25*Math.sqrt(i):0, k=pop(t,t0+i*passo,.25); if(t<t0+i*passo) continue;
+    s+=`<circle cx="${(x+Math.cos(a)*d).toFixed(1)}" cy="${(y+Math.sin(a)*d).toFixed(1)}" r="${(raio*k).toFixed(1)}" fill="${cor}" stroke="#FFFFFF" stroke-width="4" opacity=".92"/>`}
+  for(let j=0;j<4;j++){const b=Math.abs(Math.sin((t-t0)*4+j*1.7)); s+=`<path transform="translate(${x-180+j*120},${y-160+(j%2)*300}) scale(${(.4+.6*b).toFixed(2)})" d="M0,-30 L7,-7 L30,0 L7,7 L0,30 L-7,7 L-30,0 L-7,-7 Z" fill="#FFFFFF"/>`}
+  return s});
+
+// Noite: escurece a cena inteira (qualquer cenário) e põe lua e estrelas. Use em a.fixos para "o mesmo lugar à noite".
+const noite=(t0,t1,{lua=[1560,190],forca=.62}={})=>item(t0,t1,(t)=>{const k=cl((t-t0)/.25);let s=`<rect width="1920" height="1080" fill="#161B3E" opacity="${(forca*k).toFixed(2)}"/>`;
+  for(let i=0;i<14;i++){const sx=(i*373)%1880+20, sy=(i*137)%330+30, b=.4+.6*Math.abs(Math.sin(t*2+i)); s+=`<circle cx="${sx}" cy="${sy}" r="${3+(i%3)}" fill="#FFFFFF" opacity="${(b*k).toFixed(2)}"/>`}
+  return s+`<g opacity="${k}"><circle cx="${lua[0]}" cy="${lua[1]}" r="80" fill="#F5D76E"/><circle cx="${lua[0]+38}" cy="${lua[1]-22}" r="72" fill="#161B3E"/></g>`});
+
+module.exports={pop,etiquetaRiscada,cardBarras,calendario,proibido,zzz,bolhas,noite,selo,tituloTopo,anel,cartaoSerie,placarCanto,missao,checklist,relogioAnimado,gradeAnimada,marca,brl};

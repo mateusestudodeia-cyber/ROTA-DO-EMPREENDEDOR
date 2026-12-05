@@ -43,7 +43,15 @@ const EXPR={
   determinado:o=>olhos(o)+arc('M-36,-22 L-12,-17',7)+arc('M36,-22 L12,-17',7)+arc('M-14,30 Q4,36 18,24'),
   cansado:o=>arc('M-34,0 L-14,0',5)+arc('M14,0 L34,0',5)+arc('M-34,8 q10,5 20,0',3)+arc('M14,8 q10,5 20,0',3)+arc('M-10,32 Q0,28 10,32'),
   falando:o=>olhos(o)+`<ellipse cx="0" cy="30" rx="12" ry="${7+5*Math.abs(Math.sin((o.t||0)*18))}" fill="${INK}"/>`,
+  // Expressões da referência "Dia 1/30" (biblioteca/referencias/dia1_30dias): olheiras, bochechas, dormindo.
+  dormindo:()=>arc('M-34,-2 q10,8 20,0',5)+arc('M14,-2 q10,8 20,0',5)+arc('M-10,30 Q0,36 10,30',5),
+  exausto:()=>OLHEIRAS+arc('M-34,-4 L-14,-4',6)+`<path d="M-34,-4 q10,12 20,0" fill="${INK}"/><path d="M14,-4 q10,12 20,0" fill="${INK}"/>`+arc('M-16,36 Q0,26 16,36'),
+  preocupado:o=>olhos({...o,esc:1.15})+arc('M-38,-26 L-14,-34',5)+arc('M38,-26 L14,-34',5)+arc('M-16,36 Q0,26 16,36'),
+  animado:o=>BOCHECHAS+olhos({...o,esc:1.15})+arc('M-36,-30 Q-24,-38 -12,-30',5)+arc('M12,-30 Q24,-38 36,-30',5)+`<path d="M-22,20 Q0,52 22,20 Z" fill="${INK}"/><path d="M-10,36 Q0,46 10,36 Q0,32 -10,36Z" fill="${RED}"/>`,
+  confiante:o=>BOCHECHAS+olhos(o)+arc('M-36,-26 L-12,-24',5)+arc('M12,-32 Q24,-38 36,-30',5)+`<path d="M-20,22 Q0,44 20,22 Z" fill="${INK}"/>`,
 };
+const OLHEIRAS=`<ellipse cx="-24" cy="12" rx="15" ry="6" fill="#8E6BB5" opacity=".55"/><ellipse cx="24" cy="12" rx="15" ry="6" fill="#8E6BB5" opacity=".55"/>`;
+const BOCHECHAS=`<ellipse cx="-40" cy="18" rx="12" ry="7" fill="#F28B9A" opacity=".55"/><ellipse cx="40" cy="18" rx="12" ry="7" fill="#F28B9A" opacity=".55"/>`;
 // Acessórios por personagem: cabeça (dentro do grupo da cabeça) e corpo.
 const CAB={
   carlos:`<path d="M-10,${-R+4} Q-18,${-R-26} -2,${-R-30} M2,${-R+2} Q6,${-R-30} 22,${-R-32} M12,${-R+4} Q30,${-R-14} 34,${-R-20}" fill="none" stroke="${INK}" stroke-width="7" stroke-linecap="round"/>`,

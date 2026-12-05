@@ -201,6 +201,10 @@ O render liga o estilo v2 sozinho para `epNN` com NN ≥ 3 (`ESTILO=v1|v2` forç
    Exemplos aprovados: "DEMITIDO, arriscou R$ 3.100 num negócio… e PERDEU DINHEIRO" (57) ·
    "Faturou R$ 5.700 numa MANHÃ… e PERDEU DINHEIRO no mesmo dia" (59).
 
+### 4.3a Elementos novos e cenário 3D (05/12/2026)
+- **Elementos 2D** em `biblioteca/serie.js` (da referência `biblioteca/referencias/dia1_30dias/`): `etiquetaRiscada`, `cardBarras`, `calendario`, `proibido`, `zzz`, `bolhas`, `noite` (o mesmo cenário à noite), `pop`. Expressões novas em `biblioteca/personagens.js`: `dormindo`, `exausto` (olheiras), `preocupado`, `animado` e `confiante` (bochechas). Use onde a cena pedir.
+- **Cenário 3D com personagens 2D por cima** (`biblioteca/cenario3d.js`, three.js 0.158 MIT em `biblioteca/vendor/`): na cena, `fundo3d:{cena:'cozinha'|'quarto', mov:'dolly'|'pan'|'orbita'|'sobe'|'parado', luz:'dia'|'noite'}`; ponha uma sombra (elipse escura) sob cada personagem. Exemplo: `episodios/demo3d/`. Custa ~0,24 s por quadro (cerca de 20 min a mais por episódio com 3 workers). **Opcional: só entra na produção quando o dono aprovar o demo.**
+
 ### 4.3b Camada de edição profissional (HyperFrames) — OPCIONAL, animação e edição lado a lado
 Por padrão o render do motor já desenha tudo (v2). A camada HyperFrames troca o desenho de textos de destaque, contadores, legenda e marca por HTML+GSAP, mais nítido e animado.
 - **Regra de ouro: cada elemento é desenhado em UM lugar só.** O render roda com `CAMADAS=base` (sem `txt`, `contador`, legenda e marca) e `motor/hf_edicao.js` gera a camada de edição do MESMO `cenas.js`. Nunca somar um texto da animação com um texto da edição.
