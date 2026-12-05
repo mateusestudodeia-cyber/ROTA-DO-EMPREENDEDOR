@@ -1,5 +1,7 @@
 # Bíblia do estilo: Rota do Empreendedor
 
+> **Veja antes de ler:** `cerebro/biblioteca_visual/*.jpg` mostra cada asset validado, renderizado pelo próprio motor. Para regenerar: `node cerebro/biblioteca_visual/gerar.js`.
+
 Fonte: `biblioteca/referencias/dia1_30dias/` (análise quadro a quadro) e as curvas do editor do dono (05/12/2026).
 Vale para **qualquer tema**, seja futebol, agricultura, finanças ou culinária. O tema muda os objetos. O estilo não muda.
 
@@ -87,18 +89,18 @@ Regras:
 
 | tipo | campos |
 |---|---|
-| `anel` | prog, texto, sub |
-| `contador` | de, ate, pre, suf, dec, icone |
-| `relogio` | texto, sub |
-| `comparacao` | a, b, rot |
-| `barras` | valores, rotulos, titulo |
+| `anel` | texto, sub, icone, cor, prog |
+| `contador` | de, ate, pre, suf, dec, icone, cor, dur |
+| `relogio` | de [h,m], ate [h,m] |
+| `comparacao` | a, b (emoji), rotA, rotB |
+| `barras` | valores, rotulos, titulo, cor |
 | `calendario` | dia, marcados, titulo |
 | `checklist` | itens (3–4 itens curtos), titulo, passo |
 | `etiqueta` | texto (riscado) |
 | `proibido` | icone |
 | `icone` | icone, tam |
-| `bolhas` | — |
-| `nivel` | cheio, texto |
+| `bolhas` | cor |
+| `nivel` | de, ate, suf, cor, cheio |
 
 Ícones são emoji (Noto Color Emoji). Por isso qualquer tema tem objeto: 🌱🚜🐄 para agricultura, ⚽🥅 para futebol, 💰📈 para finanças.
 

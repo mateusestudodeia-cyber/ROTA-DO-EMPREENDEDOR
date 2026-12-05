@@ -1,0 +1,85 @@
+---
+name: estilo-rota
+description: Transforma qualquer ideia (futebol, agricultura, finanças, qualquer tema) em vídeo no estilo validado do canal Rota do Empreendedor — stick figure 2D em cenário 3D, infográficos na grade azul, legenda Anton colorida, curvas bézier da casa, corte seco ~2,1 s. Use sempre que o dono mandar uma ideia de vídeo, pedir "no mesmo estilo", ou mandar um novo vídeo de inspiração para estudar.
+---
+
+# Estilo Rota: ideia → vídeo fiel à referência
+
+O estilo já foi validado. **Não invente estilo novo**: confira a biblioteca e siga-a. A inspiração manda; na dúvida, faça igual à referência.
+
+## 0. Antes de tudo, olhe a biblioteca (obrigatório)
+Leia estas imagens com Read (são leves, ~200 KB cada). São os assets aprovados, renderizados pelo próprio motor:
+
+| Folha | Mostra |
+|---|---|
+| `cerebro/biblioteca_visual/movimento_e_cores.jpg` | as 8 curvas bézier e o uso de cada uma, a paleta semântica e as regras de ritmo |
+| `cerebro/biblioteca_visual/expressoes.jpg` | as 16 expressões do Carlos |
+| `cerebro/biblioteca_visual/poses.jpg` | as 12 poses |
+| `cerebro/biblioteca_visual/personagens.jpg` | os 8 personagens fixos |
+| `cerebro/biblioteca_visual/graficos.jpg` | a abertura e os 12 gráficos info |
+| `cerebro/biblioteca_visual/cenarios_3d.jpg` | quarto e cozinha, de dia e de noite |
+| `cerebro/biblioteca_visual/elementos.jpg` | etiqueta, ícone, selo, zzz, título e cores na legenda |
+
+O plano exato que gerou cada quadro está em `cerebro/biblioteca_visual/indice.json`. Para usar um asset, copie esse trecho.
+
+Depois leia:
+- `cerebro/ESTILO.md`, a bíblia (gramática de planos, cores, curvas, câmera e campos de cada gráfico).
+- `biblioteca/referencias/dia1_30dias/README.md`, a análise quadro a quadro do vídeo de inspiração (timeline de 30 planos, ritmo e paleta).
+
+## 1. Ideia → plano
+1. Siga a "Estrutura padrão" e o "Como traduzir qualquer ideia" do ESTILO.md:
+   - abertura com o número da promessa;
+   - erro comum, depois a verdade;
+   - missões, cada uma com um gráfico;
+   - um detalhe humano;
+   - checklist, calendário e a chamada para o próximo dia.
+2. Escreva `cerebro/ideias/<slug>.json` com 12–16 planos. Cada fala tem no máximo 14 palavras e no máximo 2 palavras coloridas.
+3. O tema só troca os **emoji e as palavras**. Cenário, cores, fonte, curvas e ritmo continuam os mesmos.
+4. Não invente fatos. Use números técnicos só se forem verificáveis. Se não forem, use números genéricos ou declare que são ficção.
+5. Rascunhos e variações vão para o Ollama local (regra do CLAUDE.md). O Claude faz só a versão final.
+
+## 2. Compilar e produzir
+```bash
+node cerebro/compilar.js cerebro/ideias/<slug>.json
+```
+Se o compilador reprovar, corrija o plano. Não contorne as regras.
+
+```bash
+bash cerebro/produzir.sh <slug>
+```
+Leva cerca de 1,5 min para 30 s de vídeo e entrega `episodios/<slug>/<slug>.mp4`.
+
+## 3. Conferir contra a biblioteca (obrigatório antes de entregar)
+```bash
+bash cerebro/conferir.sh <slug>
+```
+Leia `episodios/<slug>/build/folha.jpg`, com 1 quadro por plano. Nunca abra o vídeo inteiro.
+
+Compare a folha com as folhas da biblioteca e responda sim ou não a cada item:
+- [ ] Legenda com a frase inteira, em até 2 linhas, Anton branca com contorno, sem corte no meio.
+- [ ] Cores da legenda só nos significados certos: vermelho = erro, amarelo = número, verde = acerto, azul = conceito.
+- [ ] Personagem e cenário 3D alternam com info na grade azul, sem mais de 3 planos iguais seguidos.
+- [ ] Gráficos grandes e centrados como em `graficos.jpg`, sem encostar na legenda.
+- [ ] A expressão combina com a fala.
+- [ ] Planos de ~2,1 s, só corte seco.
+
+Se algum item falhar, corrija com Edit (no plano ou no componente), produza de novo e confira de novo.
+
+## 4. Quando o dono mandar um NOVO vídeo de inspiração
+1. Extraia uma folha de 8–12 quadros (`ffmpeg ... tile=4x2`, 640x360) e anote:
+   - personagens, expressões e ambientes;
+   - objetos, legendas, ritmo (duração dos planos) e paleta.
+2. Crie a análise em `biblioteca/referencias/<nome>/README.md` e `elementos.json`, no mesmo formato de `dia1_30dias`. Não suba os quadros do vídeo de terceiros ao git.
+3. Implemente o que faltar no motor:
+   - `biblioteca/personagens.js` para expressões e poses;
+   - `biblioteca/serie.js` e `cerebro/estilo.js` (G) para gráficos;
+   - `biblioteca/cenario3d.js` para cenários;
+   - `biblioteca/movimento.js` para curvas.
+4. Acrescente o novo asset em `cerebro/biblioteca_visual/gerar.js` e rode `node cerebro/biblioteca_visual/gerar.js`.
+5. Atualize o ESTILO.md. A biblioteca visual tem que mostrar tudo o que o estilo permite.
+
+## Regras fixas
+- Use só ferramentas livres (MIT, Apache, BSD ou OFL) e só CPU.
+- Não copie personagens nem textos de outros criadores. Copie a gramática visual, não o conteúdo.
+- Episódios oficiais (`epNN`) seguem o `OPERACAO.md`. O 3D só entra neles com a aprovação do dono.
+- Na conversa vai só um resumo curto. Os detalhes vão para arquivo.

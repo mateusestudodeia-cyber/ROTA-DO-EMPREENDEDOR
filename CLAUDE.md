@@ -26,6 +26,7 @@ Sempre usar estas ferramentas no lugar dos comandos crus. Elas mandam ao Claude 
 5. Tudo vai para arquivo (roteiro, storyboard, relatórios); na conversa vai só um resumo curto.
 6. Correção pontual com Edit, nunca reescrever um arquivo inteiro.
 7. Ler arquivo grande só com `offset`/`limit` ou depois de um `tl-symbols`.
+8. Qualquer ideia de vídeo nova: usar a skill `estilo-rota` (`.claude/skills/estilo-rota/SKILL.md`). Antes de montar, olhar `cerebro/biblioteca_visual/*.jpg`; antes de entregar, rodar `bash cerebro/conferir.sh <slug>`.
 
 ## Não usar aqui
 

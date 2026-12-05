@@ -20,7 +20,7 @@ ideia (texto do dono)
   "planos": [
     {"tipo":"abertura","fala":"Dia um para dobrar a colheita em trinta dias.","dia":1,"total":30,"cores":{"dobrar":"verd"}},
     {"tipo":"personagem","fala":"Adubo caro não resolve sozinho.","expr":"preocupado","etiqueta":"R$ 900","cores":{"caro":"verm"}},
-    {"tipo":"info","fala":"O problema é o espaçamento.","titulo":"MISSÃO 1","grafico":{"tipo":"comparacao","a":"🌱","b":"🌽","rot":["SEMENTE","ESPIGA"]}}
+    {"tipo":"info","fala":"O problema é o espaçamento.","titulo":"MISSÃO 1","grafico":{"tipo":"comparacao","a":"🌱","b":"🌽","rotA":"SEMENTE","rotB":"ESPIGA"}}
   ]
 }
 ```

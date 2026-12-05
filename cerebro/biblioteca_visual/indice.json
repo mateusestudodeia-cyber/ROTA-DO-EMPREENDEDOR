@@ -1,0 +1,598 @@
+{
+ "expressoes": [
+  {
+   "rotulo": "NEUTRO",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "neutro",
+    "escala": 2.3
+   }
+  },
+  {
+   "rotulo": "FELIZ",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "feliz",
+    "escala": 2.3
+   }
+  },
+  {
+   "rotulo": "RINDO",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "rindo",
+    "escala": 2.3
+   }
+  },
+  {
+   "rotulo": "TRISTE",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "triste",
+    "escala": 2.3
+   }
+  },
+  {
+   "rotulo": "BRAVO",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "bravo",
+    "escala": 2.3
+   }
+  },
+  {
+   "rotulo": "SURPRESO",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "surpreso",
+    "escala": 2.3
+   }
+  },
+  {
+   "rotulo": "PENSATIVO",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "pensativo",
+    "escala": 2.3
+   }
+  },
+  {
+   "rotulo": "ENVERGONHADO",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "envergonhado",
+    "escala": 2.3
+   }
+  },
+  {
+   "rotulo": "DESESPERADO",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "desesperado",
+    "escala": 2.3
+   }
+  },
+  {
+   "rotulo": "DETERMINADO",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "determinado",
+    "escala": 2.3
+   }
+  },
+  {
+   "rotulo": "CANSADO",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "cansado",
+    "escala": 2.3
+   }
+  },
+  {
+   "rotulo": "DORMINDO",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "dormindo",
+    "escala": 2.3
+   }
+  },
+  {
+   "rotulo": "EXAUSTO",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "exausto",
+    "escala": 2.3
+   }
+  },
+  {
+   "rotulo": "PREOCUPADO",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "preocupado",
+    "escala": 2.3
+   }
+  },
+  {
+   "rotulo": "ANIMADO",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "animado",
+    "escala": 2.3
+   }
+  },
+  {
+   "rotulo": "CONFIANTE",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "confiante",
+    "escala": 2.3
+   }
+  }
+ ],
+ "poses": [
+  {
+   "rotulo": "EM PE",
+   "plano": {
+    "tipo": "personagem",
+    "pose": "em_pe",
+    "expr": "neutro",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "ACENANDO",
+   "plano": {
+    "tipo": "personagem",
+    "pose": "acenando",
+    "expr": "neutro",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "APONTANDO",
+   "plano": {
+    "tipo": "personagem",
+    "pose": "apontando",
+    "expr": "neutro",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "PENSANDO",
+   "plano": {
+    "tipo": "personagem",
+    "pose": "pensando",
+    "expr": "neutro",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "COMEMORANDO",
+   "plano": {
+    "tipo": "personagem",
+    "pose": "comemorando",
+    "expr": "neutro",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "DESESPERO",
+   "plano": {
+    "tipo": "personagem",
+    "pose": "desespero",
+    "expr": "neutro",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "BRACOS CRUZADOS",
+   "plano": {
+    "tipo": "personagem",
+    "pose": "bracos_cruzados",
+    "expr": "neutro",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "TRISTE",
+   "plano": {
+    "tipo": "personagem",
+    "pose": "triste",
+    "expr": "neutro",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "SEGURANDO",
+   "plano": {
+    "tipo": "personagem",
+    "pose": "segurando",
+    "expr": "neutro",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "CELULAR",
+   "plano": {
+    "tipo": "personagem",
+    "pose": "celular",
+    "expr": "neutro",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "SENTADO",
+   "plano": {
+    "tipo": "personagem",
+    "pose": "sentado",
+    "expr": "neutro",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "MEXENDO",
+   "plano": {
+    "tipo": "personagem",
+    "pose": "mexendo",
+    "expr": "neutro",
+    "escala": 2.1
+   }
+  }
+ ],
+ "personagens": [
+  {
+   "rotulo": "CARLOS",
+   "plano": {
+    "tipo": "personagem",
+    "quem": "carlos",
+    "expr": "feliz",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "LUCIA",
+   "plano": {
+    "tipo": "personagem",
+    "quem": "lucia",
+    "expr": "feliz",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "BIA",
+   "plano": {
+    "tipo": "personagem",
+    "quem": "bia",
+    "expr": "feliz",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "TIAGO",
+   "plano": {
+    "tipo": "personagem",
+    "quem": "tiago",
+    "expr": "feliz",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "MARCAO",
+   "plano": {
+    "tipo": "personagem",
+    "quem": "marcao",
+    "expr": "feliz",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "BIGODE",
+   "plano": {
+    "tipo": "personagem",
+    "quem": "bigode",
+    "expr": "feliz",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "JAIRO",
+   "plano": {
+    "tipo": "personagem",
+    "quem": "jairo",
+    "expr": "feliz",
+    "escala": 2.1
+   }
+  },
+  {
+   "rotulo": "ROSA",
+   "plano": {
+    "tipo": "personagem",
+    "quem": "rosa",
+    "expr": "feliz",
+    "escala": 2.1
+   }
+  }
+ ],
+ "graficos": [
+  {
+   "rotulo": "ABERTURA DIA N",
+   "plano": {
+    "tipo": "abertura",
+    "dia": 1,
+    "total": 30
+   }
+  },
+  {
+   "rotulo": "GRÁFICO CONTADOR",
+   "plano": {
+    "tipo": "info",
+    "grafico": {
+     "tipo": "contador",
+     "de": 0,
+     "ate": 50,
+     "suf": " CHUTES",
+     "icone": "⚽"
+    }
+   }
+  },
+  {
+   "rotulo": "GRÁFICO ANEL",
+   "plano": {
+    "tipo": "info",
+    "grafico": {
+     "tipo": "anel",
+     "texto": "8",
+     "sub": "HORAS",
+     "icone": "🌙",
+     "cor": "verd"
+    }
+   }
+  },
+  {
+   "rotulo": "GRÁFICO NIVEL",
+   "plano": {
+    "tipo": "info",
+    "grafico": {
+     "tipo": "nivel",
+     "de": 0,
+     "ate": 2000,
+     "suf": " ML",
+     "cor": "azul"
+    }
+   }
+  },
+  {
+   "rotulo": "GRÁFICO COMPARACAO",
+   "plano": {
+    "tipo": "info",
+    "grafico": {
+     "tipo": "comparacao",
+     "a": "🌱",
+     "b": "🌽",
+     "rotA": "SEMENTE",
+     "rotB": "ESPIGA"
+    }
+   }
+  },
+  {
+   "rotulo": "GRÁFICO BARRAS",
+   "plano": {
+    "tipo": "info",
+    "grafico": {
+     "tipo": "barras",
+     "titulo": "VENDAS",
+     "valores": [
+      3,
+      5,
+      4,
+      8,
+      12
+     ],
+     "rotulos": [
+      "S",
+      "T",
+      "Q",
+      "Q",
+      "S"
+     ]
+    }
+   }
+  },
+  {
+   "rotulo": "GRÁFICO CHECKLIST",
+   "plano": {
+    "tipo": "info",
+    "grafico": {
+     "tipo": "checklist",
+     "itens": [
+      "ITEM UM",
+      "ITEM DOIS",
+      "ITEM TRÊS"
+     ]
+    }
+   }
+  },
+  {
+   "rotulo": "GRÁFICO CALENDARIO",
+   "plano": {
+    "tipo": "info",
+    "grafico": {
+     "tipo": "calendario",
+     "titulo": "DIA A DIA",
+     "dia": 1
+    }
+   }
+  },
+  {
+   "rotulo": "GRÁFICO RELOGIO",
+   "plano": {
+    "tipo": "info",
+    "grafico": {
+     "tipo": "relogio"
+    }
+   }
+  },
+  {
+   "rotulo": "GRÁFICO ETIQUETA",
+   "plano": {
+    "tipo": "info",
+    "grafico": {
+     "tipo": "etiqueta",
+     "texto": "R$ 600"
+    }
+   }
+  },
+  {
+   "rotulo": "GRÁFICO PROIBIDO",
+   "plano": {
+    "tipo": "info",
+    "grafico": {
+     "tipo": "proibido",
+     "icone": "🍔"
+    }
+   }
+  },
+  {
+   "rotulo": "GRÁFICO ICONE",
+   "plano": {
+    "tipo": "info",
+    "grafico": {
+     "tipo": "icone",
+     "icone": "🚜"
+    }
+   }
+  },
+  {
+   "rotulo": "GRÁFICO BOLHAS",
+   "plano": {
+    "tipo": "info",
+    "grafico": {
+     "tipo": "bolhas"
+    }
+   }
+  }
+ ],
+ "cenarios_3d": [
+  {
+   "rotulo": "QUARTO DIA",
+   "plano": {
+    "tipo": "personagem",
+    "cenario": "quarto",
+    "luz": "dia",
+    "expr": "neutro"
+   }
+  },
+  {
+   "rotulo": "QUARTO NOITE",
+   "plano": {
+    "tipo": "personagem",
+    "cenario": "quarto",
+    "luz": "noite",
+    "expr": "cansado"
+   }
+  },
+  {
+   "rotulo": "COZINHA DIA",
+   "plano": {
+    "tipo": "personagem",
+    "cenario": "cozinha",
+    "luz": "dia",
+    "expr": "neutro"
+   }
+  },
+  {
+   "rotulo": "COZINHA NOITE",
+   "plano": {
+    "tipo": "personagem",
+    "cenario": "cozinha",
+    "luz": "noite",
+    "expr": "cansado"
+   }
+  }
+ ],
+ "elementos": [
+  {
+   "rotulo": "ETIQUETA RISCADA",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "preocupado",
+    "etiqueta": "R$ 600"
+   }
+  },
+  {
+   "rotulo": "ÍCONE AO LADO",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "animado",
+    "icone": "💡"
+   }
+  },
+  {
+   "rotulo": "SELO NO TOPO",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "confiante",
+    "selo": "MISSÃO 1"
+   }
+  },
+  {
+   "rotulo": "DORMINDO COM ZZZ",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "dormindo",
+    "luz": "noite"
+   }
+  },
+  {
+   "rotulo": "TÍTULO AMARELO NO TOPO",
+   "plano": {
+    "tipo": "info",
+    "titulo": "MISSÃO 2",
+    "grafico": {
+     "tipo": "icone",
+     "icone": "🎯"
+    }
+   }
+  },
+  {
+   "rotulo": "LEGENDA COM ERRO E ACERTO",
+   "plano": {
+    "tipo": "info",
+    "grafico": {
+     "tipo": "comparacao",
+     "a": "❌",
+     "b": "✅"
+    },
+    "cores": {
+     "erro": "verm",
+     "acerto": "verd"
+    }
+   }
+  },
+  {
+   "rotulo": "NÚMERO E CONCEITO",
+   "plano": {
+    "tipo": "info",
+    "grafico": {
+     "tipo": "contador",
+     "de": 0,
+     "ate": 30,
+     "suf": " DIAS"
+    },
+    "cores": {
+     "número": "amar",
+     "conceito": "azul"
+    }
+   }
+  },
+  {
+   "rotulo": "UMA FRASE LONGA QUEBRA EM DUAS LINHAS EQUILIBRADAS",
+   "plano": {
+    "tipo": "info",
+    "grafico": {
+     "tipo": "bolhas"
+    }
+   }
+  }
+ ]
+}
