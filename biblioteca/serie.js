@@ -3,19 +3,20 @@
 // Uso em cenas.js: const S2=require('../../biblioteca/serie'); a.fixos.push(S2.selo('R$ 19',960,300,t0,t1));
 const INK='#1A1A1A', RED='#E4572E', GOLD='#F6D776', GREEN='#3FA34D', TEAL='#1E88A8', CREAM='#FAF7F0', NAVY='#22293D';
 const FONTE='DejaVu Sans,sans-serif';
-const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)), io=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+const M=require('./movimento');
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)), io=t=>M.ease('pico_suave',t);
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const brl=n=>'R$ '+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.');
 const item=(t0,t1,fn)=>({tipo:'svg',t0,t1,anim:'none',svg:t=>fn(t,cl((t-t0)/Math.max(.001,t1-t0)))});
 
 // Selo: pílula com fundo colorido e borda, perto do objeto que descreve (1 a 3 palavras).
 const selo=(txt,x,y,t0,t1,{bg=NAVY,cor=GOLD,borda=GOLD,sz=54,rot=0}={})=>item(t0,t1,(t,u)=>{
-  const e=t-t0<.15?1.25-.25*((t-t0)/.15):1, w=String(txt).length*sz*.74+80, h=sz+34;
+  const e=M.popIcone(t,t0,.24), w=String(txt).length*sz*.74+80, h=sz+34;
   return `<g transform="translate(${x},${y}) rotate(${rot}) scale(${e.toFixed(3)})"><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="${h/2}" fill="${bg}" stroke="${borda}" stroke-width="6"/><text y="${sz*.35}" font-family="${FONTE}" font-weight="900" font-size="${sz}" fill="${cor}" text-anchor="middle">${esc(txt)}</text></g>`});
 
 // Título pequeno no topo da cena explicativa ("MISSÃO 1", "PELE"), separado da legenda de baixo.
 const tituloTopo=(txt,t0,t1,{cor=TEAL,sz=58}={})=>item(t0,t1,(t)=>{
-  const k=cl((t-t0)/.2);
+  const k=M.anim(t,t0,.3,'freio');
   return `<text x="960" y="${90-(1-k)*30}" opacity="${k}" font-family="${FONTE}" font-weight="900" font-size="${sz}" fill="${cor}" text-anchor="middle" stroke="${INK}" stroke-width="${sz/9}" paint-order="stroke">${esc(txt)}</text>`});
 
 // Anel de progresso (usado no cartão e no placar). prog de 0 a 1.
@@ -43,13 +44,13 @@ const missao=(n,meta,t0,t1,{cor=GOLD}={})=>[tituloTopo(`MISSÃO ${n}`,t0,t1,{cor
 // Checklist animado: cada item entra com um ✔ a cada "passo" segundos. Fecho da lição.
 const checklist=(itens,t0,{passo=.9,titulo='CHECKLIST'}={})=>{const t1=t0+itens.length*passo+2.2;
   return item(t0,t1,(t)=>{let s=`<rect x="560" y="170" width="800" height="${150+itens.length*95}" rx="26" fill="${NAVY}" stroke="${TEAL}" stroke-width="6"/><text x="960" y="250" font-family="${FONTE}" font-weight="900" font-size="54" fill="${GOLD}" text-anchor="middle">${esc(titulo)}</text>`;
-    itens.forEach((tx,i)=>{const ti=t0+.2+i*passo,k=cl((t-ti)/.25); if(k<=0) return; const y=330+i*95;
-      s+=`<g opacity="${k}" transform="translate(0,${(1-k)*18})"><circle cx="640" cy="${y-14}" r="30" fill="${GREEN}"/><path d="M626,${y-14} l10,12 l20,-24" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><text x="700" y="${y}" font-family="${FONTE}" font-weight="800" font-size="46" fill="#FFFFFF">${esc(tx)}</text></g>`});
+    itens.forEach((tx,i)=>{const ti=t0+.2+i*passo; if(t<ti) return; const k=M.popIcone(t,ti,.24), y=330+i*95;
+      s+=`<g opacity="${cl((t-ti)/.06)}" transform="translate(960,${y-14}) scale(${k.toFixed(3)}) translate(-960,${-(y-14)})"><circle cx="640" cy="${y-14}" r="30" fill="${GREEN}"/><path d="M626,${y-14} l10,12 l20,-24" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><text x="700" y="${y}" font-family="${FONTE}" font-weight="800" font-size="46" fill="#FFFFFF">${esc(tx)}</text></g>`});
     return s})};
 
 // Relógio animado: ponteiros giram de uma hora para outra (ex.: 22h30 → 6h30) com rótulo da hora.
 const relogioAnimado=(x,y,t0,t1,{de=[22,30],ate=[6,30],cor=TEAL,rotulo=true}={})=>item(t0,t1,(t)=>{
-  const k=io(cl((t-t0)/1.2)); const hh=de[0]+((ate[0]+(ate[0]<de[0]?24:0))-de[0])*k, mm=de[1]+(ate[1]-de[1])*k;
+  const k=M.anim(t,t0,1.2,'pico'); const hh=de[0]+((ate[0]+(ate[0]<de[0]?24:0))-de[0])*k, mm=de[1]+(ate[1]-de[1])*k;
   const ah=((hh%12)+mm/60)/12*2*Math.PI-Math.PI/2, am=mm/60*2*Math.PI-Math.PI/2;
   const hora=`${String(Math.floor(((hh%24)+24)%24)).padStart(2,'0')}:${String(Math.round(mm)%60).padStart(2,'0')}`;
   return `<g transform="translate(${x},${y})"><circle r="130" fill="${NAVY}" stroke="${cor}" stroke-width="10"/>
@@ -67,7 +68,7 @@ const marca=()=>`<text x="1890" y="1050" font-family="${FONTE}" font-weight="800
 
 // ===== Elementos da referência "Dia 1/30" (biblioteca/referencias/dia1_30dias) =====
 // pop: nasce pequeno e cresce, passando um pouco do tamanho final (0 → 1,12 → 1 em ~0,2 s).
-const pop=(t,t0,d=.2)=>{const u=cl((t-t0)/d);return u<.7?1.12*io(u/.7):1.12-.12*io((u-.7)/.3)};
+const pop=(t,t0,d=.24)=>M.popIcone(t,t0,d);
 
 // Etiqueta de preço riscada: "o caro não é a resposta". riscar=atraso do X (s).
 const etiquetaRiscada=(txt,x,y,t0,t1,{rot=-8,riscar=.35,cor=GOLD}={})=>item(t0,t1,(t)=>{const e=pop(t,t0), k=cl((t-t0-riscar)/.25), w=String(txt).length*44+120;
@@ -78,7 +79,7 @@ const etiquetaRiscada=(txt,x,y,t0,t1,{rot=-8,riscar=.35,cor=GOLD}={})=>item(t0,t
 // Card com gráfico de barras que cresce barra por barra; a última pode ganhar destaque (verde ou vermelho).
 const cardBarras=(titulo,valores,x,y,t0,t1,{w=620,h=420,destaque=GREEN,base='#4F8FA8',passo=.18,rotulos=null}={})=>item(t0,t1,(t)=>{const e=pop(t,t0), mx=Math.max(...valores), n=valores.length, bw=(w-80)/n*.68;
   let s=`<rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="26" fill="#0B3B6D" stroke="#7FD3F7" stroke-width="6"/><text y="${-h/2+62}" font-family="${FONTE}" font-weight="900" font-size="44" fill="#FFFFFF" text-anchor="middle">${esc(titulo)}</text>`;
-  valores.forEach((v,i)=>{const k=io(cl((t-t0-.15-i*passo)/.3)), bh=(h-150)*v/mx*k, bx=-w/2+40+i*(w-80)/n+((w-80)/n-bw)/2, ult=i===n-1;
+  valores.forEach((v,i)=>{const k=M.anim(t,t0+.15+i*passo,.45,'freio'), bh=(h-150)*v/mx*k, bx=-w/2+40+i*(w-80)/n+((w-80)/n-bw)/2, ult=i===n-1;
     s+=`<rect x="${bx}" y="${h/2-30-bh}" width="${bw}" height="${bh}" rx="8" fill="${ult?destaque:base}"/>`;
     if(rotulos&&k>.9) s+=`<text x="${bx+bw/2}" y="${h/2-40-bh}" font-family="${FONTE}" font-weight="800" font-size="30" fill="#FFFFFF" text-anchor="middle">${esc(rotulos[i])}</text>`});
   return `<g transform="translate(${x},${y}) scale(${e.toFixed(3)})">${s}</g>`});
