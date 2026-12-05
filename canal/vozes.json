@@ -1,15 +1,52 @@
 {
- "_nota": "Vozes por personagem (Kokoro, 3 vozes pt-BR: pm_alex, pm_santa, pf_dora; guia do documentário animado, 01/12/2026). O narrador é sempre pm_alex (decisão do dono). No roteiro, marque cada fala com [VOZ: nome] logo antes do travessão. 'vel' multiplica a velocidade da fala para diferenciar personagens com a mesma voz.",
- "narrador": {"voz": "pm_alex", "vel": 1.0},
- "carlos":   {"voz": "pm_alex", "vel": 1.04},
- "henrique": {"voz": "pm_santa", "vel": 0.97},
- "jairo":    {"voz": "pm_santa", "vel": 0.86},
- "tiago":    {"voz": "pm_santa", "vel": 1.08},
- "rafa":     {"voz": "pm_santa", "vel": 1.14},
- "banco":    {"voz": "pm_santa", "vel": 0.94},
- "pai":      {"voz": "pm_santa", "vel": 0.9},
- "lucia":    {"voz": "pf_dora", "vel": 0.92},
- "bia":      {"voz": "pf_dora", "vel": 1.06},
- "atendente":{"voz": "pf_dora", "vel": 1.0},
- "marina":   {"voz": "pf_dora", "vel": 1.1}
+ "_nota": "Vozes por personagem (Kokoro, 3 vozes pt-BR: pm_alex, pm_santa, pf_dora; guia do documentário animado, 01/12/2026). O narrador é sempre pm_alex (decisão do dono). No roteiro, marque cada fala com [VOZ: nome] logo antes do travessão. 'vel' multiplica a velocidade da fala para diferenciar personagens com a mesma voz. Trocar o narrador: mude \"narrador\" (e afaste da voz dele os personagens). Testes: canal/vozes/teste/.",
+ "_ritmo": "natural",
+ "narrador": {
+  "voz": "pm_alex",
+  "vel": 1.0
+ },
+ "carlos": {
+  "voz": "pm_alex",
+  "vel": 1.04
+ },
+ "henrique": {
+  "voz": "pm_santa",
+  "vel": 0.97
+ },
+ "jairo": {
+  "voz": "pm_santa",
+  "vel": 0.86
+ },
+ "tiago": {
+  "voz": "pm_santa",
+  "vel": 1.08
+ },
+ "rafa": {
+  "voz": "pm_santa",
+  "vel": 1.14
+ },
+ "banco": {
+  "voz": "pm_santa",
+  "vel": 0.94
+ },
+ "pai": {
+  "voz": "pm_santa",
+  "vel": 0.9
+ },
+ "lucia": {
+  "voz": "pf_dora",
+  "vel": 0.92
+ },
+ "bia": {
+  "voz": "pf_dora",
+  "vel": 1.06
+ },
+ "atendente": {
+  "voz": "pf_dora",
+  "vel": 1.0
+ },
+ "marina": {
+  "voz": "pf_dora",
+  "vel": 1.1
+ }
 }

@@ -18,8 +18,12 @@ VEL_BASE=.94 if FABER else 1.0  # 1,0 = velocidade normal do Piper
 # pausa dramática de 0,9 s (no máximo 3 por episódio). Medido no vídeo de referência (canal/referencias_video).
 _m=re.match(r'ep(\d+)',ep); V2=(int(_m.group(1))>=3 if _m else False) if not os.environ.get('RITMO_V2') else os.environ['RITMO_V2']=='1'
 if V2 and not FABER:
-    PAUSA={'CURTA':.3,'LONGA':.5,'DRAMÁTICA':.9}; GAP_CENA=.35; VEL_BASE=1.08
-    print('ritmo v2 (EP>=3): fala ~175 palavras/min, pausas curta .3 / longa .5 / dramática .9')
+    # ritmo (canal/vozes.json → "_ritmo"): "natural" = guia do documentário animado, ~140 palavras/min (padrão desde 05/12/2026); "acelerado" = ~175 (vídeo de referência)
+    _R=json.load(open('/home/user/estudio/canal/vozes.json',encoding='utf-8')).get('_ritmo','natural') if os.path.exists('/home/user/estudio/canal/vozes.json') else 'natural'
+    if os.environ.get('RITMO'): _R=os.environ['RITMO']
+    if _R=='acelerado': PAUSA={'CURTA':.3,'LONGA':.5,'DRAMÁTICA':.9}; GAP_CENA=.35; VEL_BASE=1.08
+    else: PAUSA={'CURTA':.35,'LONGA':.6,'DRAMÁTICA':1.0}; GAP_CENA=.45; VEL_BASE=0.9
+    print(f'ritmo v2 {_R}: velocidade {VEL_BASE}, pausas curta/longa/dramática {PAUSA["CURTA"]}/{PAUSA["LONGA"]}/{PAUSA["DRAMÁTICA"]}')
 if os.environ.get('GAP_CENA'): GAP_CENA=float(os.environ['GAP_CENA'])  # cérebro do estilo: cortes secos, quase sem respiro entre planos
 PIPER_MODELOS={'faber':'pt_BR-faber-medium','cadu':'pt_BR-cadu-medium','jeff':'pt_BR-jeff-medium'}
 if VOZ in PIPER_MODELOS:
@@ -37,7 +41,7 @@ else:
 # vozes por personagem (canal/vozes.json): no roteiro, [VOZ: nome] antes do travessão da fala. Narrador = pm_alex.
 VOZES=json.load(open('/home/user/estudio/canal/vozes.json',encoding='utf-8')) if os.path.exists('/home/user/estudio/canal/vozes.json') else {}
 def voz_de(seg):
-    m=re.search(r'\[VOZ:\s*([^\]]+)\]',seg); c=VOZES.get(m.group(1).strip().lower(),{}) if m else {}
+    m=re.search(r'\[VOZ:\s*([^\]]+)\]',seg); c=VOZES.get(m.group(1).strip().lower(),{}) if m else VOZES.get('narrador',{})
     return c.get('voz','pm_alex'), c.get('vel',1.0)
 def quem_de(seg):
     m=re.search(r'\[VOZ:\s*([^\]]+)\]',seg); return m.group(1).strip().lower() if m else None
