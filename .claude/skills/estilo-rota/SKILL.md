@@ -18,6 +18,7 @@ Leia estas imagens com Read (são leves, ~200 KB cada). São os assets aprovados
 | `cerebro/biblioteca_visual/personagens.jpg` | os 8 personagens fixos |
 | `cerebro/biblioteca_visual/graficos.jpg` | a abertura e os 12 gráficos info |
 | `cerebro/biblioteca_visual/cenarios_3d.jpg` | quarto e cozinha, de dia e de noite |
+| `cerebro/biblioteca_visual/estilos_guia.jpg` | inserts do guia do documentário: quadro de investigação, jornal, linha de dinheiro, mapa de rotas e tiras de papel |
 | `cerebro/biblioteca_visual/elementos.jpg` | etiqueta, ícone, selo, zzz, título e cores na legenda |
 
 O plano exato que gerou cada quadro está em `cerebro/biblioteca_visual/indice.json`. Para usar um asset, copie esse trecho.
@@ -97,6 +98,11 @@ Os episódios `epNN` seguem o `OPERACAO.md` (seções 4.2 e 4.3), com o mesmo es
 3. Rode `node cerebro/longo.js epNN`. Ele decupa cada fala em planos de ~2,2 s no estilo da biblioteca e acrescenta o placar, a abertura e a chamada.
 4. Confira 16 quadros com `node motor/render.js epNN --quadros …` e compare com a biblioteca. Ajuste em `direcao.json`.
 5. Produza com `bash motor/produzir.sh epNN` e confira com `bash cerebro/conferir.sh epNN`.
+6. Do guia do documentário animado (`OPERACAO.md` 4F):
+   - antes do roteiro, `pesquisa.md` com fonte para os conceitos reais;
+   - `[VOZ: nome]` em cada fala de personagem (mapa em `canal/vozes.json`);
+   - inserts por prefixo no Texto na tela: `QUADRO:`, `MANCHETE:`, `LINHA:`, `ROTA:` e `TIRAS:` (veja `estilos_guia.jpg`);
+   - antes de publicar, rode `bash cerebro/revisao.sh epNN` e `node cerebro/pacote.js epNN`.
 
 ## Regras fixas
 - Use só ferramentas livres (MIT, Apache, BSD ou OFL) e só CPU.

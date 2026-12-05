@@ -41,6 +41,13 @@ const F=[
     {tipo:'info',fala:'UMA FRASE LONGA QUEBRA EM DUAS LINHAS EQUILIBRADAS',grafico:{tipo:'bolhas'}},
   ]],
 ];
+F.push(['estilos_guia',[
+  {tipo:'info',fala:'QUADRO DE INVESTIGAÇÃO',grafico:{tipo:'investigacao',pecas:[{icone:'✉️',rotulo:'ENVELOPE'},{icone:'🏦',rotulo:'BANCO'},{icone:'⭕',rotulo:'V?'},{icone:'📄',rotulo:'CLÁUSULA 12'}]}},
+  {tipo:'info',fala:'ARQUIVO DE JORNAL',grafico:{tipo:'jornal',manchete:'OFICINA FECHA|AS PORTAS',data:'12 ANOS ANTES',icone:'🔧'}},
+  {tipo:'info',fala:'INFOGRÁFICO DE DINHEIRO',grafico:{tipo:'linha',valores:[30000,34000,39000,43000,48000],rotulos:['ANO 1','','','','HOJE'],pre:'R$ ',cor:'verm'},fonte:'contrato do banco (ficção)'},
+  {tipo:'info',fala:'MAPA DE ROTAS',grafico:{tipo:'mapa',pontos:[{icone:'🏠',rotulo:'Cozinha',x:380,y:620},{icone:'🏭',rotulo:'Fornecedor',x:960,y:330},{icone:'🏢',rotulo:'Cliente',x:1540,y:620}]}},
+  {tipo:'info',fala:'RECORTE DE PAPEL',grafico:{tipo:'tiras',linhas:['LER TUDO','ASSINAR SÓ O','QUE EU ENTENDO']}},
+]]);
 const planos=F.flatMap(([,ps])=>ps), DUR=2.4;
 fs.mkdirSync(B,{recursive:true});
 fs.writeFileSync(`${EPD}/plano.json`,JSON.stringify({slug:SLUG,titulo:'Catálogo visual',personagem:'carlos',cenario:'quarto',planos},null,1));

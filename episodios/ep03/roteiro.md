@@ -43,7 +43,7 @@
 - **Emoção:** euforia → freio · **Transição:** o Carlos solta a caneta · **Edição:** zoom na caneta; selo "R$ 15" ao lado do contrato.
 
 **Narração**
-> Segunda-feira, nove da manhã. [PAUSA CURTA] O Henrique entrou na cozinha com uma pasta. [PAUSA CURTA] Dentro dela, o contrato. [PAUSA CURTA] Quatrocentas marmitas por semana. Quinze reais cada. Seis meses. [PAUSA CURTA] — Começo em dez dias, Carlos. Mas só com nota fiscal. [PAUSA LONGA] O Carlos já tinha a caneta na mão. [PAUSA CURTA] Era o maior cliente da vida dele. [PAUSA CURTA] E ele sempre foi bom em dizer sim. [PAUSA CURTA] A ideia era simples: fechar hoje, resolver os detalhes depois. [PAUSA CURTA] A Bia pigarreou. [PAUSA CURTA] — Lembra o que você aprendeu semana passada? [PAUSA CURTA] O Carlos soltou a caneta. [PAUSA CURTA] — Me dá até amanhã.
+> Segunda-feira, nove da manhã. [PAUSA CURTA] O Henrique entrou na cozinha com uma pasta. [PAUSA CURTA] Dentro dela, o contrato. [PAUSA CURTA] Quatrocentas marmitas por semana. Quinze reais cada. Seis meses. [PAUSA CURTA] [VOZ: henrique] — Começo em dez dias, Carlos. Mas só com nota fiscal. [PAUSA LONGA] O Carlos já tinha a caneta na mão. [PAUSA CURTA] Era o maior cliente da vida dele. [PAUSA CURTA] E ele sempre foi bom em dizer sim. [PAUSA CURTA] A ideia era simples: fechar hoje, resolver os detalhes depois. [PAUSA CURTA] A Bia pigarreou. [PAUSA CURTA] [VOZ: bia] — Lembra o que você aprendeu semana passada? [PAUSA CURTA] O Carlos soltou a caneta. [PAUSA CURTA] [VOZ: carlos] — Me dá até amanhã.
 
 ---
 
@@ -57,13 +57,13 @@
 > **Conferência dos números:** 400 × R$ 15 = R$ 6.000 · 400 × R$ 7,90 = R$ 3.160 · 6.000 − 3.160 = R$ 2.840 por semana.
 
 **Narração**
-> O Tiago chegou à noite com o guardanapo de sempre. [PAUSA CURTA] Quatrocentas vezes quinze: seis mil reais por semana. [PAUSA CURTA] Menos o custo: três mil cento e sessenta. [PAUSA CURTA] Sobram dois mil oitocentos e quarenta. [PAUSA LONGA] — Dá lucro, Carlos. Mas tem um problema. [PAUSA CURTA] Pra emitir nota, você precisa de uma empresa. [PAUSA CURTA] E esse contrato passa do teto do MEI em poucos meses. [PAUSA CURTA] Tem que ser microempresa, com contador e endereço. [PAUSA CURTA] — Endereço a gente tem. A casa. [PAUSA CURTA] — Então preciso do IPTU e da matrícula do imóvel. [PAUSA CURTA] A Dona Lúcia parou de mexer a panela.
+> O Tiago chegou à noite com o guardanapo de sempre. [PAUSA CURTA] Quatrocentas vezes quinze: seis mil reais por semana. [PAUSA CURTA] Menos o custo: três mil cento e sessenta. [PAUSA CURTA] Sobram dois mil oitocentos e quarenta. [PAUSA LONGA] [VOZ: tiago] — Dá lucro, Carlos. Mas tem um problema. [PAUSA CURTA] Pra emitir nota, você precisa de uma empresa. [PAUSA CURTA] E esse contrato passa do teto do MEI em poucos meses. [PAUSA CURTA] Tem que ser microempresa, com contador e endereço. [PAUSA CURTA] [VOZ: carlos] — Endereço a gente tem. A casa. [PAUSA CURTA] [VOZ: tiago] — Então preciso do IPTU e da matrícula do imóvel. [PAUSA CURTA] A Dona Lúcia parou de mexer a panela.
 
 ---
 
 ## CENA 4 — O GUARDA-ROUPA · 2:05–2:40 · *Act-out 1 (por objeto, sem fala no fim)*
 - **Visual:** o quarto da mãe. A caixa de sapato no alto do guarda-roupa. A placa "Oficina Reis" embrulhada no saco de lixo (a mesma do EP01). O Carlos levanta a placa: embaixo, um envelope com carimbo vermelho e, no canto, um símbolo sem nome (um V dentro de um círculo).
-- **Texto na tela:** OFICINA REIS · ÚLTIMO AVISO
+- **Texto na tela:** OFICINA REIS · ÚLTIMO AVISO · QUADRO: ✉️ ENVELOPE, 🏦 BANCO, ⭕ V?
 - **Valor:** curiosidade (+) → medo (−)
 - **Emoção:** tensão · **Transição:** congela no carimbo, música corta · **Edição:** punch-in no carimbo; sem fala nos últimos 3 s.
 
@@ -82,13 +82,13 @@
 > **Conferência dos números:** R$ 48.000 − R$ 30.000 = R$ 18.000 de juros em 12 anos (valores ilustrativos).
 
 **Narração**
-> O Carlos leu duas vezes. [PAUSA CURTA] Dívida original: trinta mil reais. [PAUSA CURTA] Hoje, com juros: quarenta e oito mil. [PAUSA CURTA] A garantia era a casa. [PAUSA LONGA] — Mãe. Desde quando? [PAUSA CURTA] — Doze anos. [PAUSA CURTA] O seu pai pediu o empréstimo pra tapar o buraco da oficina. [PAUSA CURTA] Cobrava barato demais e perdia a cada serviço. [PAUSA CURTA] Ele assinou a casa como garantia sem ler a última página. [PAUSA CURTA] E faz um ano o banco vendeu essa dívida. [PAUSA CURTA] Ninguém me disse pra quem. [PAUSA LONGA] [TONALIDADE: ÍNTIMA] — Por que você não me contou? [PAUSA CURTA] — Você tinha catorze anos. [PAUSA CURTA] Depois, tive medo. [PAUSA CURTA] Medo de você tentar resolver sozinho. [PAUSA LONGA] Foi a primeira vez que o Carlos viu a mãe chorar.
+> O Carlos leu duas vezes. [PAUSA CURTA] Dívida original: trinta mil reais. [PAUSA CURTA] Hoje, com juros: quarenta e oito mil. [PAUSA CURTA] A garantia era a casa. [PAUSA LONGA] [VOZ: carlos] — Mãe. Desde quando? [PAUSA CURTA] [VOZ: lucia] — Doze anos. [PAUSA CURTA] O seu pai pediu o empréstimo pra tapar o buraco da oficina. [PAUSA CURTA] Cobrava barato demais e perdia a cada serviço. [PAUSA CURTA] Ele assinou a casa como garantia sem ler a última página. [PAUSA CURTA] E faz um ano o banco vendeu essa dívida. [PAUSA CURTA] Ninguém me disse pra quem. [PAUSA LONGA] [TONALIDADE: ÍNTIMA] [VOZ: carlos] — Por que você não me contou? [PAUSA CURTA] [VOZ: lucia] — Você tinha catorze anos. [PAUSA CURTA] Depois, tive medo. [PAUSA CURTA] Medo de você tentar resolver sozinho. [PAUSA LONGA] Foi a primeira vez que o Carlos viu a mãe chorar.
 
 ---
 
 ## CENA 6 — OS JUROS · 3:40–4:15 · *Ato 2 / o peso de 12 anos*
 - **Visual:** montagem: a Dona Lúcia na máquina de costura, noite após noite; folhas do calendário virando; os números 30.000 → 48.000 crescendo como uma bola de neve.
-- **Texto na tela:** DOZE ANOS · JURO SOBRE JURO · R$ 30.000 → R$ 48.000
+- **Texto na tela:** DOZE ANOS · JURO SOBRE JURO · LINHA: DÍVIDA R$ 30.000 > R$ 33.700 > R$ 37.900 > R$ 42.700 > R$ 48.000
 - **Valor:** esperança (+) → culpa e peso (−)
 - **Emoção:** compaixão · **Transição:** o calendário vira até parar no presente · **Edição:** fundo animado nos números; relógio da madrugada (02:00) com `relogioAnimado`; trilha íntima.
 
@@ -101,12 +101,12 @@
 
 ## CENA 7 — O BILHETE · 4:15–4:50 · *Ato 2 / o pai*
 - **Visual:** a cozinha de doze anos atrás em sépia leve: uma mesa vazia, um bilhete de duas linhas, a Dona Lúcia sozinha. Volta ao presente: a mãe segurando a placa.
-- **Texto na tela:** "PERDOA. EU VOU RESOLVER." · UMA TERÇA
+- **Texto na tela:** MANCHETE: OFICINA REIS FECHA AS PORTAS | DATA: 12 ANOS ANTES · "PERDOA. EU VOU RESOLVER." · UMA TERÇA
 - **Valor:** ausência (−) → entendimento do pai (+/−)
 - **Emoção:** ternura e dor · **Transição:** o Carlos pega a mão da mãe · **Edição:** close no bilhete; música para por dois segundos.
 
 **Narração**
-> — E o pai? [PAUSA CURTA] — Foi embora numa terça. [PAUSA CURTA] Deixou um bilhete na mesa. [PAUSA CURTA] Duas linhas: "Perdoa. Eu vou resolver." [PAUSA LONGA] Nunca resolveu. [PAUSA CURTA] Nunca mais ligou. [PAUSA CURTA] — E a placa, mãe? [PAUSA CURTA] — Guardei pra você lembrar o que ele não fez. [PAUSA CURTA] Ler tudo, antes de assinar.
+> [VOZ: carlos] — E o pai? [PAUSA CURTA] [VOZ: lucia] — Foi embora numa terça. [PAUSA CURTA] Deixou um bilhete na mesa. [PAUSA CURTA] Duas linhas: "Perdoa. Eu vou resolver." [PAUSA LONGA] Nunca resolveu. [PAUSA CURTA] Nunca mais ligou. [PAUSA CURTA] [VOZ: carlos] — E a placa, mãe? [PAUSA CURTA] [VOZ: lucia] — Guardei pra você lembrar o que ele não fez. [PAUSA CURTA] Ler tudo, antes de assinar.
 
 ---
 
@@ -117,7 +117,7 @@
 - **Emoção:** vergonha · **Transição:** o sépia volta ao colorido · **Edição:** flashback de até 20 s, plaquinhas dos nomes (RAFA, MARINA).
 
 **Narração**
-> Doze anos antes, no pátio da escola. [PAUSA CURTA] — Ó o filho do falido! [PAUSA CURTA] O Rafa riu. A turma riu. [PAUSA CURTA] A Marina, a menina que o Carlos admirava, riu também. [PAUSA LONGA] O Carlos tinha catorze anos. [PAUSA CURTA] E jurou que ninguém ia rir dele de novo. [PAUSA CURTA] Agora, a casa ia a leilão. Na frente de todo mundo.
+> Doze anos antes, no pátio da escola. [PAUSA CURTA] [VOZ: rafa] — Ó o filho do falido! [PAUSA CURTA] O Rafa riu. A turma riu. [PAUSA CURTA] A Marina, a menina que o Carlos admirava, riu também. [PAUSA LONGA] O Carlos tinha catorze anos. [PAUSA CURTA] E jurou que ninguém ia rir dele de novo. [PAUSA CURTA] Agora, a casa ia a leilão. Na frente de todo mundo.
 
 ---
 
@@ -131,7 +131,7 @@
 > **Conferência dos números:** R$ 48.000 ÷ 12 = R$ 4.000 · 2.840 × 4 semanas = R$ 11.360 · 11.360 − 1.286 de fixos = R$ 10.074 · 10.074 ÷ 4.000 = 2,5 (mais que o dobro).
 
 **Narração**
-> A Bia pegou o celular e fez a conta. [PAUSA CURTA] Quarenta e oito mil, dividido em doze meses. [PAUSA CURTA] Quatro mil por mês. [PAUSA LONGA] — O contrato do Henrique deixa mais que o dobro disso. [PAUSA CURTA] O Carlos levantou. [PAUSA CURTA] Pela primeira vez em horas, sorriu. [PAUSA CURTA] — Então é isso. Assino amanhã cedo. [PAUSA CURTA] A Dona Lúcia segurou o braço dele. [PAUSA CURTA] — Seu pai também tinha pressa. [PAUSA CURTA] E um plano que parecia perfeito.
+> A Bia pegou o celular e fez a conta. [PAUSA CURTA] Quarenta e oito mil, dividido em doze meses. [PAUSA CURTA] Quatro mil por mês. [PAUSA LONGA] [VOZ: bia] — O contrato do Henrique deixa mais que o dobro disso. [PAUSA CURTA] O Carlos levantou. [PAUSA CURTA] Pela primeira vez em horas, sorriu. [PAUSA CURTA] [VOZ: carlos] — Então é isso. Assino amanhã cedo. [PAUSA CURTA] A Dona Lúcia segurou o braço dele. [PAUSA CURTA] [VOZ: lucia] — Seu pai também tinha pressa. [PAUSA CURTA] E um plano que parecia perfeito.
 
 ---
 
@@ -142,13 +142,13 @@
 - **Emoção:** reflexão · **Transição:** a mão do Carlos pega o contrato do Henrique, fecha a pasta devagar · **Edição:** punch-in na frase; um segundo de silêncio.
 
 **Narração**
-> O Carlos sentou de novo. [PAUSA CURTA] A mãe tirou da caixa o último papel. [PAUSA CURTA] A cópia do contrato do banco, de doze anos atrás. [PAUSA CURTA] Na última página, uma frase pequena. [PAUSA CURTA] Garantia: o imóvel residencial da família. [PAUSA LONGA] — O banco nunca escondeu. [PAUSA CURTA] Seu pai é que nunca leu. [PAUSA LONGA] O Carlos olhou o contrato do Henrique em cima da mesa. [PAUSA CURTA] Pela primeira vez, ele ia abrir pela última página.
+> O Carlos sentou de novo. [PAUSA CURTA] A mãe tirou da caixa o último papel. [PAUSA CURTA] A cópia do contrato do banco, de doze anos atrás. [PAUSA CURTA] Na última página, uma frase pequena. [PAUSA CURTA] Garantia: o imóvel residencial da família. [PAUSA LONGA] [VOZ: lucia] — O banco nunca escondeu. [PAUSA CURTA] Seu pai é que nunca leu. [PAUSA LONGA] O Carlos olhou o contrato do Henrique em cima da mesa. [PAUSA CURTA] Pela primeira vez, ele ia abrir pela última página.
 
 ---
 
 ## CENA 11 — A PLACA VIRADA · 5:25–5:50 · *Ato 3 / decisão silenciosa*
 - **Visual:** madrugada. O Carlos pega a placa, vira, escreve no verso com caneta grossa e pendura de volta na parede.
-- **Texto na tela:** (no verso da placa) LER TUDO · ASSINAR SÓ O QUE EU ENTENDO
+- **Texto na tela:** TIRAS: LER TUDO / ASSINAR SÓ O / QUE EU ENTENDO
 - **Valor:** medo (−) → decisão (+)
 - **Emoção:** determinação · **Transição:** amanhece · **Edição:** close na caneta; trilha esperançosa baixa.
 
@@ -164,7 +164,7 @@
 - **Emoção:** conselho · **Transição:** o Carlos agradece e sai · **Edição:** selo com a frase do Seu Jairo; zoom no parafuso.
 
 **Narração**
-> Na quarta de manhã, o Carlos passou na loja do Seu Jairo. [PAUSA CURTA] Contou tudo, da dívida ao contrato. [PAUSA CURTA] O Seu Jairo ouviu sem tirar os olhos do parafuso. [PAUSA CURTA] — Menino, contrato bom é o que você aguenta perder. [PAUSA CURTA] Se perder te quebra, você não tem negócio. Tem refém. [PAUSA CURTA] — E se o Henrique for embora? [PAUSA CURTA] — Aí você perdeu um cliente. [PAUSA CURTA] Do outro jeito, perdia a casa.
+> Na quarta de manhã, o Carlos passou na loja do Seu Jairo. [PAUSA CURTA] Contou tudo, da dívida ao contrato. [PAUSA CURTA] O Seu Jairo ouviu sem tirar os olhos do parafuso. [PAUSA CURTA] [VOZ: jairo] — Menino, contrato bom é o que você aguenta perder. [PAUSA CURTA] Se perder te quebra, você não tem negócio. Tem refém. [PAUSA CURTA] [VOZ: carlos] — E se o Henrique for embora? [PAUSA CURTA] [VOZ: jairo] — Aí você perdeu um cliente. [PAUSA CURTA] Do outro jeito, perdia a casa.
 
 ---
 
@@ -176,7 +176,7 @@
 - **Emoção:** entendimento · **Transição:** o carimbo "CNPJ" · **Edição:** fundo animado, selo "CASA ≠ EMPRESA", ponte tracejada que acende.
 
 **Narração**
-> Na terça, o Carlos e o Tiago foram ao balcão do pequeno empresário. [PAUSA CURTA] A atendente desenhou duas caixas. [PAUSA CURTA] Numa, a pessoa: o Carlos, a mãe, a casa. [PAUSA CURTA] Na outra, a empresa: o fogão, as marmitas, as dívidas do negócio. [PAUSA LONGA] — Em geral, a dívida do negócio fica na empresa. [PAUSA CURTA] Se ela quebrar devendo vinte mil, o banco cobra da empresa. [PAUSA CURTA] A casa fica de fora. [PAUSA CURTA] — Só tem um jeito de a casa entrar na briga. [PAUSA CURTA] — Qual? [PAUSA CURTA] — Você assinar uma garantia pessoal. [PAUSA LONGA] O Tiago olhou pro Carlos. [PAUSA CURTA] — Foi o que o seu pai fez. [PAUSA CURTA] Na quinta à tarde, o CNPJ ficou pronto.
+> Na terça, o Carlos e o Tiago foram ao balcão do pequeno empresário. [PAUSA CURTA] A atendente desenhou duas caixas. [PAUSA CURTA] Numa, a pessoa: o Carlos, a mãe, a casa. [PAUSA CURTA] Na outra, a empresa: o fogão, as marmitas, as dívidas do negócio. [PAUSA LONGA] [VOZ: atendente] — Em geral, a dívida do negócio fica na empresa. [PAUSA CURTA] Se ela quebrar devendo vinte mil, o banco cobra da empresa. [PAUSA CURTA] A casa fica de fora. [PAUSA CURTA] [VOZ: atendente] — Só tem um jeito de a casa entrar na briga. [PAUSA CURTA] [VOZ: carlos] — Qual? [PAUSA CURTA] [VOZ: atendente] — Você assinar uma garantia pessoal. [PAUSA LONGA] O Tiago olhou pro Carlos. [PAUSA CURTA] [VOZ: tiago] — Foi o que o seu pai fez. [PAUSA CURTA] Na quinta à tarde, o CNPJ ficou pronto.
 
 ---
 
@@ -187,7 +187,7 @@
 - **Emoção:** tensão · **Transição:** corta na mão suada do Carlos · **Edição:** vibração do celular com som; selo "AMANHÃ 9H".
 
 **Narração**
-> Na quinta à noite, o celular tocou. [PAUSA CURTA] Era o Henrique. [PAUSA CURTA] — Preciso do contrato assinado amanhã. [PAUSA CURTA] Tenho outro fornecedor na fila. Ele assina em cinco minutos. [PAUSA LONGA] O Carlos olhou pra mãe. [PAUSA CURTA] Sem aquele contrato, a conta do banco não fechava. [PAUSA CURTA] — Amanhã, às nove. [PAUSA CURTA] Desligou com a mão suando.
+> Na quinta à noite, o celular tocou. [PAUSA CURTA] Era o Henrique. [PAUSA CURTA] [VOZ: henrique] — Preciso do contrato assinado amanhã. [PAUSA CURTA] Tenho outro fornecedor na fila. Ele assina em cinco minutos. [PAUSA LONGA] O Carlos olhou pra mãe. [PAUSA CURTA] Sem aquele contrato, a conta do banco não fechava. [PAUSA CURTA] [VOZ: carlos] — Amanhã, às nove. [PAUSA CURTA] Desligou com a mão suando.
 
 ---
 
@@ -199,7 +199,7 @@
 - **Emoção:** tensão máxima · **Transição:** o Henrique pega a pasta · **Edição:** trilha cai ao silêncio na pausa dramática; legenda em vermelho em "a casa".
 
 **Narração**
-> Sexta, nove da manhã. [PAUSA CURTA] O Henrique voltou com o contrato e uma caneta melhor que a do Carlos. [PAUSA CURTA] — Assina aqui. E aqui. [PAUSA CURTA] O Carlos sentiu a mão ir sozinha até a caneta. [PAUSA CURTA] Parou. [PAUSA CURTA] Lembrou de cada madrugada da mãe na máquina de costura. [PAUSA CURTA] Virou direto pra última página. [PAUSA LONGA] Cláusula doze: os sócios respondem com o patrimônio pessoal. [PAUSA CURTA] Ou seja: a casa. [PAUSA DRAMÁTICA] O Carlos fechou a pasta. [PAUSA CURTA] — Henrique, eu assino tudo. Menos a cláusula doze. [PAUSA CURTA] — É padrão. Todo fornecedor assina. [PAUSA CURTA] — O outro não pergunta nada, Carlos. [PAUSA CURTA] — O meu pai também assinou o padrão. [PAUSA LONGA] [TONALIDADE: TENSA] O Henrique ficou olhando. [PAUSA CURTA] Quatrocentas marmitas por semana. Seis meses. O melhor contrato que o Carlos já tinha visto. [PAUSA CURTA] Estava saindo pela porta.
+> Sexta, nove da manhã. [PAUSA CURTA] O Henrique voltou com o contrato e uma caneta melhor que a do Carlos. [PAUSA CURTA] [VOZ: henrique] — Assina aqui. E aqui. [PAUSA CURTA] O Carlos sentiu a mão ir sozinha até a caneta. [PAUSA CURTA] Parou. [PAUSA CURTA] Lembrou de cada madrugada da mãe na máquina de costura. [PAUSA CURTA] Virou direto pra última página. [PAUSA LONGA] Cláusula doze: os sócios respondem com o patrimônio pessoal. [PAUSA CURTA] Ou seja: a casa. [PAUSA DRAMÁTICA] O Carlos fechou a pasta. [PAUSA CURTA] [VOZ: carlos] — Henrique, eu assino tudo. Menos a cláusula doze. [PAUSA CURTA] [VOZ: henrique] — É padrão. Todo fornecedor assina. [PAUSA CURTA] [VOZ: henrique] — O outro não pergunta nada, Carlos. [PAUSA CURTA] [VOZ: carlos] — O meu pai também assinou o padrão. [PAUSA LONGA] [TONALIDADE: TENSA] O Henrique ficou olhando. [PAUSA CURTA] Quatrocentas marmitas por semana. Seis meses. O melhor contrato que o Carlos já tinha visto. [PAUSA CURTA] Estava saindo pela porta.
 
 ---
 
@@ -210,7 +210,7 @@
 - **Emoção:** angústia · **Transição:** zoom no calendário · **Edição:** o placar mostra "FALTAM 12 MESES" e o primeiro dia riscado.
 
 **Narração**
-> O Henrique pegou a pasta. [PAUSA CURTA] — Vou falar com o jurídico. Te ligo. [PAUSA CURTA] Não disse quando. [PAUSA CURTA] A porta fechou. [PAUSA LONGA] A Bia sussurrou: [PAUSA CURTA] — E se ele não ligar? [PAUSA CURTA] O Carlos olhou o calendário na parede. [PAUSA CURTA] O prazo tinha começado a andar.
+> O Henrique pegou a pasta. [PAUSA CURTA] [VOZ: henrique] — Vou falar com o jurídico. Te ligo. [PAUSA CURTA] Não disse quando. [PAUSA CURTA] A porta fechou. [PAUSA LONGA] A Bia sussurrou: [PAUSA CURTA] [VOZ: bia] — E se ele não ligar? [PAUSA CURTA] O Carlos olhou o calendário na parede. [PAUSA CURTA] O prazo tinha começado a andar.
 
 ---
 
@@ -231,4 +231,4 @@
 - **Emoção:** surpresa · **Transição:** corta no rosto do Carlos · **Edição:** vibração do celular com som; cartão "PRÓXIMO EP." no canto.
 
 **Narração**
-> Segunda de manhã, o celular tocou. [PAUSA CURTA] O Carlos atendeu na primeira chamada. [PAUSA CURTA] — Henrique? [PAUSA CURTA] Não era o Henrique. [PAUSA LONGA] — Bom dia. Aqui é do banco. [PAUSA CURTA] O senhor é filho do Seu Reis? [PAUSA CURTA] Tenho uma proposta pra encerrar essa dívida. [PAUSA CURTA] Mas ela só vale até sexta. [PAUSA LONGA] E agora, o que você faria no lugar do Carlos? Conta aqui embaixo.
+> Segunda de manhã, o celular tocou. [PAUSA CURTA] O Carlos atendeu na primeira chamada. [PAUSA CURTA] [VOZ: carlos] — Henrique? [PAUSA CURTA] Não era o Henrique. [PAUSA LONGA] [VOZ: banco] — Bom dia. Aqui é do banco. [PAUSA CURTA] O senhor é filho do Seu Reis? [PAUSA CURTA] Tenho uma proposta pra encerrar essa dívida. [PAUSA CURTA] Mas ela só vale até sexta. [PAUSA LONGA] E agora, o que você faria no lugar do Carlos? Conta aqui embaixo.

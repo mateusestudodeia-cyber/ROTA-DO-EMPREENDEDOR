@@ -163,13 +163,14 @@
    "id": "2.1.0"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "animado",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
-   "icone": "📄",
+   "tipo": "info",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 15,
+    "pre": "R$ ",
+    "suf": ""
+   },
    "t0": 24.972,
    "t1": 26.758,
    "fala": "Dentro dela, o contrato.",
@@ -181,12 +182,11 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "t0": 26.758,
    "t1": 28.846,
    "fala": "Quatrocentas marmitas por semana. Quinze reais cada. Seis meses.",
-   "id": "2.3.0",
-   "icone": "🍱"
+   "id": "2.3.0"
   },
   {
    "tipo": "info",
@@ -204,13 +204,13 @@
   },
   {
    "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "animado",
+   "quem": "henrique",
+   "expr": "falando",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "t0": 30.935,
-   "t1": 32.685,
+   "t1": 32.749,
    "fala": "— Começo em dez dias, Carlos. Mas só com nota fiscal.",
    "id": "2.4.0"
   },
@@ -223,8 +223,8 @@
     ],
     "cores": null
    },
-   "t0": 32.685,
-   "t1": 34.436,
+   "t0": 32.749,
+   "t1": 34.564,
    "fala": "— Começo em dez dias, Carlos. Mas só com nota fiscal.",
    "id": "2.4.1"
   },
@@ -234,10 +234,10 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "icone": "🖊️",
-   "t0": 34.436,
-   "t1": 36.773,
+   "t0": 34.564,
+   "t1": 36.901,
    "fala": "O Carlos já tinha a caneta na mão.",
    "id": "2.5.0"
   },
@@ -247,9 +247,9 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
-   "t0": 36.773,
-   "t1": 39.148,
+   "mov": "pan",
+   "t0": 36.901,
+   "t1": 39.276,
    "fala": "Era o maior cliente da vida dele.",
    "id": "2.6.0"
   },
@@ -259,9 +259,9 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
-   "t0": 39.148,
-   "t1": 41.661,
+   "mov": "sobe",
+   "t0": 39.276,
+   "t1": 41.789,
    "fala": "E ele sempre foi bom em dizer sim.",
    "id": "2.7.0"
   },
@@ -272,8 +272,8 @@
    "cenario": "cozinha",
    "luz": "dia",
    "mov": "orbita",
-   "t0": 41.661,
-   "t1": 43.514,
+   "t0": 41.789,
+   "t1": 43.642,
    "fala": "A ideia era simples: fechar hoje, resolver os detalhes depois.",
    "id": "2.8.0"
   },
@@ -284,8 +284,8 @@
    "cenario": "cozinha",
    "luz": "dia",
    "mov": "orbita",
-   "t0": 43.514,
-   "t1": 45.368,
+   "t0": 43.642,
+   "t1": 45.496,
    "fala": "A ideia era simples: fechar hoje, resolver os detalhes depois.",
    "id": "2.8.1"
   },
@@ -298,20 +298,21 @@
    "mov": "orbita",
    "com": "bia",
    "expr2": "neutro",
-   "t0": 45.368,
-   "t1": 46.86,
+   "t0": 45.496,
+   "t1": 46.988,
    "fala": "A Bia pigarreou.",
    "id": "2.9.0"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "pensativo",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
-   "t0": 46.86,
-   "t1": 49.586,
+   "tipo": "info",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 6,
+    "suf": " MESES"
+   },
+   "t0": 46.988,
+   "t1": 49.573,
    "fala": "— Lembra o que você aprendeu semana passada?",
    "id": "2.10.0"
   },
@@ -321,10 +322,10 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "pan",
    "icone": "🖊️",
-   "t0": 49.586,
-   "t1": 51.483,
+   "t0": 49.573,
+   "t1": 51.47,
    "fala": "O Carlos soltou a caneta.",
    "id": "2.11.0"
   },
@@ -334,9 +335,9 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
-   "t0": 51.483,
-   "t1": 53.09,
+   "mov": "sobe",
+   "t0": 51.47,
+   "t1": 53.034,
    "fala": "— Me dá até amanhã.",
    "id": "2.12.0"
   },
@@ -346,11 +347,11 @@
    "expr": "feliz",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "orbita",
+   "mov": "dolly",
    "com": "tiago",
    "expr2": "neutro",
-   "t0": 53.09,
-   "t1": 56.434,
+   "t0": 53.034,
+   "t1": 56.379,
    "fala": "O Tiago chegou à noite com o guardanapo de sempre.",
    "id": "3.0.0"
   },
@@ -363,8 +364,8 @@
      "= R$ 6.000"
     ]
    },
-   "t0": 56.434,
-   "t1": 59.8,
+   "t0": 56.379,
+   "t1": 59.744,
    "fala": "Quatrocentas vezes quinze: seis mil reais por semana.",
    "id": "3.1.0"
   },
@@ -374,9 +375,9 @@
    "expr": "feliz",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "pan",
-   "t0": 59.8,
-   "t1": 62.505,
+   "mov": "orbita",
+   "t0": 59.744,
+   "t1": 62.449,
    "fala": "Menos o custo: três mil cento e sessenta.",
    "id": "3.2.0"
   },
@@ -386,23 +387,22 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "sobe",
+   "mov": "dolly",
    "icone": "💰",
-   "t0": 62.505,
-   "t1": 65.369,
+   "t0": 62.449,
+   "t1": 65.314,
    "fala": "Sobram dois mil oitocentos e quarenta.",
    "id": "3.3.0"
   },
   {
    "tipo": "personagem",
-   "quem": "carlos",
+   "quem": "tiago",
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "dolly",
-   "icone": "💰",
-   "t0": 65.369,
-   "t1": 67.797,
+   "mov": "pan",
+   "t0": 65.314,
+   "t1": 67.643,
    "fala": "— Dá lucro, Carlos. Mas tem um problema.",
    "id": "3.4.0"
   },
@@ -415,8 +415,8 @@
     ],
     "cores": null
    },
-   "t0": 67.797,
-   "t1": 70.843,
+   "t0": 67.643,
+   "t1": 70.688,
    "fala": "Pra emitir nota, você precisa de uma empresa.",
    "id": "3.5.0"
   },
@@ -426,21 +426,23 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "orbita",
-   "t0": 70.843,
-   "t1": 72.622,
+   "mov": "sobe",
+   "t0": 70.688,
+   "t1": 72.467,
    "fala": "E esse contrato passa do teto do MEI em poucos meses.",
    "id": "3.6.0"
   },
   {
    "tipo": "info",
    "grafico": {
-    "tipo": "icone",
-    "icone": "📄",
-    "tam": 320
+    "tipo": "frase",
+    "linhas": [
+     "− R$ 3.160",
+     "= R$ 2.840/semana"
+    ]
    },
-   "t0": 72.622,
-   "t1": 74.401,
+   "t0": 72.467,
+   "t1": 74.246,
    "fala": "E esse contrato passa do teto do MEI em poucos meses.",
    "id": "3.6.1"
   },
@@ -452,8 +454,8 @@
    "luz": "noite",
    "mov": "dolly",
    "icone": "🏢",
-   "t0": 74.401,
-   "t1": 77.602,
+   "t0": 74.246,
+   "t1": 77.447,
    "fala": "Tem que ser microempresa, com contador e endereço.",
    "id": "3.7.0"
   },
@@ -463,23 +465,22 @@
    "expr": "feliz",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "pan",
+   "mov": "orbita",
    "icone": "🏠",
-   "t0": 77.602,
-   "t1": 79.731,
+   "t0": 77.447,
+   "t1": 79.555,
    "fala": "— Endereço a gente tem. A casa.",
    "id": "3.8.0"
   },
   {
    "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "feliz",
+   "quem": "tiago",
+   "expr": "falando",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "sobe",
-   "icone": "🏠",
-   "t0": 79.731,
-   "t1": 82.67,
+   "mov": "dolly",
+   "t0": 79.555,
+   "t1": 82.388,
    "fala": "— Então preciso do IPTU e da matrícula do imóvel.",
    "id": "3.9.0"
   },
@@ -492,8 +493,8 @@
    "mov": "orbita",
    "com": "lucia",
    "expr2": "neutro",
-   "t0": 82.67,
-   "t1": 85.084,
+   "t0": 82.388,
+   "t1": 84.801,
    "fala": "A Dona Lúcia parou de mexer a panela.",
    "id": "3.10.0"
   },
@@ -506,8 +507,8 @@
    "mov": "orbita",
    "com": "lucia",
    "expr2": "neutro",
-   "t0": 85.084,
-   "t1": 88.386,
+   "t0": 84.801,
+   "t1": 88.103,
    "fala": "Os papéis da casa ficavam no guarda-roupa da mãe.",
    "id": "4.0.0"
   },
@@ -518,8 +519,8 @@
    "cenario": "quarto",
    "luz": "dia",
    "mov": "orbita",
-   "t0": 88.386,
-   "t1": 90.642,
+   "t0": 88.103,
+   "t1": 90.359,
    "fala": "Dentro de uma caixa de sapato.",
    "id": "4.1.0"
   },
@@ -532,8 +533,8 @@
     ],
     "cores": null
    },
-   "t0": 90.642,
-   "t1": 92.992,
+   "t0": 90.359,
+   "t1": 92.709,
    "fala": "Embaixo da placa da oficina.",
    "id": "4.2.0"
   },
@@ -543,10 +544,10 @@
    "expr": "preocupado",
    "cenario": "quarto",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "orbita",
    "icone": "🪧",
-   "t0": 92.992,
-   "t1": 94.74,
+   "t0": 92.709,
+   "t1": 94.457,
    "fala": "O Carlos tirou a placa.",
    "id": "4.3.0"
   },
@@ -556,22 +557,33 @@
    "expr": "preocupado",
    "cenario": "quarto",
    "luz": "dia",
-   "mov": "sobe",
-   "t0": 94.74,
-   "t1": 97.78,
+   "mov": "dolly",
+   "t0": 94.457,
+   "t1": 97.497,
    "fala": "\"Oficina Reis. O preço mais baixo do bairro.\"",
    "id": "4.4.0"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "surpreso",
-   "cenario": "quarto",
-   "luz": "dia",
-   "mov": "dolly",
-   "icone": "✉️",
-   "t0": 97.78,
-   "t1": 99.805,
+   "tipo": "info",
+   "grafico": {
+    "tipo": "investigacao",
+    "pecas": [
+     {
+      "icone": "✉️",
+      "rotulo": "ENVELOPE"
+     },
+     {
+      "icone": "🏦",
+      "rotulo": "BANCO"
+     },
+     {
+      "icone": "⭕",
+      "rotulo": "V?"
+     }
+    ]
+   },
+   "t0": 97.497,
+   "t1": 99.522,
    "fala": "Embaixo dela, um envelope.",
    "id": "4.5.0"
   },
@@ -581,9 +593,9 @@
    "expr": "preocupado",
    "cenario": "quarto",
    "luz": "dia",
-   "mov": "orbita",
-   "t0": 99.805,
-   "t1": 101.553,
+   "mov": "pan",
+   "t0": 99.522,
+   "t1": 101.27,
    "fala": "O carimbo era vermelho.",
    "id": "4.6.0"
   },
@@ -593,9 +605,9 @@
    "expr": "preocupado",
    "cenario": "quarto",
    "luz": "dia",
-   "mov": "orbita",
-   "t0": 101.553,
-   "t1": 103.621,
+   "mov": "sobe",
+   "t0": 101.27,
+   "t1": 103.338,
    "fala": "No canto, um símbolo sem nome: um V dentro de um círculo.",
    "id": "4.7.0"
   },
@@ -605,9 +617,9 @@
    "expr": "preocupado",
    "cenario": "quarto",
    "luz": "dia",
-   "mov": "orbita",
-   "t0": 103.621,
-   "t1": 105.69,
+   "mov": "dolly",
+   "t0": 103.338,
+   "t1": 105.407,
    "fala": "No canto, um símbolo sem nome: um V dentro de um círculo.",
    "id": "4.7.1"
   },
@@ -622,8 +634,8 @@
      "verm"
     ]
    },
-   "t0": 105.69,
-   "t1": 107.13,
+   "t0": 105.407,
+   "t1": 106.847,
    "fala": "Último aviso.",
    "id": "4.8.0"
   },
@@ -633,14 +645,14 @@
    "expr": "bravo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "orbita",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 107.13,
-   "t1": 109.176,
+   "t0": 106.847,
+   "t1": 108.894,
    "fala": "O Carlos leu duas vezes.",
    "id": "5.0.0"
   },
@@ -658,8 +670,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 109.176,
-   "t1": 111.497,
+   "t0": 108.894,
+   "t1": 111.215,
    "fala": "Dívida original: trinta mil reais.",
    "id": "5.1.0"
   },
@@ -676,8 +688,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 111.497,
-   "t1": 113.892,
+   "t0": 111.215,
+   "t1": 113.609,
    "fala": "Hoje, com juros: quarenta e oito mil.",
    "id": "5.2.0"
   },
@@ -697,8 +709,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 113.892,
-   "t1": 115.797,
+   "t0": 113.609,
+   "t1": 115.514,
    "fala": "A garantia era a casa.",
    "id": "5.3.0"
   },
@@ -708,7 +720,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "pan",
    "com": "lucia",
    "expr2": "neutro",
    "placar": {
@@ -716,27 +728,25 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 115.797,
-   "t1": 117.374,
+   "t0": 115.514,
+   "t1": 117.027,
    "fala": "— Mãe. Desde quando?",
    "id": "5.4.0"
   },
   {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "frase",
-    "linhas": [
-     "FALTAM 12 MESES"
-    ],
-    "cores": null
-   },
+   "tipo": "personagem",
+   "quem": "lucia",
+   "expr": "falando",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "sobe",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 117.374,
-   "t1": 118.61,
+   "t0": 117.027,
+   "t1": 118.285,
    "fala": "— Doze anos.",
    "id": "5.5.0"
   },
@@ -754,8 +764,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 118.61,
-   "t1": 120.507,
+   "t0": 118.285,
+   "t1": 120.181,
    "fala": "O seu pai pediu o empréstimo pra tapar o buraco da oficina.",
    "id": "5.6.0"
   },
@@ -765,14 +775,14 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "orbita",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 120.507,
-   "t1": 122.403,
+   "t0": 120.181,
+   "t1": 122.077,
    "fala": "O seu pai pediu o empréstimo pra tapar o buraco da oficina.",
    "id": "5.6.1"
   },
@@ -782,14 +792,14 @@
    "expr": "bravo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "orbita",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 122.403,
-   "t1": 125.662,
+   "t0": 122.077,
+   "t1": 125.336,
    "fala": "Cobrava barato demais e perdia a cada serviço.",
    "id": "5.7.0"
   },
@@ -805,8 +815,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 125.662,
-   "t1": 127.478,
+   "t0": 125.336,
+   "t1": 127.153,
    "fala": "Ele assinou a casa como garantia sem ler a última página.",
    "id": "5.8.0",
    "icone": "📄"
@@ -814,17 +824,19 @@
   {
    "tipo": "info",
    "grafico": {
-    "tipo": "icone",
-    "icone": "📄",
-    "tam": 320
+    "tipo": "frase",
+    "linhas": [
+     "FALTAM 12 MESES"
+    ],
+    "cores": null
    },
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 127.478,
-   "t1": 129.294,
+   "t0": 127.153,
+   "t1": 128.969,
    "fala": "Ele assinou a casa como garantia sem ler a última página.",
    "id": "5.8.1"
   },
@@ -844,8 +856,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 129.294,
-   "t1": 132.02,
+   "t0": 128.969,
+   "t1": 131.695,
    "fala": "E faz um ano o banco vendeu essa dívida.",
    "id": "5.9.0"
   },
@@ -855,14 +867,14 @@
    "expr": "bravo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "sobe",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 132.02,
-   "t1": 134.2,
+   "t0": 131.695,
+   "t1": 133.875,
    "fala": "Ninguém me disse pra quem.",
    "id": "5.10.0"
   },
@@ -878,25 +890,25 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 134.2,
-   "t1": 136.106,
+   "t0": 133.875,
+   "t1": 135.737,
    "fala": "— Por que você não me contou?",
    "id": "5.11.0"
   },
   {
    "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "bravo",
+   "quem": "lucia",
+   "expr": "falando",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "orbita",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 136.106,
-   "t1": 138.045,
+   "t0": 135.737,
+   "t1": 137.718,
    "fala": "— Você tinha catorze anos.",
    "id": "5.12.0"
   },
@@ -912,8 +924,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 138.045,
-   "t1": 139.644,
+   "t0": 137.718,
+   "t1": 139.317,
    "fala": "Depois, tive medo.",
    "id": "5.13.0"
   },
@@ -929,8 +941,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 139.644,
-   "t1": 142.519,
+   "t0": 139.317,
+   "t1": 142.192,
    "fala": "Medo de você tentar resolver sozinho.",
    "id": "5.14.0"
   },
@@ -948,8 +960,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 142.519,
-   "t1": 145.508,
+   "t0": 142.192,
+   "t1": 145.181,
    "fala": "Foi a primeira vez que o Carlos viu a mãe chorar.",
    "id": "5.15.0"
   },
@@ -965,8 +977,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 145.508,
-   "t1": 146.765,
+   "t0": 145.181,
+   "t1": 146.438,
    "fala": "Doze anos.",
    "id": "6.0.0"
   },
@@ -984,131 +996,29 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 146.765,
-   "t1": 148.587,
+   "t0": 146.438,
+   "t1": 148.26,
    "fala": "A Dona Lúcia costurou até as duas da manhã, quase toda noite.",
    "id": "6.1.0"
   },
   {
-   "tipo": "personagem",
-   "quem": "lucia",
-   "expr": "pensativo",
-   "cenario": "cozinha",
-   "luz": "noite",
-   "mov": "orbita",
-   "placar": {
-    "pago": 0,
-    "total": 48000,
-    "meses": 12
-   },
-   "t0": 148.587,
-   "t1": 150.409,
-   "fala": "A Dona Lúcia costurou até as duas da manhã, quase toda noite.",
-   "id": "6.1.1"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "triste",
-   "cenario": "cozinha",
-   "luz": "noite",
-   "mov": "orbita",
-   "placar": {
-    "pago": 0,
-    "total": 48000,
-    "meses": 12
-   },
-   "t0": 150.409,
-   "t1": 151.865,
-   "fala": "Pagava o que dava.",
-   "id": "6.2.0"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "preocupado",
-   "cenario": "cozinha",
-   "luz": "noite",
-   "mov": "orbita",
-   "placar": {
-    "pago": 0,
-    "total": 48000,
-    "meses": 12
-   },
-   "t0": 151.865,
-   "t1": 154.975,
-   "fala": "No mês em que não dava, o juro entrava na dívida.",
-   "id": "6.3.0"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "triste",
-   "cenario": "cozinha",
-   "luz": "noite",
-   "mov": "orbita",
-   "placar": {
-    "pago": 0,
-    "total": 48000,
-    "meses": 12
-   },
-   "t0": 154.975,
-   "t1": 157.858,
-   "fala": "No mês seguinte, vinha juro em cima do juro.",
-   "id": "6.4.0"
-  },
-  {
    "tipo": "info",
    "grafico": {
-    "tipo": "contador",
-    "de": 30000,
-    "ate": 48000,
-    "pre": "R$ ",
-    "cor": "verm"
+    "tipo": "frase",
+    "linhas": [
+     "DOZE ANOS"
+    ],
+    "cores": null
    },
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 157.858,
-   "t1": 160.291,
-   "fala": "Trinta mil viraram quarenta e oito.",
-   "id": "6.5.0"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "triste",
-   "cenario": "cozinha",
-   "luz": "noite",
-   "mov": "pan",
-   "placar": {
-    "pago": 0,
-    "total": 48000,
-    "meses": 12
-   },
-   "t0": 160.291,
-   "t1": 162.17,
-   "fala": "Dezoito mil só de juro.",
-   "id": "6.6.0"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "triste",
-   "cenario": "cozinha",
-   "luz": "noite",
-   "mov": "sobe",
-   "placar": {
-    "pago": 0,
-    "total": 48000,
-    "meses": 12
-   },
-   "t0": 162.17,
-   "t1": 164.166,
-   "fala": "E ela nunca contou, porque achava que ainda dava pra pagar em silêncio.",
-   "id": "6.7.0"
+   "t0": 148.26,
+   "t1": 150.081,
+   "fala": "A Dona Lúcia costurou até as duas da manhã, quase toda noite.",
+   "id": "6.1.1"
   },
   {
    "tipo": "personagem",
@@ -1122,8 +1032,119 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 164.166,
-   "t1": 166.161,
+   "t0": 150.081,
+   "t1": 151.538,
+   "fala": "Pagava o que dava.",
+   "id": "6.2.0"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "linha",
+    "valores": [
+     30000,
+     33700,
+     37900,
+     42700,
+     48000
+    ],
+    "pre": "R$ ",
+    "cor": "verm"
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12
+   },
+   "t0": 151.538,
+   "t1": 154.648,
+   "fala": "No mês em que não dava, o juro entrava na dívida.",
+   "id": "6.3.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "triste",
+   "cenario": "cozinha",
+   "luz": "noite",
+   "mov": "pan",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12
+   },
+   "t0": 154.648,
+   "t1": 157.531,
+   "fala": "No mês seguinte, vinha juro em cima do juro.",
+   "id": "6.4.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "triste",
+   "cenario": "cozinha",
+   "luz": "noite",
+   "mov": "sobe",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12
+   },
+   "t0": 157.531,
+   "t1": 159.964,
+   "fala": "Trinta mil viraram quarenta e oito.",
+   "id": "6.5.0"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "JURO SOBRE JURO"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12
+   },
+   "t0": 159.964,
+   "t1": 161.842,
+   "fala": "Dezoito mil só de juro.",
+   "id": "6.6.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "triste",
+   "cenario": "cozinha",
+   "luz": "noite",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12
+   },
+   "t0": 161.842,
+   "t1": 163.838,
+   "fala": "E ela nunca contou, porque achava que ainda dava pra pagar em silêncio.",
+   "id": "6.7.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "triste",
+   "cenario": "cozinha",
+   "luz": "noite",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12
+   },
+   "t0": 163.838,
+   "t1": 165.834,
    "fala": "E ela nunca contou, porque achava que ainda dava pra pagar em silêncio.",
    "id": "6.7.1"
   },
@@ -1133,7 +1154,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "com": "pai",
    "expr2": "neutro",
    "selo": "UMA TERÇA",
@@ -1142,15 +1163,15 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 166.161,
-   "t1": 167.147,
+   "t0": 165.834,
+   "t1": 166.816,
    "fala": "— E o pai?",
    "id": "7.0.0"
   },
   {
    "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "triste",
+   "quem": "lucia",
+   "expr": "falando",
    "cenario": "cozinha",
    "luz": "dia",
    "mov": "orbita",
@@ -1159,8 +1180,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 167.147,
-   "t1": 168.916,
+   "t0": 166.816,
+   "t1": 168.625,
    "fala": "— Foi embora numa terça.",
    "id": "7.1.0"
   },
@@ -1177,8 +1198,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 168.916,
-   "t1": 170.853,
+   "t0": 168.625,
+   "t1": 170.562,
    "fala": "Deixou um bilhete na mesa.",
    "id": "7.2.0"
   },
@@ -1197,8 +1218,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 170.853,
-   "t1": 173.565,
+   "t0": 170.562,
+   "t1": 173.274,
    "fala": "Duas linhas: \"Perdoa. Eu vou resolver.\"",
    "id": "7.3.0"
   },
@@ -1208,32 +1229,31 @@
    "expr": "triste",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 173.565,
-   "t1": 174.969,
+   "t0": 173.274,
+   "t1": 174.678,
    "fala": "Nunca resolveu.",
    "id": "7.4.0"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "triste",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "dolly",
-   "icone": "📱",
+   "tipo": "info",
+   "grafico": {
+    "tipo": "jornal",
+    "manchete": "OFICINA REIS FECHA AS|PORTAS",
+    "data": "12 ANOS ANTES"
+   },
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 174.969,
-   "t1": 176.514,
+   "t0": 174.678,
+   "t1": 176.223,
    "fala": "Nunca mais ligou.",
    "id": "7.5.0"
   },
@@ -1251,25 +1271,25 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 176.514,
-   "t1": 178.027,
+   "t0": 176.223,
+   "t1": 177.694,
    "fala": "— E a placa, mãe?",
    "id": "7.6.0"
   },
   {
    "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "triste",
+   "quem": "lucia",
+   "expr": "falando",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 178.027,
-   "t1": 180.689,
+   "t0": 177.694,
+   "t1": 180.458,
    "fala": "— Guardei pra você lembrar o que ele não fez.",
    "id": "7.7.0"
   },
@@ -1279,15 +1299,15 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "pan",
    "icone": "🖊️",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 180.689,
-   "t1": 182.722,
+   "t0": 180.458,
+   "t1": 182.491,
    "fala": "Ler tudo, antes de assinar.",
    "id": "7.8.0"
   },
@@ -1305,8 +1325,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 182.722,
-   "t1": 185.124,
+   "t0": 182.491,
+   "t1": 184.893,
    "fala": "Doze anos antes, no pátio da escola.",
    "id": "8.0.0"
   },
@@ -1326,8 +1346,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 185.124,
-   "t1": 186.68,
+   "t0": 184.893,
+   "t1": 186.343,
    "fala": "— Ó o filho do falido!",
    "id": "8.1.0"
   },
@@ -1344,8 +1364,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 186.68,
-   "t1": 188.554,
+   "t0": 186.343,
+   "t1": 188.217,
    "fala": "O Rafa riu. A turma riu.",
    "id": "8.2.0"
   },
@@ -1361,8 +1381,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 188.554,
-   "t1": 191.825,
+   "t0": 188.217,
+   "t1": 191.487,
    "fala": "A Marina, a menina que o Carlos admirava, riu também.",
    "id": "8.3.0"
   },
@@ -1378,8 +1398,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 191.825,
-   "t1": 193.978,
+   "t0": 191.487,
+   "t1": 193.641,
    "fala": "O Carlos tinha catorze anos.",
    "id": "8.4.0"
   },
@@ -1395,8 +1415,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 193.978,
-   "t1": 196.659,
+   "t0": 193.641,
+   "t1": 196.322,
    "fala": "E jurou que ninguém ia rir dele de novo.",
    "id": "8.5.0"
   },
@@ -1412,8 +1432,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 196.659,
-   "t1": 198.409,
+   "t0": 196.322,
+   "t1": 198.072,
    "fala": "Agora, a casa ia a leilão. Na frente de todo mundo.",
    "id": "8.6.0",
    "icone": "🏠"
@@ -1430,8 +1450,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 198.409,
-   "t1": 200.159,
+   "t0": 198.072,
+   "t1": 199.821,
    "fala": "Agora, a casa ia a leilão. Na frente de todo mundo.",
    "id": "8.6.1"
   },
@@ -1449,8 +1469,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 200.159,
-   "t1": 202.524,
+   "t0": 199.821,
+   "t1": 202.186,
    "fala": "A Bia pegou o celular e fez a conta.",
    "id": "9.0.0"
   },
@@ -1468,8 +1488,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 202.524,
-   "t1": 205.679,
+   "t0": 202.186,
+   "t1": 205.342,
    "fala": "Quarenta e oito mil, dividido em doze meses.",
    "id": "9.1.0"
   },
@@ -1485,10 +1505,44 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 205.679,
-   "t1": 207.448,
+   "t0": 205.342,
+   "t1": 207.111,
    "fala": "Quatro mil por mês.",
    "id": "9.2.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "bia",
+   "expr": "animado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12
+   },
+   "t0": 207.111,
+   "t1": 210.053,
+   "fala": "— O contrato do Henrique deixa mais que o dobro disso.",
+   "id": "9.3.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "feliz",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "pan",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12
+   },
+   "t0": 210.053,
+   "t1": 211.673,
+   "fala": "O Carlos levantou.",
+   "id": "9.4.0"
   },
   {
    "tipo": "info",
@@ -1505,43 +1559,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 207.448,
-   "t1": 210.646,
-   "fala": "— O contrato do Henrique deixa mais que o dobro disso.",
-   "id": "9.3.0"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "feliz",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "dolly",
-   "placar": {
-    "pago": 0,
-    "total": 48000,
-    "meses": 12
-   },
-   "t0": 210.646,
-   "t1": 212.266,
-   "fala": "O Carlos levantou.",
-   "id": "9.4.0"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "animado",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "pan",
-   "icone": "⏰",
-   "placar": {
-    "pago": 0,
-    "total": 48000,
-    "meses": 12
-   },
-   "t0": 212.266,
-   "t1": 214.566,
+   "t0": 211.673,
+   "t1": 213.974,
    "fala": "Pela primeira vez em horas, sorriu.",
    "id": "9.5.0"
   },
@@ -1558,8 +1577,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 214.566,
-   "t1": 216.762,
+   "t0": 213.974,
+   "t1": 216.106,
    "fala": "— Então é isso. Assino amanhã cedo.",
    "id": "9.6.0"
   },
@@ -1569,7 +1588,7 @@
    "expr": "feliz",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "com": "lucia",
    "expr2": "neutro",
    "placar": {
@@ -1577,27 +1596,25 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 216.762,
-   "t1": 219.112,
+   "t0": 216.106,
+   "t1": 218.456,
    "fala": "A Dona Lúcia segurou o braço dele.",
    "id": "9.7.0"
   },
   {
    "tipo": "personagem",
-   "quem": "carlos",
+   "quem": "lucia",
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
    "mov": "orbita",
-   "com": "pai",
-   "expr2": "neutro",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 219.112,
-   "t1": 221.116,
+   "t0": 218.456,
+   "t1": 220.524,
    "fala": "— Seu pai também tinha pressa.",
    "id": "9.8.0"
   },
@@ -1613,8 +1630,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 221.116,
-   "t1": 223.28,
+   "t0": 220.524,
+   "t1": 222.687,
    "fala": "E um plano que parecia perfeito.",
    "id": "9.9.0"
   },
@@ -1630,8 +1647,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 223.28,
-   "t1": 225.22,
+   "t0": 222.687,
+   "t1": 224.627,
    "fala": "O Carlos sentou de novo.",
    "id": "10.0.0"
   },
@@ -1649,8 +1666,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 225.22,
-   "t1": 227.86,
+   "t0": 224.627,
+   "t1": 227.268,
    "fala": "A mãe tirou da caixa o último papel.",
    "id": "10.1.0"
   },
@@ -1667,27 +1684,26 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 227.86,
-   "t1": 231.098,
+   "t0": 227.268,
+   "t1": 230.506,
    "fala": "A cópia do contrato do banco, de doze anos atrás.",
    "id": "10.2.0"
   },
   {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "frase",
-    "linhas": [
-     "ÚLTIMA PÁGINA"
-    ],
-    "cores": null
-   },
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "icone": "📄",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 231.098,
-   "t1": 233.653,
+   "t0": 230.506,
+   "t1": 233.061,
    "fala": "Na última página, uma frase pequena.",
    "id": "10.3.0"
   },
@@ -1709,26 +1725,25 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 233.653,
-   "t1": 236.591,
+   "t0": 233.061,
+   "t1": 235.999,
    "fala": "Garantia: o imóvel residencial da família.",
    "id": "10.4.0"
   },
   {
    "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "pensativo",
+   "quem": "lucia",
+   "expr": "falando",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
-   "icone": "🏦",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 236.591,
-   "t1": 238.361,
+   "t0": 235.999,
+   "t1": 237.853,
    "fala": "— O banco nunca escondeu.",
    "id": "10.5.0"
   },
@@ -1738,7 +1753,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "pan",
    "com": "pai",
    "expr2": "neutro",
    "placar": {
@@ -1746,8 +1761,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 238.361,
-   "t1": 240.331,
+   "t0": 237.853,
+   "t1": 239.823,
    "fala": "Seu pai é que nunca leu.",
    "id": "10.6.0"
   },
@@ -1757,7 +1772,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "sobe",
    "com": "henrique",
    "expr2": "neutro",
    "placar": {
@@ -1765,26 +1780,27 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 240.331,
-   "t1": 243.675,
+   "t0": 239.823,
+   "t1": 243.168,
    "fala": "O Carlos olhou o contrato do Henrique em cima da mesa.",
    "id": "10.7.0"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "pensativo",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
-   "icone": "📄",
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "ÚLTIMA PÁGINA"
+    ],
+    "cores": null
+   },
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 243.675,
-   "t1": 247.027,
+   "t0": 243.168,
+   "t1": 246.52,
    "fala": "Pela primeira vez, ele ia abrir pela última página.",
    "id": "10.8.0"
   },
@@ -1794,14 +1810,14 @@
    "expr": "determinado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "orbita",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 247.027,
-   "t1": 249.497,
+   "t0": 246.52,
+   "t1": 248.99,
    "fala": "Naquela noite, o Carlos não dormiu.",
    "id": "11.0.0"
   },
@@ -1818,8 +1834,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 249.497,
-   "t1": 251.406,
+   "t0": 248.99,
+   "t1": 250.898,
    "fala": "Pegou a placa da oficina.",
    "id": "11.1.0"
   },
@@ -1829,14 +1845,14 @@
    "expr": "determinado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "orbita",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 251.406,
-   "t1": 252.77,
+   "t0": 250.898,
+   "t1": 252.262,
    "fala": "Virou do avesso.",
    "id": "11.2.0"
   },
@@ -1853,28 +1869,28 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 252.77,
-   "t1": 255.389,
+   "t0": 252.262,
+   "t1": 254.882,
    "fala": "No verso, escreveu com caneta grossa:",
    "id": "11.3.0"
   },
   {
    "tipo": "info",
    "grafico": {
-    "tipo": "frase",
+    "tipo": "tiras",
     "linhas": [
-     "ASSINAR SÓ O QUE EU",
-     "ENTENDO"
-    ],
-    "cores": null
+     "LER TUDO",
+     "ASSINAR SÓ O",
+     "QUE EU ENTENDO"
+    ]
    },
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 255.389,
-   "t1": 257.931,
+   "t0": 254.882,
+   "t1": 257.424,
    "fala": "Ler tudo. Assinar só o que eu entendo.",
    "id": "11.4.0"
   },
@@ -1890,8 +1906,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 257.931,
-   "t1": 260.233,
+   "t0": 257.424,
+   "t1": 259.725,
    "fala": "Pendurou de volta na parede.",
    "id": "11.5.0"
   },
@@ -1910,8 +1926,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 260.233,
-   "t1": 261.974,
+   "t0": 259.725,
+   "t1": 261.466,
    "fala": "Na quarta de manhã, o Carlos passou na loja do Seu Jairo.",
    "id": "12.0.0"
   },
@@ -1929,8 +1945,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 261.974,
-   "t1": 263.715,
+   "t0": 261.466,
+   "t1": 263.207,
    "fala": "Na quarta de manhã, o Carlos passou na loja do Seu Jairo.",
    "id": "12.0.1"
   },
@@ -1950,8 +1966,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 263.715,
-   "t1": 266.131,
+   "t0": 263.207,
+   "t1": 265.624,
    "fala": "Contou tudo, da dívida ao contrato.",
    "id": "12.1.0"
   },
@@ -1969,26 +1985,25 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 266.131,
-   "t1": 269.341,
+   "t0": 265.624,
+   "t1": 268.834,
    "fala": "O Seu Jairo ouviu sem tirar os olhos do parafuso.",
    "id": "12.2.0"
   },
   {
    "tipo": "personagem",
-   "quem": "carlos",
+   "quem": "jairo",
    "expr": "preocupado",
    "cenario": "grade",
    "luz": "dia",
    "mov": "dolly",
-   "icone": "📄",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 269.341,
-   "t1": 272.408,
+   "t0": 268.834,
+   "t1": 272.221,
    "fala": "— Menino, contrato bom é o que você aguenta perder.",
    "id": "12.3.0"
   },
@@ -2004,8 +2019,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 272.408,
-   "t1": 275.799,
+   "t0": 272.221,
+   "t1": 275.611,
    "fala": "Se perder te quebra, você não tem negócio. Tem refém.",
    "id": "12.4.0"
   },
@@ -2023,15 +2038,15 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 275.799,
-   "t1": 277.717,
+   "t0": 275.611,
+   "t1": 277.466,
    "fala": "— E se o Henrique for embora?",
    "id": "12.5.0"
   },
   {
    "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "pensativo",
+   "quem": "jairo",
+   "expr": "falando",
    "cenario": "grade",
    "luz": "dia",
    "mov": "orbita",
@@ -2040,8 +2055,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 277.717,
-   "t1": 279.742,
+   "t0": 277.466,
+   "t1": 279.615,
    "fala": "— Aí você perdeu um cliente.",
    "id": "12.6.0"
   },
@@ -2058,8 +2073,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 279.742,
-   "t1": 281.963,
+   "t0": 279.615,
+   "t1": 281.835,
    "fala": "Do outro jeito, perdia a casa.",
    "id": "12.7.0"
   },
@@ -2077,8 +2092,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 281.963,
-   "t1": 283.986,
+   "t0": 281.835,
+   "t1": 283.858,
    "fala": "Na terça, o Carlos e o Tiago foram ao balcão do pequeno empresário.",
    "id": "13.0.0"
   },
@@ -2095,8 +2110,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 283.986,
-   "t1": 286.009,
+   "t0": 283.858,
+   "t1": 285.882,
    "fala": "Na terça, o Carlos e o Tiago foram ao balcão do pequeno empresário.",
    "id": "13.0.1"
   },
@@ -2112,8 +2127,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 286.009,
-   "t1": 288.501,
+   "t0": 285.882,
+   "t1": 288.373,
    "fala": "A atendente desenhou duas caixas.",
    "id": "13.1.0"
   },
@@ -2131,8 +2146,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 288.501,
-   "t1": 291.013,
+   "t0": 288.373,
+   "t1": 290.886,
    "fala": "Numa, a pessoa: o Carlos, a mãe, a casa.",
    "id": "13.2.0"
   },
@@ -2148,8 +2163,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 291.013,
-   "t1": 293.126,
+   "t0": 290.886,
+   "t1": 293,
    "fala": "Na outra, a empresa: o fogão, as marmitas, as dívidas do negócio.",
    "id": "13.3.0"
   },
@@ -2165,8 +2180,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 293.126,
-   "t1": 295.24,
+   "t0": 293,
+   "t1": 295.113,
    "fala": "Na outra, a empresa: o fogão, as marmitas, as dívidas do negócio.",
    "id": "13.3.1"
   },
@@ -2183,8 +2198,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 295.24,
-   "t1": 298.286,
+   "t0": 295.113,
+   "t1": 298.137,
    "fala": "— Em geral, a dívida do negócio fica na empresa.",
    "id": "13.4.0"
   },
@@ -2200,8 +2215,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 298.286,
-   "t1": 300.045,
+   "t0": 298.137,
+   "t1": 299.896,
    "fala": "Se ela quebrar devendo vinte mil, o banco cobra da empresa.",
    "id": "13.5.0"
   },
@@ -2217,26 +2232,27 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 300.045,
-   "t1": 301.804,
+   "t0": 299.896,
+   "t1": 301.655,
    "fala": "Se ela quebrar devendo vinte mil, o banco cobra da empresa.",
    "id": "13.5.1"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "confiante",
-   "cenario": "grade",
-   "luz": "dia",
-   "mov": "pan",
-   "icone": "🏠",
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "CNPJ ABERTO"
+    ],
+    "cores": null
+   },
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 301.804,
-   "t1": 303.638,
+   "t0": 301.655,
+   "t1": 303.489,
    "fala": "A casa fica de fora.",
    "id": "13.6.0"
   },
@@ -2254,8 +2270,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 303.638,
-   "t1": 306.452,
+   "t0": 303.489,
+   "t1": 306.218,
    "fala": "— Só tem um jeito de a casa entrar na briga.",
    "id": "13.7.0"
   },
@@ -2265,14 +2281,14 @@
    "expr": "pensativo",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 306.452,
-   "t1": 307.214,
+   "t0": 306.218,
+   "t1": 306.98,
    "fala": "— Qual?",
    "id": "13.8.0"
   },
@@ -2282,15 +2298,15 @@
    "expr": "preocupado",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "icone": "🖊️",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 307.214,
-   "t1": 309.735,
+   "t0": 306.98,
+   "t1": 309.467,
    "fala": "— Você assinar uma garantia pessoal.",
    "id": "13.9.0"
   },
@@ -2300,7 +2316,7 @@
    "expr": "confiante",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "com": "tiago",
    "expr2": "neutro",
    "placar": {
@@ -2308,27 +2324,25 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 309.735,
-   "t1": 311.738,
+   "t0": 309.467,
+   "t1": 311.471,
    "fala": "O Tiago olhou pro Carlos.",
    "id": "13.10.0"
   },
   {
    "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "confiante",
+   "quem": "tiago",
+   "expr": "falando",
    "cenario": "grade",
    "luz": "dia",
    "mov": "orbita",
-   "com": "pai",
-   "expr2": "neutro",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 311.738,
-   "t1": 313.35,
+   "t0": 311.471,
+   "t1": 313.005,
    "fala": "— Foi o que o seu pai fez.",
    "id": "13.11.0"
   },
@@ -2345,8 +2359,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 313.35,
-   "t1": 316.445,
+   "t0": 313.005,
+   "t1": 316.101,
    "fala": "Na quinta à tarde, o CNPJ ficou pronto.",
    "id": "13.12.0"
   },
@@ -2364,8 +2378,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 316.445,
-   "t1": 318.851,
+   "t0": 316.101,
+   "t1": 318.507,
    "fala": "Na quinta à noite, o celular tocou.",
    "id": "14.0.0"
   },
@@ -2383,28 +2397,28 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 318.851,
-   "t1": 320.151,
+   "t0": 318.507,
+   "t1": 319.807,
    "fala": "Era o Henrique.",
    "id": "14.1.0"
   },
   {
    "tipo": "personagem",
-   "quem": "carlos",
+   "quem": "henrique",
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "noite",
    "mov": "orbita",
-   "icone": "📄",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 320.151,
-   "t1": 322.664,
+   "t0": 319.807,
+   "t1": 322.342,
    "fala": "— Preciso do contrato assinado amanhã.",
-   "id": "14.2.0"
+   "id": "14.2.0",
+   "icone": "📄"
   },
   {
    "tipo": "personagem",
@@ -2418,8 +2432,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 322.664,
-   "t1": 324.682,
+   "t0": 322.342,
+   "t1": 324.36,
    "fala": "Tenho outro fornecedor na fila. Ele assina em cinco minutos.",
    "id": "14.3.0",
    "icone": "🖊️"
@@ -2439,8 +2453,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 324.682,
-   "t1": 326.7,
+   "t0": 324.36,
+   "t1": 326.377,
    "fala": "Tenho outro fornecedor na fila. Ele assina em cinco minutos.",
    "id": "14.3.1"
   },
@@ -2450,7 +2464,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "pan",
+   "mov": "dolly",
    "com": "lucia",
    "expr2": "neutro",
    "placar": {
@@ -2458,8 +2472,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 326.7,
-   "t1": 328.64,
+   "t0": 326.377,
+   "t1": 328.317,
    "fala": "O Carlos olhou pra mãe.",
    "id": "14.4.0"
   },
@@ -2469,15 +2483,15 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "sobe",
+   "mov": "pan",
    "icone": "📄",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 328.64,
-   "t1": 331.731,
+   "t0": 328.317,
+   "t1": 331.409,
    "fala": "Sem aquele contrato, a conta do banco não fechava.",
    "id": "14.5.0"
   },
@@ -2487,14 +2501,14 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "dolly",
+   "mov": "sobe",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 331.731,
-   "t1": 333.245,
+   "t0": 331.409,
+   "t1": 332.837,
    "fala": "— Amanhã, às nove.",
    "id": "14.6.0"
   },
@@ -2511,8 +2525,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 333.245,
-   "t1": 335.173,
+   "t0": 332.837,
+   "t1": 334.765,
    "fala": "Desligou com a mão suando.",
    "id": "14.7.0"
   },
@@ -2528,8 +2542,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 335.173,
-   "t1": 336.948,
+   "t0": 334.765,
+   "t1": 336.541,
    "fala": "Sexta, nove da manhã.",
    "id": "15.0.0"
   },
@@ -2547,8 +2561,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 336.948,
-   "t1": 339.015,
+   "t0": 336.541,
+   "t1": 338.607,
    "fala": "O Henrique voltou com o contrato e uma caneta melhor que a do Carlos.",
    "id": "15.1.0"
   },
@@ -2564,44 +2578,50 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 339.015,
-   "t1": 341.082,
+   "t0": 338.607,
+   "t1": 340.674,
    "fala": "O Henrique voltou com o contrato e uma caneta melhor que a do Carlos.",
    "id": "15.1.1"
   },
   {
    "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "preocupado",
+   "quem": "henrique",
+   "expr": "falando",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
-   "icone": "🖊️",
+   "mov": "pan",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 341.082,
-   "t1": 342.638,
+   "t0": 340.674,
+   "t1": 342.209,
    "fala": "— Assina aqui. E aqui.",
    "id": "15.2.0"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "triste",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "dolly",
-   "icone": "🖊️",
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "“OS SÓCIOS RESPONDEM",
+     "COM O PATRIMÔNIO",
+     "PESSOAL”"
+    ],
+    "cores": [
+     "verm",
+     "verm",
+     "verm"
+    ]
+   },
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 342.638,
-   "t1": 345.727,
+   "t0": 342.209,
+   "t1": 345.298,
    "fala": "O Carlos sentiu a mão ir sozinha até a caneta.",
    "id": "15.3.0"
   },
@@ -2611,14 +2631,14 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "sobe",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 345.727,
-   "t1": 346.612,
+   "t0": 345.298,
+   "t1": 346.183,
    "fala": "Parou.",
    "id": "15.4.0"
   },
@@ -2628,7 +2648,7 @@
    "expr": "exausto",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "com": "lucia",
    "expr2": "neutro",
    "placar": {
@@ -2636,8 +2656,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 346.612,
-   "t1": 348.455,
+   "t0": 346.183,
+   "t1": 348.026,
    "fala": "Lembrou de cada madrugada da mãe na máquina de costura.",
    "id": "15.5.0"
   },
@@ -2653,8 +2673,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 348.455,
-   "t1": 350.298,
+   "t0": 348.026,
+   "t1": 349.869,
    "fala": "Lembrou de cada madrugada da mãe na máquina de costura.",
    "id": "15.5.1"
   },
@@ -2664,15 +2684,15 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "orbita",
    "icone": "📄",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 350.298,
-   "t1": 352.818,
+   "t0": 349.869,
+   "t1": 352.389,
    "fala": "Virou direto pra última página.",
    "id": "15.6.0"
   },
@@ -2682,14 +2702,14 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 352.818,
-   "t1": 354.661,
+   "t0": 352.389,
+   "t1": 354.232,
    "fala": "Cláusula doze: os sócios respondem com o patrimônio pessoal.",
    "id": "15.7.0"
   },
@@ -2707,8 +2727,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 354.661,
-   "t1": 356.504,
+   "t0": 354.232,
+   "t1": 356.075,
    "fala": "Cláusula doze: os sócios respondem com o patrimônio pessoal.",
    "id": "15.7.1"
   },
@@ -2718,15 +2738,15 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "pan",
    "icone": "🏠",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 356.504,
-   "t1": 358.638,
+   "t0": 356.075,
+   "t1": 358.209,
    "fala": "Ou seja: a casa.",
    "id": "15.8.0"
   },
@@ -2736,15 +2756,15 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "sobe",
    "icone": "📄",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 358.638,
-   "t1": 360.493,
+   "t0": 358.209,
+   "t1": 360.063,
    "fala": "O Carlos fechou a pasta.",
    "id": "15.9.0"
   },
@@ -2762,43 +2782,44 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 360.493,
-   "t1": 363.602,
+   "t0": 360.063,
+   "t1": 363.109,
    "fala": "— Henrique, eu assino tudo. Menos a cláusula doze.",
    "id": "15.10.0"
   },
   {
    "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "preocupado",
+   "quem": "henrique",
+   "expr": "falando",
    "cenario": "cozinha",
    "luz": "dia",
    "mov": "orbita",
-   "icone": "🖊️",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 363.602,
-   "t1": 365.905,
+   "t0": 363.109,
+   "t1": 365.452,
    "fala": "— É padrão. Todo fornecedor assina.",
-   "id": "15.11.0"
+   "id": "15.11.0",
+   "icone": "🖊️"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "preocupado",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
+   "tipo": "info",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 6,
+    "suf": " MESES"
+   },
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 365.905,
-   "t1": 368.151,
+   "t0": 365.452,
+   "t1": 367.774,
    "fala": "— O outro não pergunta nada, Carlos.",
    "id": "15.12.0"
   },
@@ -2808,15 +2829,15 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "icone": "🖊️",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 368.151,
-   "t1": 370.568,
+   "t0": 367.774,
+   "t1": 370.17,
    "fala": "— O meu pai também assinou o padrão.",
    "id": "15.13.0"
   },
@@ -2826,7 +2847,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "pan",
    "com": "henrique",
    "expr2": "neutro",
    "placar": {
@@ -2834,8 +2855,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 370.568,
-   "t1": 372.422,
+   "t0": 370.17,
+   "t1": 372.024,
    "fala": "O Henrique ficou olhando.",
    "id": "15.14.0"
   },
@@ -2845,17 +2866,16 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "sobe",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 372.422,
-   "t1": 375.139,
+   "t0": 372.024,
+   "t1": 374.741,
    "fala": "Quatrocentas marmitas por semana. Seis meses. O melhor contrato que o Carlos já tinha visto.",
-   "id": "15.15.0",
-   "icone": "📄"
+   "id": "15.15.0"
   },
   {
    "tipo": "info",
@@ -2871,8 +2891,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 375.139,
-   "t1": 377.857,
+   "t0": 374.741,
+   "t1": 377.459,
    "fala": "Quatrocentas marmitas por semana. Seis meses. O melhor contrato que o Carlos já tinha visto.",
    "id": "15.15.1"
   },
@@ -2882,14 +2902,14 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 377.857,
-   "t1": 379.868,
+   "t0": 377.459,
+   "t1": 379.47,
    "fala": "Estava saindo pela porta.",
    "id": "15.16.0"
   },
@@ -2899,7 +2919,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "orbita",
    "com": "henrique",
    "expr2": "neutro",
    "placar": {
@@ -2907,26 +2927,25 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 379.868,
-   "t1": 381.744,
+   "t0": 379.47,
+   "t1": 381.345,
    "fala": "O Henrique pegou a pasta.",
    "id": "16.0.0"
   },
   {
    "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "preocupado",
+   "quem": "henrique",
+   "expr": "falando",
    "cenario": "cozinha",
    "luz": "dia",
    "mov": "dolly",
-   "icone": "📱",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 381.744,
-   "t1": 384.022,
+   "t0": 381.345,
+   "t1": 383.687,
    "fala": "— Vou falar com o jurídico. Te ligo.",
    "id": "16.1.0"
   },
@@ -2942,25 +2961,27 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 384.022,
-   "t1": 385.45,
+   "t0": 383.687,
+   "t1": 385.115,
    "fala": "Não disse quando.",
    "id": "16.2.0"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "preocupado",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "“TE LIGO.”"
+    ],
+    "cores": null
+   },
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 385.45,
-   "t1": 386.971,
+   "t0": 385.115,
+   "t1": 386.636,
    "fala": "A porta fechou.",
    "id": "16.3.0"
   },
@@ -2970,7 +2991,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "sobe",
    "com": "bia",
    "expr2": "neutro",
    "placar": {
@@ -2978,25 +2999,25 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 386.971,
-   "t1": 388.4,
+   "t0": 386.636,
+   "t1": 388.065,
    "fala": "A Bia sussurrou:",
    "id": "16.4.0"
   },
   {
    "tipo": "personagem",
-   "quem": "carlos",
+   "quem": "bia",
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 388.4,
-   "t1": 389.87,
+   "t0": 388.065,
+   "t1": 389.435,
    "fala": "— E se ele não ligar?",
    "id": "16.5.0"
   },
@@ -3012,8 +3033,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 389.87,
-   "t1": 392.552,
+   "t0": 389.435,
+   "t1": 392.117,
    "fala": "O Carlos olhou o calendário na parede.",
    "id": "16.6.0"
   },
@@ -3023,14 +3044,14 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 392.552,
-   "t1": 394.897,
+   "t0": 392.117,
+   "t1": 394.462,
    "fala": "O prazo tinha começado a andar.",
    "id": "16.7.0"
   },
@@ -3040,14 +3061,14 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 394.897,
-   "t1": 396.74,
+   "t0": 394.462,
+   "t1": 396.305,
    "fala": "Se você vai fechar um contrato grande, faz o que o Carlos fez.",
    "id": "17.0.0"
   },
@@ -3063,8 +3084,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 396.74,
-   "t1": 398.582,
+   "t0": 396.305,
+   "t1": 398.148,
    "fala": "Se você vai fechar um contrato grande, faz o que o Carlos fez.",
    "id": "17.0.1"
   },
@@ -3083,8 +3104,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 398.582,
-   "t1": 401.649,
+   "t0": 398.148,
+   "t1": 401.215,
    "fala": "Missão um: leia a última página antes da primeira.",
    "id": "17.1.0"
   },
@@ -3094,14 +3115,14 @@
    "expr": "determinado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "pan",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 401.649,
-   "t1": 403.61,
+   "t0": 401.215,
+   "t1": 403.176,
    "fala": "Missão dois: separe a casa da empresa. Empresa com CNPJ, conta própria e regras próprias.",
    "id": "17.2.0"
   },
@@ -3119,8 +3140,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 403.61,
-   "t1": 405.571,
+   "t0": 403.176,
+   "t1": 405.137,
    "fala": "Missão dois: separe a casa da empresa. Empresa com CNPJ, conta própria e regras próprias.",
    "id": "17.2.1"
   },
@@ -3130,14 +3151,14 @@
    "expr": "determinado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "sobe",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 405.571,
-   "t1": 407.532,
+   "t0": 405.137,
+   "t1": 407.098,
    "fala": "Missão dois: separe a casa da empresa. Empresa com CNPJ, conta própria e regras próprias.",
    "id": "17.2.2"
   },
@@ -3147,14 +3168,14 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 407.532,
-   "t1": 409.752,
+   "t0": 407.098,
+   "t1": 409.318,
    "fala": "Missão três: nunca ofereça a casa como garantia sem entender o risco.",
    "id": "17.3.0"
   },
@@ -3174,8 +3195,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 409.752,
-   "t1": 411.973,
+   "t0": 409.318,
+   "t1": 411.538,
    "fala": "Missão três: nunca ofereça a casa como garantia sem entender o risco.",
    "id": "17.3.1"
   },
@@ -3185,15 +3206,15 @@
    "expr": "confiante",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "icone": "✉️",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 411.973,
-   "t1": 415.114,
+   "t0": 411.538,
+   "t1": 414.679,
    "fala": "Lembra do guarda-roupa, do envelope, da placa virada.",
    "id": "17.4.0"
   },
@@ -3203,15 +3224,15 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "icone": "📄",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 415.114,
-   "t1": 416.895,
+   "t0": 414.679,
+   "t1": 416.46,
    "fala": "Perder um contrato dói.",
    "id": "17.5.0"
   },
@@ -3220,15 +3241,15 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "pan",
    "icone": "🏠",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 416.895,
-   "t1": 419.105,
+   "t0": 416.46,
+   "t1": 418.671,
    "fala": "Perder a casa dói pra sempre.",
    "id": "17.6.0",
    "titulo": "CHECKLIST",
@@ -3247,7 +3268,7 @@
    "expr": "surpreso",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "sobe",
    "icone": "📱",
    "selo": "QUINTA",
    "placar": {
@@ -3255,8 +3276,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 419.105,
-   "t1": 421.517,
+   "t0": 418.671,
+   "t1": 421.083,
    "fala": "Segunda de manhã, o celular tocou.",
    "id": "18.0.0"
   },
@@ -3266,14 +3287,14 @@
    "expr": "surpreso",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 421.517,
-   "t1": 424.181,
+   "t0": 421.083,
+   "t1": 423.746,
    "fala": "O Carlos atendeu na primeira chamada.",
    "id": "18.1.0"
   },
@@ -3291,8 +3312,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 424.181,
-   "t1": 425.225,
+   "t0": 423.746,
+   "t1": 424.791,
    "fala": "— Henrique?",
    "id": "18.2.0"
   },
@@ -3302,7 +3323,7 @@
    "expr": "surpreso",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "com": "henrique",
    "expr2": "neutro",
    "placar": {
@@ -3310,26 +3331,27 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 425.225,
-   "t1": 426.811,
+   "t0": 424.791,
+   "t1": 426.376,
    "fala": "Não era o Henrique.",
    "id": "18.3.0"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "surpreso",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
-   "icone": "🏦",
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "EP. 4"
+    ],
+    "cores": null
+   },
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 426.811,
-   "t1": 428.609,
+   "t0": 426.376,
+   "t1": 428.224,
    "fala": "— Bom dia. Aqui é do banco.",
    "id": "18.4.0"
   },
@@ -3345,8 +3367,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 428.609,
-   "t1": 430.659,
+   "t0": 428.224,
+   "t1": 430.274,
    "fala": "O senhor é filho do Seu Reis?",
    "id": "18.5.0"
   },
@@ -3356,14 +3378,14 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "pan",
    "placar": {
     "pago": 0,
     "total": 48000,
     "meses": 12
    },
-   "t0": 430.659,
-   "t1": 433.513,
+   "t0": 430.274,
+   "t1": 433.129,
    "fala": "Tenho uma proposta pra encerrar essa dívida.",
    "id": "18.6.0"
   },
@@ -3381,8 +3403,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 433.513,
-   "t1": 435.778,
+   "t0": 433.129,
+   "t1": 435.394,
    "fala": "Mas ela só vale até sexta.",
    "id": "18.7.0"
   },
@@ -3398,8 +3420,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 435.778,
-   "t1": 437.659,
+   "t0": 435.394,
+   "t1": 437.277,
    "fala": "E agora, o que você faria no lugar do Carlos? Conta aqui embaixo.",
    "id": "18.8.0",
    "selo": "PRÓXIMO EP. · QUINTA"
@@ -3416,8 +3438,8 @@
     "total": 48000,
     "meses": 12
    },
-   "t0": 437.659,
-   "t1": 439.54,
+   "t0": 437.277,
+   "t1": 439.16,
    "fala": "E agora, o que você faria no lugar do Carlos? Conta aqui embaixo.",
    "id": "18.8.1",
    "selo": "PRÓXIMO EP. · QUINTA"

@@ -260,7 +260,31 @@ Por padrão o render do motor já desenha tudo (v2). A camada HyperFrames troca 
 
 `rtk git add -A`, `rtk git commit` e `rtk git push` na `main`. Confirme que um vídeo novo responde pela URL raw (HTTP 200/206).
 
-## 4E. Avaliação de experiência e ciclo de melhoria (após cada render; sem API paga)
+## 4F. Guia "Documentário animado no Claude Code" (fabiano.app, 01/12/2026), aplicado à série — OBRIGATÓRIO a partir do EP03
+O guia é para documentário de fatos; a nossa série é ficção que ensina conceitos reais. Por isso: a história segue `canal/arco.md`, e **todo conceito real** passa por pesquisa e checagem.
+1. **Pesquisa e checagem (prompts 2 e 3), antes do roteiro:** liste os conceitos reais do episódio (lei, imposto, teto, regra de banco, juros) e salve em `episodios/epNN/pesquisa.md` no formato do `episodios/ep03/pesquisa.md`. Cada afirmação precisa de fonte 1 + fonte 2 independente e de um status (confirmado, [NÃO CONFIRMADO] ou [DIVERGÊNCIA]). Confira a unidade e a moeda. A tabela termina em "Pode entrar no roteiro" e "Fica de fora". O que não foi confirmado sai do roteiro ou entra atribuído ("em geral", "segundo o contador"). Busca: WebSearch, ou Composio se a conexão do Tavily existir.
+2. **Molde de roteiro (prompt 4) em escala de 10 min, ~1.750 palavras.** Os 6 blocos do guia se sobrepõem aos nossos atos:
+   - Gancho, até 110 palavras: abre no momento mais tenso ou no número mais forte e termina numa pergunta.
+   - Contexto, ~230: quem, onde e quando; o que o Carlos quer.
+   - Subida, ~350: a tentativa de ganhar dinheiro e os 2 ou 3 números.
+   - Virada, ~430: o bloco com mais cenas.
+   - Consequência, ~430: quanto custou e o detalhe que pouca gente conhece.
+   - Fecho, até 200: responde ao gancho, dá a lição em missões e puxa o próximo EP.
+   Números por extenso do jeito que se fala, siglas explicadas na 1ª vez, uma ideia por frase, interpretação marcada como interpretação.
+3. **Vozes (passo 10):** as 3 vozes pt-BR do Kokoro estão em `canal/vozes/` (amostras a 1,0 e 0,9). O narrador é sempre `pm_alex`. Cada fala de personagem leva `[VOZ: nome]` antes do travessão, e o mapa de vozes fica em `canal/vozes.json`: Dona Lúcia e Bia com `pf_dora`; Henrique, Jairo, Tiago e banco com `pm_santa`, cada um numa velocidade diferente. Personagem novo entra no `vozes.json`. O diretor (`cerebro/longo.js`) mostra na tela quem está falando. Depois da narração, ouça os trechos com nome, sigla e número; se a voz errar, escreva do jeito que se fala e narre de novo.
+4. **Estilos do guia como inserts:** escreva no **Texto na tela** do roteiro, com prefixo, e o diretor monta o insert. A amostra está em `cerebro/biblioteca_visual/estilos_guia.jpg`.
+   - `QUADRO: ✉️ ENVELOPE, 🏦 BANCO, ⭕ V?`: quadro de investigação, para o mistério da série.
+   - `MANCHETE: TEXTO | DATA: 12 ANOS ANTES`: arquivo de jornal, sempre com manchete escrita por nós e jornal fictício.
+   - `LINHA: R$ 30.000 > R$ 48.000`: infográfico de dinheiro (dívida e juros em vermelho, lucro em verde).
+   - `ROTA: 🏠 COZINHA > 🏭 FORNECEDOR > 🏢 CLIENTE`: mapa de rotas, para entregas e expansão.
+   - `TIRAS: FRASE / FRASE`: recorte de papel, para regra ou lição.
+   O guia tem mais 5 estilos que não combinam com a série e não se usam: cartoon de elenco (já é o nosso palito), batalha 3D, isométrico de época, espaço e o bonecos de palito "puro" de fundo branco. Número real na tela leva `fonte` no plano (rodapé "Fonte: …").
+5. **Revisão antes de publicar (prompt 11):** `bash cerebro/revisao.sh epNN` confere o formato (h264 1920x1080 30 fps), o volume (−14 LUFS, pico < −1 dBTP) e se os números da tela existem no roteiro, e gera as folhas de 10 em 10 s para o dono. O Claude olha só a folha por cena (`cerebro/conferir.sh`).
+6. **Pacote do YouTube (prompt 12):** `node cerebro/pacote.js epNN` gera `legenda.txt` (para a sincronização automática de legendas do YouTube), 3 Shorts de ~60 s com início e fim, a marcação de uso de IA (**Não**: animação não realista e voz que não imita pessoa real) e as fontes do `pesquisa.md`, que vão para o fim da descrição.
+7. **Música:** as trilhas são nossas, geradas por código e sem direitos de terceiros. Faixa da Biblioteca de áudio do YouTube só se o dono baixar e salvar em `musica/`, preferindo o filtro "Atribuição não é necessária".
+8. **Correção que se repete** (cor, pronúncia, tamanho de texto) vira regra anotada no `CLAUDE.md` ou neste arquivo, para não errar de novo.
+
+ e ciclo de melhoria (após cada render; sem API paga)
 - **Percepção:** `motor/percepcao/avaliar.sh epNN 40` → `episodios/epNN/build/avaliacao/` (quadros em `frames/` com `t=` e
   transcrição local em `report.md`). Usa o watch-skill (gAmUssA, MIT), transcrição whisper.cpp local, sem GPU e sem API.
   Pré-requisitos: `whisper-cli` em `~/.local/bin` e `modelos/ggml-base.bin` (ver `motor/percepcao/INSTALACAO.md`).

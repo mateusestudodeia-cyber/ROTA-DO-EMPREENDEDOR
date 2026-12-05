@@ -20,6 +20,54 @@ const emojiSvg=(ch,sz)=>`<text font-family="${EMOJI}" font-size="${sz}" text-anc
 // placar da dívida da série, 1,5x maior que o do v2 para ler no celular
 const placarG=(t0,t1,o)=>{const b=S2.placarCanto(t0,t1,o);return it(t0,t1,t=>`<g transform="scale(1.5)">${b.svg(t)}</g>`)};
 const G={
+  // ===== estilos do guia "Documentário animado no Claude Code" (01/12/2026), como INSERTS no nosso estilo =====
+  // Quadro de investigação: cortiça escura, polaroides com alfinete, barbante vermelho que se estica até cada peça nova (mistério da série)
+  investigacao:(g,t0,t1)=>it(t0,t1,t=>{const P=g.pecas||[], pos=[[560,330],[1360,300],[960,600],[520,700],[1400,690]];
+    let s=`<rect x="160" y="70" width="1600" height="760" rx="18" fill="#5A3B22" stroke="#2E1D10" stroke-width="16"/><rect x="160" y="70" width="1600" height="760" rx="18" fill="url(#cort)" opacity=".55"/>
+    <defs><pattern id="cort" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1.6" fill="#2E1D10"/><circle cx="10" cy="10" r="1.2" fill="#8A6542"/></pattern>
+    <radialGradient id="lum" cx=".5" cy=".1" r=".9"><stop offset="0" stop-color="#FFE9B0" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></radialGradient></defs>`;
+    P.forEach((pc,i)=>{if(i===0)return; const ti=t0+.15+i*.45, k=M.anim(t,ti-.3,.35,'freio'); if(t<ti-.3)return; const [x1,y1]=pos[i-1],[x2,y2]=pos[i];
+      s+=`<line x1="${x1}" y1="${y1-90}" x2="${(x1+(x2-x1)*k).toFixed(0)}" y2="${(y1-90+(y2-y1)*k).toFixed(0)}" stroke="#D3242C" stroke-width="7" stroke-linecap="round"/>`});
+    P.forEach((pc,i)=>{const ti=t0+.15+i*.45; if(t<ti)return; const e=M.popIcone(t,ti,.24), [x,y]=pos[i], r=[-5,4,-3,6,-4][i];
+      s+=`<g transform="translate(${x},${y}) rotate(${r}) scale(${e.toFixed(3)})"><rect x="-130" y="-150" width="260" height="290" fill="#F4F1E8" stroke="#000" stroke-opacity=".25" stroke-width="3"/>
+      <rect x="-110" y="-130" width="220" height="190" fill="#1D2B3A"/><g transform="translate(0,-35)">${emojiSvg(pc.icone||'❓',130)}</g>
+      <text y="112" font-family="Courier 10 Pitch,DejaVu Sans Mono,monospace" font-weight="bold" font-size="30" fill="#222" text-anchor="middle">${esc(pc.rotulo||'')}</text>
+      <circle cx="0" cy="-150" r="15" fill="#D3242C" stroke="#7A0F14" stroke-width="4"/></g>`});
+    return s+`<rect x="160" y="70" width="1600" height="760" rx="18" fill="url(#lum)"/>`}),
+  // Arquivo de jornal: manchete escrita pela narração (nunca copiada de jornal real), papel amarelado, carimbo de data, ilustração em meio-tom
+  jornal:(g,t0,t1)=>it(t0,t1,t=>{const k=M.anim(t,t0,.45,'pico'), rot=-8+8*k, e=.6+.4*M.ease('passa',M.cl((t-t0)/.45)), st=M.popIcone(t,t0+.55,.24);
+    const L=(g.manchete||'').split('|'); return `<defs><pattern id="mt" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="3.2" fill="#3A332A"/></pattern><mask id="mtm"><rect x="-300" y="40" width="600" height="300" fill="#fff"/></mask></defs>
+    <g transform="translate(960,490) rotate(${rot.toFixed(2)}) scale(${e.toFixed(3)})"><rect x="-720" y="-380" width="1440" height="760" fill="#EFE3C4" stroke="#B9A77E" stroke-width="4"/>
+    <text y="-300" font-family="DejaVu Serif" font-weight="bold" font-size="58" fill="#2A241C" text-anchor="middle" letter-spacing="6">${esc(g.jornal||'GAZETA DO BAIRRO')}</text>
+    <line x1="-680" y1="-270" x2="680" y2="-270" stroke="#2A241C" stroke-width="5"/><line x1="-680" y1="-258" x2="680" y2="-258" stroke="#2A241C" stroke-width="2"/>
+    ${L.map((l,i)=>`<text y="${-170+i*108}" font-family="DejaVu Serif" font-weight="bold" font-size="${L.length>1?92:104}" fill="#17130E" text-anchor="middle">${esc(l.trim())}</text>`).join('')}
+    <g transform="translate(-380,${L.length>1?170:120})"><rect x="-230" y="-120" width="460" height="260" fill="#D9CBA6"/>${(g.icone||'📰')?`<g opacity=".85">${emojiSvg(g.icone||'📰',200)}</g><rect x="-230" y="-120" width="460" height="260" fill="url(#mt)" opacity=".35"/>`:''}</g>
+    ${[0,1,2,3,4,5].map(i=>`<rect x="-60" y="${(L.length>1?60:20)+i*44}" width="${i===5?420:700}" height="18" fill="#B5A684"/>`).join('')}</g>
+    ${g.data?`<g transform="translate(1430,700) rotate(-12) scale(${st.toFixed(3)})"><rect x="-210" y="-52" width="420" height="104" rx="10" fill="none" stroke="#C8232B" stroke-width="9"/><text y="22" font-family="${FONTE}" font-size="66" fill="#C8232B" text-anchor="middle">${esc(g.data)}</text></g>`:''}`}),
+  // Infográfico de dinheiro: linha que se desenha, verde pra alta e vermelho pra queda, valor final contando, fonte no rodapé
+  linha:(g,t0,t1)=>it(t0,t1,t=>{const V=g.valores||[1,2], n=V.length, mx=Math.max(...V), mn=Math.min(0,...V), W=1300, H=500, x0=310, y0=760;
+    const k=M.anim(t,t0+.1,Math.min(1.4,(t1-t0)*.6),'pico_suave'), cor=g.cor?(COR[g.cor]||g.cor):(V[n-1]>=V[0]?COR.verd:COR.verm), pts=V.map((v,i)=>[x0+i*W/(n-1),y0-(v-mn)/(mx-mn||1)*H]);
+    let len=0;for(let i=1;i<n;i++)len+=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]);
+    const vi=Math.min(n-1,Math.floor(k*(n-1))), vv=V[0]+(V[n-1]-V[0])*k;
+    return `<g opacity=".35">${[0,1,2,3,4].map(i=>`<line x1="${x0}" y1="${y0-i*H/4}" x2="${x0+W}" y2="${y0-i*H/4}" stroke="${COR.borda}" stroke-width="2"/>`).join('')}</g>
+    <polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="${cor}" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="${len.toFixed(0)}" stroke-dashoffset="${(len*(1-k)).toFixed(0)}"/>
+    ${pts.map((p,i)=>i<=vi?`<circle cx="${p[0]}" cy="${p[1]}" r="16" fill="${cor}" stroke="#fff" stroke-width="5"/>${g.rotulos?`<text x="${p[0]}" y="${y0+60}" font-family="${FONTE}" font-size="44" fill="#fff" text-anchor="middle">${esc(g.rotulos[i])}</text>`:''}`:'').join('')}
+    <text x="960" y="190" font-family="${FONTE}" font-size="130" fill="${cor}" text-anchor="middle" stroke="${COR.tinta}" stroke-width="12" paint-order="stroke">${esc((g.pre||'')+Math.round(vv).toLocaleString('pt-BR')+(g.suf||''))}</text>`}),
+  // Mapa antigo e rotas: pergaminho, linha tracejada vermelha avançando entre pontos que acendem (expansão, entregas, filiais)
+  mapa:(g,t0,t1)=>it(t0,t1,t=>{const P=g.pontos||[], k=M.anim(t,t0+.2,Math.min(1.6,(t1-t0)*.7),'geo');
+    let s=`<rect x="200" y="90" width="1520" height="740" rx="30" fill="#E8D7A8" stroke="#8A6B3A" stroke-width="10"/><g opacity=".18">${[...Array(9)].map((_,i)=>`<circle cx="${300+i*170}" cy="${150+(i*97)%600}" r="${40+(i*37)%70}" fill="#8A6B3A"/>`).join('')}</g>
+    <g transform="translate(1600,210)" opacity=".7"><circle r="60" fill="none" stroke="#5A4426" stroke-width="4"/><path d="M0,-80 L12,0 L0,80 L-12,0Z" fill="#5A4426"/><path d="M-80,0 L0,12 L80,0 L0,-12Z" fill="#5A4426" opacity=".6"/></g>`;
+    for(let i=1;i<P.length;i++){const a=P[i-1],b=P[i],seg=M.cl(k*(P.length-1)-(i-1)); if(seg<=0)continue;
+      s+=`<line x1="${a.x}" y1="${a.y}" x2="${(a.x+(b.x-a.x)*seg).toFixed(0)}" y2="${(a.y+(b.y-a.y)*seg).toFixed(0)}" stroke="#B3202A" stroke-width="9" stroke-dasharray="26 18" stroke-linecap="round"/>`}
+    P.forEach((p,i)=>{const on=k*(P.length-1)>=i-.02, e=on?M.popIcone(t,t0+.2+i*Math.min(1.6,(t1-t0)*.7)/Math.max(1,P.length-1),.24):0;
+      s+=`<g transform="translate(${p.x},${p.y}) scale(${e.toFixed(3)})"><circle r="46" fill="#F6E7BE" stroke="#B3202A" stroke-width="7"/>${emojiSvg(p.icone||'📍',58)}<text y="94" font-family="DejaVu Serif" font-style="italic" font-weight="bold" font-size="40" fill="#3A2A14" text-anchor="middle">${esc(p.rotulo||'')}</text></g>`});
+    return s}),
+  // Recorte de papel: frases em tiras de cartolina coladas com fita, entram deslizando e balançam 2 graus ao parar
+  tiras:(g,t0,t1)=>it(t0,t1,t=>{const L=g.linhas||[g.texto], cs=['#F6EFD9','#F2C14E','#E9F1E0'];
+    return L.map((l,i)=>{const ti=t0+i*.3; if(t<ti)return ''; const k=M.anim(t,ti,.4,'freio'), bal=2*Math.sin((t-ti)*9)*Math.exp(-(t-ti)*3.5), w=Math.min(1500,l.length*58+140), y=440-(L.length-1)*95+i*190;
+      return `<g transform="translate(${(960-(1-k)*1400).toFixed(0)},${y}) rotate(${((i%2?1.5:-1.5)+bal).toFixed(2)})"><rect x="${-w/2+8}" y="-62" width="${w}" height="140" fill="#000" opacity=".25"/>
+      <rect x="${-w/2}" y="-70" width="${w}" height="140" fill="${(g.cores&&g.cores[i])?(COR[g.cores[i]]||g.cores[i]):cs[i%3]}"/><rect x="${-w/2-30}" y="-88" width="110" height="38" fill="#FFF8D6" opacity=".75" transform="rotate(-20 ${-w/2+25} -70)"/>
+      <text y="26" font-family="${FONTE}" font-size="86" fill="#1A1A1A" text-anchor="middle">${esc(l)}</text></g>`}).join('')}),
   // texto grande (conta, citação, cláusula): linhas entram uma a uma com "freio"; cor por linha opcional
   frase:(g,t0,t1)=>it(t0,t1,t=>{const L=g.linhas||[g.texto], n=L.length, sz=g.tam||Math.min(n>2?96:130,Math.floor(1700/(.47*Math.max(...L.map(l=>l.length))))), y0=440-(n-1)*sz*.62;
     return L.map((l,i)=>{const ti=t0+i*.28, k=M.anim(t,ti,.32,'freio'), e=M.popIcone(t,ti,.24); if(t<ti)return '';
@@ -98,6 +146,7 @@ function montar(plano,{ini,fim}){
         a.fixos.push(it(t0,t1,t=>{const u=t-t0, prog=u<.9?M.ease('pico',u/.9):1-(1-d/tot)*M.anim(t,t0+.9,.5,'freio');
           return `<g transform="translate(960,420)">${S2.anel(0,0,250,Math.max(.03,prog),{cor:COR.azul,n:72,larg:26})}<text y="-105" font-family="${FONTE}" font-size="76" fill="${COR.azul}" text-anchor="middle">${esc(p.rotulo||'DIA')}</text><text y="125" font-family="${FONTE}" font-size="220" fill="#FFFFFF" text-anchor="middle">${d}</text><text y="330" font-family="${FONTE}" font-size="70" fill="${COR.amar}" text-anchor="middle">${p.sub?esc(p.sub):Math.max(1,Math.round(prog*tot))+'/'+tot}</text></g>`}));
       } else if(p.grafico&&G[p.grafico.tipo]) a.fixos.push(G[p.grafico.tipo](p.grafico,t0+.05,t1));
+      if(p.fonte) a.fixos.push(it(t0,t1,()=>`<text x="960" y="1050" font-family="DejaVu Sans" font-size="24" fill="#FFFFFF" opacity=".75" text-anchor="middle">Fonte: ${esc(p.fonte)}</text>`));
       if(p.selo) a.fixos.push(S2.selo(p.selo,960,110,t0+.1,t1,{bg:'#0B3B6D',cor:'#FFFFFF',borda:COR.amar,sz:64}));
       if(p.placar) a.fixos.push(placarG(t0,t1,p.placar));
       cenas.push(a);

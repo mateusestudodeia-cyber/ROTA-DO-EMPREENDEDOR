@@ -32,8 +32,15 @@ if VOZ in PIPER_MODELOS:
         buf.seek(0); a,sr=sf.read(buf,dtype='float32'); return a,sr
 else:
     k=Kokoro('/home/user/estudio/modelos/kokoro-v1.0.onnx','/home/user/estudio/modelos/voices-v1.0.bin')
-    def gera(txt,speed):
-        return k.create(txt,voice='pm_alex',speed=speed,lang='pt-br')
+    def gera(txt,speed,voz='pm_alex'):
+        return k.create(txt,voice=voz,speed=speed,lang='pt-br')
+# vozes por personagem (canal/vozes.json): no roteiro, [VOZ: nome] antes do travessão da fala. Narrador = pm_alex.
+VOZES=json.load(open('/home/user/estudio/canal/vozes.json',encoding='utf-8')) if os.path.exists('/home/user/estudio/canal/vozes.json') else {}
+def voz_de(seg):
+    m=re.search(r'\[VOZ:\s*([^\]]+)\]',seg); c=VOZES.get(m.group(1).strip().lower(),{}) if m else {}
+    return c.get('voz','pm_alex'), c.get('vel',1.0)
+def quem_de(seg):
+    m=re.search(r'\[VOZ:\s*([^\]]+)\]',seg); return m.group(1).strip().lower() if m else None
 tl=[]; t=0.0; SR=24000
 for ci,bloco in enumerate(cenas,1):
     m=re.search(r'\*\*Narração\*\*\n((?:> .*\n?)+)',bloco)
@@ -51,7 +58,7 @@ for ci,bloco in enumerate(cenas,1):
         if DIN and len(limpo.split())>22: print(f'AVISO clareza: cena {ci} trecho com {len(limpo.split())} palavras (ideal ≤ 18): '+limpo[:60])
         if limpo:
             fala=limpo.startswith('—'); falado=limpo.lstrip('— ').replace('…','...')
-            sp=max(.8,min(1.2,vel*(1.03 if fala else 1)))
+            vz,vm=voz_de(seg); sp=max(.8,min(1.25,vel*(1.03 if fala else 1)*vm))
             # respiro: trecho longo (> 18 palavras) é dito em frases com 0,22 s entre elas, sem mudar a numeração dos trechos
             frases=re.split(r'(?<=[.!?…])\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇ—"])',falado) if len(falado.split())>18 else [falado]
             blocos=[];buf=''
@@ -61,13 +68,13 @@ for ci,bloco in enumerate(cenas,1):
             if buf: blocos.append(buf)
             pedacos=[]
             for b in blocos:
-                a,sr=gera(b,sp); nz=np.where(np.abs(a)>.01)[0]
+                a,sr=(gera(b,sp,vz) if not FABER and VOZ not in PIPER_MODELOS else gera(b,sp)); nz=np.where(np.abs(a)>.01)[0]
                 if len(nz): a=a[max(0,nz[0]-240):nz[-1]+2400]
                 pedacos+= [a,np.zeros(int(RESPIRO*sr),dtype=a.dtype)]
             a=np.concatenate(pedacos[:-1])
             nz=np.where(np.abs(a)>.01)[0]; a=a[max(0,nz[0]-240):nz[-1]+2400] if len(nz) else a  # apara silêncio das pontas
             p=f'{out}/audio/c{ci:02d}_{i:02d}.wav'; sf.write(p,a,sr); d=len(a)/sr
-            tl.append(dict(cena=ci,i=i,texto=limpo.replace('—','').strip() if not fala else limpo,ini=round(t,3),fim=round(t+d,3),enfase='ÊNFASE' in seg,arquivo=p))
+            tl.append(dict(cena=ci,i=i,quem=quem_de(seg),texto=limpo.replace('—','').strip() if not fala else limpo,ini=round(t,3),fim=round(t+d,3),enfase='ÊNFASE' in seg,arquivo=p))
             t+=d; i+=1
         t+=pausa
     t+=GAP_CENA

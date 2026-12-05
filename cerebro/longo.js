@@ -52,6 +52,14 @@ const SELO_RE=/^(SEGUNDA|TERÇA|QUARTA|QUINTA|SEXTA|SÁBADO|DOMINGO|UMA TERÇA|\
 const fmt=n=>n.toLocaleString('pt-BR');
 const quebra=(s,max=20)=>{const w=s.replace(/R\$ /g,'R$\u00A0').replace(/ ([=÷×→])/g,'\u00A0$1').split(' '),L=[];let l='';for(const x of w){if((l+' '+x).trim().length>max&&l){L.push(l);l=x}else l=(l+' '+x).trim()}if(l)L.push(l);return L};
 function grafico(item){const it=item.replace(/^"|"$/g,''), up=norm(it), nums=numItem(it);
+  // estilos do guia do documentário, por prefixo no "Texto na tela" do roteiro
+  let m;
+  if((m=it.match(/^MANCHETE:\s*(.*?)(?:\s*\|\s*DATA:\s*(.*))?$/i))) return {grafico:{tipo:'jornal',manchete:quebra(m[1],22).join('|'),data:m[2]||''}};
+  if((m=it.match(/^QUADRO:\s*(.*)$/i))) return {grafico:{tipo:'investigacao',pecas:m[1].split(',').map(x=>{const q=x.trim().split(/\s+/);return {icone:q[0],rotulo:q.slice(1).join(' ')}})}};
+  if((m=it.match(/^LINHA:\s*(.*)$/i))){const V=m[1].split('>').map(x=>numItem(x)[0]||0);return {grafico:{tipo:'linha',valores:V,pre:/R\$/.test(m[1])?'R$ ':'',cor:/divida|juros|prejuizo|perda/.test(up)?'verm':null}}}
+  if((m=it.match(/^ROTA:\s*(.*)$/i))){const P=m[1].split('>').map(x=>x.trim().split(/\s+/)),n=P.length;
+    return {grafico:{tipo:'mapa',pontos:P.map((q,i)=>({icone:q[0],rotulo:q.slice(1).join(' '),x:Math.round(380+i*1160/Math.max(1,n-1)),y:i%2?330:620}))}}}
+  if((m=it.match(/^TIRAS:\s*(.*)$/i))) return {grafico:{tipo:'tiras',linhas:m[1].split('/').map(x=>x.trim())}};
   const ms=item.match(/^MISSÃO\s*(\d+):\s*(.*)$/i); if(ms) return {titulo:`MISSÃO ${ms[1]}`,grafico:{tipo:'frase',linhas:quebra(ms[2],18)}};
   if(/^calendario/.test(up)) return {grafico:{tipo:'calendario',titulo:'DIA A DIA',dia:1}};
   if(/→/.test(it)&&nums.length===2&&/r\$/i.test(it)) return {grafico:{tipo:'contador',de:nums[0],ate:nums[1],pre:'R$ ',cor:'verm'}};
@@ -63,25 +71,31 @@ function grafico(item){const it=item.replace(/^"|"$/g,''), up=norm(it), nums=num
 
 // ---------- decupagem ----------
 const falas=TL.falas.slice().sort((a,b)=>a.ini-b.ini);
+// casa cada "Texto na tela" com uma fala da cena: 1º pelo número ou palavra forte, na ordem; o que sobrar vai para as falas livres, espalhado
+const ITEM=new Map();
+for(const C of Object.values(CENAS)){const ks=falas.map((f,k)=>f.cena===C.n?k:-1).filter(k=>k>=0); if(!ks.length)continue; const usados=new Set(); let desde=0;
+  C.itens.forEach((x,j)=>{if(SELO_RE.test(x))return; const xn=numItem(x), pref=/^(QUADRO|LINHA|MANCHETE|ROTA|TIRAS):/i.test(x), xw=norm(x.replace(/^[A-ZÇÃ]+:\s*/,'').replace(/\|\s*DATA:.*$/i,'')).replace(/[^a-z\s]/g,' ').split(/\s+/).filter(w=>w.length>=5);
+    for(let q=pref?0:desde;q<ks.length;q++){const k=ks[q]; if(ITEM.has(k))continue; const tt=norm(falas[k].texto), nn=numeros(falas[k].texto);
+      if(xn.some(v=>nn.includes(v))||xw.some(w=>tt.includes(w))){ITEM.set(k,j);usados.add(j);if(!pref)desde=q+1;return}}});
+  const sobra=C.itens.map((x,j)=>j).filter(j=>!usados.has(j)&&!SELO_RE.test(C.itens[j])), livres=ks.filter(k=>!ITEM.has(k));
+  sobra.forEach((j,q)=>{const k=livres[Math.min(livres.length-1,Math.floor((q+.5)*livres.length/sobra.length))]; if(k!==undefined&&!ITEM.has(k))ITEM.set(k,j)})}
 const planos=[]; let movI=0;
 const MOVS=['dolly','pan','sobe','dolly','orbita'];
-const ordemItens={}; // itens de cada cena já usados
 falas.forEach((f,k)=>{const C=CENAS[f.cena]||{itens:[],vis:'',emo:''}, fim=k+1<falas.length?falas[k+1].ini:TL.duracao, d=fim-f.ini, n=Math.max(1,Math.round(d/SHOT));
   const t=norm(f.texto), nums=numeros(f.texto);
   // casa um "Texto na tela" da cena com esta fala (mesmo número ou palavra forte), na ordem do roteiro
-  const usados=ordemItens[f.cena]||(ordemItens[f.cena]=new Set()); let item=null;
-  for(const [j,x] of C.itens.entries()){ if(usados.has(j)||SELO_RE.test(x)) continue; const xn=numItem(x), xw=norm(x).replace(/[^a-z\s]/g,' ').split(/\s+/).filter(w=>w.length>=5);
-    if(xn.some(v=>nums.includes(v))||xw.some(w=>t.includes(w))){item=j;break} }
-  if(item!==null) usados.add(item);
+  const item=ITEM.has(k)?ITEM.get(k):null;
   const selo=C.itens.find(x=>SELO_RE.test(x)), primeiraDaCena=!falas[k-1]||falas[k-1].cena!==f.cena;
-  const outro=achar(ELENCO,t), exprF=achar(EXPR,t)||EMO_SC[norm(C.emo).split(/\s|→/)[0]]||'neutro', emo=achar(EMOJI,t);
+  const FIG=['lucia','henrique','bia','tiago','marcao','jairo','rosa','motoboy','pai'];
+  const falante=f.quem&&f.quem!=='carlos'&&FIG.includes(f.quem)?f.quem:null; // quem fala (tag [VOZ:] do roteiro)
+  const outro=falante||achar(ELENCO,t), exprF=achar(EXPR,t)||EMO_SC[norm(C.emo).split(/\s|→/)[0]]||'neutro', emo=achar(EMOJI,t);
   const cen=lugar(C.vis), noite=/noite|madrugada/.test(norm(C.vis));
   const base=()=>({tipo:'personagem',quem:'carlos',expr:exprF,cenario:cen,luz:noite?'noite':'dia',mov:MOVS[movI++%MOVS.length]});
   for(let s=0;s<n;s++){const t0=f.ini+s*d/n, t1=f.ini+(s+1)*d/n; let p;
     const infoAqui=item!==null&&(n===1||s===1);
     if(infoAqui) p={tipo:'info',...grafico(C.itens[item])};
     else if(s>=1&&emo&&!item&&s===1) p={tipo:'info',grafico:{tipo:'icone',icone:emo,tam:320}};
-    else {p=base(); if(outro&&outro!=='carlos'){ if(s%2===0){p.com=outro;p.expr2=s===0?'neutro':exprF} else {p.quem=outro;p.expr=exprF==='animado'?'feliz':'neutro'} }
+    else {p=base(); if(falante&&s===0){p.quem=falante;p.expr=achar(EXPR,t)||'falando'} else if(outro&&outro!=='carlos'){ if(s%2===0){p.com=outro;p.expr2=s===0?'neutro':exprF} else {p.quem=outro;p.expr=exprF==='animado'?'feliz':'neutro'} }
       else if(emo&&s===0&&n===1) p.icone=emo;
       if(s>0) p.expr=p.expr==='neutro'?'pensativo':p.expr; }
     if(primeiraDaCena&&s===0&&selo&&p.tipo==='personagem') p.selo=selo;
