@@ -38,6 +38,7 @@ nw = [len(s.split()) for s in frases]
 media = sum(nw) / max(1, len(nw)); longas = sum(1 for x in nw if x > 20) / max(1, len(nw))
 info.append(f'narração total: {total} palavras; frases: {len(frases)}; média {media:.1f} palavras/frase; {longas*100:.0f}% acima de 20 palavras')
 if not 1200 <= total <= 2000: fails.append(f'narração com {total} palavras (esperado 1.200–2.000)')
+elif total < 1650: warns.append(f'narração com {total} palavras: o dono quer episódios de ~10 min (1.700–1.800 palavras)')
 if media > 15: fails.append(f'frase média de {media:.1f} palavras (máx. 15; ideal ≤ 12)')
 if longas > .15: fails.append(f'{longas*100:.0f}% das frases com mais de 20 palavras (máx. 15%)')
 drama = len(re.findall(r'\[PAUSA DRAMÁTICA\]', md))

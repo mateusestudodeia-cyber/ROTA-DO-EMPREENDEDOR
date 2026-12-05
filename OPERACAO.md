@@ -97,12 +97,21 @@ Modelo vivo do estilo v2 (cartão, missão, selo, relógio, checklist): `canal/e
   5. Nada solto: personagem, objeto ou número explicado na hora em que aparece; no máximo 1 número por frase.
   6. A cada ~2 min o narrador relembra onde estamos ("Lembra: …").
   7. Teste: cada cena cabe em "o Carlos quer X, mas Y, então Z".
-- Meta: ~1.600 palavras de narração (≈ 9 min no modo dinâmico, que vale para todos os episódios).
+- Meta (dono, 05/12/2026): **episódio de ~10 min = 1.700 a 1.800 palavras de narração** (o ritmo v2 do Kokoro é ~175 palavras/min). Nunca episódio curto: o formato do canal é a série longa, 2 por semana.
+- **Motor da série (dono):** em todo episódio o Carlos tenta um jeito novo de ganhar mais dinheiro para pagar a dívida e crescer, rumo a ficar rico. O episódio mostra a tentativa, o erro, a conta conferida e o placar mudando (`canal/placar.json`).
+- **Fórmulas de roteiro (guia dos 11 agentes, igual ao cérebro):** o roteiro longo também segue GANCHO (teaser, até 30 s, com a fórmula escolhida entre 3 opções) → PROMESSA (a pergunta do episódio, dita em voz alta) → 3 a 5 BLOCOS (os atos; cada um abre com uma frase que renova a curiosidade) → CHAMADA (próximo episódio) → FECHO (lição em missões + checklist). Sem travessão na narração, sem promessa de ganho ao público, número real com fonte.
 - Atualize `canal/personagem.json` (seção `episodios`) com o resumo dos 2 novos.
 
 ### 4.3 Vídeos (para cada episódio)
 1. `motor/r.sh python motor/narrar_ep.py epNN` (voz **Kokoro pm_alex**, padrão do canal). Para usar outra voz: `VOZ=faber motor/r.sh python motor/narrar_ep.py epNN` (Piper, CC0; também `cadu`, `jeff`). Modelos Piper em `modelos/piper/`.
-2. Escreva `episodios/epNN/cenas.js` (veja `episodios/ep02/cenas.js` como modelo; use `T(c,i)` para sincronizar com a fala).
+2. **CENAS PELO CÉREBRO DO ESTILO (padrão a partir do EP03, aprovado pelo dono em 05/12/2026):** depois da narração, rode
+   `node cerebro/longo.js epNN`. Ele lê o roteiro e o `build/timeline.json` e gera `plano.json` + `cenas.js` no estilo validado da biblioteca
+   (`cerebro/biblioteca_visual/*.jpg`, skill `estilo-rota`): planos de ~2,2 s, Carlos 2D no cenário 3D (cozinha/quarto; outros lugares na grade azul),
+   infográficos a partir do **Texto na tela** do roteiro (contador, conta, citação, calendário, missões, checklist), placar da dívida, abertura "EPISÓDIO N"
+   e chamada "PRÓXIMO EP." no fim. Por isso o **Texto na tela** de cada cena deve listar os números e frases exatamente como devem aparecer, separados por " · ".
+   Ajuste fino sem código: `episodios/epNN/direcao.json` com `{"CENA.FALA": {campos do plano}}` (ex.: `{"5.3": {"expr":"triste"}}`); rode o `longo.js` de novo.
+   O `cenas.js` escrito à mão (abaixo, modelo do EP02) fica só como alternativa quando o dono pedir:
+   Escreva `episodios/epNN/cenas.js` (veja `episodios/ep02/cenas.js` como modelo; use `T(c,i)` para sincronizar com a fala).
    Use só `biblioteca/` (personagens.js, cenarios.js, objetos.js, **efeitos.js**). Novos objetos → `biblioteca/cenarios.js`.
    Novo efeito sonoro: `earshot make "descrição" -o sfx/nome.wav`.
    **DINAMISMO (obrigatório, público com atenção curta):**
@@ -161,7 +170,7 @@ O render liga o estilo v2 sozinho para `epNN` com NN ≥ 3 (`ESTILO=v1|v2` forç
    - Legendas automáticas embaixo; trechos marcados com [ÊNFASE] saem em amarelo.
    - Textos e balões nunca cortados na borda nem cobrindo rostos (confira na contact sheet).
    - Final de todo episódio: cartão "PRÓXIMO EP." no canto, com o dia (terça/quinta).
-3. QA antes do render: `motor/r.sh node motor/render.js epNN --quadros t1,t2,…` (2 quadros por cena) → contact sheet 4x4 a 480x270
+3. QA antes do render: `motor/r.sh node motor/render.js epNN --quadros t1,t2,…` (16 quadros espalhados; com o cérebro, compare com `cerebro/biblioteca_visual/*.jpg`) — e depois do render `bash cerebro/conferir.sh epNN` (1 quadro por cena) → contact sheet 4x4 a 480x270
    (`motor/r.sh ffmpeg -loglevel error … tile=4x4`). Olhe só a contact sheet; corrija sobreposições e textos cortados.
 4. `motor/r.sh ./motor/produzir.sh epNN` (o próprio script já passa cada etapa pelo RTK) → `episodios/epNN/epNN.mp4`. Confira duração e volume (−14 LUFS ±1).
 5. Thumbnail: nova entrada em `motor/thumb.js`; `motor/r.sh node motor/thumb.js epNN`. Regras (pesquisa: emoção forte na thumb
@@ -203,7 +212,7 @@ O render liga o estilo v2 sozinho para `epNN` com NN ≥ 3 (`ESTILO=v1|v2` forç
 
 ### 4.3a Elementos novos e cenário 3D (05/12/2026)
 - **Elementos 2D** em `biblioteca/serie.js` (da referência `biblioteca/referencias/dia1_30dias/`): `etiquetaRiscada`, `cardBarras`, `calendario`, `proibido`, `zzz`, `bolhas`, `noite` (o mesmo cenário à noite), `pop`. Expressões novas em `biblioteca/personagens.js`: `dormindo`, `exausto` (olheiras), `preocupado`, `animado` e `confiante` (bochechas). Use onde a cena pedir.
-- **Cenário 3D com personagens 2D por cima** (`biblioteca/cenario3d.js`, three.js 0.158 MIT em `biblioteca/vendor/`): na cena, `fundo3d:{cena:'cozinha'|'quarto', mov:'dolly'|'pan'|'orbita'|'sobe'|'parado', luz:'dia'|'noite'}`; ponha uma sombra (elipse escura) sob cada personagem. Exemplo: `episodios/demo3d/`. Custa ~0,24 s por quadro (cerca de 20 min a mais por episódio com 3 workers). **Opcional: só entra na produção quando o dono aprovar o demo.**
+- **Cenário 3D com personagens 2D por cima** (`biblioteca/cenario3d.js`, three.js 0.158 MIT em `biblioteca/vendor/`): na cena, `fundo3d:{cena:'cozinha'|'quarto', mov:'dolly'|'pan'|'orbita'|'sobe'|'parado', luz:'dia'|'noite'}`; ponha uma sombra (elipse escura) sob cada personagem. Exemplo: `episodios/demo3d/`. Custa ~0,24 s por quadro (cerca de 20 min a mais por episódio com 3 workers). **Aprovado pelo dono em 05/12/2026: padrão em todos os episódios, via `cerebro/longo.js`.** Render de um episódio de ~8–10 min: ~25–35 min com 3 workers.
 
 ### 4.3b Camada de edição profissional (HyperFrames) — OPCIONAL, animação e edição lado a lado
 Por padrão o render do motor já desenha tudo (v2). A camada HyperFrames troca o desenho de textos de destaque, contadores, legenda e marca por HTML+GSAP, mais nítido e animado.

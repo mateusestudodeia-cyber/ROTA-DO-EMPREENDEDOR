@@ -17,7 +17,14 @@ const emoji=(ch,x,y,sz,t0,t1,{flutua=true,sem=0}={})=>it(t0,t1,t=>{const k=M.pop
 const emojiSvg=(ch,sz)=>`<text font-family="${EMOJI}" font-size="${sz}" text-anchor="middle" dominant-baseline="central">${ch}</text>`;
 
 // ---------- gráficos de infográfico (todos com curva da casa) ----------
+// placar da dívida da série, 1,5x maior que o do v2 para ler no celular
+const placarG=(t0,t1,o)=>{const b=S2.placarCanto(t0,t1,o);return it(t0,t1,t=>`<g transform="scale(1.5)">${b.svg(t)}</g>`)};
 const G={
+  // texto grande (conta, citação, cláusula): linhas entram uma a uma com "freio"; cor por linha opcional
+  frase:(g,t0,t1)=>it(t0,t1,t=>{const L=g.linhas||[g.texto], n=L.length, sz=g.tam||Math.min(n>2?96:130,Math.floor(1700/(.47*Math.max(...L.map(l=>l.length))))), y0=440-(n-1)*sz*.62;
+    return L.map((l,i)=>{const ti=t0+i*.28, k=M.anim(t,ti,.32,'freio'), e=M.popIcone(t,ti,.24); if(t<ti)return '';
+      const cor=(g.cores&&g.cores[i])?(COR[g.cores[i]]||g.cores[i]):(/\d/.test(l)?COR.amar:'#FFFFFF');
+      return `<g transform="translate(960,${(y0+i*sz*1.24+(1-k)*30).toFixed(1)}) scale(${e.toFixed(3)})"><text font-family="${FONTE}" font-size="${sz}" text-anchor="middle" dominant-baseline="central" fill="${cor}" stroke="${COR.tinta}" stroke-width="14" paint-order="stroke">${esc(l)}</text></g>`}).join('')}),
   // anel que se preenche + número no meio (ex.: "7 A 9" / "HORAS"); icone opcional no topo
   anel:(g,t0,t1)=>it(t0,t1,t=>{const k=M.anim(t,t0+.1,1.1,'pico')*(g.prog??1), e=M.popIcone(t,t0,.24), r=200;
     const L=2*Math.PI*r; return `<g transform="translate(960,430) scale(${e.toFixed(3)})"><circle r="${r}" fill="none" stroke="#163B66" stroke-width="34"/>
@@ -65,26 +72,34 @@ function montar(plano,{ini,fim}){
   // cores pedidas no plano para palavras da legenda (o render consulta global.__CORES_EXTRA)
   global.__CORES_EXTRA=Object.assign(global.__CORES_EXTRA||{},...P.map(p=>p.cores||{}));
   let ultimoPers=0;
-  P.forEach((p,i)=>{const c=i+1, t0=ini(c), t1=fim(c);
+  P.forEach((p,i)=>{const c=i+1, t0=p.t0??ini(c), t1=p.t1??fim(c);
     if(p.tipo==='personagem'){
       // mesmo cenário 3D, luz de dia ou de noite; câmera quase parada (a referência corta seco; o 3D só "respira")
       const movs=['dolly','pan','sobe','dolly'], mov=p.mov||movs[ultimoPers++%movs.length];
-      const a={t0,t1,itens:[],fixos:[],sfx:[],fundo3d:{cena:p.cenario||cen3d,mov,luz:p.luz||'dia',forca:p.forca??.35}};
-      const expr=p.expr||'neutro', x=p.x??(p.icone||p.etiqueta||p.objeto?760:960), s=p.escala||1.85;
+      const cen=p.cenario||cen3d, grade=cen==='grade';
+      const a=grade?{t0,t1,itens:[],fixos:[],sfx:[],fundo:COR.grade,fundoAnimado:{cor:'rgba(110,170,255,.13)',esp:72,vx:10,vy:6},chao:null}
+                   :{t0,t1,itens:[],fixos:[],sfx:[],fundo3d:{cena:cen,mov,luz:p.luz||'dia',forca:p.forca??.35}};
+      const expr=p.expr||'neutro', x=p.x??(p.com?680:(p.icone||p.etiqueta||p.objeto?760:960)), s=p.escala||(p.com?1.6:1.85);
+      if(p.com){const x2=x+560; a.itens.push({tipo:'svg',t0,t1,anim:'none',svg:`<ellipse cx="${x2}" cy="918" rx="200" ry="32" fill="#000" opacity=".22"/>`});
+        a.itens.push({tipo:'fig',quem:p.com,x:x2,y:910,s,t0,anim:'none',espelhar:true,estados:[{t:0,pose:p.pose2||POSE[p.expr2]||'em_pe',expr:p.expr2||'neutro'}]})}
       a.itens.push({tipo:'svg',t0,t1,anim:'none',svg:`<ellipse cx="${x}" cy="918" rx="230" ry="36" fill="#000" opacity=".22"/>`});
       a.itens.push({tipo:'fig',quem:p.quem||quem,x,y:910,s,t0,anim:'none',estados:[{t:0,pose:p.pose||POSE[expr]||'em_pe',expr}]});
       if(expr==='dormindo') a.fixos.push(S2.zzz(x+170,330,t0,t1));
       if(p.etiqueta) a.fixos.push(S2.etiquetaRiscada(p.etiqueta,x+430,250,t0+.15,t1));
-      if(p.icone) a.fixos.push(emoji(p.icone,x+520,520,260,t0+.12,t1,{sem:i}));
+      if(p.icone&&!p.com) a.fixos.push(emoji(p.icone,x+520,520,260,t0+.12,t1,{sem:i}));
+      if(p.icone&&p.com) a.fixos.push(emoji(p.icone,960,230,200,t0+.12,t1,{sem:i}));
       if(p.selo) a.fixos.push(S2.selo(p.selo,960,110,t0+.1,t1,{bg:'#0B3B6D',cor:'#FFFFFF',borda:COR.amar,sz:64}));
+      if(p.placar) a.fixos.push(placarG(t0,t1,p.placar));
       cenas.push(a);
     } else { // infográfico na grade azul-marinho animada
       const a={t0,t1,itens:[],fixos:[],sfx:[],fundo:COR.grade,fundoAnimado:{cor:'rgba(110,170,255,.13)',esp:72,vx:10,vy:6},chao:null};
       if(p.titulo) a.fixos.push(texto(p.titulo,960,120,96,COR.amar,t0));
       if(p.tipo==='abertura'){const d=p.dia||1, tot=p.total||30;
         a.fixos.push(it(t0,t1,t=>{const u=t-t0, prog=u<.9?M.ease('pico',u/.9):1-(1-d/tot)*M.anim(t,t0+.9,.5,'freio');
-          return `<g transform="translate(960,420)">${S2.anel(0,0,250,Math.max(.03,prog),{cor:COR.azul,n:72,larg:26})}<text y="-105" font-family="${FONTE}" font-size="76" fill="${COR.azul}" text-anchor="middle">${esc(p.rotulo||'DIA')}</text><text y="125" font-family="${FONTE}" font-size="220" fill="#FFFFFF" text-anchor="middle">${d}</text><text y="330" font-family="${FONTE}" font-size="70" fill="${COR.amar}" text-anchor="middle">${Math.max(1,Math.round(prog*tot))}/${tot}</text></g>`}));
+          return `<g transform="translate(960,420)">${S2.anel(0,0,250,Math.max(.03,prog),{cor:COR.azul,n:72,larg:26})}<text y="-105" font-family="${FONTE}" font-size="76" fill="${COR.azul}" text-anchor="middle">${esc(p.rotulo||'DIA')}</text><text y="125" font-family="${FONTE}" font-size="220" fill="#FFFFFF" text-anchor="middle">${d}</text><text y="330" font-family="${FONTE}" font-size="70" fill="${COR.amar}" text-anchor="middle">${p.sub?esc(p.sub):Math.max(1,Math.round(prog*tot))+'/'+tot}</text></g>`}));
       } else if(p.grafico&&G[p.grafico.tipo]) a.fixos.push(G[p.grafico.tipo](p.grafico,t0+.05,t1));
+      if(p.selo) a.fixos.push(S2.selo(p.selo,960,110,t0+.1,t1,{bg:'#0B3B6D',cor:'#FFFFFF',borda:COR.amar,sz:64}));
+      if(p.placar) a.fixos.push(placarG(t0,t1,p.placar));
       cenas.push(a);
     }
   });
