@@ -5,6 +5,7 @@
  "cenario": "quarto",
  "planos": [
   {
+   "bloco": "gancho",
    "tipo": "abertura",
    "fala": "Dia um para chutar forte em trinta dias.",
    "rotulo": "DIA",
@@ -15,16 +16,7 @@
    }
   },
   {
-   "tipo": "personagem",
-   "fala": "Esquece a chuteira cara por hoje.",
-   "expr": "neutro",
-   "etiqueta": "R$ 600",
-   "cores": {
-    "chuteira": "verm",
-    "cara": "verm"
-   }
-  },
-  {
+   "bloco": "gancho",
    "tipo": "personagem",
    "fala": "Chute fraco quase nunca é falta de força.",
    "expr": "preocupado",
@@ -35,8 +27,20 @@
    }
   },
   {
+   "bloco": "promessa",
+   "tipo": "personagem",
+   "fala": "Hoje você sai com três ajustes, sem chuteira cara.",
+   "expr": "neutro",
+   "etiqueta": "R$ 600",
+   "cores": {
+    "chuteira": "verm",
+    "cara": "verm"
+   }
+  },
+  {
+   "bloco": "bloco1",
    "tipo": "info",
-   "fala": "É o pé de apoio no lugar errado.",
+   "fala": "O problema? O pé de apoio no lugar errado.",
    "grafico": {
     "tipo": "proibido",
     "icone": "🦶"
@@ -46,6 +50,7 @@
    }
   },
   {
+   "bloco": "bloco1",
    "tipo": "info",
    "titulo": "MISSÃO 1",
    "fala": "Missão um: pé de apoio ao lado da bola.",
@@ -61,6 +66,7 @@
    }
   },
   {
+   "bloco": "bloco1",
    "tipo": "personagem",
    "fala": "Bate com o peito do pé, não com o bico.",
    "expr": "determinado",
@@ -71,6 +77,7 @@
    }
   },
   {
+   "bloco": "bloco2",
    "tipo": "info",
    "titulo": "MISSÃO 2",
    "fala": "Missão dois: cinquenta chutes por dia.",
@@ -86,8 +93,9 @@
    }
   },
   {
+   "bloco": "bloco2",
    "tipo": "personagem",
-   "fala": "Treino cansado vira chute torto.",
+   "fala": "Só que treino cansado vira chute torto.",
    "expr": "exausto",
    "luz": "noite",
    "cores": {
@@ -95,8 +103,9 @@
    }
   },
   {
+   "bloco": "bloco3",
    "tipo": "info",
-   "fala": "Dormir bem também conta.",
+   "fala": "Missão três? Dormir bem também conta.",
    "grafico": {
     "tipo": "anel",
     "texto": "8",
@@ -109,6 +118,7 @@
    }
   },
   {
+   "bloco": "bloco3",
    "tipo": "personagem",
    "fala": "E a água? Sempre por perto.",
    "expr": "animado",
@@ -118,6 +128,7 @@
    }
   },
   {
+   "bloco": "bloco3",
    "tipo": "info",
    "fala": "Dois litros por dia.",
    "grafico": {
@@ -132,6 +143,16 @@
    }
   },
   {
+   "bloco": "chamada",
+   "tipo": "personagem",
+   "fala": "Amanhã tem dia dois. Segue pra não perder.",
+   "expr": "confiante",
+   "cores": {
+    "segue": "verd"
+   }
+  },
+  {
+   "bloco": "fecho",
    "tipo": "info",
    "fala": "Checklist do dia um.",
    "grafico": {
@@ -148,6 +169,7 @@
    }
   },
   {
+   "bloco": "fecho",
    "tipo": "info",
    "fala": "Fez tudo? Dia um concluído.",
    "grafico": {
@@ -158,14 +180,23 @@
    "cores": {
     "concluído": "verd"
    }
-  },
-  {
-   "tipo": "personagem",
-   "fala": "Amanhã tem dia dois. Segue pra não perder.",
-   "expr": "confiante",
-   "cores": {
-    "segue": "verm"
-   }
   }
- ]
+ ],
+ "gancho": {
+  "formula": 12,
+  "opcoes": [
+   {
+    "formula": 12,
+    "texto": "Dia um para chutar forte em trinta dias."
+   },
+   {
+    "formula": 10,
+    "texto": "O motivo real de o seu chute não ter força."
+   },
+   {
+    "formula": 4,
+    "texto": "O erro que todo boleiro comete no pé de apoio."
+   }
+  ]
+ }
 }

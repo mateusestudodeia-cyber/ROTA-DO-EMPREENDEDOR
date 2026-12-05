@@ -39,8 +39,8 @@ const G={
   calendario:(g,t0,t1)=>{const c=S2.calendario(g.titulo||'DIA A DIA',g.dia||1,960,360,t0,t1,{cor:'#E94536',marcados:g.marcados||[]});
     return it(t0,t1,t=>`<g transform="translate(960,380) scale(1.25) translate(-960,-380)">${c.svg(t)}</g>`)},
   // checklist grande no padrão da referência: cartões azuis entrando um a um (0,5 s) com ✔ verde
-  checklist:(g,t0,t1)=>it(t0,t1,t=>{const n=g.itens.length, h=128, gap=34, y0=440-(n*h+(n-1)*gap)/2;
-    return g.itens.map((tx,i)=>{const ti=t0+.1+i*(g.passo||.5); if(t<ti) return ''; const k=M.popIcone(t,ti,.24), y=y0+i*(h+gap);
+  checklist:(g,t0,t1)=>it(t0,t1,t=>{const n=g.itens.length, h=128, gap=34, y0=440-(n*h+(n-1)*gap)/2, passo=g.passo||Math.max(.22,Math.min(.5,(t1-t0-.7)/n)); // plano curto: itens mais rápidos, todos assentados antes do corte
+    return g.itens.map((tx,i)=>{const ti=t0+.1+i*passo; if(t<ti) return ''; const k=M.popIcone(t,ti,.24), y=y0+i*(h+gap);
       return `<g transform="translate(960,${y+h/2}) scale(${k.toFixed(3)})"><rect x="-520" y="${-h/2}" width="1040" height="${h}" rx="22" fill="${COR.card}" stroke="${COR.borda}" stroke-width="6"/><circle cx="-440" cy="0" r="42" fill="${COR.verd}"/><path d="M-462,0 l16,18 l30,-36" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><text x="-370" y="26" font-family="${FONTE}" font-size="76" fill="#FFFFFF">${esc(tx)}</text></g>`}).join('')}),
   etiqueta:(g,t0,t1)=>S2.etiquetaRiscada(g.texto,960,430,t0,t1,{rot:-6}),
   proibido:(g,t0,t1)=>S2.proibido(emojiSvg(g.icone,260),960,430,t0,t1,{r:200}),
@@ -92,8 +92,15 @@ function montar(plano,{ini,fim}){
 }
 // Gera o roteiro.md que a narração (motor/narrar_ep.py) e a trilha (motor/audio_auto.py) leem.
 function roteiro(plano){
+  const RT=require('./roteirista'), g=plano.gancho||{}, F=RT.FORMULAS, est=RT.estimativa(plano);
+  const gEsc=(g.opcoes||[]).find(o=>o.formula===g.formula)||{};
   let md=`# ${plano.titulo||plano.slug}\n\n> Gerado pelo cérebro do estilo (cerebro/compilar.js) a partir de plano.json.\n\n`;
-  plano.planos.forEach((p,i)=>{md+=`## CENA ${i+1} — ${p.tipo.toUpperCase()}\n- **Emoção:** ${p.emocao||EMOCAO[p.expr]||(p.tipo==='personagem'?'curiosidade':'curiosidade')}\n\n**Narração**\n> ${p.fala}\n\n`});
+  md+=`- **Gancho (fórmula):** ${g.formula}. ${F[g.formula]?.nome||'?'} — "${gEsc.texto||''}"\n`;
+  (g.opcoes||[]).forEach(o=>{md+=`  - opção ${o.formula}. ${F[o.formula]?.nome||'?'}: "${o.texto}"${o.formula===g.formula?' ← escolhida':''}\n`});
+  md+=`- **Estrutura:** ${[...new Set(plano.planos.map(p=>(p.bloco||'?').toUpperCase()))].join(' → ')}\n`;
+  md+=`- **ESTIMATIVA:** ${est.palavras} palavras · ~${est.seg_planos} s em ${plano.planos.length} planos de ~${RT.SEG_PLANO} s\n\n`;
+  plano.planos.forEach((p,i)=>{const tela=p.tipo==='abertura'?`[TEXTO NA TELA: ${p.rotulo||'DIA'} ${p.dia||1}/${p.total||30}]`:p.grafico?`[TEXTO NA TELA: ${p.grafico.tipo}${p.titulo?' · '+p.titulo:''}]`:`[PERSONAGEM: ${p.expr||'neutro'} · ${p.cenario||plano.cenario||'quarto'}${p.icone?' · '+p.icone:''}]`;
+    md+=`## CENA ${i+1} — ${p.tipo.toUpperCase()}\n- **Bloco:** ${(p.bloco||'').toUpperCase()}\n- **Emoção:** ${p.emocao||EMOCAO[p.expr]||'curiosidade'}\n- **Tela:** ${tela}\n\n**Narração**\n> ${p.fala}\n\n`});
   return md;
 }
 module.exports={montar,roteiro,G,POSE,EMOCAO,COR};

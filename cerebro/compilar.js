@@ -16,6 +16,9 @@ if(/^ep\d+$/.test(plano.slug||'')) erros.push('slug no formato epNN é reservado
 });
 // gramática da referência: alternar personagem e infográfico (no máximo 3 do mesmo tipo seguidos)
 let seq=1;(plano.planos||[]).forEach((p,i,a)=>{if(i&&((p.tipo==='personagem')===(a[i-1].tipo==='personagem')))seq++;else seq=1;if(seq>3)erros.push(`plano ${i+1}: 4 planos seguidos do mesmo tipo (alterne personagem e infográfico)`)});
+// fórmulas de roteiro (agente roteirista do guia dos 11 agentes): gancho com fórmula, blocos, regras
+const RT=require('./roteirista').validar(plano); erros.push(...RT.erros);
+if(RT.avisos.length) console.error('# Avisos\n- '+RT.avisos.join('\n- '));
 if(erros.length){console.error('# Plano REPROVADO\n- '+erros.join('\n- '));process.exit(1)}
 const dir=path.join(__dirname,'..','episodios',plano.slug); fs.mkdirSync(dir,{recursive:true});
 fs.writeFileSync(path.join(dir,'plano.json'),JSON.stringify(plano,null,1));

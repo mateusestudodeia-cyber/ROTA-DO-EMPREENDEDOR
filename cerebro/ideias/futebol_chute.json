@@ -4,19 +4,199 @@
  "personagem": "carlos",
  "cenario": "quarto",
  "planos": [
-  {"tipo":"abertura","fala":"Dia um para chutar forte em trinta dias.","rotulo":"DIA","dia":1,"total":30,"cores":{"forte":"verd"}},
-  {"tipo":"personagem","fala":"Esquece a chuteira cara por hoje.","expr":"neutro","etiqueta":"R$ 600","cores":{"chuteira":"verm","cara":"verm"}},
-  {"tipo":"personagem","fala":"Chute fraco quase nunca é falta de força.","expr":"preocupado","icone":"⚽","cores":{"fraco":"verm","força":"azul"}},
-  {"tipo":"info","fala":"É o pé de apoio no lugar errado.","grafico":{"tipo":"proibido","icone":"🦶"},"cores":{"errado":"verm"}},
-  {"tipo":"info","titulo":"MISSÃO 1","fala":"Missão um: pé de apoio ao lado da bola.","grafico":{"tipo":"comparacao","a":"🦶","b":"⚽","rotA":"APOIO","rotB":"BOLA"},"cores":{"lado":"verd"}},
-  {"tipo":"personagem","fala":"Bate com o peito do pé, não com o bico.","expr":"determinado","icone":"👟","cores":{"peito":"verd","bico":"verm"}},
-  {"tipo":"info","titulo":"MISSÃO 2","fala":"Missão dois: cinquenta chutes por dia.","grafico":{"tipo":"contador","de":0,"ate":50,"suf":" CHUTES","icone":"⚽"},"cores":{"cinquenta":"amar"}},
-  {"tipo":"personagem","fala":"Treino cansado vira chute torto.","expr":"exausto","luz":"noite","cores":{"torto":"verm"}},
-  {"tipo":"info","fala":"Dormir bem também conta.","grafico":{"tipo":"anel","texto":"8","sub":"HORAS","icone":"🌙","cor":"verd"},"cores":{"dormir":"azul"}},
-  {"tipo":"personagem","fala":"E a água? Sempre por perto.","expr":"animado","icone":"💧","cores":{"água":"azul"}},
-  {"tipo":"info","fala":"Dois litros por dia.","grafico":{"tipo":"nivel","de":0,"ate":2000,"suf":" ML","cor":"azul"},"cores":{"litros":"azul"}},
-  {"tipo":"info","fala":"Checklist do dia um.","grafico":{"tipo":"checklist","titulo":"CHECKLIST DO DIA 1","itens":["APOIO AO LADO","PEITO DO PÉ","50 CHUTES"]},"cores":{"checklist":"amar"}},
-  {"tipo":"info","fala":"Fez tudo? Dia um concluído.","grafico":{"tipo":"calendario","titulo":"DIA A DIA","dia":1},"cores":{"concluído":"verd"}},
-  {"tipo":"personagem","fala":"Amanhã tem dia dois. Segue pra não perder.","expr":"confiante","cores":{"segue":"verm"}}
- ]
+  {
+   "bloco": "gancho",
+   "tipo": "abertura",
+   "fala": "Dia um para chutar forte em trinta dias.",
+   "rotulo": "DIA",
+   "dia": 1,
+   "total": 30,
+   "cores": {
+    "forte": "verd"
+   }
+  },
+  {
+   "bloco": "gancho",
+   "tipo": "personagem",
+   "fala": "Chute fraco quase nunca é falta de força.",
+   "expr": "preocupado",
+   "icone": "⚽",
+   "cores": {
+    "fraco": "verm",
+    "força": "azul"
+   }
+  },
+  {
+   "bloco": "promessa",
+   "tipo": "personagem",
+   "fala": "Hoje você sai com três ajustes, sem chuteira cara.",
+   "expr": "neutro",
+   "etiqueta": "R$ 600",
+   "cores": {
+    "chuteira": "verm",
+    "cara": "verm"
+   }
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "info",
+   "fala": "O problema? O pé de apoio no lugar errado.",
+   "grafico": {
+    "tipo": "proibido",
+    "icone": "🦶"
+   },
+   "cores": {
+    "errado": "verm"
+   }
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "info",
+   "titulo": "MISSÃO 1",
+   "fala": "Missão um: pé de apoio ao lado da bola.",
+   "grafico": {
+    "tipo": "comparacao",
+    "a": "🦶",
+    "b": "⚽",
+    "rotA": "APOIO",
+    "rotB": "BOLA"
+   },
+   "cores": {
+    "lado": "verd"
+   }
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "personagem",
+   "fala": "Bate com o peito do pé, não com o bico.",
+   "expr": "determinado",
+   "icone": "👟",
+   "cores": {
+    "peito": "verd",
+    "bico": "verm"
+   }
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "info",
+   "titulo": "MISSÃO 2",
+   "fala": "Missão dois: cinquenta chutes por dia.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 50,
+    "suf": " CHUTES",
+    "icone": "⚽"
+   },
+   "cores": {
+    "cinquenta": "amar"
+   }
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "personagem",
+   "fala": "Só que treino cansado vira chute torto.",
+   "expr": "exausto",
+   "luz": "noite",
+   "cores": {
+    "torto": "verm"
+   }
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "info",
+   "fala": "Missão três? Dormir bem também conta.",
+   "grafico": {
+    "tipo": "anel",
+    "texto": "8",
+    "sub": "HORAS",
+    "icone": "🌙",
+    "cor": "verd"
+   },
+   "cores": {
+    "dormir": "azul"
+   }
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "personagem",
+   "fala": "E a água? Sempre por perto.",
+   "expr": "animado",
+   "icone": "💧",
+   "cores": {
+    "água": "azul"
+   }
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "info",
+   "fala": "Dois litros por dia.",
+   "grafico": {
+    "tipo": "nivel",
+    "de": 0,
+    "ate": 2000,
+    "suf": " ML",
+    "cor": "azul"
+   },
+   "cores": {
+    "litros": "azul"
+   }
+  },
+  {
+   "bloco": "chamada",
+   "tipo": "personagem",
+   "fala": "Amanhã tem dia dois. Segue pra não perder.",
+   "expr": "confiante",
+   "cores": {
+    "segue":"verd"
+   }
+  },
+  {
+   "bloco": "fecho",
+   "tipo": "info",
+   "fala": "Checklist do dia um.",
+   "grafico": {
+    "tipo": "checklist",
+    "titulo": "CHECKLIST DO DIA 1",
+    "itens": [
+     "APOIO AO LADO",
+     "PEITO DO PÉ",
+     "50 CHUTES"
+    ]
+   },
+   "cores": {
+    "checklist": "amar"
+   }
+  },
+  {
+   "bloco": "fecho",
+   "tipo": "info",
+   "fala": "Fez tudo? Dia um concluído.",
+   "grafico": {
+    "tipo": "calendario",
+    "titulo": "DIA A DIA",
+    "dia": 1
+   },
+   "cores": {
+    "concluído": "verd"
+   }
+  }
+ ],
+ "gancho": {
+  "formula": 12,
+  "opcoes": [
+   {
+    "formula": 12,
+    "texto": "Dia um para chutar forte em trinta dias."
+   },
+   {
+    "formula": 10,
+    "texto": "O motivo real de o seu chute não ter força."
+   },
+   {
+    "formula": 4,
+    "texto": "O erro que todo boleiro comete no pé de apoio."
+   }
+  ]
+ }
 }

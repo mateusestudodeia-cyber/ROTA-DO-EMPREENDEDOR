@@ -16,15 +16,15 @@ Vale para **qualquer tema**, seja futebol, agricultura, finanças ou culinária.
 - **1 frase = 1 plano**, de no máximo 14 palavras. Cada plano dura em média ~2,1 s.
 - Só **corte seco** entre planos. Não há transição.
 - Não ponha mais de **3 planos do mesmo tipo seguidos**: alterne personagem e info. O compilador barra se isso acontecer.
-- Estrutura padrão, com 12–16 planos:
-  1. Abertura com o número.
-  2. Mito ou erro comum.
-  3. A verdade.
-  4. Missão 1, 2, 3, cada uma com um gráfico.
-  5. Detalhe humano: sono, cansaço, rotina.
-  6. Checklist.
-  7. Calendário.
-  8. Chamada para o próximo dia.
+- Estrutura do roteiro, conforme o agente roteirista do guia dos 11 agentes e a validação de `cerebro/roteirista.js`. São 12–16 planos:
+
+| Bloco | Planos | No estilo |
+|---|---|---|
+| GANCHO (≤30 s) | 1–2 | Abertura "DIA n" ou o plano da fórmula escolhida (veja `FORMULAS` em roteirista.js), mais o erro comum |
+| PROMESSA | 1 | O que a pessoa leva no fim, por exemplo "três ajustes" |
+| BLOCO 1–5 (de 3 a 5) | 2–3 cada | Abre renovando a curiosidade ("O problema?", "Missão dois:", "Só que…"). Info com gráfico, depois o personagem vivendo a missão |
+| CHAMADA | 1 | Personagem confiante: "Amanhã tem dia dois. Segue pra não perder." |
+| FECHO | 1–2 | Checklist e calendário com "dia n concluído" |
 
 ## 2. Expressões → pose → trilha
 
@@ -106,7 +106,8 @@ Regras:
 
 ## 8. Como traduzir qualquer ideia
 
-1. Ache o **número da promessa**, por exemplo "30 dias" ou "3 erros". Ele vai para a abertura e é falado nos primeiros 30 s.
+1. Escolha **3 ganchos** de `canal/ganchos.md` (as 21 fórmulas) e marque um. O padrão da referência é a 12, "O número".
+2. Ache o **número da promessa**, por exemplo "30 dias" ou "3 erros". Ele vai para a abertura e é falado nos primeiros 30 s.
 2. Liste **o erro comum** (personagem preocupado) e **a verdade** (info com `proibido` ou `comparacao`).
 3. Transforme o conteúdo em **missões concretas e mensuráveis**. Cada uma vira um plano info com gráfico.
 4. Intercale com o personagem **vivendo** a missão, mudando a expressão conforme o sentimento.

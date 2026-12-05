@@ -26,17 +26,29 @@ Depois leia:
 - `cerebro/ESTILO.md`, a bíblia (gramática de planos, cores, curvas, câmera e campos de cada gráfico).
 - `biblioteca/referencias/dia1_30dias/README.md`, a análise quadro a quadro do vídeo de inspiração (timeline de 30 planos, ritmo e paleta).
 
-## 1. Ideia → plano
-1. Siga a "Estrutura padrão" e o "Como traduzir qualquer ideia" do ESTILO.md:
-   - abertura com o número da promessa;
-   - erro comum, depois a verdade;
-   - missões, cada uma com um gráfico;
-   - um detalhe humano;
-   - checklist, calendário e a chamada para o próximo dia.
-2. Escreva `cerebro/ideias/<slug>.json` com 12–16 planos. Cada fala tem no máximo 14 palavras e no máximo 2 palavras coloridas.
-3. O tema só troca os **emoji e as palavras**. Cenário, cores, fonte, curvas e ritmo continuam os mesmos.
-4. Não invente fatos. Use números técnicos só se forem verificáveis. Se não forem, use números genéricos ou declare que são ficção.
-5. Rascunhos e variações vão para o Ollama local (regra do CLAUDE.md). O Claude faz só a versão final.
+## 1. Ideia → plano (fórmulas de roteiro)
+As fórmulas vêm do guia "Os 11 agentes do Claude" (PDF e página): o agente roteirista e as 21 fórmulas de gancho.
+1. Leia `canal/ganchos.md` (as 21 fórmulas adaptadas) e `canal/perfil-do-canal.md`. A tradução de cada fórmula para planos está em `FORMULAS` de `cerebro/roteirista.js`.
+2. Escreva **3 ganchos**, cada um com o número da fórmula, e marque o escolhido:
+   - não use as fórmulas 3 e 18;
+   - as 19 e 20 só entram com `fonte`;
+   - não repita a fórmula do vídeo anterior.
+3. Monte os blocos nesta ordem, com o campo `bloco` em cada plano:
+   - **GANCHO** (≤30 s, com o número do título falado);
+   - **PROMESSA** (o que a pessoa leva);
+   - **3 a 5 BLOCOS**, cada um abrindo com uma frase que renova a curiosidade;
+   - **CHAMADA**;
+   - **FECHO**.
+4. Regras do roteirista:
+   - frases faladas, sem travessão;
+   - o gancho promete só o que o vídeo entrega;
+   - fato com número leva `fonte` ou `ficcao:true` (senão fica marcado [CONFERIR]);
+   - nada de promessa de ganho.
+5. Estilo:
+   - 12–16 planos de até 14 palavras, com no máximo 2 palavras coloridas;
+   - o tema só troca os **emoji e as palavras**.
+6. Escreva `cerebro/ideias/<slug>.json`. O exemplo completo está em `cerebro/ideias/futebol_chute.json`.
+7. Rascunhos e variações vão para o Ollama local (regra do CLAUDE.md). O Claude faz só a versão final.
 
 ## 2. Compilar e produzir
 ```bash
