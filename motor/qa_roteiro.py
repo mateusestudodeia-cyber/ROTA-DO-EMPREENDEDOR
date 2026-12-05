@@ -2,7 +2,7 @@
 Mede o que dá para medir; o diagnóstico de história (premissa, virada de valor, act-out) é feito por escrito pelo Claude (canal/roteiro_craft.md, Seção 9).
 Reprova (exit 1) por: pausa dramática > 3; frase média > 15 palavras; > 15% das frases com mais de 20 palavras; cena sem Narração;
 cena com mais de 260 palavras; narração total fora de 1.200–2.000 palavras; números sem linha 'Conferência dos números'.
-Avisa por: poucas perguntas abertas, começos de frase repetidos, final sem gancho para o próximo episódio, abertura abstrata."""
+Avisa por: poucas perguntas abertas, começos de frase repetidos, final sem gancho para o próximo episódio, abertura abstrata, fórmula de gancho não registrada."""
 import re, sys, collections, unicodedata
 path = sys.argv[1]
 md = open(path, encoding='utf-8').read()
@@ -59,6 +59,7 @@ if re.search(r'\b(empreendedorismo|sucesso|importante|vida|mundo)\b', norm(prime
 if not re.search(r'\d|mil|reais|zero|\?', norm(primeiras[:200])): warns.append('os primeiros 200 caracteres não têm número nem pergunta (gancho fraco)')
 ultima = limpo(cenas_txt[-1][1]) if cenas_txt else ''
 if not re.search(r'\?|amanha|proxim|terca|quinta|segunda|logo|ate la', norm(ultima)): warns.append('o final não aponta para o próximo episódio')
+if not re.search(r'\*\*Gancho \(fórmula\):\*\*\s*\d+', md): warns.append('cabeçalho sem "- **Gancho (fórmula):** N. Nome" (canal/ganchos.md)')
 status = 'APROVADO' if not fails else 'REPROVADO'
 print(f'# QA do roteiro: {status} ({path})')
 for x in info: print('-', x)

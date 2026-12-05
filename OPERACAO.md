@@ -74,6 +74,7 @@ Trabalhe sempre em `/home/user/estudio`. Playwright e FFmpeg já vêm instalados
 ### 4.2 Roteiros (EP n e EP n+1; n = maior NN entre as pastas `episodios/epNN` com nome exato `ep` + dígitos, ignorando `ep01_final`, `ep01_teste*` e outras de teste, + 1)
 
 **MÉTODO DE ROTEIRO (obrigatório a partir do EP03):** siga `canal/roteiro_craft.md` (premissa e ideia de controle, motor da série, atos com act-outs, cena como virada de valor, diálogo como ação, cliffhanger que nasce do personagem).
+**Antes de escrever:** leia `canal/perfil-do-canal.md` (público, tom, 5 regras, risco de conteúdo inautêntico) e `canal/ganchos.md`. Teaser: escreva 3 opções, cada uma com o nome da fórmula de `ganchos.md`, e registre a escolhida no cabeçalho (`- **Gancho (fórmula):** 15. Quanto custa — "…"`). O número que vai no título tem de ser falado nos primeiros ~30 s (≈80 palavras de narração).
 Etapas, salvando cada uma: 1) premissa, ideia de controle e pergunta do episódio (5 linhas); 2) estrutura em teaser + 3 a 4 atos com os act-outs; 3) cena a cena com "Quer/se opõe" e "Valor: abertura → fechamento"; 4) narração no formato do EP03; 5) `python3 motor/qa_roteiro.py episodios/epNN/roteiro.md` (deve APROVAR); 6) diagnóstico escrito das 12 perguntas (Seção 9 do guia) em `episodios/epNN/diagnostico.md`, listando os pontos fracos; 7) corrigir e só então narrar.
 **Roteiros já prontos:** se existir `canal/roteiros_prontos/epNN.md`, use-o como base (copie para `episodios/epNN/roteiro.md`); se for `epNN_esboco.md`, escreva a narração completa a partir do esboço, no formato de `canal/roteiros_prontos/ep03.md`, e rode o QA. Não reescreva o que já está aprovado.
 Aprofundamento (só por seção, quando precisar): `biblioteca/roteiro_skills/` (MIT) e a pesquisa em `canal/pesquisa_roteiro.md`.
@@ -173,7 +174,11 @@ O render liga o estilo v2 sozinho para `epNN` com NN ≥ 3 (`ESTILO=v1|v2` forç
      entender em 1 segundo, simplifique.
    - **Lacuna:** mostre o problema (o "o quê"), nunca a solução (o "porquê").
    - 1 elemento de contexto no máximo (marmita, celular, conta), nada de poluição visual.
-6. `episodios/epNN/publicacao.json` no formato do ep02: título, descrição com capítulos e tags.
+   - **Canto inferior direito livre:** a duração do vídeo cobre essa área (no SVG 1920x1080, nada importante em x > 1650 e y > 930).
+   - Antes de desenhar, escreva 3 conceitos (elemento principal, expressão do Carlos, texto de até 4 palavras que não repete o título, 2 cores de contraste) e escolha 1.
+6. `episodios/epNN/publicacao.json` no formato do ep02: título, `palavra_chave` (o que o público digita na busca, ex.: "como calcular preço"), descrição com capítulos e tags.
+   **SEO (guia dos 11 agentes):** as 2 primeiras linhas da descrição = a promessa do episódio + a palavra-chave; no máximo **5 tags** (só variação de grafia e erro comum); capítulos começando em 0:00, pelo menos 3, crescentes, cada um com 10 s ou mais. Palavra-chave nas 5 primeiras palavras do título quando couber sem matar o choque.
+   Nas 10 opções de título, anote o ângulo de cada uma (curiosidade, número, erro, comparação, prazo ou história) e, nas 3 melhores, o risco de prometer mais do que o vídeo entrega.
    Depois `motor/r.sh python motor/capitulos.py epNN <cenas que abrem capítulos>`.
    **TÍTULO DO YOUTUBE (regra do usuário):** no máximo **60 caracteres** (confira com `python3 -c "print(len('título'))"`).
    O título precisa: dar um **choque**, criar **curiosidade**, mostrar que aquilo é de **extrema importância**,
@@ -232,7 +237,8 @@ Por padrão o render do motor já desenha tudo (v2). A camada HyperFrames troca 
 ### 4.6 Publicar (somente depois do QA)
 **Portão de qualidade obrigatório antes de qualquer postagem ou agendamento** (vale para todo vídeo, a partir do EP01 final):
 1. `motor/finalizar.sh epNN` (áudio em duas passagens e limitador de pico).
-2. `python3 motor/qa_video.py epNN` → `canal/qa/epNN.md`. Reprovado = não publicar. Corrija e refaça.
+2. `python3 motor/qa_publicacao.py episodios/epNN` (título ≤ 60, número do título falado nos primeiros ~30 s, ≤ 5 tags, capítulos válidos, thumb 1280x720 < 2 MB). Reprovado = corrigir antes de agendar.
+2b. `python3 motor/qa_video.py epNN` → `canal/qa/epNN.md`. Reprovado = não publicar. Corrija e refaça.
    Checa formato, loudness (−16 a −13 LUFS), pico, textos com menos de 0,8 s (`motor/auditar_textos.js`) e compreensão da narração
    (transcrição em blocos de 120 s; abaixo de 50% reprova, entre 50% e 75% vira atenção e a lista de trechos deve ser ouvida).
 3. **Revisão visual obrigatória:** abra as folhas `episodios/epNN/build/qa/folha_*.jpg` com Read. Confira texto legível e no tempo da fala,
@@ -308,6 +314,7 @@ A narração é um instrumento de atenção. Escreva o texto para o OUVIDO, não
   outlier = views ÷ mediana do canal, só feeds públicos e gratuitos do YouTube). Leia a tabela de `canal/titulos_referencia.md`
   e anote 3 padrões de título/tema que estão funcionando (nunca copie títulos de outros canais).
 - Se o Buffer permitir, consulte as métricas da semana anterior (`get_aggregated_post_metrics` e posts com mais alcance).
+- **Análise do YouTube (se o conector Composio estiver nesta sessão; a rotina das 07:41 hoje não tem):** `YOUTUBE_LIST_CHANNEL_VIDEOS` + `YOUTUBE_GET_VIDEO_DETAILS_BATCH` (views, likes, comentários). Use só números lidos, nunca estime. Diagnóstico quando houver CTR e retenção (arquivo do YouTube Studio entregue pelo dono): CTR abaixo da média do canal e retenção acima = problema de título/thumb (trocar a thumb); CTR acima e retenção abaixo = o vídeo não cumpre a promessa ou o gancho é lento; os dois abaixo = tema; os dois acima = formato para repetir. Compare só com a média do próprio canal. Atualize os números em `canal/perfil-do-canal.md`.
 - Registre em `canal/aprendizados.md` (curto): o que teve mais alcance/engajamento e por quê (tema, título, gancho).
 - Use isso para escolher os temas, títulos e ganchos da nova semana. Se não houver métricas, registre "sem dados".
 
