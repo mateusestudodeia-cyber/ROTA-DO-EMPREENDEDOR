@@ -1,8 +1,8 @@
 # Pacote do YouTube — ep03
 ## Shorts de ~60 s (início de cena, mais gráficos e diálogo)
-1. 0:00–1:00 · cena 1 "O ENVELOPE"
-2. 4:19–5:19 · cena 12 "SEU JAIRO"
-3. 6:19–7:19 · cena 16 "O SILÊNCIO DO HENRIQUE"
+1. 1:36–2:36 · cena 4 "O GUARDA-ROUPA"
+2. 4:53–5:53 · cena 12 "SEU JAIRO"
+3. 7:10–8:10 · cena 16 "O SILÊNCIO DO HENRIQUE"
 
 ## Uso de IA (YouTube Studio → Atributos)
 **Não.** Animação não realista, personagens fictícios, música gerada por código (não por IA). A voz é sintética (Kokoro), mas não imita pessoa real.
