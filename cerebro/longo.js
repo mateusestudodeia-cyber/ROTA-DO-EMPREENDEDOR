@@ -36,7 +36,7 @@ const revela=+(((md.match(/Placar da dívida \(a partir da cena (\d+)\)/i)||[])[
 // ---------- vocabulário do estilo ----------
 const ELENCO=[[/\b(dona lucia|lucia|mae|a mae)\b/,'lucia'],[/\bhenrique\b/,'henrique'],[/\bbia\b/,'bia'],[/\btiago\b/,'tiago'],[/\bmarcao\b/,'marcao'],[/\bjairo\b/,'jairo'],[/\brosa\b/,'rosa'],[/\bmotoboy\b/,'motoboy']]; // o pai só aparece quando ELE fala ([VOZ: pai]); citar o pai não põe a figura em cena
 const EMOJI=[[/envelope/,'✉️'],[/contrato|pasta|papel|pagina|clausula/,'📄'],[/caneta|assin/,'🖊️'],[/celular|telefone|ligo|ligou|vibra/,'📱'],[/placa/,'🪧'],[/marmita/,'🍱'],
-  [/\bcasa\b|imovel/,'🏠'],[/banco/,'🏦'],[/calendario|\bmeses\b/,'📅'],[/relogio|madrugada|\bhoras?\b/,'⏰'],[/juros/,'📈'],[/costura|maquina/,'🧵'],[/escola|turma|patio/,'🏫'],
+  [/\bcasa\b|imovel/,'🏠'],[/banco/,'🏦'],[/calendario|\bmeses\b/,'⏳'],[/relogio|madrugada|\bhoras?\b/,'⏰'],[/juros/,'📈'],[/costura|maquina/,'🧵'],[/escola|turma|patio/,'🏫'],
   [/parafuso|ferragem/,'🔩'],[/cnpj|empresa/,'🏢'],[/nota fiscal/,'🧾'],[/panela|fogao/,'🍲'],[/leilao/,'🔨'],[/reais|dinheiro|lucro|sobra/,'💰'],[/bilhete/,'📝']];
 const EXPR=[[/grit|raiva|por que (voce|ela) nao/,'bravo'],[/chor|vergonha|falido|sozinh|bilhete|nunca voltou/,'triste'],[/madrugada|noite apos noite|cansad|exaust/,'exausto'],
   [/divida|leilao|medo|perder|garantia|juros|aviso|pressa|trem(e|ia)|fila|suad/,'preocupado'],[/descobr|embaixo|desconhecido|nao era|de repente/,'surpreso'],
