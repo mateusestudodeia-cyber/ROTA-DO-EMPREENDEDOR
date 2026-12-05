@@ -34,7 +34,7 @@ md.split(/\n## CENA /).slice(1).forEach(b=>{const n=parseInt(b,10), g=k=>((b.mat
 const revela=+(((md.match(/Placar da dívida \(a partir da cena (\d+)\)/i)||[])[1])||(N>3?1:99));
 
 // ---------- vocabulário do estilo ----------
-const ELENCO=[[/\b(dona lucia|lucia|mae|a mae)\b/,'lucia'],[/\bhenrique\b/,'henrique'],[/\bbia\b/,'bia'],[/\btiago\b/,'tiago'],[/\bmarcao\b/,'marcao'],[/\bjairo\b/,'jairo'],[/\brosa\b/,'rosa'],[/\bmotoboy\b/,'motoboy'],[/\bo pai\b|\bseu pai\b|\bdo pai\b/,'pai']];
+const ELENCO=[[/\b(dona lucia|lucia|mae|a mae)\b/,'lucia'],[/\bhenrique\b/,'henrique'],[/\bbia\b/,'bia'],[/\btiago\b/,'tiago'],[/\bmarcao\b/,'marcao'],[/\bjairo\b/,'jairo'],[/\brosa\b/,'rosa'],[/\bmotoboy\b/,'motoboy']]; // o pai só aparece quando ELE fala ([VOZ: pai]); citar o pai não põe a figura em cena
 const EMOJI=[[/envelope/,'✉️'],[/contrato|pasta|papel|pagina|clausula/,'📄'],[/caneta|assin/,'🖊️'],[/celular|telefone|ligo|ligou|vibra/,'📱'],[/placa/,'🪧'],[/marmita/,'🍱'],
   [/\bcasa\b|imovel/,'🏠'],[/banco/,'🏦'],[/calendario|\bmeses\b/,'📅'],[/relogio|madrugada|\bhoras?\b/,'⏰'],[/juros/,'📈'],[/costura|maquina/,'🧵'],[/escola|turma|patio/,'🏫'],
   [/parafuso|ferragem/,'🔩'],[/cnpj|empresa/,'🏢'],[/nota fiscal/,'🧾'],[/panela|fogao/,'🍲'],[/leilao/,'🔨'],[/reais|dinheiro|lucro|sobra/,'💰'],[/bilhete/,'📝']];
@@ -97,12 +97,26 @@ falas.forEach((f,k)=>{const C=CENAS[f.cena]||{itens:[],vis:'',emo:''}, fim=k+1<f
     else if(s>=1&&emo&&!item&&s===1) p={tipo:'info',grafico:{tipo:'icone',icone:emo,tam:320}};
     else {p=base(); if(falante&&s===0){p.quem=falante;p.expr=achar(EXPR,t)||'falando'} else if(outro&&outro!=='carlos'){ if(s%2===0){p.com=outro;p.expr2=s===0?'neutro':exprF} else {p.quem=outro;p.expr=exprF==='animado'?'feliz':'neutro'} }
       else if(emo&&s===0&&n===1) p.icone=emo;
+      if(f.quem==='banco'&&s===0) p.icone='🏦'; // o banco fala como instituição: ícone, não boneco
       if(s>0) p.expr=p.expr==='neutro'?'pensativo':p.expr; }
     if(primeiraDaCena&&s===0&&selo&&p.tipo==='personagem') p.selo=selo;
     if(f.cena>=revela) p.placar={pago:placar.pago,total:placar.divida_total,meses:placar.meses_restantes};
     p.t0=+t0.toFixed(3); p.t1=+t1.toFixed(3); p.fala=f.texto; p.id=`${f.cena}.${f.i}.${s}`;
     Object.assign(p,dir[`${f.cena}.${f.i}`]||{},dir[p.id]||{}); planos.push(p);}
 });
+// ---------- storyboard: enquadramento como num filme (método cinematography-basics do script-weaver, MIT) ----------
+// Plano GERAL abre cada cena (mostra onde estamos), MÉDIO conduz, CLOSE com câmera empurrando nos picos de emoção.
+// Pelo menos 3 tamanhos por cena; nunca o mesmo tamanho 3 vezes seguidas. direcao.json pode forçar 'enq' por plano.
+const ENQ={geral:{escala:1.3,y:900,forca:.25},medio:{escala:1.85},close:{escala:2.5,y:1130,mov:'dolly',forca:.6}};
+const PICO=new Set(['desesperado','surpreso','triste','bravo','preocupado','determinado','exausto','envergonhado','rindo']);
+{let ult=[], cenaA=null;
+ for(const p of planos){ if(p.tipo!=='personagem'||p.com) {ult=[];continue}
+   const cena=p.id.split('.')[0]; let e=p.enq;
+   if(!e){ if(cena!==cenaA) e='geral'; else if(PICO.has(p.expr)&&!p.icone) e='close'; else e='medio';
+     if(ult.length>=2&&ult.slice(-2).every(x=>x===e)) e=e==='medio'?(p.icone?'geral':'close'):'medio'; }
+   if(p.icone&&e==='close') e='medio'; // ícone ao lado precisa de espaço
+   cenaA=cena; ult.push(e); Object.assign(p,ENQ[e],{enq:e});}
+}
 // abertura da série nos primeiros ~2 s (o gancho com número vem logo depois)
 const ab=Math.min(2.2,planos[0].t1-.3); planos[0].t0=+ab.toFixed(3);
 planos.unshift({tipo:'abertura',rotulo:'EPISÓDIO',dia:N,total:N,sub:'ROTA DO EMPREENDEDOR',t0:0,t1:+ab.toFixed(3),fala:'',id:'abertura'});

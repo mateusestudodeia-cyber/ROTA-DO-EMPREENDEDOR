@@ -1,6 +1,6 @@
 {
- "_nota": "Vozes por personagem (Kokoro, 3 vozes pt-BR: pm_alex, pm_santa, pf_dora; guia do documentário animado, 01/12/2026). O narrador é sempre pm_alex (escolha do dono no teste A, 05/12/2026). No roteiro, marque cada fala com [VOZ: nome] logo antes do travessão. 'vel' multiplica a velocidade da fala para diferenciar personagens com a mesma voz. Trocar o narrador: mude \"narrador\" (e afaste da voz dele os personagens). Testes: canal/vozes/teste/.",
- "_ritmo": "natural",
+ "_nota": "Vozes por personagem (Kokoro, 3 vozes pt-BR: pm_alex, pm_santa, pf_dora; guia do documentário animado, 01/12/2026). O narrador é sempre pm_alex (escolha do dono no teste A, 05/12/2026). No roteiro, marque cada fala com [VOZ: nome] logo antes do travessão. 'vel' multiplica a velocidade da fala para diferenciar personagens com a mesma voz. Trocar o narrador: mude \"narrador\" (e afaste da voz dele os personagens). Testes: canal/vozes/teste/. Ritmo: o dono preferiu o narrador do 1º EP03 (acelerado, 05/12/2026); voz por personagem mantida.",
+ "_ritmo": "acelerado",
  "narrador": {
   "voz": "pm_alex",
   "vel": 1.0

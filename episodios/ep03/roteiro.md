@@ -7,6 +7,10 @@
 - **Conceito de empreendedorismo:** pessoa física × pessoa jurídica (CNPJ), garantia pessoal (aval) e leitura de contrato. Regra geral; não é consultoria jurídica.
 - **Gancho (fórmula):** 12. O número — "Quarenta e oito mil reais. Era o número no topo do papel." (opções descartadas: 9. Não faça isso — "Não assine nada antes de ver o que o Carlos achou atrás da placa"; 8. E se — "E se o maior contrato da sua vida custasse a sua casa?")
 - **Pergunta do episódio:** "Dá pra fechar o maior contrato da vida sem repetir o erro do pai?"
+- **Opositor:** o relógio do banco (R$ 48.000 em 12 meses, ou leilão) e a pressa do Henrique ("só com nota fiscal", cena 2).
+- **Fundo do poço:** cena 10 (a última página: a casa como garantia), com a Dona Lúcia e a Bia ao lado.
+- **Virada:** cena 15 (o Carlos para a caneta e lê a cláusula doze: dizer "ainda não").
+- **Callback:** a última página e a caneta do gancho voltam na cena 15; o fecho lembra o guarda-roupa, o envelope e a placa (cena 17).
 - **Defeito do Carlos em jogo:** pressa e medo de decepcionar (dizer sim rápido).
 - **Plantado → pago:**
   - a placa da oficina (EP01, guarda-roupa) → cena 4 (o envelope por baixo dela) e cena 10 (o verso da placa);

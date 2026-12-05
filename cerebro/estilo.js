@@ -130,8 +130,8 @@ function montar(plano,{ini,fim}){
       const expr=p.expr||'neutro', x=p.x??(p.com?680:(p.icone||p.etiqueta||p.objeto?760:960)), s=p.escala||(p.com?1.6:1.85);
       if(p.com){const x2=x+560; a.itens.push({tipo:'svg',t0,t1,anim:'none',svg:`<ellipse cx="${x2}" cy="918" rx="200" ry="32" fill="#000" opacity=".22"/>`});
         a.itens.push({tipo:'fig',quem:p.com,x:x2,y:910,s,t0,anim:'none',espelhar:true,estados:[{t:0,pose:p.pose2||POSE[p.expr2]||'em_pe',expr:p.expr2||'neutro'}]})}
-      a.itens.push({tipo:'svg',t0,t1,anim:'none',svg:`<ellipse cx="${x}" cy="918" rx="230" ry="36" fill="#000" opacity=".22"/>`});
-      a.itens.push({tipo:'fig',quem:p.quem||quem,x,y:910,s,t0,anim:'none',estados:[{t:0,pose:p.pose||POSE[expr]||'em_pe',expr}]});
+      const yF=p.y??910; if(yF<1000) a.itens.push({tipo:'svg',t0,t1,anim:'none',svg:`<ellipse cx="${x}" cy="${yF+8}" rx="${230*s/1.85}" ry="36" fill="#000" opacity=".22"/>`});
+      a.itens.push({tipo:'fig',quem:p.quem||quem,x,y:yF,s,t0,anim:'none',estados:[{t:0,pose:p.pose||POSE[expr]||'em_pe',expr}]});
       if(expr==='dormindo') a.fixos.push(S2.zzz(x+170,330,t0,t1));
       if(p.etiqueta) a.fixos.push(S2.etiquetaRiscada(p.etiqueta,x+430,250,t0+.15,t1));
       if(p.icone&&!p.com) a.fixos.push(emoji(p.icone,x+520,520,260,t0+.12,t1,{sem:i}));

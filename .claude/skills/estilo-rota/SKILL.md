@@ -95,9 +95,10 @@ Se algum item falhar, corrija com Edit (no plano ou no componente), produza de n
 **Regra de ouro:** não é documentário nem fato histórico. É a história do **Carlos vivendo o empreendedorismo para ganhar mais dinheiro e construir riqueza**. Em cada episódio ele tenta uma forma de ganhar dinheiro, passa por um desafio, supera e aprende. Tudo deste guia (pesquisa, blocos, vozes, inserts) serve essa história. Veja a regra completa no topo de `OPERACAO.md` 4F.
 
 Os episódios `epNN` seguem o `OPERACAO.md` (seções 4.2 e 4.3), com o mesmo estilo e as mesmas fórmulas:
-1. Escreva o roteiro longo (1.700–1.800 palavras). O "Texto na tela" de cada cena lista os números e as frases que vão virar gráfico, separados por " · ".
-2. Rode `python3 motor/qa_roteiro.py` e depois `python motor/narrar_ep.py epNN`.
+1. Escreva o roteiro longo (1.700–1.800 palavras), em etapas, conforme `canal/metodo_roteiro.md`: premissa, Story Circle, personagens, falas para o ouvido, storyboard e revisão de retenção. O "Texto na tela" de cada cena lista os números e as frases que vão virar gráfico, separados por " · ".
+2. Rode `python3 motor/nota_roteiro.py episodios/epNN/roteiro.md` (85+/100, sem falha grave: gancho com nota, 7 batidas, rearmes e anti-IA). Depois rode `python3 motor/qa_roteiro.py` e depois `python motor/narrar_ep.py epNN`.
 3. Rode `node cerebro/longo.js epNN`. Ele decupa cada fala em planos de ~2,2 s no estilo da biblioteca e acrescenta o placar, a abertura e a chamada.
+   O diretor aplica o enquadramento GERAL, MÉDIO e CLOSE (abre a cena no geral e faz o pico de emoção em close). Para forçar um enquadramento: `direcao.json` com `{"id":{"enq":"close"}}`.
 4. Confira 16 quadros com `node motor/render.js epNN --quadros …` e compare com a biblioteca. Ajuste em `direcao.json`.
 5. Produza com `bash motor/produzir.sh epNN` e confira com `bash cerebro/conferir.sh epNN`.
 6. Do guia do documentário animado (`OPERACAO.md` 4F):
