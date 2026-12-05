@@ -94,7 +94,7 @@ const esc2=x=>x.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 function legenda(t){
   const f=TL.falas.find(x=>t>=x.ini-.05&&t<=x.fim+.15); if(!f) return '';
   let txt=f.texto.replace(/^—\s*/,'— '); const MAX=V2?52:46; // v2: até 2 linhas de ~26 caracteres, como na referência
-  if(txt.length>MAX){const pcs=[];let acc='';for(const w of txt.split(' ')){if((acc+' '+w).trim().length>MAX&&acc){pcs.push(acc.trim());acc=w}else acc+=' '+w}pcs.push(acc.trim());
+  if(txt.length>MAX+6){const pcs=[],np=Math.ceil(txt.length/MAX),alvo=txt.length/np;let acc='';for(const w of txt.split(' ')){const c=(acc+' '+w).trim();if(acc&&pcs.length<np-1&&(c.length>MAX||Math.abs(acc.trim().length-alvo)<Math.abs(c.length-alvo))){pcs.push(acc.trim());acc=w}else acc=c}pcs.push(acc.trim());
     const fr=cl((t-f.ini)/(f.fim-f.ini));let soma=0,tot=pcs.reduce((a,b)=>a+b.length,0);txt=pcs[pcs.length-1];var ini=f.ini;
     for(const pc of pcs){const ant=soma;soma+=pc.length;if(fr<=soma/tot){txt=pc;ini=f.ini+(f.fim-f.ini)*ant/tot;break}}}
   const k=cl((t-f.ini)/.1), t0leg=typeof ini==='number'?ini:f.ini;

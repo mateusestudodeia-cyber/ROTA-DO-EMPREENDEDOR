@@ -17,7 +17,7 @@ const SHOT=2.3; // alvo de duração de plano (a referência tem ~2,1 s; a fala 
 const UN={zero:0,um:1,uma:1,dois:2,duas:2,tres:3,quatro:4,cinco:5,seis:6,sete:7,oito:8,nove:9,dez:10,onze:11,doze:12,treze:13,quatorze:14,catorze:14,quinze:15,dezesseis:16,dezessete:17,dezoito:18,dezenove:19,
   vinte:20,trinta:30,quarenta:40,cinquenta:50,sessenta:60,setenta:70,oitenta:80,noventa:90,cem:100,cento:100,duzentos:200,duzentas:200,trezentos:300,trezentas:300,quatrocentos:400,quatrocentas:400,
   quinhentos:500,quinhentas:500,seiscentos:600,seiscentas:600,setecentos:700,setecentas:700,oitocentos:800,oitocentas:800,novecentos:900,novecentas:900};
-function numeros(txt){const out=[], w=norm(txt).replace(/[^a-z0-9.,\s]/g,' ').split(/\s+/).filter(Boolean);
+function numeros(txt){const out=[], w=norm(txt).replace(/[^a-z0-9.,\s]/g,' ').split(/\s+/).map(x=>/^\d/.test(x)?x.replace(/[.,]+$/,''):x.replace(/[.,]/g,'')).filter(Boolean);
   let cur=null, tot=0; const fecha=()=>{if(cur!==null||tot){out.push(tot+(cur||0))}cur=null;tot=0};
   for(const x of w){ if(/^\d[\d.]*$/.test(x)){fecha();out.push(+x.replace(/\./g,''));continue}
     if(x in UN){cur=(cur||0)+UN[x];continue} if(x==='e'&&(cur!==null||tot))continue;

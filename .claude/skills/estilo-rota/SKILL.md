@@ -92,6 +92,8 @@ Se algum item falhar, corrija com Edit (no plano ou no componente), produza de n
 5. Atualize o ESTILO.md. A biblioteca visual tem que mostrar tudo o que o estilo permite.
 
 ## 5. Episódio da série (~10 min, 2 por semana): o formato principal do canal
+**Regra de ouro:** não é documentário nem fato histórico. É a história do **Carlos vivendo o empreendedorismo para ganhar mais dinheiro e construir riqueza**. Em cada episódio ele tenta uma forma de ganhar dinheiro, passa por um desafio, supera e aprende. Tudo deste guia (pesquisa, blocos, vozes, inserts) serve essa história. Veja a regra completa no topo de `OPERACAO.md` 4F.
+
 Os episódios `epNN` seguem o `OPERACAO.md` (seções 4.2 e 4.3), com o mesmo estilo e as mesmas fórmulas:
 1. Escreva o roteiro longo (1.700–1.800 palavras). O "Texto na tela" de cada cena lista os números e as frases que vão virar gráfico, separados por " · ".
 2. Rode `python3 motor/qa_roteiro.py` e depois `python motor/narrar_ep.py epNN`.

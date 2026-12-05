@@ -261,15 +261,21 @@ Por padrão o render do motor já desenha tudo (v2). A camada HyperFrames troca 
 `rtk git add -A`, `rtk git commit` e `rtk git push` na `main`. Confirme que um vídeo novo responde pela URL raw (HTTP 200/206).
 
 ## 4F. Guia "Documentário animado no Claude Code" (fabiano.app, 01/12/2026), aplicado à série — OBRIGATÓRIO a partir do EP03
+> **REGRA DE OURO (dono, 05/12/2026):** aqui **não se conta fato histórico**. O vídeo é a **história do Carlos vivendo o empreendedorismo**: ele tenta ganhar mais dinheiro e construir riqueza. Cada episódio mostra uma forma nova de ganhar dinheiro (ou o próximo passo da atual), com coisas acontecendo em volta dele (família, clientes, banco, concorrentes), um desafio, uma superação e um aprendizado. No fim, ele está um degrau mais perto (ou mais longe) do futuro de riqueza que quer. Tudo do guia abaixo é **ferramenta a serviço dessa história**:
+> - A pesquisa só checa os **conceitos reais que o Carlos aprende no caminho** (MEI, nota, juros, contrato), para a lição sair certa. A pesquisa não vira aula nem documentário.
+> - Os 6 blocos do guia são os **atos da aventura do Carlos**, não uma linha do tempo de fatos.
+> - Os inserts (jornal, quadro, linha, mapa) mostram o **mundo do Carlos**: o passado da família dele, o dinheiro dele, as rotas do negócio dele. São sempre ficção declarada.
+> - O narrador conta **o que o Carlos vive e sente**, no presente da história. Nunca vira professor falando de fora.
+
 O guia é para documentário de fatos; a nossa série é ficção que ensina conceitos reais. Por isso: a história segue `canal/arco.md`, e **todo conceito real** passa por pesquisa e checagem.
 1. **Pesquisa e checagem (prompts 2 e 3), antes do roteiro:** liste os conceitos reais do episódio (lei, imposto, teto, regra de banco, juros) e salve em `episodios/epNN/pesquisa.md` no formato do `episodios/ep03/pesquisa.md`. Cada afirmação precisa de fonte 1 + fonte 2 independente e de um status (confirmado, [NÃO CONFIRMADO] ou [DIVERGÊNCIA]). Confira a unidade e a moeda. A tabela termina em "Pode entrar no roteiro" e "Fica de fora". O que não foi confirmado sai do roteiro ou entra atribuído ("em geral", "segundo o contador"). Busca: WebSearch, ou Composio se a conexão do Tavily existir.
 2. **Molde de roteiro (prompt 4) em escala de 10 min, ~1.750 palavras.** Os 6 blocos do guia se sobrepõem aos nossos atos:
-   - Gancho, até 110 palavras: abre no momento mais tenso ou no número mais forte e termina numa pergunta.
-   - Contexto, ~230: quem, onde e quando; o que o Carlos quer.
-   - Subida, ~350: a tentativa de ganhar dinheiro e os 2 ou 3 números.
-   - Virada, ~430: o bloco com mais cenas.
-   - Consequência, ~430: quanto custou e o detalhe que pouca gente conhece.
-   - Fecho, até 200: responde ao gancho, dá a lição em missões e puxa o próximo EP.
+   - Gancho, até 110 palavras: abre no momento mais tenso da vida do Carlos ou no número de dinheiro mais forte e termina numa pergunta ("ele vai conseguir?").
+   - Contexto, ~230: onde o Carlos está agora, quanto ele tem e deve, e a nova forma de ganhar dinheiro que ele quer tentar.
+   - Subida, ~350: o Carlos tenta, faz as contas e vende; os 2 ou 3 números do negócio dele.
+   - Virada, ~430: o desafio que acontece em volta dele (cliente, banco, família, concorrente). É o bloco com mais cenas.
+   - Consequência, ~430: quanto custou ou rendeu, e o que ele aprende (o conceito real checado em `pesquisa.md`).
+   - Fecho, até 200: a superação, o placar de riqueza dele (subiu ou caiu), a lição em missões para quem assiste e a próxima tentativa no próximo EP.
    Números por extenso do jeito que se fala, siglas explicadas na 1ª vez, uma ideia por frase, interpretação marcada como interpretação.
 3. **Vozes (passo 10):** as 3 vozes pt-BR do Kokoro estão em `canal/vozes/` (amostras a 1,0 e 0,9). O narrador é sempre `pm_alex`. Cada fala de personagem leva `[VOZ: nome]` antes do travessão, e o mapa de vozes fica em `canal/vozes.json`: Dona Lúcia e Bia com `pf_dora`; Henrique, Jairo, Tiago e banco com `pm_santa`, cada um numa velocidade diferente. Personagem novo entra no `vozes.json`. O diretor (`cerebro/longo.js`) mostra na tela quem está falando. Depois da narração, ouça os trechos com nome, sigla e número; se a voz errar, escreva do jeito que se fala e narre de novo.
 4. **Estilos do guia como inserts:** escreva no **Texto na tela** do roteiro, com prefixo, e o diretor monta o insert. A amostra está em `cerebro/biblioteca_visual/estilos_guia.jpg`.

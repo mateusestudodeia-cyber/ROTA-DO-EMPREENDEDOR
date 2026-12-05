@@ -407,12 +407,14 @@
    "id": "3.1.1"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "feliz",
-   "cenario": "cozinha",
-   "luz": "noite",
-   "mov": "sobe",
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "− R$ 3.160",
+     "= R$ 2.840/semana"
+    ]
+   },
    "t0": 67.555,
    "t1": 70.608,
    "fala": "Menos o custo: três mil cento e sessenta.",
@@ -424,7 +426,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "dolly",
+   "mov": "sobe",
    "icone": "💰",
    "t0": 70.608,
    "t1": 73.825,
@@ -437,7 +439,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "orbita",
+   "mov": "dolly",
    "t0": 73.825,
    "t1": 76.537,
    "fala": "— Dá lucro, Carlos. Mas tem um problema.",
@@ -453,8 +455,7 @@
    "t0": 76.537,
    "t1": 78.263,
    "fala": "Pra emitir nota, você precisa de uma empresa.",
-   "id": "3.5.0",
-   "icone": "🏢"
+   "id": "3.5.0"
   },
   {
    "tipo": "info",
@@ -476,7 +477,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "pan",
+   "mov": "dolly",
    "t0": 79.99,
    "t1": 82.072,
    "fala": "E esse contrato passa do teto do MEI em poucos meses.",
@@ -485,11 +486,9 @@
   {
    "tipo": "info",
    "grafico": {
-    "tipo": "frase",
-    "linhas": [
-     "− R$ 3.160",
-     "= R$ 2.840/semana"
-    ]
+    "tipo": "icone",
+    "icone": "📄",
+    "tam": 320
    },
    "t0": 82.072,
    "t1": 84.153,
@@ -502,7 +501,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "sobe",
+   "mov": "pan",
    "t0": 84.153,
    "t1": 85.946,
    "fala": "Tem que ser microempresa, com contador e endereço.",
@@ -526,7 +525,7 @@
    "expr": "feliz",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "dolly",
+   "mov": "sobe",
    "icone": "🏠",
    "t0": 87.738,
    "t1": 90.208,
@@ -539,7 +538,7 @@
    "expr": "falando",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "orbita",
+   "mov": "dolly",
    "t0": 90.208,
    "t1": 93.474,
    "fala": "— Então preciso do IPTU e da matrícula do imóvel.",
@@ -551,7 +550,7 @@
    "expr": "feliz",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "dolly",
+   "mov": "orbita",
    "com": "lucia",
    "expr2": "neutro",
    "t0": 93.474,
@@ -591,7 +590,7 @@
    "expr": "preocupado",
    "cenario": "quarto",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "t0": 100.038,
    "t1": 102.665,
    "fala": "Dentro de uma caixa de sapato.",
@@ -617,7 +616,7 @@
    "expr": "preocupado",
    "cenario": "quarto",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "icone": "🪧",
    "t0": 105.427,
    "t1": 107.458,
@@ -630,7 +629,7 @@
    "expr": "preocupado",
    "cenario": "quarto",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "t0": 107.458,
    "t1": 110.787,
    "fala": "\"Oficina Reis. O preço mais baixo do bairro.\"",
@@ -666,7 +665,7 @@
    "expr": "preocupado",
    "cenario": "quarto",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "t0": 113.158,
    "t1": 115.128,
    "fala": "O carimbo era vermelho.",
@@ -678,7 +677,7 @@
    "expr": "preocupado",
    "cenario": "quarto",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "t0": 115.128,
    "t1": 117.391,
    "fala": "No canto, um símbolo sem nome: um V dentro de um círculo.",
@@ -690,7 +689,7 @@
    "expr": "preocupado",
    "cenario": "quarto",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "t0": 117.391,
    "t1": 119.653,
    "fala": "No canto, um símbolo sem nome: um V dentro de um círculo.",
@@ -718,7 +717,7 @@
    "expr": "bravo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -754,7 +753,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "icone": "📈",
    "placar": {
     "pago": 0,
@@ -793,7 +792,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "com": "lucia",
    "expr2": "neutro",
    "placar": {
@@ -812,7 +811,7 @@
    "expr": "falando",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -829,7 +828,7 @@
    "expr": "bravo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "com": "pai",
    "expr2": "neutro",
    "placar": {
@@ -957,7 +956,7 @@
    "expr": "bravo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -974,7 +973,7 @@
    "expr": "bravo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -991,7 +990,7 @@
    "expr": "falando",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -1116,7 +1115,7 @@
    "expr": "triste",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "dolly",
+   "mov": "orbita",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -1133,7 +1132,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "pan",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -1174,7 +1173,7 @@
    "expr": "triste",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "sobe",
+   "mov": "pan",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -1191,7 +1190,7 @@
    "expr": "triste",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "dolly",
+   "mov": "sobe",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -1227,7 +1226,7 @@
    "expr": "triste",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "orbita",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -1244,7 +1243,7 @@
    "expr": "triste",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "dolly",
+   "mov": "orbita",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -1261,7 +1260,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "com": "pai",
    "expr2": "neutro",
    "selo": "UMA TERÇA",
@@ -1336,7 +1335,7 @@
    "expr": "triste",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -1370,7 +1369,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "com": "lucia",
    "expr2": "neutro",
    "placar": {
@@ -1389,7 +1388,7 @@
    "expr": "falando",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -1406,7 +1405,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "icone": "🖊️",
    "placar": {
     "pago": 0,
@@ -1464,7 +1463,7 @@
    "expr": "envergonhado",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "icone": "🏫",
    "placar": {
     "pago": 0,
@@ -1482,7 +1481,7 @@
    "expr": "envergonhado",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -1499,7 +1498,7 @@
    "expr": "envergonhado",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -1585,7 +1584,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "com": "bia",
    "expr2": "neutro",
    "placar": {
@@ -1623,7 +1622,7 @@
    "expr": "feliz",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -1640,7 +1639,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -1657,7 +1656,7 @@
    "expr": "feliz",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -1694,7 +1693,7 @@
    "expr": "feliz",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "icone": "🖊️",
    "placar": {
     "pago": 0,
@@ -1712,7 +1711,7 @@
    "expr": "feliz",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "com": "lucia",
    "expr2": "neutro",
    "placar": {
@@ -1731,7 +1730,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -1836,7 +1835,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "icone": "📄",
    "placar": {
     "pago": 0,
@@ -1877,7 +1876,7 @@
    "expr": "falando",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -1894,7 +1893,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "com": "pai",
    "expr2": "neutro",
    "placar": {
@@ -1913,7 +1912,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "com": "henrique",
    "expr2": "neutro",
    "placar": {
@@ -1949,7 +1948,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -1985,7 +1984,7 @@
    "expr": "determinado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "pan",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -2002,7 +2001,7 @@
    "expr": "determinado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "sobe",
+   "mov": "pan",
    "icone": "🪧",
    "placar": {
     "pago": 0,
@@ -2020,7 +2019,7 @@
    "expr": "determinado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "dolly",
+   "mov": "sobe",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -2075,7 +2074,7 @@
    "expr": "determinado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "dolly",
+   "mov": "orbita",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -2092,7 +2091,7 @@
    "expr": "pensativo",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "com": "jairo",
    "expr2": "neutro",
    "selo": "QUARTA",
@@ -2152,7 +2151,7 @@
    "expr": "pensativo",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "com": "jairo",
    "expr2": "neutro",
    "placar": {
@@ -2188,7 +2187,7 @@
    "expr": "preocupado",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -2222,7 +2221,7 @@
    "expr": "preocupado",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -2239,7 +2238,7 @@
    "expr": "preocupado",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -2256,7 +2255,7 @@
    "expr": "pensativo",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "com": "henrique",
    "expr2": "neutro",
    "placar": {
@@ -2347,7 +2346,7 @@
    "expr": "confiante",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -2364,7 +2363,7 @@
    "expr": "confiante",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "com": "lucia",
    "expr2": "neutro",
    "placar": {
@@ -2383,7 +2382,7 @@
    "expr": "preocupado",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -2417,7 +2416,7 @@
    "expr": "preocupado",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "icone": "🏢",
    "placar": {
     "pago": 0,
@@ -2435,7 +2434,7 @@
    "expr": "confiante",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -2507,7 +2506,7 @@
    "expr": "pensativo",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -2524,7 +2523,7 @@
    "expr": "preocupado",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "icone": "🖊️",
    "placar": {
     "pago": 0,
@@ -2542,7 +2541,7 @@
    "expr": "confiante",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "com": "tiago",
    "expr2": "neutro",
    "placar": {
@@ -2690,7 +2689,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "orbita",
+   "mov": "dolly",
    "com": "lucia",
    "expr2": "neutro",
    "placar": {
@@ -2709,7 +2708,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "dolly",
+   "mov": "orbita",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -2743,7 +2742,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "pan",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -2760,7 +2759,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "sobe",
+   "mov": "pan",
    "icone": "📱",
    "placar": {
     "pago": 0,
@@ -2778,7 +2777,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -2831,7 +2830,7 @@
    "expr": "falando",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -2873,7 +2872,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -2890,7 +2889,7 @@
    "expr": "exausto",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "com": "lucia",
    "expr2": "neutro",
    "placar": {
@@ -2926,7 +2925,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "icone": "📄",
    "placar": {
     "pago": 0,
@@ -2944,7 +2943,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -2980,7 +2979,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "icone": "🏠",
    "placar": {
     "pago": 0,
@@ -2998,7 +2997,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "icone": "📄",
    "placar": {
     "pago": 0,
@@ -3016,7 +3015,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "com": "henrique",
    "expr2": "neutro",
    "placar": {
@@ -3071,7 +3070,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "icone": "🖊️",
    "placar": {
     "pago": 0,
@@ -3089,7 +3088,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "com": "henrique",
    "expr2": "neutro",
    "placar": {
@@ -3108,7 +3107,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -3144,7 +3143,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -3161,7 +3160,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -3178,7 +3177,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "com": "henrique",
    "expr2": "neutro",
    "placar": {
@@ -3251,7 +3250,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "com": "bia",
    "expr2": "neutro",
    "placar": {
@@ -3270,7 +3269,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -3304,7 +3303,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -3321,7 +3320,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -3355,7 +3354,7 @@
    "expr": "determinado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -3392,7 +3391,7 @@
    "expr": "determinado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -3428,7 +3427,7 @@
    "expr": "determinado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -3445,7 +3444,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -3483,7 +3482,7 @@
    "expr": "confiante",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -3517,7 +3516,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "icone": "📄",
    "placar": {
     "pago": 0,
@@ -3534,7 +3533,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "icone": "🏠",
    "placar": {
     "pago": 0,
@@ -3561,7 +3560,7 @@
    "expr": "surpreso",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "icone": "📱",
    "selo": "QUINTA",
    "placar": {
@@ -3580,7 +3579,7 @@
    "expr": "surpreso",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -3616,7 +3615,7 @@
    "expr": "surpreso",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "com": "henrique",
    "expr2": "neutro",
    "placar": {
@@ -3654,7 +3653,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -3671,7 +3670,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -3707,7 +3706,7 @@
    "expr": "surpreso",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "placar": {
     "pago": 0,
     "total": 48000,
@@ -3725,7 +3724,7 @@
    "expr": "surpreso",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "placar": {
     "pago": 0,
     "total": 48000,
