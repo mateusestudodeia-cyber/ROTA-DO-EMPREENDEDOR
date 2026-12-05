@@ -1,0 +1,50 @@
+{
+  "fonte": "teste.mp4 enviado pelo dono do canal; 576x1024, 30 fps, 64 s (60 s de conteúdo + 4 s de vinheta do TikTok)",
+  "uso": "estudo de técnica; não copiar personagem, texto ou roteiro",
+  "paleta": {
+    "legenda_texto": "#FFFFFF", "legenda_contorno": "#000000",
+    "destaque_problema": "#F84038", "destaque_numero": "#F8D008", "destaque_solucao": "#30C850", "destaque_tema": "#40C0F8",
+    "pele": "#DE9F6E", "cabelo": "#1B2341", "moletom": "#EF7F3A", "moletom_sombra": "#D06228",
+    "quarto_dia_parede": "#A8BFD8", "quarto_dia_ceu": "#98CAF0", "cortina_dia": "#A0443A", "madeira": "#8A5B3B",
+    "quarto_noite_parede": "#161B3E", "cortina_noite": "#571530", "coberta": "#5579D2", "piso_noite": "#2A1C21",
+    "grade_fundo": ["#0B1C3C", "#07254B"], "card": "#0B3B6D", "barra_verde": "#33CD57", "celular": "#4595FE",
+    "calendario": "#F5F4F7", "calendario_topo": "#E94536", "celulas_pele": "#DBB0AC", "agua": "#64B5ED"
+  },
+  "movimento": {
+    "transicao": "corte seco (nenhum fade ou slide)",
+    "plano_medio_s": 2.1, "plano_min_s": 1.0, "plano_max_s": 5.2,
+    "legenda_pop": {"escala_de": 0.4, "escala_ate": 1.0, "quadros": 4, "segundos": 0.13},
+    "icone_pop": {"escala_de": 0.0, "escala_ate": 1.0, "quadros": "4 a 6", "leve_passada": true},
+    "item_checklist_intervalo_s": 0.5,
+    "personagem": "micro-movimento (cabeça sobe e desce poucos pixels); expressão troca só no corte",
+    "sempre_em_movimento": ["ponteiros", "Zs subindo", "ondas", "bolhas", "barras crescendo", "nível de água", "estrela pulsando", "contador"]
+  },
+  "legenda": {"fonte": "condensada extra-negrito, maiúsculas (estilo Anton/Bebas Neue)", "posicao_altura": "65-75%", "linhas_max": 2, "palavras_coloridas_por_frase": "1 a 2"},
+  "expressoes": {
+    "E1_neutro_atento": "olhos grandes, sobrancelhas retas, boca reta",
+    "E2_cansado": "pálpebras caídas até a metade, olheiras roxas, boca para baixo",
+    "E3_preocupado": "olhos bem abertos, sobrancelhas inclinadas para cima no meio, boca triste",
+    "E4_dormindo": "olhos fechados em arco, sorriso leve",
+    "E5_feliz_animado": "olhos grandes, boca aberta sorrindo, bochechas rosadas",
+    "E6_confiante": "sorriso aberto, uma sobrancelha um pouco mais alta, bochechas rosadas"
+  },
+  "planos": [
+    [0.0, 2.5, "grade", "anel DIA 1 + contador x/30", null],
+    [2.5, 4.0, "quarto_dia", "personagem", "E1"], [4.0, 6.3, "quarto_dia", "etiqueta de preço riscada", "E1"],
+    [6.3, 7.5, "quarto_noite", "dormindo + Zs", "E4"], [7.5, 8.4, "quarto_dia", "personagem", "E2"],
+    [8.4, 9.5, "quarto_dia", "personagem", "E2"], [9.5, 11.0, "quarto_dia", "personagem", "E3"],
+    [11.0, 13.3, "grade", "anel 7 a 9 horas", null], [13.3, 14.3, "quarto_noite", "dormindo + Zs", "E4"],
+    [14.3, 15.5, "grade", "células da pele", null], [15.5, 17.4, "grade", "card de barras", null],
+    [17.4, 19.5, "grade", "MISSÃO 1 + relógio", null], [19.5, 21.3, "grade", "relógios 22:30 → 06:30", null],
+    [21.3, 23.0, "grade", "celular proibido", null], [23.0, 25.0, "quarto_noite", "celular com ondas", null],
+    [25.0, 27.0, "grade", "relógio + tela apagada −1 hora", null], [27.0, 29.0, "quarto_noite", "personagem de pé", "E4"],
+    [29.0, 32.0, "quarto_dia", "sol nascendo + selo 10 MIN", "E5"], [32.0, 34.5, "grade", "sol → lua", null],
+    [34.5, 36.5, "grade", "café proibido 15:00", null], [36.5, 38.5, "grade", "relógio + HORAS + xícara", null],
+    [38.5, 40.0, "grade", "MISSÃO 2 + gota", null], [40.0, 42.0, "quarto_dia", "personagem", "E3"],
+    [42.0, 43.5, "quarto_dia", "personagem", "E2"], [43.5, 45.0, "grade", "garrafa enchendo com ml", null],
+    [45.0, 46.5, "quarto_dia", "copo enchendo", "E5"], [46.5, 48.3, "quarto_dia", "garrafa", "E5"],
+    [48.3, 53.5, "grade", "checklist de 3 itens", null], [53.5, 56.5, "grade", "calendário dia 1 marcado", null],
+    [56.5, 60.0, "quarto_dia", "chamada final", "E6"]
+  ],
+  "faltam_no_nosso_motor": ["etiqueta de preço riscada", "card de barras crescendo", "calendário com dia marcado", "objeto proibido (círculo cortado)", "Zs subindo", "bolhas", "cenário noite do mesmo ambiente", "expressão dormindo", "olheiras", "bochechas rosadas"]
+}
