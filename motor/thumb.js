@@ -9,6 +9,16 @@ const THUMBS={
   ${[0,1,2].map(k=>`<g transform="translate(${220+(k%2)*50},${1000-k*95}) rotate(${k%2?5:-5}) scale(1.2)">${P.marmita({vapor:k})}</g>`).join('')}
   ${figura({tipo:'carlos',x:720,y:1180,s:2.6,pose:'desespero',expr:'desesperado'})}
   ${TX(1465,300,'SEM CLT',170,'#1A1A1A','#FAF7F0')}${TX(1465,440,'200 VENDAS',110,'#1A1A1A','#FAF7F0')}${TX(1465,780,'−R$ 303',195,'#E4572E','#FAF7F0',-4)}`,
+ ep03:()=>`<rect width="1920" height="1080" fill="#0A1F42"/><circle cx="560" cy="640" r="470" fill="#FAF7F0"/>
+  ${figura({tipo:'carlos',x:560,y:1180,s:2.6,pose:'desespero',expr:'desesperado'})}
+  <g transform="translate(1180,330) rotate(-6)"><path d="M-170,0 L0,-150 L170,0 Z" fill="#E4572E" stroke="#1A1A1A" stroke-width="12"/><rect x="-130" y="0" width="260" height="190" fill="#FAF7F0" stroke="#1A1A1A" stroke-width="12"/><rect x="-35" y="70" width="70" height="120" fill="#8B5A2B" stroke="#1A1A1A" stroke-width="8"/>
+   <g transform="rotate(-14)"><rect x="-210" y="40" width="420" height="96" rx="12" fill="none" stroke="#F84038" stroke-width="12"/><text x="0" y="114" font-family="DejaVu Sans" font-weight="900" font-size="74" fill="#F84038" text-anchor="middle">LEILÃO</text></g></g>
+  ${TX(1390,760,'R$ 48.000',158,'#F84038','#0A1F42',-3)}${TX(1440,900,'A CASA?',96,'#FFFFFF','#0A1F42')}`,
+ ep04:()=>`<rect width="1920" height="1080" fill="#F8D008"/><circle cx="540" cy="640" r="470" fill="#0A1F42"/>
+  ${figura({tipo:'carlos',x:540,y:1180,s:2.6,pose:'desespero',expr:'surpreso'})}<g transform="translate(830,470) rotate(12)"><rect x="-70" y="-120" width="140" height="240" rx="22" fill="#1A1A1A"/><rect x="-55" y="-95" width="110" height="180" rx="8" fill="#40C0F8"/><text x="0" y="10" font-family="DejaVu Sans" font-weight="900" font-size="60" fill="#FFFFFF" text-anchor="middle">📞</text></g>
+  ${TX(1380,330,'R$ 30.000',165,'#FFFFFF','#0A1F42',-3)}
+  <g transform="translate(1390,610) rotate(6)"><rect x="-330" y="-95" width="660" height="170" rx="20" fill="#F84038" stroke="#0A1F42" stroke-width="12"/><text x="0" y="40" font-family="DejaVu Sans" font-weight="900" font-size="104" fill="#FFFFFF" text-anchor="middle">ATÉ SEXTA</text></g>
+  ${TX(1390,880,'OU…',110,'#0A1F42','#F8D008')}`,
  ep02:()=>`<rect width="1920" height="1080" fill="#22293D"/><circle cx="520" cy="660" r="500" fill="#FAF7F0"/>
   ${figura({tipo:'carlos',x:520,y:1180,s:2.6,pose:'desespero',expr:'desesperado'})}
   <g transform="translate(820,200) rotate(8)"><rect x="-150" y="-55" width="300" height="100" rx="18" fill="#FFFFFF" stroke="#E4572E" stroke-width="8"/><text x="0" y="18" font-family="DejaVu Sans" font-weight="900" font-size="54" fill="#E4572E" text-anchor="middle">"golpe?"</text></g>
