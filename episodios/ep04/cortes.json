@@ -1,0 +1,58 @@
+[
+ {
+  "parte": 1,
+  "ini": 0.0,
+  "fim": 84.25,
+  "dur": 84.3,
+  "abre": "Trinta mil reais.",
+  "fecha": "Sem nome de banco."
+ },
+ {
+  "parte": 2,
+  "ini": 84.25,
+  "fim": 166.01,
+  "dur": 81.8,
+  "abre": "Sem endereço.",
+  "fecha": "Três mil oitocentos e vinte."
+ },
+ {
+  "parte": 3,
+  "ini": 166.01,
+  "fim": 249.57,
+  "dur": 83.6,
+  "abre": "Faltavam vinte e seis mil cento e oitenta.",
+  "fecha": "De novo."
+ },
+ {
+  "parte": 4,
+  "ini": 249.57,
+  "fim": 333.99,
+  "dur": 84.4,
+  "abre": "Tinha resistido ao atalho de madrugada.",
+  "fecha": "Do outro, um contrato que ia sugar o caixa por seis semanas."
+ },
+ {
+  "parte": 5,
+  "ini": 333.99,
+  "fim": 416.75,
+  "dur": 82.8,
+  "abre": "No meio, três mil oitocentos e vinte reais emprestados de gente que go",
+  "fecha": "Ele contou até dez de cabeça."
+ },
+ {
+  "parte": 6,
+  "ini": 416.75,
+  "fim": 501.04,
+  "dur": 84.3,
+  "abre": "— Quinze em quinze eu consigo. E adianto três mil.",
+  "fecha": "— Já? Nem precisava."
+ },
+ {
+  "parte": 7,
+  "ini": 501.04,
+  "fim": 585.36,
+  "dur": 84.3,
+  "abre": "— Precisava. Minha pressa não é conta sua.",
+  "fecha": "E você? Aceitaria o contrato do Henrique assim? Conta aqui embaixo."
+ }
+]
