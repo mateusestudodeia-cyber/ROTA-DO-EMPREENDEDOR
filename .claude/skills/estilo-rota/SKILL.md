@@ -96,6 +96,7 @@ Se algum item falhar, corrija com Edit (no plano ou no componente), produza de n
 
 Os episódios `epNN` seguem o `OPERACAO.md` (seções 4.2 e 4.3), com o mesmo estilo e as mesmas fórmulas:
 1. Escreva o roteiro longo (1.700–1.800 palavras), em etapas, conforme `canal/metodo_roteiro.md`: premissa, Story Circle, personagens, falas para o ouvido, storyboard e revisão de retenção. O "Texto na tela" de cada cena lista os números e as frases que vão virar gráfico, separados por " · ".
+   No cabeçalho, ponha `**Caixa por cena:**` e `**Patrimônio por cena:**` (formato e regra em `canal/placar.json`, `_caixa_patrimonio`). O placar mostra os dois do EP04 em diante.
 2. Rode `python3 motor/nota_roteiro.py episodios/epNN/roteiro.md` (85+/100, sem falha grave: gancho com nota, 7 batidas, rearmes e anti-IA). Depois rode `python3 motor/qa_roteiro.py` e depois `python motor/narrar_ep.py epNN`.
 3. Rode `node cerebro/longo.js epNN`. Ele decupa cada fala em planos de ~2,2 s no estilo da biblioteca e acrescenta o placar, a abertura e a chamada.
    O diretor aplica o enquadramento GERAL, MÉDIO e CLOSE (abre a cena no geral e faz o pico de emoção em close). Para forçar um enquadramento: `direcao.json` com `{"id":{"enq":"close"}}`.

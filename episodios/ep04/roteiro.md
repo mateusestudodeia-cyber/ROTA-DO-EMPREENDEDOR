@@ -24,6 +24,9 @@
   - os três clientes pequenos e a primeira nota fiscal (EP03) → cena 12;
   - a carne mais cara (cena 12) → EP05.
 - **Placar da dívida:** R$ 48.000 · faltam 12 meses · pago R$ 0 (não muda neste episódio).
+- **Caixa por cena:** 1=2400, 5=3820, 11=2520, 13=5520
+- **Patrimônio por cena:** 1=-45600, 5=-45480
+  (patrimônio = caixa − dívida do pai − o que ele deve a outros. Muda na cena 5, depois de a Bia somar tudo na cena 4: 3.820 − 48.000 − 1.300 dos amigos = −45.480; só os R$ 120 do freela eram dele. Cena 11: 2.520 − 48.000 = −45.480. Cena 13: 5.520 − 48.000 − 3.000 de adiantamento (marmitas que ele deve entregar) = −45.480. Empréstimo enche o caixa, mas não deixa ninguém mais rico.)
 
 > Todos os personagens, as empresas e os valores são fictícios e ilustrativos.
 > O conceito é uma regra geral e simplificada; o episódio não substitui um contador ou advogado.

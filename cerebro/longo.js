@@ -31,6 +31,9 @@ md.split(/\n## CENA /).slice(1).forEach(b=>{const n=parseInt(b,10), g=k=>((b.mat
   const emo=g('Emoção').split('·')[0].trim(), vis=g('Visual'), tela=g('Texto na tela');
   const itens=tela.replace(/\(.*?\)/g,'').split(/\s·\s/).map(s=>s.trim()).filter(Boolean);
   CENAS[n]={n,titulo:b.split('\n')[0],emo,vis,itens}});
+// caixa e patrimônio por cena (EP04 em diante): "**Caixa por cena:** 1=2400, 4=3820" e "**Patrimônio por cena:** 1=-45600"
+const porCena=k=>{const m=md.match(new RegExp(`\\*\\*${k} por cena:\\*\\*\\s*([^\\n]*)`,'i'));const o={};if(m)m[1].split(',').forEach(x=>{const[c,v]=x.split('=').map(y=>y.trim());if(c&&v)o[+c]=+v.replace(/\./g,'')});return o};
+const CX=porCena('Caixa'), PT=porCena('Patrimônio'), ate=(o,c)=>{let v=null;for(const k of Object.keys(o).map(Number).sort((a,b)=>a-b))if(k<=c)v=o[k];return v};
 const revela=+(((md.match(/Placar da dívida \(a partir da cena (\d+)\)/i)||[])[1])||(N>3?1:99));
 
 // ---------- vocabulário do estilo ----------
@@ -100,7 +103,7 @@ falas.forEach((f,k)=>{const C=CENAS[f.cena]||{itens:[],vis:'',emo:''}, fim=k+1<f
       if(f.quem==='banco'&&s===0) p.icone='🏦'; // o banco fala como instituição: ícone, não boneco
       if(s>0) p.expr=p.expr==='neutro'?'pensativo':p.expr; }
     if(primeiraDaCena&&s===0&&selo&&p.tipo==='personagem') p.selo=selo;
-    if(f.cena>=revela) p.placar={pago:placar.pago,total:placar.divida_total,meses:placar.meses_restantes};
+    if(f.cena>=revela) p.placar={pago:placar.pago,total:placar.divida_total,meses:placar.meses_restantes,caixa:ate(CX,f.cena),patrimonio:ate(PT,f.cena)};
     p.t0=+t0.toFixed(3); p.t1=+t1.toFixed(3); p.fala=f.texto; p.id=`${f.cena}.${f.i}.${s}`;
     Object.assign(p,dir[`${f.cena}.${f.i}`]||{},dir[p.id]||{}); planos.push(p);}
 });

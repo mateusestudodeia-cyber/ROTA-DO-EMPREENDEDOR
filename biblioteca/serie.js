@@ -36,7 +36,11 @@ const cartaoSerie=(t0,t1,{ep=3,pago=0,total=48000,meses=12,frase='',placar=true}
   ${frase?`<text x="960" y="880" font-family="${FONTE}" font-weight="800" font-size="42" fill="${GREEN}" text-anchor="middle">${esc(frase)}</text>`:''}</g>`});
 
 // Placar pequeno e fixo no canto durante o episódio inteiro (dívida e prazo). Colocar em a.fixos de cada cena.
-const placarCanto=(t0,t1,{pago=0,total=48000,meses=12}={})=>item(t0,t1,()=>`<g transform="translate(30,26)"><rect width="430" height="64" rx="14" fill="${NAVY}" opacity=".88"/><text x="18" y="27" font-family="${FONTE}" font-weight="800" font-size="24" fill="${GOLD}">DÍVIDA ${brl(total-pago)}</text><text x="18" y="54" font-family="${FONTE}" font-weight="700" font-size="22" fill="#FFFFFF">FALTAM ${meses} MESES</text></g>`);
+const placarCanto=(t0,t1,{pago=0,total=48000,meses=12,caixa=null,patrimonio=null}={})=>item(t0,t1,()=>{const extra=caixa!=null||patrimonio!=null, h=extra?118:64, sg=v=>(v<0?'−':'')+brl(Math.abs(v));
+  let s=`<g transform="translate(30,26)"><rect width="430" height="${h}" rx="14" fill="${NAVY}" opacity=".88"/><text x="18" y="27" font-family="${FONTE}" font-weight="800" font-size="24" fill="${GOLD}">DÍVIDA ${brl(total-pago)}</text><text x="18" y="54" font-family="${FONTE}" font-weight="700" font-size="22" fill="#FFFFFF">FALTAM ${meses} MESES</text>`;
+  if(caixa!=null) s+=`<text x="18" y="82" font-family="${FONTE}" font-weight="800" font-size="22" fill="#FFFFFF">CAIXA <tspan fill="${GREEN}">${sg(caixa)}</tspan></text>`;
+  if(patrimonio!=null) s+=`<text x="18" y="108" font-family="${FONTE}" font-weight="800" font-size="22" fill="#FFFFFF">PATRIMÔNIO <tspan fill="${patrimonio<0?RED:GREEN}">${sg(patrimonio)}</tspan></text>`;
+  return s+'</g>'});
 
 // Missão numerada com meta mensurável: título no topo + selo da meta.
 const missao=(n,meta,t0,t1,{cor=GOLD}={})=>[tituloTopo(`MISSÃO ${n}`,t0,t1,{cor}),selo(meta,960,190,t0+.25,t1,{bg:NAVY,cor:'#FFFFFF',borda:cor,sz:46})];

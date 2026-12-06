@@ -4,5 +4,8 @@
   "pago": 0,
   "meses_restantes": 12,
   "divida_revelada_no_ep": 3,
-  "_ep03_revela": "O EP03 revela a dívida na cena 5; o cartão de abertura do EP03 usa placar:false."
+  "_ep03_revela": "O EP03 revela a dívida na cena 5; o cartão de abertura do EP03 usa placar:false.",
+  "_caixa_patrimonio": "Do EP04 em diante o placar mostra 4 linhas: DÍVIDA, FALTAM N MESES, CAIXA e PATRIMÔNIO. Os valores vêm do cabeçalho do roteiro: '**Caixa por cena:** 1=2400, 5=3820' e '**Patrimônio por cena:** 1=-45600'. Patrimônio = caixa − dívida do pai − o que o Carlos deve a outros (empréstimos, adiantamentos). Empréstimo aumenta o caixa, mas não o patrimônio. Meta da série: patrimônio positivo.",
+  "caixa_fim_ep04": 5520,
+  "patrimonio_fim_ep04": -45480
 }

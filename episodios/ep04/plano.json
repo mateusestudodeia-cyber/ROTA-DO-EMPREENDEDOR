@@ -28,7 +28,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 1.254,
    "t1": 1.554,
@@ -47,7 +49,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 1.554,
    "t1": 2.811,
@@ -64,7 +68,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 2.811,
    "t1": 4.649,
@@ -87,7 +93,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 4.649,
    "t1": 6.486,
@@ -104,7 +112,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 6.486,
    "t1": 8.565,
@@ -125,7 +135,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 8.565,
    "t1": 11.675,
@@ -142,7 +154,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 11.675,
    "t1": 13.218,
@@ -161,7 +175,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 13.218,
    "t1": 14.603,
@@ -180,7 +196,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 14.603,
    "t1": 16.478,
@@ -201,7 +219,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 16.478,
    "t1": 18.353,
@@ -218,7 +238,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 18.353,
    "t1": 21.44,
@@ -240,7 +262,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 21.44,
    "t1": 24.658,
@@ -259,7 +283,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 24.658,
    "t1": 27.714,
@@ -282,7 +308,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 27.714,
    "t1": 30.13,
@@ -299,7 +327,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 30.13,
    "t1": 33.525,
@@ -319,7 +349,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 33.525,
    "t1": 35.124,
@@ -341,7 +373,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 35.124,
    "t1": 37.658,
@@ -361,7 +395,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 37.658,
    "t1": 39.647,
@@ -382,7 +418,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 39.647,
    "t1": 42.935,
@@ -399,7 +437,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 42.935,
    "t1": 45.437,
@@ -420,7 +460,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 45.437,
    "t1": 47.316,
@@ -437,7 +479,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 47.316,
    "t1": 49.182,
@@ -456,7 +500,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 49.182,
    "t1": 51.048,
@@ -475,7 +521,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 51.048,
    "t1": 52.982,
@@ -496,7 +544,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 52.982,
    "t1": 54.916,
@@ -514,7 +564,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 54.916,
    "t1": 57.663,
@@ -533,7 +585,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 57.663,
    "t1": 60.964,
@@ -552,7 +606,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 60.964,
    "t1": 61.995,
@@ -575,7 +631,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 61.995,
    "t1": 63.912,
@@ -592,7 +650,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 63.912,
    "t1": 65.829,
@@ -611,7 +671,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 65.829,
    "t1": 67.335,
@@ -628,7 +690,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 67.335,
    "t1": 69.998,
@@ -647,7 +711,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 69.998,
    "t1": 71.065,
@@ -666,7 +732,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 71.065,
    "t1": 73.076,
@@ -688,7 +756,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 73.076,
    "t1": 74.766,
@@ -708,7 +778,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 74.766,
    "t1": 76.052,
@@ -728,7 +800,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 76.052,
    "t1": 78.351,
@@ -749,7 +823,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 78.351,
    "t1": 80.546,
@@ -768,7 +844,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 80.546,
    "t1": 82.741,
@@ -803,7 +881,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 82.741,
    "t1": 84.404,
@@ -820,7 +900,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 84.404,
    "t1": 85.768,
@@ -839,7 +921,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 85.768,
    "t1": 87.823,
@@ -858,7 +942,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 87.823,
    "t1": 90.299,
@@ -880,7 +966,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 90.299,
    "t1": 92.747,
@@ -901,7 +989,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 92.747,
    "t1": 94.879,
@@ -919,7 +1009,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 94.879,
    "t1": 98.079,
@@ -939,7 +1031,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 98.079,
    "t1": 100.315,
@@ -958,7 +1052,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 100.315,
    "t1": 102.094,
@@ -979,7 +1075,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 102.094,
    "t1": 103.873,
@@ -1001,7 +1099,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 103.873,
    "t1": 106.724,
@@ -1020,7 +1120,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 106.724,
    "t1": 109.839,
@@ -1042,7 +1144,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 109.839,
    "t1": 111.978,
@@ -1062,7 +1166,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 111.978,
    "t1": 112.908,
@@ -1083,7 +1189,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 112.908,
    "t1": 115.378,
@@ -1103,7 +1211,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 115.378,
    "t1": 117.056,
@@ -1124,7 +1234,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 117.056,
    "t1": 119.763,
@@ -1143,7 +1255,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 119.763,
    "t1": 122.455,
@@ -1162,7 +1276,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 122.455,
    "t1": 124.751,
@@ -1181,7 +1297,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 124.751,
    "t1": 127.17,
@@ -1198,7 +1316,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 127.17,
    "t1": 129.777,
@@ -1218,7 +1338,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 129.777,
    "t1": 131.927,
@@ -1237,7 +1359,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 131.927,
    "t1": 133.639,
@@ -1258,7 +1382,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 133.639,
    "t1": 135.896,
@@ -1277,7 +1403,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 135.896,
    "t1": 137.909,
@@ -1296,7 +1424,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 137.909,
    "t1": 139.923,
@@ -1317,7 +1447,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 139.923,
    "t1": 142.318,
@@ -1336,7 +1468,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 142.318,
    "t1": 144.213,
@@ -1355,7 +1489,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 144.213,
    "t1": 146.871,
@@ -1378,7 +1514,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 146.871,
    "t1": 148.957,
@@ -1396,7 +1534,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 148.957,
    "t1": 151.856,
@@ -1416,7 +1556,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 151.856,
    "t1": 155.294,
@@ -1437,7 +1579,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 155.294,
    "t1": 157.426,
@@ -1456,7 +1600,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 157.426,
    "t1": 159.162,
@@ -1473,7 +1619,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 159.162,
    "t1": 160.898,
@@ -1494,7 +1642,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 160.898,
    "t1": 164.03,
@@ -1513,7 +1663,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 164.03,
    "t1": 166.157,
@@ -1532,7 +1684,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 166.157,
    "t1": 169.096,
@@ -1549,7 +1703,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 169.096,
    "t1": 170.951,
@@ -1568,7 +1724,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2400,
+    "patrimonio": -45600
    },
    "t0": 170.951,
    "t1": 174.388,
@@ -1588,7 +1746,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 174.388,
    "t1": 177.8,
@@ -1611,7 +1771,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 177.8,
    "t1": 179.05,
@@ -1635,7 +1797,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 179.05,
    "t1": 181.456,
@@ -1652,7 +1816,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 181.456,
    "t1": 184.183,
@@ -1673,7 +1839,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 184.183,
    "t1": 185.59,
@@ -1695,7 +1863,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 185.59,
    "t1": 188.657,
@@ -1716,7 +1886,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 188.657,
    "t1": 190.725,
@@ -1734,7 +1906,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 190.725,
    "t1": 193.413,
@@ -1755,7 +1929,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 193.413,
    "t1": 195.446,
@@ -1772,7 +1948,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 195.446,
    "t1": 197.411,
@@ -1793,7 +1971,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 197.411,
    "t1": 199.377,
@@ -1810,7 +1990,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 199.377,
    "t1": 201.348,
@@ -1831,7 +2013,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 201.348,
    "t1": 203.318,
@@ -1852,7 +2036,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 203.318,
    "t1": 205.194,
@@ -1873,7 +2059,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 205.194,
    "t1": 207.92,
@@ -1891,7 +2079,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 207.92,
    "t1": 209.377,
@@ -1910,7 +2100,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 209.377,
    "t1": 212.428,
@@ -1933,7 +2125,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 212.428,
    "t1": 215.157,
@@ -1956,7 +2150,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 215.157,
    "t1": 216.988,
@@ -1973,7 +2169,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 216.988,
    "t1": 218.75,
@@ -1995,7 +2193,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 218.75,
    "t1": 220.511,
@@ -2014,7 +2214,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 220.511,
    "t1": 222.342,
@@ -2031,7 +2233,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 222.342,
    "t1": 224.173,
@@ -2050,7 +2254,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 224.173,
    "t1": 226.197,
@@ -2071,7 +2277,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 226.197,
    "t1": 228.222,
@@ -2089,7 +2297,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 228.222,
    "t1": 230.09,
@@ -2108,7 +2318,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 230.09,
    "t1": 231.925,
@@ -2127,7 +2339,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 231.925,
    "t1": 233.761,
@@ -2148,7 +2362,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 233.761,
    "t1": 236.649,
@@ -2167,7 +2383,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 236.649,
    "t1": 238.576,
@@ -2188,7 +2406,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 238.576,
    "t1": 240.875,
@@ -2206,7 +2426,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 240.875,
    "t1": 244.305,
@@ -2224,7 +2446,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 244.305,
    "t1": 246.011,
@@ -2243,7 +2467,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 246.011,
    "t1": 248.653,
@@ -2262,7 +2488,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 248.653,
    "t1": 249.719,
@@ -2284,7 +2512,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 249.719,
    "t1": 252.399,
@@ -2303,7 +2533,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 252.399,
    "t1": 254.192,
@@ -2324,7 +2556,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 254.192,
    "t1": 255.985,
@@ -2345,7 +2579,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 255.985,
    "t1": 258.49,
@@ -2369,7 +2605,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 258.49,
    "t1": 260.994,
@@ -2388,7 +2626,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 260.994,
    "t1": 264.019,
@@ -2405,7 +2645,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 264.019,
    "t1": 266.051,
@@ -2426,7 +2668,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 266.051,
    "t1": 269.406,
@@ -2445,7 +2689,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 269.406,
    "t1": 272.271,
@@ -2462,7 +2708,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 272.271,
    "t1": 274.007,
@@ -2483,7 +2731,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 274.007,
    "t1": 276.639,
@@ -2504,7 +2754,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 276.639,
    "t1": 279.271,
@@ -2521,7 +2773,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 279.271,
    "t1": 281.634,
@@ -2542,7 +2796,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 281.634,
    "t1": 283.595,
@@ -2565,7 +2821,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 283.595,
    "t1": 285.591,
@@ -2582,7 +2840,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 285.591,
    "t1": 287.587,
@@ -2599,7 +2859,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 287.587,
    "t1": 289.377,
@@ -2620,7 +2882,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 289.377,
    "t1": 291.167,
@@ -2641,7 +2905,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 291.167,
    "t1": 294.127,
@@ -2660,7 +2926,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 294.127,
    "t1": 296.004,
@@ -2679,7 +2947,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 296.004,
    "t1": 297.88,
@@ -2700,7 +2970,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 297.88,
    "t1": 299.81,
@@ -2723,7 +2995,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 299.81,
    "t1": 301.74,
@@ -2741,7 +3015,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 301.74,
    "t1": 303.829,
@@ -2761,7 +3037,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 303.829,
    "t1": 305.726,
@@ -2780,7 +3058,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 305.726,
    "t1": 307.844,
@@ -2803,7 +3083,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 307.844,
    "t1": 309.954,
@@ -2821,7 +3103,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 309.954,
    "t1": 313.341,
@@ -2841,7 +3125,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 313.341,
    "t1": 316.025,
@@ -2860,7 +3146,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 316.025,
    "t1": 318.17,
@@ -2881,7 +3169,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 318.17,
    "t1": 320.315,
@@ -2899,7 +3189,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 320.315,
    "t1": 322.409,
@@ -2920,7 +3212,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 322.409,
    "t1": 324.504,
@@ -2937,7 +3231,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 324.504,
    "t1": 326.336,
@@ -2958,7 +3254,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 326.336,
    "t1": 328.168,
@@ -2977,7 +3275,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 328.168,
    "t1": 330.364,
@@ -2994,7 +3294,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 330.364,
    "t1": 332.25,
@@ -3013,7 +3315,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 332.25,
    "t1": 334.135,
@@ -3030,7 +3334,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 334.135,
    "t1": 336.813,
@@ -3051,7 +3357,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 336.813,
    "t1": 339.491,
@@ -3070,7 +3378,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 339.491,
    "t1": 341.154,
@@ -3089,7 +3399,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 341.154,
    "t1": 343.901,
@@ -3106,7 +3418,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 343.901,
    "t1": 345.585,
@@ -3127,7 +3441,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 345.585,
    "t1": 348.418,
@@ -3144,7 +3460,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 348.418,
    "t1": 350.91,
@@ -3163,7 +3481,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 350.91,
    "t1": 352.785,
@@ -3184,7 +3504,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 352.785,
    "t1": 354.66,
@@ -3202,7 +3524,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 354.66,
    "t1": 357.855,
@@ -3221,7 +3545,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 357.855,
    "t1": 360.143,
@@ -3241,7 +3567,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 360.143,
    "t1": 361.946,
@@ -3262,7 +3590,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 361.946,
    "t1": 364.102,
@@ -3283,7 +3613,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 364.102,
    "t1": 366.258,
@@ -3304,7 +3636,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 366.258,
    "t1": 368.198,
@@ -3323,7 +3657,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 368.198,
    "t1": 369.818,
@@ -3344,7 +3680,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 369.818,
    "t1": 372.283,
@@ -3366,7 +3704,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 372.283,
    "t1": 375.503,
@@ -3389,7 +3729,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 375.503,
    "t1": 377.466,
@@ -3406,7 +3748,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 377.466,
    "t1": 379.429,
@@ -3423,7 +3767,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 379.429,
    "t1": 382.219,
@@ -3442,7 +3788,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 382.219,
    "t1": 384.469,
@@ -3461,7 +3809,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 384.469,
    "t1": 387.085,
@@ -3482,7 +3832,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 387.085,
    "t1": 389.701,
@@ -3501,7 +3853,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 389.701,
    "t1": 392.454,
@@ -3520,7 +3874,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 392.454,
    "t1": 395.028,
@@ -3543,7 +3899,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 395.028,
    "t1": 397.245,
@@ -3562,7 +3920,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 397.245,
    "t1": 399.291,
@@ -3579,7 +3939,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 399.291,
    "t1": 401.336,
@@ -3598,7 +3960,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 401.336,
    "t1": 403.785,
@@ -3615,7 +3979,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 403.785,
    "t1": 405.788,
@@ -3636,7 +4002,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 405.788,
    "t1": 407.792,
@@ -3655,7 +4023,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 407.792,
    "t1": 411.136,
@@ -3672,7 +4042,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 411.136,
    "t1": 412.203,
@@ -3691,7 +4063,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 412.203,
    "t1": 414.587,
@@ -3710,7 +4084,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 414.587,
    "t1": 417.002,
@@ -3733,7 +4109,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 417.002,
    "t1": 420.139,
@@ -3750,7 +4128,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 420.139,
    "t1": 421.61,
@@ -3769,7 +4149,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 421.61,
    "t1": 424.155,
@@ -3789,7 +4171,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 424.155,
    "t1": 427.158,
@@ -3811,7 +4195,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 427.158,
    "t1": 429.487,
@@ -3830,7 +4216,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 429.487,
    "t1": 432.832,
@@ -3849,7 +4237,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 432.832,
    "t1": 434.839,
@@ -3871,7 +4261,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 434.839,
    "t1": 436.845,
@@ -3889,7 +4281,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 436.845,
    "t1": 439.571,
@@ -3910,7 +4304,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 439.571,
    "t1": 440.637,
@@ -3933,7 +4329,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 440.637,
    "t1": 443.789,
@@ -3950,7 +4348,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 443.789,
    "t1": 446.714,
@@ -3971,7 +4371,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 446.714,
    "t1": 447.916,
@@ -3995,7 +4397,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 447.916,
    "t1": 449.749,
@@ -4013,7 +4417,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 449.749,
    "t1": 451.312,
@@ -4032,7 +4438,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 451.312,
    "t1": 454.102,
@@ -4049,7 +4457,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 454.102,
    "t1": 456.365,
@@ -4070,7 +4480,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 456.365,
    "t1": 458.628,
@@ -4089,7 +4501,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 458.628,
    "t1": 460.788,
@@ -4106,7 +4520,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 460.788,
    "t1": 463.987,
@@ -4128,7 +4544,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 463.987,
    "t1": 466.948,
@@ -4145,7 +4563,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 466.948,
    "t1": 468.824,
@@ -4166,7 +4586,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 468.824,
    "t1": 470.252,
@@ -4187,7 +4609,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 3820,
+    "patrimonio": -45480
    },
    "t0": 470.252,
    "t1": 473.454,
@@ -4207,7 +4631,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 473.454,
    "t1": 476.604,
@@ -4228,7 +4654,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 476.604,
    "t1": 478.379,
@@ -4247,7 +4675,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 478.379,
    "t1": 479.85,
@@ -4266,7 +4696,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 479.85,
    "t1": 482.341,
@@ -4288,7 +4720,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 482.341,
    "t1": 484.374,
@@ -4305,7 +4739,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 484.374,
    "t1": 486.06,
@@ -4326,7 +4762,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 486.06,
    "t1": 488.706,
@@ -4343,7 +4781,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 488.706,
    "t1": 490.697,
@@ -4362,7 +4802,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 490.697,
    "t1": 492.997,
@@ -4381,7 +4823,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 492.997,
    "t1": 494.177,
@@ -4404,7 +4848,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 494.177,
    "t1": 496.894,
@@ -4421,7 +4867,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 496.894,
    "t1": 499.612,
@@ -4440,7 +4888,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 499.612,
    "t1": 501.189,
@@ -4459,7 +4909,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 501.189,
    "t1": 503.819,
@@ -4482,7 +4934,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 503.819,
    "t1": 505.503,
@@ -4500,7 +4954,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 505.503,
    "t1": 507.849,
@@ -4519,7 +4975,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 507.849,
    "t1": 510.058,
@@ -4538,7 +4996,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 510.058,
    "t1": 512.268,
@@ -4559,7 +5019,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 512.268,
    "t1": 514.134,
@@ -4580,7 +5042,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 514.134,
    "t1": 516,
@@ -4603,7 +5067,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 516,
    "t1": 518.819,
@@ -4620,7 +5086,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 518.819,
    "t1": 521.874,
@@ -4641,7 +5109,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 521.874,
    "t1": 524.506,
@@ -4662,7 +5132,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 524.506,
    "t1": 527.139,
@@ -4681,7 +5153,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 527.139,
    "t1": 529.035,
@@ -4704,7 +5178,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 529.035,
    "t1": 530.931,
@@ -4721,7 +5197,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 530.931,
    "t1": 533.457,
@@ -4745,7 +5223,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 533.457,
    "t1": 535.982,
@@ -4762,7 +5242,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 535.982,
    "t1": 538.369,
@@ -4786,7 +5268,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 538.369,
    "t1": 540.756,
@@ -4804,7 +5288,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 540.756,
    "t1": 543.981,
@@ -4824,7 +5310,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 543.981,
    "t1": 545.473,
@@ -4843,7 +5331,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 545.473,
    "t1": 547.373,
@@ -4863,7 +5353,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 2520,
+    "patrimonio": -45480
    },
    "t0": 547.373,
    "t1": 549.915,
@@ -4894,7 +5386,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 5520,
+    "patrimonio": -45480
    },
    "t0": 549.915,
    "t1": 551.672,
@@ -4915,7 +5409,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 5520,
+    "patrimonio": -45480
    },
    "t0": 551.672,
    "t1": 553.43,
@@ -4936,7 +5432,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 5520,
+    "patrimonio": -45480
    },
    "t0": 553.43,
    "t1": 555.452,
@@ -4955,7 +5453,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 5520,
+    "patrimonio": -45480
    },
    "t0": 555.452,
    "t1": 557.496,
@@ -4973,7 +5473,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 5520,
+    "patrimonio": -45480
    },
    "t0": 557.496,
    "t1": 560.243,
@@ -4994,7 +5496,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 5520,
+    "patrimonio": -45480
    },
    "t0": 560.243,
    "t1": 563.395,
@@ -5013,7 +5517,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 5520,
+    "patrimonio": -45480
    },
    "t0": 563.395,
    "t1": 566.043,
@@ -5030,7 +5536,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 5520,
+    "patrimonio": -45480
    },
    "t0": 566.043,
    "t1": 568.344,
@@ -5053,7 +5561,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 5520,
+    "patrimonio": -45480
    },
    "t0": 568.344,
    "t1": 569.772,
@@ -5070,7 +5580,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 5520,
+    "patrimonio": -45480
    },
    "t0": 569.772,
    "t1": 571.925,
@@ -5091,7 +5603,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 5520,
+    "patrimonio": -45480
    },
    "t0": 571.925,
    "t1": 574.077,
@@ -5108,7 +5622,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 5520,
+    "patrimonio": -45480
    },
    "t0": 574.077,
    "t1": 576.617,
@@ -5129,7 +5645,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 5520,
+    "patrimonio": -45480
    },
    "t0": 576.617,
    "t1": 578.609,
@@ -5148,7 +5666,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 5520,
+    "patrimonio": -45480
    },
    "t0": 578.609,
    "t1": 581.48,
@@ -5167,7 +5687,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 5520,
+    "patrimonio": -45480
    },
    "t0": 581.48,
    "t1": 583.42,
@@ -5185,7 +5707,9 @@
    "placar": {
     "pago": 0,
     "total": 48000,
-    "meses": 12
+    "meses": 12,
+    "caixa": 5520,
+    "patrimonio": -45480
    },
    "t0": 583.42,
    "t1": 585.36,
