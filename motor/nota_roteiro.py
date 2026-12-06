@@ -12,10 +12,9 @@ arq = sys.argv[1]; md = open(arq, encoding='utf-8').read()
 cab = md.split('\n## CENA ')[0]
 # narração = linhas de citação dentro das cenas (fora os avisos e a conferência dos números)
 nar = []
-for bloco in md.split('\n## CENA ')[1:]:
-    for l in bloco.split('\n'):
-        if l.startswith('> ') and not re.match(r'> (\*\*Confer|Todos os|O conceito)', l):
-            nar.append(l[2:])
+for bloco in md.split('\n## CENA ')[1:]:   # o mesmo bloco que o narrar_ep.py lê
+    m = re.search(r'\*\*Narração\*\*\n((?:> .*\n?)+)', bloco)
+    if m: nar += [l[2:] for l in m.group(1).split('\n') if l.startswith('> ')]
 txt = ' '.join(nar)
 txt = re.sub(r'\[(PAUSA[^\]]*|VOZ:[^\]]*)\]', ' ', txt)
 txt = re.sub(r'\s+', ' ', txt).strip()
