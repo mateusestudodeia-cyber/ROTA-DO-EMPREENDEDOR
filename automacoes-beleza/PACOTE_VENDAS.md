@@ -2,13 +2,12 @@
 
 ## Serviço
 Fluxo no Make, na conta do cliente: o cliente preenche um formulário (ou manda a mensagem
-com palavras-chave) → entra numa planilha → o dono recebe aviso → lembrete ao cliente 1 dia
-antes. Escopo fechado: instalação + 7 dias de correções. O cliente paga a conta do Make se
+com palavras-chave) → entra numa planilha → o dono recebe aviso por e-mail → no pacote Completo, agenda do dia às 8h com links de WhatsApp (wa.me) prontos para o dono lembrar cada cliente. (Envio automático de WhatsApp ao cliente exige a API oficial: não prometer.) Escopo fechado: instalação + 7 dias de correções. O cliente paga a conta do Make se
 passar do plano gratuito. Sem prometer mais clientes.
 
 ## Preço (ponto de partida; Pix antes de começar, conferido por Mateus)
 - Básico R$ 150: formulário + planilha + aviso ao dono.
-- Completo R$ 250: básico + lembrete ao cliente + resposta de perguntas frequentes.
+- Completo R$ 250: básico + agenda do dia com links wa.me + respostas prontas.
 
 ## Quem priorizar
 Negócios que ainda marcam só por WhatsApp/DM. Quem já usa Booksy ou Fresha (a maioria da
