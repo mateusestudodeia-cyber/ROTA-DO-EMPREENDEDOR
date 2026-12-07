@@ -76,7 +76,13 @@ function grafico(item){const it=item.replace(/^"|"$/g,''), up=norm(it), nums=num
   return {grafico:{tipo:'frase',linhas:quebra(/^".*"$/.test(item)?`“${it}”`:it,20),cores:perigo?quebra(it,20).map(()=>'verm'):null}}}
 
 // ---------- decupagem ----------
-const falas=TL.falas.slice().sort((a,b)=>a.ini-b.ini);
+let falas=TL.falas.slice().sort((a,b)=>a.ini-b.ini);
+// quadro que segura: frases seguidas da mesma cena e do mesmo personagem viram um só quadro (~4,6 s, legenda até 120 caracteres), como no bunker
+const HOLD=+(process.env.HOLD||0);
+if(HOLD>0){const G=[];for(const f of falas){const g=G[G.length-1];
+  if(g&&g.cena===f.cena&&g.quem===f.quem&&(f.fim-g.ini)<=HOLD&&(g.texto+' '+f.texto).length<=120){g.texto+=' '+f.texto;g.fim=f.fim;g.n=(g.n||1)+1}
+  else G.push({...f,n:1})}
+  falas=G;}
 // casa cada "Texto na tela" com uma fala da cena: 1º pelo número ou palavra forte, na ordem; o que sobrar vai para as falas livres, espalhado
 const ITEM=new Map();
 for(const C of Object.values(CENAS)){const ks=falas.map((f,k)=>f.cena===C.n?k:-1).filter(k=>k>=0); if(!ks.length)continue; const usados=new Set(); let desde=0;
