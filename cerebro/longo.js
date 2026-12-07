@@ -11,7 +11,7 @@ const md=fs.readFileSync(`${D}/roteiro.md`,'utf8'), TL=JSON.parse(fs.readFileSyn
 const placar=JSON.parse(fs.readFileSync(`${R}/canal/placar.json`,'utf8'));
 const dir=fs.existsSync(`${D}/direcao.json`)?JSON.parse(fs.readFileSync(`${D}/direcao.json`,'utf8')):{};
 const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
-const SHOT=2.3; // alvo de duração de plano (a referência tem ~2,1 s; a fala longa dita o corte)
+const SHOT=+(process.env.SHOT||2.3); // alvo de duração de plano (a referência tem ~2,1 s; a fala longa dita o corte)
 
 // ---------- números falados (pt-BR) e escritos ----------
 const UN={zero:0,um:1,uma:1,dois:2,duas:2,tres:3,quatro:4,cinco:5,seis:6,sete:7,oito:8,nove:9,dez:10,onze:11,doze:12,treze:13,quatorze:14,catorze:14,quinze:15,dezesseis:16,dezessete:17,dezoito:18,dezenove:19,

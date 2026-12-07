@@ -6,7 +6,7 @@ Regras (ver OPERACAO.md, Seção 4.3 'Áudio'):
  - Revelação: fala que vem depois de pausa longa (≥ 0,9 s) ganha um impacto, como a pausa dramática anuncia.
  - Fala com '?' ganha um clique de dúvida; com '!' um sucesso leve, só se nada mais tocar.
 """
-import re, sys, json, unicodedata
+import re, sys, json, unicodedata, os
 ep=sys.argv[1]; B=f'/home/user/estudio/episodios/{ep}'
 SO_MUSICA='--so-musica' in sys.argv  # só trilhas, sem efeitos novos (versões que já estavam aprovadas)
 def norm(s): return unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()
@@ -38,7 +38,7 @@ SFX=[
  (['aplaus','todo mundo','trezentos','cem pedidos','pedidos'],'aplausos',.35),
  (['medo','pesad','silencio','ninguem','vazio'],'coracao',.35),
 ]
-MIN_GAP=2.5
+MIN_GAP=float(os.environ.get("SFX_GAP","2.5"))
 def main():
     md=open(f'{B}/roteiro.md',encoding='utf-8').read()
     cenas_md=re.split(r'\n## CENA ',md)[1:]

@@ -87,26 +87,14 @@
    "cenario": "quarto",
    "luz": "dia",
    "mov": "sobe",
+   "icone": "✉️",
    "dia": 1,
    "t0": 10.065,
-   "t1": 12.323,
+   "t1": 14.582,
    "fala": "Lá dentro havia um envelope pardo, escondido atrás das caixas de sapato.",
    "id": "1.4.0",
    "escala": 1.85,
    "enq": "medio"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "✉️",
-    "tam": 320
-   },
-   "dia": 1,
-   "t0": 12.323,
-   "t1": 14.582,
-   "fala": "Lá dentro havia um envelope pardo, escondido atrás das caixas de sapato.",
-   "id": "1.4.1"
   },
   {
    "tipo": "personagem",
@@ -129,14 +117,16 @@
    "expr": "neutro",
    "cenario": "quarto",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "dia": 1,
    "t0": 16.881,
    "t1": 18.296,
    "fala": "E um número.",
    "id": "1.6.0",
-   "escala": 1.85,
-   "enq": "medio"
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
   },
   {
    "tipo": "info",
@@ -254,43 +244,13 @@
    "mov": "dolly",
    "dia": 1,
    "t0": 34.239,
-   "t1": 35.98,
+   "t1": 37.72,
    "fala": "Naquele mesmo dia chegou a melhor notícia da vida dele.",
    "id": "2.0.0",
    "escala": 1.3,
    "y": 900,
    "forca": 0.25,
    "enq": "geral"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "animado",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
-   "dia": 1,
-   "t0": 35.98,
-   "t1": 37.72,
-   "fala": "Naquele mesmo dia chegou a melhor notícia da vida dele.",
-   "id": "2.0.1",
-   "escala": 1.85,
-   "enq": "medio"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "animado",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
-   "com": "henrique",
-   "expr2": "neutro",
-   "dia": 1,
-   "t0": 37.72,
-   "t1": 39.904,
-   "fala": "Um cliente grande, o Henrique, queria comprar quatrocentos reais por semana.",
-   "id": "2.1.0"
   },
   {
    "tipo": "info",
@@ -302,10 +262,10 @@
     "cores": null
    },
    "dia": 1,
-   "t0": 39.904,
+   "t0": 37.72,
    "t1": 42.089,
    "fala": "Um cliente grande, o Henrique, queria comprar quatrocentos reais por semana.",
-   "id": "2.1.1"
+   "id": "2.1.0"
   },
   {
    "tipo": "personagem",
@@ -313,7 +273,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "pan",
    "dia": 1,
    "t0": 42.089,
    "t1": 43.949,
@@ -328,7 +288,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "sobe",
    "icone": "🍱",
    "dia": 1,
    "t0": 43.949,
@@ -373,7 +333,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "orbita",
    "dia": 1,
    "t0": 50.928,
    "t1": 53.443,
@@ -388,7 +348,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "dolly",
    "icone": "🏢",
    "dia": 1,
    "t0": 53.443,
@@ -432,24 +392,6 @@
    "enq": "medio"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "animado",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
-   "dia": 1,
-   "t0": 61.325,
-   "t1": 63.142,
-   "fala": "Tinha uma banca na garagem, uma panela grande e um caderno.",
-   "id": "2.10.0",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close",
-   "icone": "🍲"
-  },
-  {
    "tipo": "info",
    "grafico": {
     "tipo": "frase",
@@ -459,10 +401,10 @@
     "cores": null
    },
    "dia": 1,
-   "t0": 63.142,
+   "t0": 61.325,
    "t1": 64.958,
    "fala": "Tinha uma banca na garagem, uma panela grande e um caderno.",
-   "id": "2.10.1"
+   "id": "2.10.0"
   },
   {
    "tipo": "personagem",
@@ -470,7 +412,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "icone": "🏢",
    "dia": 1,
    "t0": 64.958,
@@ -486,10 +428,10 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "orbita",
    "dia": 1,
    "t0": 68.097,
-   "t1": 69.922,
+   "t1": 71.747,
    "fala": "Você já recebeu uma notícia boa que veio com uma condição?",
    "id": "2.12.0",
    "escala": 1.85,
@@ -498,34 +440,19 @@
   {
    "tipo": "personagem",
    "quem": "carlos",
-   "expr": "pensativo",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "dolly",
-   "dia": 1,
-   "t0": 69.922,
-   "t1": 71.747,
-   "fala": "Você já recebeu uma notícia boa que veio com uma condição?",
-   "id": "2.12.1",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "dia": 1,
    "t0": 71.747,
    "t1": 73.654,
    "fala": "Foi mais ou menos isso.",
    "id": "2.13.0",
-   "escala": 1.85,
-   "enq": "medio"
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
   },
   {
    "tipo": "info",
@@ -543,23 +470,6 @@
    "id": "3.0.0"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "surpreso",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "dolly",
-   "dia": 1,
-   "t0": 76.123,
-   "t1": 77.892,
-   "fala": "Mas o Carlos descobriu que existem duas pessoas no papel.",
-   "id": "3.1.0",
-   "escala": 1.3,
-   "y": 900,
-   "forca": 0.25,
-   "enq": "geral"
-  },
-  {
    "tipo": "info",
    "grafico": {
     "tipo": "tiras",
@@ -569,10 +479,10 @@
     ]
    },
    "dia": 1,
-   "t0": 77.892,
+   "t0": 76.123,
    "t1": 79.66,
    "fala": "Mas o Carlos descobriu que existem duas pessoas no papel.",
-   "id": "3.1.1"
+   "id": "3.1.0"
   },
   {
    "tipo": "personagem",
@@ -581,26 +491,16 @@
    "cenario": "cozinha",
    "luz": "dia",
    "mov": "pan",
+   "icone": "🏠",
    "dia": 1,
    "t0": 79.66,
-   "t1": 81.578,
-   "fala": "A pessoa física é você, com CPF, casa e contas no seu nome.",
-   "id": "3.2.0",
-   "escala": 1.85,
-   "enq": "medio"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "🏠",
-    "tam": 320
-   },
-   "dia": 1,
-   "t0": 81.578,
    "t1": 83.495,
    "fala": "A pessoa física é você, com CPF, casa e contas no seu nome.",
-   "id": "3.2.1"
+   "id": "3.2.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
   },
   {
    "tipo": "personagem",
@@ -609,26 +509,14 @@
    "cenario": "cozinha",
    "luz": "dia",
    "mov": "sobe",
+   "icone": "🏢",
    "dia": 1,
    "t0": 83.495,
-   "t1": 85.595,
+   "t1": 87.694,
    "fala": "A pessoa jurídica é a empresa, com CNPJ e nome próprio.",
    "id": "3.3.0",
    "escala": 1.85,
    "enq": "medio"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "🏢",
-    "tam": 320
-   },
-   "dia": 1,
-   "t0": 85.595,
-   "t1": 87.694,
-   "fala": "A pessoa jurídica é a empresa, com CNPJ e nome próprio.",
-   "id": "3.3.1"
   },
   {
    "tipo": "info",
@@ -654,26 +542,14 @@
    "cenario": "cozinha",
    "luz": "dia",
    "mov": "dolly",
+   "icone": "🖊️",
    "dia": 1,
    "t0": 90.377,
-   "t1": 92.115,
+   "t1": 93.854,
    "fala": "Na prática, quem assina pode misturar tudo sem perceber.",
    "id": "3.5.0",
    "escala": 1.85,
    "enq": "medio"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "🖊️",
-    "tam": 320
-   },
-   "dia": 1,
-   "t0": 92.115,
-   "t1": 93.854,
-   "fala": "Na prática, quem assina pode misturar tudo sem perceber.",
-   "id": "3.5.1"
   },
   {
    "tipo": "personagem",
@@ -702,8 +578,10 @@
    "t1": 98.637,
    "fala": "Pessoa física, de um lado.",
    "id": "3.7.0",
-   "escala": 1.85,
-   "enq": "medio"
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
   },
   {
    "tipo": "info",
@@ -726,29 +604,15 @@
    "expr": "determinado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "pan",
+   "icone": "🏠",
    "dia": 1,
    "t0": 100.849,
-   "t1": 103.04,
-   "fala": "Ele ainda não sabia que a linha entre elas ia decidir o destino da casa.",
-   "id": "3.9.0",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "🏠",
-    "tam": 320
-   },
-   "dia": 1,
-   "t0": 103.04,
    "t1": 105.231,
    "fala": "Ele ainda não sabia que a linha entre elas ia decidir o destino da casa.",
-   "id": "3.9.1"
+   "id": "3.9.0",
+   "escala": 1.85,
+   "enq": "medio"
   },
   {
    "tipo": "personagem",
@@ -757,26 +621,14 @@
    "cenario": "cozinha",
    "luz": "dia",
    "mov": "sobe",
+   "icone": "🍲",
    "dia": 1,
    "t0": 105.231,
-   "t1": 107.279,
+   "t1": 109.328,
    "fala": "A banca tinha fogão, panela, gás e uma caixa de embalagens no canto.",
    "id": "3.10.0",
    "escala": 1.85,
    "enq": "medio"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "🍲",
-    "tam": 320
-   },
-   "dia": 1,
-   "t0": 107.279,
-   "t1": 109.328,
-   "fala": "A banca tinha fogão, panela, gás e uma caixa de embalagens no canto.",
-   "id": "3.10.1"
   },
   {
    "tipo": "info",
@@ -815,26 +667,14 @@
    "cenario": "cozinha",
    "luz": "dia",
    "mov": "orbita",
+   "icone": "🏢",
    "dia": 1,
    "t0": 112.229,
-   "t1": 114.466,
+   "t1": 116.704,
    "fala": "E você, sabe onde termina a sua conta pessoal e começa a da sua empresa?",
    "id": "3.13.0",
    "escala": 1.85,
    "enq": "medio"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "🏢",
-    "tam": 320
-   },
-   "dia": 1,
-   "t0": 114.466,
-   "t1": 116.704,
-   "fala": "E você, sabe onde termina a sua conta pessoal e começa a da sua empresa?",
-   "id": "3.13.1"
   },
   {
    "tipo": "personagem",
@@ -907,28 +747,16 @@
    "cenario": "cozinha",
    "luz": "dia",
    "mov": "dolly",
+   "icone": "⏳",
    "dia": 2,
    "t0": 127.097,
-   "t1": 129.409,
-   "fala": "Por meses, o assunto ficou debaixo do tapete, como se a dívida não existisse.",
-   "id": "4.4.0",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "⏳",
-    "tam": 320
-   },
-   "dia": 2,
-   "t0": 129.409,
    "t1": 131.721,
    "fala": "Por meses, o assunto ficou debaixo do tapete, como se a dívida não existisse.",
-   "id": "4.4.1"
+   "id": "4.4.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
   },
   {
    "tipo": "info",
@@ -985,43 +813,13 @@
    "mov": "dolly",
    "dia": 2,
    "t0": 137.727,
-   "t1": 140.1,
+   "t1": 142.472,
    "fala": "Só sentou ao lado dele e ficou olhando o círculo vermelho, do mesmo jeito que ele.",
    "id": "4.8.0",
    "escala": 2.5,
    "y": 1130,
    "forca": 0.6,
    "enq": "close"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "pensativo",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
-   "dia": 2,
-   "t0": 140.1,
-   "t1": 142.472,
-   "fala": "Só sentou ao lado dele e ficou olhando o círculo vermelho, do mesmo jeito que ele.",
-   "id": "4.8.1",
-   "escala": 1.85,
-   "enq": "medio"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "pensativo",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
-   "com": "lucia",
-   "expr2": "neutro",
-   "dia": 2,
-   "t0": 142.472,
-   "t1": 144.966,
-   "fala": "O Carlos sentou à mesa e fez a conta, no caderno, do jeito que aprendeu com a mãe.",
-   "id": "5.0.0"
   },
   {
    "tipo": "info",
@@ -1038,10 +836,10 @@
     ]
    },
    "dia": 2,
-   "t0": 144.966,
+   "t0": 142.472,
    "t1": 147.459,
    "fala": "O Carlos sentou à mesa e fez a conta, no caderno, do jeito que aprendeu com a mãe.",
-   "id": "5.0.1"
+   "id": "5.0.0"
   },
   {
    "tipo": "personagem",
@@ -1049,7 +847,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "sobe",
    "dia": 2,
    "t0": 147.459,
    "t1": 149.726,
@@ -1082,7 +880,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "orbita",
    "icone": "💰",
    "dia": 2,
    "t0": 151.555,
@@ -1103,22 +901,9 @@
    "expr2": "neutro",
    "dia": 2,
    "t0": 153.636,
-   "t1": 155.373,
-   "fala": "O contrato do Henrique pagava quatrocentos por semana.",
-   "id": "5.4.0"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "📄",
-    "tam": 320
-   },
-   "dia": 2,
-   "t0": 155.373,
    "t1": 157.109,
    "fala": "O contrato do Henrique pagava quatrocentos por semana.",
-   "id": "5.4.1"
+   "id": "5.4.0"
   },
   {
    "tipo": "personagem",
@@ -1126,7 +911,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "dia": 2,
    "t0": 157.109,
    "t1": 160.112,
@@ -1143,7 +928,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "dia": 2,
    "t0": 160.112,
    "t1": 162.931,
@@ -1160,7 +945,7 @@
    "expr": "triste",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "icone": "📄",
    "dia": 2,
    "t0": 162.931,
@@ -1240,29 +1025,14 @@
    "cenario": "cozinha",
    "luz": "dia",
    "mov": "orbita",
+   "icone": "💰",
    "dia": 2,
    "t0": 174.763,
-   "t1": 176.815,
-   "fala": "Ele precisaria de outras fontes de dinheiro, todo mês, sem falhar.",
-   "id": "5.12.0",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close",
-   "icone": "💰"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "💰",
-    "tam": 320
-   },
-   "dia": 2,
-   "t0": 176.815,
    "t1": 178.868,
    "fala": "Ele precisaria de outras fontes de dinheiro, todo mês, sem falhar.",
-   "id": "5.12.1"
+   "id": "5.12.0",
+   "escala": 1.85,
+   "enq": "medio"
   },
   {
    "tipo": "personagem",
@@ -1270,7 +1040,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "orbita",
    "dia": 2,
    "t0": 178.868,
    "t1": 182.02,
@@ -1285,7 +1055,7 @@
    "expr": "surpreso",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "dia": 2,
    "t0": 182.02,
    "t1": 184.665,
@@ -1302,7 +1072,7 @@
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "com": "henrique",
    "expr2": "neutro",
    "dia": 2,
@@ -1366,7 +1136,7 @@
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "orbita",
    "icone": "🖊️",
    "dia": 2,
    "t0": 194.109,
@@ -1383,28 +1153,16 @@
    "cenario": "cozinha",
    "luz": "dia",
    "mov": "dolly",
+   "icone": "🖊️",
    "dia": 2,
    "t0": 195.985,
-   "t1": 197.903,
-   "fala": "Pensou no pai, que assinou coisas sem ler, achando que ia dar certo.",
-   "id": "6.5.0",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "🖊️",
-    "tam": 320
-   },
-   "dia": 2,
-   "t0": 197.903,
    "t1": 199.82,
    "fala": "Pensou no pai, que assinou coisas sem ler, achando que ia dar certo.",
-   "id": "6.5.1"
+   "id": "6.5.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
   },
   {
    "tipo": "personagem",
@@ -1412,27 +1170,14 @@
    "expr": "exausto",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "com": "lucia",
    "expr2": "neutro",
    "dia": 2,
    "t0": 199.82,
-   "t1": 201.94,
-   "fala": "Pensou na mãe, fazendo conta na máquina de costura de madrugada.",
-   "id": "6.6.0"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "⏰",
-    "tam": 320
-   },
-   "dia": 2,
-   "t0": 201.94,
    "t1": 204.06,
    "fala": "Pensou na mãe, fazendo conta na máquina de costura de madrugada.",
-   "id": "6.6.1"
+   "id": "6.6.0"
   },
   {
    "tipo": "info",
@@ -1455,7 +1200,7 @@
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "sobe",
    "icone": "📄",
    "dia": 2,
    "t0": 205.603,
@@ -1501,7 +1246,7 @@
    "expr": "triste",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "pan",
+   "mov": "orbita",
    "icone": "📝",
    "dia": 4,
    "t0": 214.037,
@@ -1551,29 +1296,15 @@
    "expr": "triste",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "dolly",
+   "mov": "pan",
+   "icone": "📝",
    "dia": 4,
    "t0": 221.844,
-   "t1": 223.751,
-   "fala": "No quarto dia da luta, o Carlos leu o bilhete três vezes.",
-   "id": "7.3.0",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "📝",
-    "tam": 320
-   },
-   "dia": 4,
-   "t0": 223.751,
    "t1": 225.658,
    "fala": "No quarto dia da luta, o Carlos leu o bilhete três vezes.",
-   "id": "7.3.1"
+   "id": "7.3.0",
+   "escala": 1.85,
+   "enq": "medio"
   },
   {
    "tipo": "personagem",
@@ -1581,10 +1312,10 @@
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "orbita",
+   "mov": "sobe",
    "dia": 4,
    "t0": 225.658,
-   "t1": 227.993,
+   "t1": 230.328,
    "fala": "Lembrou do pai na cozinha, rindo, dizendo que ia fechar o negócio da vida dele.",
    "id": "7.4.0",
    "escala": 1.85,
@@ -1593,47 +1324,20 @@
   {
    "tipo": "personagem",
    "quem": "carlos",
-   "expr": "pensativo",
-   "cenario": "cozinha",
-   "luz": "noite",
-   "mov": "dolly",
-   "dia": 4,
-   "t0": 227.993,
-   "t1": 230.328,
-   "fala": "Lembrou do pai na cozinha, rindo, dizendo que ia fechar o negócio da vida dele.",
-   "id": "7.4.1",
-   "escala": 1.85,
-   "enq": "medio"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "dolly",
+   "mov": "orbita",
+   "icone": "🏠",
    "dia": 4,
    "t0": 230.328,
-   "t1": 232.113,
-   "fala": "Lembrou da casa, meses depois, com caixas no corredor.",
-   "id": "7.5.0",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "🏠",
-    "tam": 320
-   },
-   "dia": 4,
-   "t0": 232.113,
    "t1": 233.898,
    "fala": "Lembrou da casa, meses depois, com caixas no corredor.",
-   "id": "7.5.1"
+   "id": "7.5.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
   },
   {
    "tipo": "info",
@@ -1688,7 +1392,7 @@
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "orbita",
+   "mov": "pan",
    "dia": 4,
    "t0": 239.902,
    "t1": 242.393,
@@ -1704,29 +1408,16 @@
    "cenario": "cozinha",
    "luz": "noite",
    "mov": "orbita",
+   "icone": "🖊️",
    "dia": 4,
    "t0": 242.393,
-   "t1": 244.688,
-   "fala": "Então decidiu uma coisa: nada de assinatura sem ler até a última linha.",
-   "id": "7.10.0",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close",
-   "icone": "🖊️"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "🖊️",
-    "tam": 320
-   },
-   "dia": 4,
-   "t0": 244.688,
    "t1": 246.982,
    "fala": "Então decidiu uma coisa: nada de assinatura sem ler até a última linha.",
-   "id": "7.10.1"
+   "id": "7.10.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
   },
   {
    "tipo": "personagem",
@@ -1734,28 +1425,15 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "orbita",
    "com": "lucia",
    "expr2": "neutro",
    "selo": "12 ANOS ANTES",
    "dia": 4,
    "t0": 246.982,
-   "t1": 249.048,
-   "fala": "Doze anos antes, a mãe fazia conta à noite, na máquina de costura.",
-   "id": "8.0.0"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "🧵",
-    "tam": 320
-   },
-   "dia": 4,
-   "t0": 249.048,
    "t1": 251.115,
    "fala": "Doze anos antes, a mãe fazia conta à noite, na máquina de costura.",
-   "id": "8.0.1"
+   "id": "8.0.0"
   },
   {
    "tipo": "personagem",
@@ -1763,7 +1441,7 @@
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "orbita",
    "dia": 4,
    "t0": 251.115,
    "t1": 253.607,
@@ -1780,7 +1458,7 @@
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "dia": 4,
    "t0": 253.607,
    "t1": 256.247,
@@ -1805,24 +1483,6 @@
    "enq": "medio"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "pensativo",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
-   "dia": 4,
-   "t0": 258.518,
-   "t1": 260.276,
-   "fala": "Cada peça costurada virava um pedaço de conta paga.",
-   "id": "8.4.0",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close",
-   "icone": "🧵"
-  },
-  {
    "tipo": "info",
    "grafico": {
     "tipo": "frase",
@@ -1832,10 +1492,10 @@
     "cores": null
    },
    "dia": 4,
-   "t0": 260.276,
+   "t0": 258.518,
    "t1": 262.034,
    "fala": "Cada peça costurada virava um pedaço de conta paga.",
-   "id": "8.4.1"
+   "id": "8.4.0"
   },
   {
    "tipo": "personagem",
@@ -1843,7 +1503,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "sobe",
    "icone": "🏠",
    "dia": 4,
    "t0": 262.034,
@@ -1859,7 +1519,7 @@
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "dolly",
    "dia": 4,
    "t0": 265.476,
    "t1": 267.694,
@@ -1877,28 +1537,13 @@
    "mov": "dolly",
    "dia": 4,
    "t0": 267.694,
-   "t1": 270.01,
+   "t1": 272.327,
    "fala": "Só entendeu o tamanho daquilo agora, sentado à mesma mesa, com o mesmo caderno.",
    "id": "8.7.0",
    "escala": 2.5,
    "y": 1130,
    "forca": 0.6,
    "enq": "close"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "pensativo",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
-   "dia": 4,
-   "t0": 270.01,
-   "t1": 272.327,
-   "fala": "Só entendeu o tamanho daquilo agora, sentado à mesma mesa, com o mesmo caderno.",
-   "id": "8.7.1",
-   "escala": 1.85,
-   "enq": "medio"
   },
   {
    "tipo": "personagem",
@@ -1916,24 +1561,6 @@
    "id": "9.0.0"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "preocupado",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
-   "dia": 4,
-   "t0": 275.181,
-   "t1": 277.263,
-   "fala": "Se a dívida ficasse com a família, a casa entrava como garantia.",
-   "id": "9.1.0",
-   "escala": 1.3,
-   "y": 900,
-   "forca": 0.25,
-   "enq": "geral",
-   "icone": "🏠"
-  },
-  {
    "tipo": "info",
    "grafico": {
     "tipo": "tiras",
@@ -1943,10 +1570,10 @@
     ]
    },
    "dia": 4,
-   "t0": 277.263,
+   "t0": 275.181,
    "t1": 279.345,
    "fala": "Se a dívida ficasse com a família, a casa entrava como garantia.",
-   "id": "9.1.1"
+   "id": "9.1.0"
   },
   {
    "tipo": "info",
@@ -1971,16 +1598,16 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "pan",
    "dia": 4,
    "t0": 281.496,
    "t1": 283.456,
    "fala": "O número estava em vermelho.",
    "id": "9.3.0",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close"
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
   },
   {
    "tipo": "personagem",
@@ -1988,7 +1615,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "com": "lucia",
    "expr2": "neutro",
    "dia": 4,
@@ -2003,7 +1630,7 @@
    "expr": "triste",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "com": "lucia",
    "expr2": "neutro",
    "dia": 4,
@@ -2036,7 +1663,7 @@
    "mov": "dolly",
    "dia": 4,
    "t0": 291.022,
-   "t1": 293.088,
+   "t1": 295.155,
    "fala": "Ficaram os três em silêncio, na cozinha, por um tempo que pareceu longo.",
    "id": "9.7.0",
    "escala": 2.5,
@@ -2051,23 +1678,6 @@
    "cenario": "cozinha",
    "luz": "dia",
    "mov": "dolly",
-   "dia": 4,
-   "t0": 293.088,
-   "t1": 295.155,
-   "fala": "Ficaram os três em silêncio, na cozinha, por um tempo que pareceu longo.",
-   "id": "9.7.1",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "preocupado",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "sobe",
    "com": "bia",
    "expr2": "neutro",
    "dia": 4,
@@ -2082,7 +1692,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "pan",
    "icone": "🏠",
    "dia": 4,
    "t0": 297.16,
@@ -2113,27 +1723,12 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "sobe",
    "dia": 4,
    "t0": 303.113,
-   "t1": 305.025,
-   "fala": "E você, se estivesse na frente dessa tela, o que faria primeiro?",
-   "id": "9.11.0",
-   "escala": 1.85,
-   "enq": "medio"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "pensativo",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "dolly",
-   "dia": 4,
-   "t0": 305.025,
    "t1": 306.938,
    "fala": "E você, se estivesse na frente dessa tela, o que faria primeiro?",
-   "id": "9.11.1",
+   "id": "9.11.0",
    "escala": 1.85,
    "enq": "medio"
   },
@@ -2143,7 +1738,7 @@
    "expr": "surpreso",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "icone": "📄",
    "dia": 6,
    "cronometro": {
@@ -2180,26 +1775,6 @@
    "enq": "medio"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "pensativo",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
-   "dia": 6,
-   "cronometro": {
-    "de": 480,
-    "desde": 306.938
-   },
-   "t0": 311.518,
-   "t1": 314.303,
-   "fala": "A cláusula doze dizia: se a empresa não pagar, quem assinou responde com o próprio patrimônio.",
-   "id": "10.2.0",
-   "escala": 1.85,
-   "enq": "medio",
-   "icone": "📄"
-  },
-  {
    "tipo": "info",
    "grafico": {
     "tipo": "frase",
@@ -2213,10 +1788,10 @@
     "de": 480,
     "desde": 306.938
    },
-   "t0": 314.303,
+   "t0": 311.518,
    "t1": 317.089,
    "fala": "A cláusula doze dizia: se a empresa não pagar, quem assinou responde com o próprio patrimônio.",
-   "id": "10.2.1"
+   "id": "10.2.0"
   },
   {
    "tipo": "info",
@@ -2245,7 +1820,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
    "icone": "🏠",
    "dia": 6,
    "cronometro": {
@@ -2286,7 +1861,7 @@
    "expr": "surpreso",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "sobe",
    "com": "henrique",
    "expr2": "neutro",
    "dia": 6,
@@ -2312,30 +1887,9 @@
     "desde": 306.938
    },
    "t0": 326.816,
-   "t1": 328.759,
-   "fala": "A resposta veio rápida: \"Tem oito minutos pra decidir.\"",
-   "id": "10.7.0",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "determinado",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
-   "dia": 6,
-   "cronometro": {
-    "de": 480,
-    "desde": 306.938
-   },
-   "t0": 328.759,
    "t1": 330.702,
    "fala": "A resposta veio rápida: \"Tem oito minutos pra decidir.\"",
-   "id": "10.7.1",
+   "id": "10.7.0",
    "escala": 2.5,
    "y": 1130,
    "forca": 0.6,
@@ -2362,26 +1916,6 @@
    "enq": "medio"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "animado",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
-   "dia": 6,
-   "cronometro": {
-    "de": 480,
-    "desde": 306.938
-   },
-   "t0": 333.148,
-   "t1": 334.899,
-   "fala": "Oito minutos para escolher entre o contrato e a casa.",
-   "id": "10.9.0",
-   "escala": 1.85,
-   "enq": "medio",
-   "icone": "📄"
-  },
-  {
    "tipo": "info",
    "grafico": {
     "tipo": "frase",
@@ -2399,10 +1933,10 @@
     "de": 480,
     "desde": 306.938
    },
-   "t0": 334.899,
+   "t0": 333.148,
    "t1": 336.649,
    "fala": "Oito minutos para escolher entre o contrato e a casa.",
-   "id": "10.9.1"
+   "id": "10.9.0"
   },
   {
    "tipo": "personagem",
@@ -2410,7 +1944,7 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "icone": "📄",
    "dia": 6,
    "cronometro": {
@@ -2430,7 +1964,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "pan",
    "icone": "📄",
    "dia": 6,
    "cronometro": {
@@ -2450,7 +1984,7 @@
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "icone": "🖊️",
    "dia": 6,
    "t0": 342.344,
@@ -2516,27 +2050,12 @@
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "dia": 6,
    "t0": 351.986,
-   "t1": 353.811,
-   "fala": "O cronômetro passou de sessenta segundos e ficou vermelho.",
-   "id": "11.4.0",
-   "escala": 1.85,
-   "enq": "medio"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "pensativo",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "sobe",
-   "dia": 6,
-   "t0": 353.811,
    "t1": 355.636,
    "fala": "O cronômetro passou de sessenta segundos e ficou vermelho.",
-   "id": "11.4.1",
+   "id": "11.4.0",
    "escala": 1.85,
    "enq": "medio"
   },
@@ -2546,16 +2065,14 @@
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "pan",
    "dia": 6,
    "t0": 355.636,
    "t1": 357.405,
    "fala": "Ele ficou olhando a tela.",
    "id": "11.5.0",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close"
+   "escala": 1.85,
+   "enq": "medio"
   },
   {
    "tipo": "personagem",
@@ -2563,15 +2080,17 @@
    "expr": "preocupado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "sobe",
    "icone": "📄",
    "dia": 6,
    "t0": 357.405,
    "t1": 360.057,
    "fala": "Sabia que podia perder o contrato.",
    "id": "11.6.0",
-   "escala": 1.85,
-   "enq": "medio"
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
   },
   {
    "tipo": "personagem",
@@ -2602,10 +2121,8 @@
    "t1": 365.657,
    "fala": "Contrato a gente negocia de novo.",
    "id": "11.8.0",
-   "escala": 1.3,
-   "y": 900,
-   "forca": 0.25,
-   "enq": "geral"
+   "escala": 1.85,
+   "enq": "medio"
   },
   {
    "tipo": "personagem",
@@ -2620,8 +2137,10 @@
    "t1": 367.425,
    "fala": "Casa da família, não.",
    "id": "11.9.0",
-   "escala": 1.85,
-   "enq": "medio"
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
   },
   {
    "tipo": "personagem",
@@ -2658,7 +2177,7 @@
    "expr": "preocupado",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "sobe",
    "dia": 6,
    "t0": 373.748,
    "t1": 376.699,
@@ -2687,23 +2206,6 @@
    "enq": "close"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "preocupado",
-   "cenario": "grade",
-   "luz": "dia",
-   "mov": "dolly",
-   "dia": 6,
-   "t0": 379.019,
-   "t1": 381.299,
-   "fala": "Quando você assina como pessoa física, a dívida pode voltar para o seu nome.",
-   "id": "12.4.0",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close"
-  },
-  {
    "tipo": "info",
    "grafico": {
     "tipo": "frase",
@@ -2713,10 +2215,10 @@
     "cores": null
    },
    "dia": 6,
-   "t0": 381.299,
+   "t0": 379.019,
    "t1": 383.58,
    "fala": "Quando você assina como pessoa física, a dívida pode voltar para o seu nome.",
-   "id": "12.4.1"
+   "id": "12.4.0"
   },
   {
    "tipo": "personagem",
@@ -2724,7 +2226,7 @@
    "expr": "feliz",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "orbita",
    "icone": "🏠",
    "dia": 6,
    "t0": 383.58,
@@ -2755,7 +2257,7 @@
    "expr": "feliz",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "pan",
    "icone": "🏠",
    "dia": 6,
    "t0": 389.151,
@@ -2772,27 +2274,14 @@
    "cenario": "grade",
    "luz": "dia",
    "mov": "orbita",
+   "icone": "🖊️",
    "dia": 6,
    "t0": 391.631,
-   "t1": 393.745,
+   "t1": 395.858,
    "fala": "A regra é simples: separe as duas antes de assinar qualquer coisa.",
    "id": "12.8.0",
    "escala": 1.85,
-   "enq": "medio",
-   "icone": "🖊️"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "🖊️",
-    "tam": 320
-   },
-   "dia": 6,
-   "t0": 393.745,
-   "t1": 395.858,
-   "fala": "A regra é simples: separe as duas antes de assinar qualquer coisa.",
-   "id": "12.8.1"
+   "enq": "medio"
   },
   {
    "tipo": "personagem",
@@ -2800,10 +2289,10 @@
    "expr": "surpreso",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "dia": 6,
    "t0": 395.858,
-   "t1": 397.611,
+   "t1": 399.364,
    "fala": "Ele também disse que aquilo não era conselho de advogado.",
    "id": "12.9.0",
    "escala": 2.5,
@@ -2814,47 +2303,15 @@
   {
    "tipo": "personagem",
    "quem": "carlos",
-   "expr": "surpreso",
-   "cenario": "grade",
-   "luz": "dia",
-   "mov": "dolly",
-   "dia": 6,
-   "t0": 397.611,
-   "t1": 399.364,
-   "fala": "Ele também disse que aquilo não era conselho de advogado.",
-   "id": "12.9.1",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "pensativo",
-   "cenario": "grade",
-   "luz": "dia",
-   "mov": "dolly",
-   "dia": 6,
-   "t0": 399.364,
-   "t1": 401.431,
-   "fala": "Era a conta de como a coisa funciona, para o Carlos saber o que perguntar.",
-   "id": "12.10.0",
-   "escala": 1.85,
-   "enq": "medio"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
    "expr": "pensativo",
    "cenario": "grade",
    "luz": "dia",
    "mov": "orbita",
    "dia": 6,
-   "t0": 401.431,
+   "t0": 399.364,
    "t1": 403.498,
    "fala": "Era a conta de como a coisa funciona, para o Carlos saber o que perguntar.",
-   "id": "12.10.1",
+   "id": "12.10.0",
    "escala": 1.85,
    "enq": "medio"
   },
@@ -2880,26 +2337,14 @@
    "cenario": "grade",
    "luz": "dia",
    "mov": "dolly",
+   "icone": "🖊️",
    "dia": 6,
    "t0": 406.288,
-   "t1": 408.327,
+   "t1": 410.366,
    "fala": "Liste tudo o que você assina, e quem responde por cada coisa.",
    "id": "12.12.0",
    "escala": 1.85,
    "enq": "medio"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "🖊️",
-    "tam": 320
-   },
-   "dia": 6,
-   "t0": 408.327,
-   "t1": 410.366,
-   "fala": "Liste tudo o que você assina, e quem responde por cada coisa.",
-   "id": "12.12.1"
   },
   {
    "tipo": "personagem",
@@ -2922,14 +2367,16 @@
    "expr": "feliz",
    "cenario": "grade",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "dolly",
    "dia": 6,
    "t0": 412.885,
    "t1": 415.619,
    "fala": "Eram sete papéis. Ele só conhecia três.",
    "id": "12.14.0",
-   "escala": 1.85,
-   "enq": "medio"
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
   },
   {
    "tipo": "personagem",
@@ -2937,7 +2384,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "icone": "📄",
    "dia": 7,
    "t0": 415.619,
@@ -3026,21 +2473,6 @@
    "id": "13.5.0"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "animado",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "sobe",
-   "dia": 7,
-   "t0": 430.575,
-   "t1": 433.201,
-   "fala": "Sobravam quatrocentos e vinte e seis reais, depois do gás, da embalagem e do tempo.",
-   "id": "13.6.0",
-   "escala": 1.85,
-   "enq": "medio"
-  },
-  {
    "tipo": "info",
    "grafico": {
     "tipo": "frase",
@@ -3050,10 +2482,10 @@
     "cores": null
    },
    "dia": 7,
-   "t0": 433.201,
+   "t0": 430.575,
    "t1": 435.826,
    "fala": "Sobravam quatrocentos e vinte e seis reais, depois do gás, da embalagem e do tempo.",
-   "id": "13.6.1"
+   "id": "13.6.0"
   },
   {
    "tipo": "personagem",
@@ -3061,7 +2493,7 @@
    "expr": "surpreso",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "sobe",
    "icone": "📄",
    "dia": 7,
    "t0": 435.826,
@@ -3077,40 +2509,13 @@
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "dolly",
+   "icone": "🏠",
    "dia": 7,
    "t0": 437.913,
-   "t1": 439.792,
-   "fala": "Mas era dinheiro que entrava com a empresa separada da casa.",
-   "id": "13.8.0",
-   "escala": 1.85,
-   "enq": "medio"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "🏠",
-    "tam": 320
-   },
-   "dia": 7,
-   "t0": 439.792,
    "t1": 441.671,
    "fala": "Mas era dinheiro que entrava com a empresa separada da casa.",
-   "id": "13.8.1"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "neutro",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "dolly",
-   "dia": 7,
-   "t0": 441.671,
-   "t1": 443.614,
-   "fala": "E pela primeira vez, a nota fiscal saiu no nome da empresa.",
-   "id": "13.9.0",
+   "id": "13.8.0",
    "escala": 1.85,
    "enq": "medio"
   },
@@ -3124,10 +2529,10 @@
     "cores": null
    },
    "dia": 7,
-   "t0": 443.614,
+   "t0": 441.671,
    "t1": 445.557,
    "fala": "E pela primeira vez, a nota fiscal saiu no nome da empresa.",
-   "id": "13.9.1"
+   "id": "13.9.0"
   },
   {
    "tipo": "personagem",
@@ -3135,7 +2540,7 @@
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "orbita",
    "dia": 7,
    "t0": 445.557,
    "t1": 448.389,
@@ -3150,7 +2555,7 @@
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "sobe",
+   "mov": "dolly",
    "dia": 7,
    "t0": 448.389,
    "t1": 451.471,
@@ -3201,28 +2606,11 @@
    "mov": "orbita",
    "dia": 7,
    "t0": 457.435,
-   "t1": 459.217,
+   "t1": 461,
    "fala": "O Carlos explicou, com calma, que a nota protegia os dois.",
    "id": "13.14.0",
    "escala": 1.85,
    "enq": "medio"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "pensativo",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "orbita",
-   "dia": 7,
-   "t0": 459.217,
-   "t1": 461,
-   "fala": "O Carlos explicou, com calma, que a nota protegia os dois.",
-   "id": "13.14.1",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close"
   },
   {
    "tipo": "personagem",
@@ -3274,24 +2662,6 @@
    "enq": "medio"
   },
   {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "preocupado",
-   "cenario": "cozinha",
-   "luz": "noite",
-   "mov": "orbita",
-   "icone": "🏦",
-   "dia": 7,
-   "t0": 468.163,
-   "t1": 470.418,
-   "fala": "\"Temos uma proposta para a sua dívida. Mas ela vale só até sexta.\"",
-   "id": "14.3.0",
-   "escala": 1.3,
-   "y": 900,
-   "forca": 0.25,
-   "enq": "geral"
-  },
-  {
    "tipo": "info",
    "grafico": {
     "tipo": "frase",
@@ -3301,10 +2671,10 @@
     "cores": null
    },
    "dia": 7,
-   "t0": 470.418,
+   "t0": 468.163,
    "t1": 472.674,
    "fala": "\"Temos uma proposta para a sua dívida. Mas ela vale só até sexta.\"",
-   "id": "14.3.1"
+   "id": "14.3.0"
   },
   {
    "tipo": "personagem",
@@ -3312,7 +2682,7 @@
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "pan",
+   "mov": "sobe",
    "dia": 7,
    "t0": 472.674,
    "t1": 474.848,
@@ -3327,7 +2697,7 @@
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "sobe",
+   "mov": "dolly",
    "dia": 7,
    "t0": 474.848,
    "t1": 476.593,
@@ -3357,7 +2727,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "noite",
-   "mov": "dolly",
+   "mov": "orbita",
    "dia": 7,
    "t0": 479.625,
    "t1": 481.553,
@@ -3409,28 +2779,11 @@
    "mov": "orbita",
    "dia": 7,
    "t0": 487.281,
-   "t1": 489.063,
+   "t1": 490.846,
    "fala": "E quem decide com pressa, quase sempre, paga mais caro.",
    "id": "14.10.0",
    "escala": 1.85,
    "enq": "medio"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "preocupado",
-   "cenario": "cozinha",
-   "luz": "noite",
-   "mov": "orbita",
-   "dia": 7,
-   "t0": 489.063,
-   "t1": 490.846,
-   "fala": "E quem decide com pressa, quase sempre, paga mais caro.",
-   "id": "14.10.1",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close"
   },
   {
    "tipo": "personagem",
@@ -3471,26 +2824,9 @@
    "mov": "dolly",
    "dia": 7,
    "t0": 495.743,
-   "t1": 497.847,
-   "fala": "Ou recusar, negociar o prazo e correr o risco de perder o cliente.",
-   "id": "15.2.0",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close"
-  },
-  {
-   "tipo": "personagem",
-   "quem": "carlos",
-   "expr": "preocupado",
-   "cenario": "cozinha",
-   "luz": "dia",
-   "mov": "dolly",
-   "dia": 7,
-   "t0": 497.847,
    "t1": 499.951,
    "fala": "Ou recusar, negociar o prazo e correr o risco de perder o cliente.",
-   "id": "15.2.1",
+   "id": "15.2.0",
    "escala": 2.5,
    "y": 1130,
    "forca": 0.6,
@@ -3502,7 +2838,7 @@
    "expr": "neutro",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "pan",
+   "mov": "dolly",
    "dia": 7,
    "t0": 499.951,
    "t1": 501.952,
@@ -3517,7 +2853,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "orbita",
+   "mov": "pan",
    "icone": "🖊️",
    "dia": 7,
    "t0": 501.952,
@@ -3534,29 +2870,16 @@
    "cenario": "cozinha",
    "luz": "dia",
    "mov": "orbita",
+   "icone": "🏠",
    "dia": 7,
    "t0": 505.382,
-   "t1": 507.918,
-   "fala": "Agora precisava escolher como sair da dívida sem empurrar a casa para o buraco.",
-   "id": "15.5.0",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close",
-   "icone": "🏠"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "🏠",
-    "tam": 320
-   },
-   "dia": 7,
-   "t0": 507.918,
    "t1": 510.455,
    "fala": "Agora precisava escolher como sair da dívida sem empurrar a casa para o buraco.",
-   "id": "15.5.1"
+   "id": "15.5.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
   },
   {
    "tipo": "personagem",
@@ -3579,7 +2902,7 @@
    "expr": "animado",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "icone": "📄",
    "dia": 7,
    "t0": 512.096,
@@ -3595,7 +2918,7 @@
    "expr": "pensativo",
    "cenario": "cozinha",
    "luz": "dia",
-   "mov": "dolly",
+   "mov": "orbita",
    "dia": 7,
    "t0": 514.484,
    "t1": 515.827,
@@ -3634,7 +2957,8 @@
    "fala": "E você?",
    "id": "15.10.0",
    "escala": 1.85,
-   "enq": "medio"
+   "enq": "medio",
+   "selo": "PRÓXIMO EP. · QUINTA"
   },
   {
    "tipo": "personagem",
@@ -3643,30 +2967,16 @@
    "cenario": "cozinha",
    "luz": "dia",
    "mov": "orbita",
+   "icone": "🏠",
    "dia": 7,
    "t0": 519.823,
-   "t1": 521.986,
-   "fala": "Qual das duas escolheria, sabendo que a casa está do outro lado da mesa?",
-   "id": "15.11.0",
-   "escala": 2.5,
-   "y": 1130,
-   "forca": 0.6,
-   "enq": "close",
-   "selo": "PRÓXIMO EP. · QUINTA",
-   "icone": "🏠"
-  },
-  {
-   "tipo": "info",
-   "grafico": {
-    "tipo": "icone",
-    "icone": "🏠",
-    "tam": 320
-   },
-   "dia": 7,
-   "t0": 521.986,
    "t1": 524.15,
    "fala": "Qual das duas escolheria, sabendo que a casa está do outro lado da mesa?",
-   "id": "15.11.1",
+   "id": "15.11.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral",
    "selo": "PRÓXIMO EP. · QUINTA"
   }
  ]
