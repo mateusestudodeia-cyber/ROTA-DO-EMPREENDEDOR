@@ -117,4 +117,32 @@ const noite=(t0,t1,{lua=[1560,190],forca=.62}={})=>item(t0,t1,(t)=>{const k=cl((
   for(let i=0;i<14;i++){const sx=(i*373)%1880+20, sy=(i*137)%330+30, b=.4+.6*Math.abs(Math.sin(t*2+i)); s+=`<circle cx="${sx}" cy="${sy}" r="${3+(i%3)}" fill="#FFFFFF" opacity="${(b*k).toFixed(2)}"/>`}
   return s+`<g opacity="${k}"><circle cx="${lua[0]}" cy="${lua[1]}" r="80" fill="#F5D76E"/><circle cx="${lua[0]+38}" cy="${lua[1]-22}" r="72" fill="#161B3E"/></g>`});
 
-module.exports={pop,etiquetaRiscada,cardBarras,calendario,proibido,zzz,bolhas,noite,selo,tituloTopo,anel,cartaoSerie,placarCanto,missao,checklist,relogioAnimado,gradeAnimada,marca,brl};
+
+// ——— Da referência "Temporada no bunker" (biblioteca/referencias/bunker_temporada) ———
+// Cronômetro regressivo no canto superior direito: conta segundo a segundo enquanto a fala marca um prazo.
+const cronometro=(t0,t1,{de=480,desde=null,x=1690,y=40,cor='#FFFFFF',alerta=60}={})=>item(t0,t1,(t)=>{
+  const r=Math.max(0,Math.ceil(de-(t-(desde??t0)))), mm=Math.floor(r/60), ss=String(r%60).padStart(2,'0'), c=r<=alerta?RED:cor;
+  return `<g transform="translate(${x},${y})"><rect width="190" height="74" rx="12" fill="#11171F" opacity=".9"/><text x="95" y="56" font-family="${FONTE}" font-weight="900" font-size="50" fill="${c}" text-anchor="middle">${mm}:${ss}</text></g>`});
+// Etiqueta do dia da jornada ("DIA 12 DA DÍVIDA"), discreta, canto superior direito.
+const etiquetaDia=(n,t0,t1,{rotulo='',x=1880,y=58}={})=>item(t0,t1,(t)=>{
+  const k=M.anim(t,t0,.3,'freio'), txt=`DIA ${n}`+(rotulo?` ${rotulo}`:''), w=txt.length*25+40;
+  return `<g transform="translate(${x-w},${y-38})" opacity="${k}"><rect width="${w}" height="64" rx="10" fill="#11171F" opacity=".88"/><text x="${w/2}" y="45" font-family="${FONTE}" font-weight="900" font-size="38" fill="${GOLD}" text-anchor="middle">${esc(txt)}</text></g>`});
+// Caderno do Carlos: página pautada com letra de mão azul; as linhas aparecem uma a uma (inventário, contas, regras).
+const diario=(titulo,linhas,t0,t1,{x=460,y=120,w=1000,passo=.42,riscar=[]}={})=>item(t0,t1,(t)=>{
+  const k=M.anim(t,t0,.35,'freio'), lh=92, h=160+linhas.length*lh;
+  let s=`<g transform="translate(${x},${y+(1-k)*60}) rotate(-2)" opacity="${k}"><rect x="10" y="12" width="${w}" height="${h}" rx="8" fill="#000" opacity=".35"/><rect width="${w}" height="${h}" rx="8" fill="#FBF5EA"/>`;
+  for(let i=0;i<=linhas.length;i++) s+=`<line x1="40" x2="${w-30}" y1="${120+i*lh}" y2="${120+i*lh}" stroke="#9EC3E6" stroke-width="2"/>`;
+  s+=`<line x1="90" x2="90" y1="0" y2="${h}" stroke="#E9A3A8" stroke-width="3"/><text x="110" y="84" font-family="Mao,${FONTE}" font-size="68" fill="#C0392B">${esc(titulo)}</text>`;
+  linhas.forEach((l,i)=>{const ti=t0+.4+i*passo; if(t<ti)return; const a=cl((t-ti)/.25), yy=110+(i+1)*lh-14;
+    s+=`<text x="110" y="${yy}" opacity="${a}" font-family="Mao,${FONTE}" font-size="66" fill="#1F4E9C">${esc(l)}</text>`;
+    if(riscar.includes(i)&&t>ti+.3){const r=cl((t-ti-.3)/.25);s+=`<line x1="105" y1="${yy-16}" x2="${105+(w-160)*r}" y2="${yy-16}" stroke="${RED}" stroke-width="6" stroke-linecap="round"/>`}});
+  return s+'</g>'});
+// Cartão de escolha do fim do episódio: tela dividida em 2 opções + "E VOCÊ?". Gera comentário e liga ao próximo.
+const escolha=(a,b,t0,t1,{pergunta='E VOCÊ?',corA=TEAL,corB=GOLD}={})=>item(t0,t1,(t)=>{
+  const ka=M.anim(t,t0,.35,'freio'), kb=M.anim(t,t0+.25,.35,'freio'), kq=M.popIcone(t,t0+.7,.3);
+  const lado=(txt,x,cor,k,dx)=>{const ls=String(txt).split('|');return `<g transform="translate(${x+(1-k)*dx},0)" opacity="${k}"><rect x="0" y="0" width="960" height="1080" fill="${cor}" opacity=".22"/>`+
+    ls.map((l,i)=>`<text x="480" y="${560+(i-(ls.length-1)/2)*96}" font-family="Anton,${FONTE}" font-size="88" fill="#FFFFFF" stroke="${INK}" stroke-width="10" paint-order="stroke" text-anchor="middle">${esc(l)}</text>`).join('')+'</g>'};
+  return lado(a,0,corA,ka,-200)+lado(b,960,corB,kb,200)+`<line x1="960" y1="80" x2="960" y2="1000" stroke="#FFFFFF" stroke-width="8"/>`+
+    `<g transform="translate(960,190) scale(${kq.toFixed(3)})"><rect x="-230" y="-70" width="460" height="120" rx="60" fill="${NAVY}" stroke="${GOLD}" stroke-width="6"/><text y="22" font-family="Anton,${FONTE}" font-size="76" fill="${GOLD}" text-anchor="middle">${esc(pergunta)}</text></g>`});
+
+module.exports={pop,etiquetaRiscada,cardBarras,calendario,proibido,zzz,bolhas,noite,selo,tituloTopo,anel,cartaoSerie,placarCanto,missao,checklist,relogioAnimado,gradeAnimada,marca,brl,cronometro,etiquetaDia,diario,escolha};

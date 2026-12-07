@@ -62,6 +62,9 @@ const G={
     P.forEach((p,i)=>{const on=k*(P.length-1)>=i-.02, e=on?M.popIcone(t,t0+.2+i*Math.min(1.6,(t1-t0)*.7)/Math.max(1,P.length-1),.24):0;
       s+=`<g transform="translate(${p.x},${p.y}) scale(${e.toFixed(3)})"><circle r="46" fill="#F6E7BE" stroke="#B3202A" stroke-width="7"/>${emojiSvg(p.icone||'📍',58)}<text y="94" font-family="DejaVu Serif" font-style="italic" font-weight="bold" font-size="40" fill="#3A2A14" text-anchor="middle">${esc(p.rotulo||'')}</text></g>`});
     return s}),
+  // referência bunker: caderno do Carlos (letra de mão azul) e cartão de escolha do fim do episódio
+  diario:(g,t0,t1)=>S2.diario(g.titulo||'CADERNO DO CARLOS',g.linhas||[],t0,t1,{riscar:g.riscar||[]}),
+  escolha:(g,t0,t1)=>S2.escolha(g.a,g.b,t0,t1,{pergunta:g.pergunta||'E VOCÊ?'}),
   // Recorte de papel: frases em tiras de cartolina coladas com fita, entram deslizando e balançam 2 graus ao parar
   tiras:(g,t0,t1)=>it(t0,t1,t=>{const L=g.linhas||[g.texto], cs=['#F6EFD9','#F2C14E','#E9F1E0'];
     return L.map((l,i)=>{const ti=t0+i*.3; if(t<ti)return ''; const k=M.anim(t,ti,.4,'freio'), bal=2*Math.sin((t-ti)*9)*Math.exp(-(t-ti)*3.5), w=Math.min(1500,l.length*58+140), y=440-(L.length-1)*95+i*190;
@@ -138,6 +141,8 @@ function montar(plano,{ini,fim}){
       if(p.icone&&p.com) a.fixos.push(emoji(p.icone,960,230,200,t0+.12,t1,{sem:i}));
       if(p.selo) a.fixos.push(S2.selo(p.selo,960,110,t0+.1,t1,{bg:'#0B3B6D',cor:'#FFFFFF',borda:COR.amar,sz:64}));
       if(p.placar) a.fixos.push(placarG(t0,t1,p.placar));
+      if(p.dia!=null) a.fixos.push(S2.etiquetaDia(p.dia,t0,t1,{rotulo:p.diaRotulo||''}));
+      if(p.cronometro) a.fixos.push(S2.cronometro(t0,t1,{de:p.cronometro.de,desde:p.cronometro.desde,y:p.dia!=null?120:40}));
       cenas.push(a);
     } else { // infográfico na grade azul-marinho animada
       const a={t0,t1,itens:[],fixos:[],sfx:[],fundo:COR.grade,fundoAnimado:{cor:'rgba(110,170,255,.13)',esp:72,vx:10,vy:6},chao:null};
@@ -149,6 +154,8 @@ function montar(plano,{ini,fim}){
       if(p.fonte) a.fixos.push(it(t0,t1,()=>`<text x="960" y="1050" font-family="DejaVu Sans" font-size="24" fill="#FFFFFF" opacity=".75" text-anchor="middle">Fonte: ${esc(p.fonte)}</text>`));
       if(p.selo) a.fixos.push(S2.selo(p.selo,960,110,t0+.1,t1,{bg:'#0B3B6D',cor:'#FFFFFF',borda:COR.amar,sz:64}));
       if(p.placar) a.fixos.push(placarG(t0,t1,p.placar));
+      if(p.dia!=null) a.fixos.push(S2.etiquetaDia(p.dia,t0,t1,{rotulo:p.diaRotulo||''}));
+      if(p.cronometro) a.fixos.push(S2.cronometro(t0,t1,{de:p.cronometro.de,desde:p.cronometro.desde,y:p.dia!=null?120:40}));
       cenas.push(a);
     }
   });

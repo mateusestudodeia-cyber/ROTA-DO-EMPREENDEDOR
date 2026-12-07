@@ -704,5 +704,66 @@
     }
    }
   }
+ ],
+ "serie_jornada": [
+  {
+   "rotulo": "DIA 12 + PLACAR",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "determinado",
+    "escala": 2.1,
+    "dia": 12,
+    "placar": {
+     "pago": 0,
+     "total": 48000,
+     "meses": 12,
+     "caixa": 5520,
+     "patrimonio": -45480
+    }
+   }
+  },
+  {
+   "rotulo": "PRAZO CORRENDO",
+   "plano": {
+    "tipo": "personagem",
+    "expr": "preocupado",
+    "escala": 2.1,
+    "dia": 12,
+    "cronometro": {
+     "de": 480,
+     "desde": 0
+    }
+   }
+  },
+  {
+   "rotulo": "CADERNO DO CARLOS",
+   "plano": {
+    "tipo": "info",
+    "grafico": {
+     "tipo": "diario",
+     "titulo": "Caderno do Carlos",
+     "linhas": [
+      "Caixa: R$ 2.400",
+      "40 marmitas por dia",
+      "Carne: R$ 7,90 o kg",
+      "Sobra pra 6 dias"
+     ],
+     "riscar": [
+      2
+     ]
+    }
+   }
+  },
+  {
+   "rotulo": "E VOCÊ? ESCOLHA DO FIM",
+   "plano": {
+    "tipo": "info",
+    "grafico": {
+     "tipo": "escolha",
+     "a": "PEGAR O|EMPRÉSTIMO",
+     "b": "CORTAR O|CARDÁPIO"
+    }
+   }
+  }
  ]
 }

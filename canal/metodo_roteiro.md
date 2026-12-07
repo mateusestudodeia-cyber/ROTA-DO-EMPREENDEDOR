@@ -146,6 +146,19 @@ Quando o dono mandar um vídeo viral de empreendedorismo ou de história:
 3. Escreva o **molde** do gancho com lacunas ("[número] e [prazo], senão [perda]").
 4. Salve em `canal/moldes_virais.md`: **copie a forma, a ordem e o ritmo; nunca as palavras, o tema ou os personagens**.
 
+## G2. Técnicas de série que prendem por horas (referência `bunker_temporada`)
+Cada episódio do Carlos usa pelo menos 4 destas técnicas:
+1. **Gancho com hora exata + som**: "4:30 da manhã. O despertador da marmita." A mesma hora volta nos episódios-marco.
+2. **Contador de dias**: "Dia 12 da dívida." Na fala e na etiqueta (`**Dia por cena:**`).
+3. **Inventário com número**: caixa, estoque e consumo, depois a conta ("sobra pra 6 dias"). Vai para o `CADERNO:`.
+4. **As 3 regras do Carlos**: ficam no caderno e voltam quando ele é tentado a quebrar uma. Por enquanto a história mostrou duas: 1. ler a última página (EP03); 2. dinheiro da casa separado do da empresa (EP03). A 3ª tem que nascer de uma queda num episódio, nunca de fora.
+5. **Plantar e pagar**: um detalhe pequeno (preço, cliente, cláusula) aparece cedo e decide um episódio adiante. Anote em `canal/personagem.json`.
+6. **"Você" na hora da decisão**: "Você tem R$ 500 e duas contas." No resto, o narrador conta o que o Carlos faz.
+7. **A lição aparece na ação**, nunca como moral falada.
+8. **Escolha no fim**: `ESCOLHA: opção A / opção B` e a pergunta "E você?". As duas opções têm que ser defensáveis.
+
+Frases curtas: mediana de ~8 palavras, e 1 em cada 3 frases com até 5 palavras. Use pouca pergunta no meio; a pergunta forte fica no fim.
+
 ## H. Depois de publicar
 - Teste as 3 versões do gancho: uma no vídeo, e as outras no Short e no título ou na thumb.
 - Leia o gráfico de retenção (OPERACAO 4C) e reescreva o molde onde o público sai. **Nenhuma ferramenta garante viralizar**: estrutura boa só aumenta a chance.

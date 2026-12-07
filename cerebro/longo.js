@@ -33,7 +33,7 @@ md.split(/\n## CENA /).slice(1).forEach(b=>{const n=parseInt(b,10), g=k=>((b.mat
   CENAS[n]={n,titulo:b.split('\n')[0],emo,vis,itens}});
 // caixa e patrimônio por cena (EP04 em diante): "**Caixa por cena:** 1=2400, 4=3820" e "**Patrimônio por cena:** 1=-45600"
 const porCena=k=>{const m=md.match(new RegExp(`\\*\\*${k} por cena:\\*\\*\\s*([^\\n]*)`,'i'));const o={};if(m)m[1].split(',').forEach(x=>{const[c,v]=x.split('=').map(y=>y.trim());if(c&&v)o[+c]=+v.replace(/\./g,'')});return o};
-const CX=porCena('Caixa'), PT=porCena('Patrimônio'), ate=(o,c)=>{let v=null;for(const k of Object.keys(o).map(Number).sort((a,b)=>a-b))if(k<=c)v=o[k];return v};
+const INI={}, DIA=porCena('Dia'), PRZ=porCena('Prazo'), CX=porCena('Caixa'), PT=porCena('Patrimônio'), ate=(o,c)=>{let v=null;for(const k of Object.keys(o).map(Number).sort((a,b)=>a-b))if(k<=c)v=o[k];return v};
 const revela=+(((md.match(/Placar da dívida \(a partir da cena (\d+)\)/i)||[])[1])||(N>3?1:99));
 
 // ---------- vocabulário do estilo ----------
@@ -62,6 +62,9 @@ function grafico(item){const it=item.replace(/^"|"$/g,''), up=norm(it), nums=num
   if((m=it.match(/^LINHA:\s*(.*)$/i))){const V=m[1].split('>').map(x=>numItem(x)[0]||0);return {grafico:{tipo:'linha',valores:V,pre:/R\$/.test(m[1])?'R$ ':'',cor:/divida|juros|prejuizo|perda/.test(up)?'verm':null}}}
   if((m=it.match(/^ROTA:\s*(.*)$/i))){const P=m[1].split('>').map(x=>x.trim().split(/\s+/)),n=P.length;
     return {grafico:{tipo:'mapa',pontos:P.map((q,i)=>({icone:q[0],rotulo:q.slice(1).join(' '),x:Math.round(380+i*1160/Math.max(1,n-1)),y:i%2?330:620}))}}}
+  // referência bunker: caderno do Carlos (linhas separadas por /, '~' no início risca a linha) e cartão de escolha do fim
+  if((m=it.match(/^CADERNO:\s*(.*?)\s*\|\s*(.*)$/i))){const L=m[2].split('/').map(x=>x.trim());return {grafico:{tipo:'diario',titulo:m[1],linhas:L.map(x=>x.replace(/^~\s*/,'')),riscar:L.map((x,i)=>/^~/.test(x)?i:-1).filter(i=>i>=0)}}}
+  if((m=it.match(/^ESCOLHA:\s*(.*?)\s*\/\s*(.*)$/i))) return {grafico:{tipo:'escolha',a:quebra(m[1],14).join('|'),b:quebra(m[2],14).join('|')}};
   if((m=it.match(/^TIRAS:\s*(.*)$/i))) return {grafico:{tipo:'tiras',linhas:m[1].split('/').map(x=>x.trim())}};
   const ms=item.match(/^MISSÃO\s*(\d+):\s*(.*)$/i); if(ms) return {titulo:`MISSÃO ${ms[1]}`,grafico:{tipo:'frase',linhas:quebra(ms[2],18)}};
   if(/^calendario/.test(up)) return {grafico:{tipo:'calendario',titulo:'DIA A DIA',dia:1}};
@@ -77,7 +80,7 @@ const falas=TL.falas.slice().sort((a,b)=>a.ini-b.ini);
 // casa cada "Texto na tela" com uma fala da cena: 1º pelo número ou palavra forte, na ordem; o que sobrar vai para as falas livres, espalhado
 const ITEM=new Map();
 for(const C of Object.values(CENAS)){const ks=falas.map((f,k)=>f.cena===C.n?k:-1).filter(k=>k>=0); if(!ks.length)continue; const usados=new Set(); let desde=0;
-  C.itens.forEach((x,j)=>{if(SELO_RE.test(x))return; const xn=numItem(x), pref=/^(QUADRO|LINHA|MANCHETE|ROTA|TIRAS):/i.test(x), xw=norm(x.replace(/^[A-ZÇÃ]+:\s*/,'').replace(/\|\s*DATA:.*$/i,'')).replace(/[^a-z\s]/g,' ').split(/\s+/).filter(w=>w.length>=5);
+  C.itens.forEach((x,j)=>{if(SELO_RE.test(x))return; const xn=numItem(x), pref=/^(QUADRO|LINHA|MANCHETE|ROTA|TIRAS|CADERNO|ESCOLHA):/i.test(x), xw=norm(x.replace(/^[A-ZÇÃ]+:\s*/,'').replace(/\|\s*DATA:.*$/i,'')).replace(/[^a-z\s]/g,' ').split(/\s+/).filter(w=>w.length>=5);
     for(let q=pref?0:desde;q<ks.length;q++){const k=ks[q]; if(ITEM.has(k))continue; const tt=norm(falas[k].texto), nn=numeros(falas[k].texto);
       if(xn.some(v=>nn.includes(v))||xw.some(w=>tt.includes(w))){ITEM.set(k,j);usados.add(j);if(!pref)desde=q+1;return}}});
   const sobra=C.itens.map((x,j)=>j).filter(j=>!usados.has(j)&&!SELO_RE.test(C.itens[j])), livres=ks.filter(k=>!ITEM.has(k));
@@ -104,6 +107,8 @@ falas.forEach((f,k)=>{const C=CENAS[f.cena]||{itens:[],vis:'',emo:''}, fim=k+1<f
       if(s>0) p.expr=p.expr==='neutro'?'pensativo':p.expr; }
     if(primeiraDaCena&&s===0&&selo&&p.tipo==='personagem') p.selo=selo;
     if(f.cena>=revela) p.placar={pago:placar.pago,total:placar.divida_total,meses:placar.meses_restantes,caixa:ate(CX,f.cena),patrimonio:ate(PT,f.cena)};
+    {const d=ate(DIA,f.cena); if(d!=null) p.dia=d;
+     if(PRZ[f.cena]!=null){if(!(f.cena in INI))INI[f.cena]=t0; p.cronometro={de:PRZ[f.cena],desde:+INI[f.cena].toFixed(3)}}}
     p.t0=+t0.toFixed(3); p.t1=+t1.toFixed(3); p.fala=f.texto; p.id=`${f.cena}.${f.i}.${s}`;
     Object.assign(p,dir[`${f.cena}.${f.i}`]||{},dir[p.id]||{}); planos.push(p);}
 });

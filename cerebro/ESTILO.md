@@ -101,6 +101,8 @@ Regras:
 | `icone` | icone, tam |
 | `bolhas` | cor |
 | `nivel` | de, ate, suf, cor, cheio |
+| `diario` | titulo, linhas, riscar (índices). No roteiro: `CADERNO: título \| linha / linha / ~linha riscada` |
+| `escolha` | a, b (`\|` quebra linha), pergunta. No roteiro: `ESCOLHA: opção A / opção B`. Só no fim do episódio |
 
 Ícones são emoji (Noto Color Emoji). Por isso qualquer tema tem objeto: 🌱🚜🐄 para agricultura, ⚽🥅 para futebol, 💰📈 para finanças.
 
@@ -113,3 +115,12 @@ Regras:
 4. Intercale com o personagem **vivendo** a missão, mudando a expressão conforme o sentimento.
 5. Feche com checklist, calendário e a chamada para o próximo episódio.
 6. **Não invente fatos.** Número técnico só se for verificável; se não for, deixe vago ou fictício e declarado.
+
+## 9. Série com jornada (referência `biblioteca/referencias/bunker_temporada`)
+Esses elementos ficam por cima do plano e vêm do cabeçalho do roteiro (veja `serie_jornada.jpg`):
+- **`DIA N`** no canto superior direito. Cabeçalho: `**Dia por cena:** 1=12, 9=13`. Conte desde o envelope da dívida (EP03 = dia 1).
+- **Cronômetro regressivo** abaixo do DIA. Cabeçalho: `**Prazo por cena:** 6=480` (segundos a partir do início da cena). Use só quando a fala marca um prazo real ("o banco fecha em 8 minutos"). Fica vermelho no último minuto.
+- **Caderno do Carlos** (`CADERNO:`): inventário e contas com letra de mão azul (Patrick Hand, OFL). A linha riscada em vermelho marca o que mudou.
+- **Cartão de escolha** (`ESCOLHA:`): última cena antes da chamada, com a pergunta "E VOCÊ?".
+
+Ritmo: a explicação continua com planos de ~2,2 s. Nas cenas de **ação ou tensão**, segure de 4 a 6 s (escreva a ação como uma fala só, mais longa; o decupador ainda não tem um campo de duração) e deixe a ação acontecer dentro do plano.

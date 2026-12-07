@@ -19,6 +19,7 @@ Leia estas imagens com Read (são leves, ~200 KB cada). São os assets aprovados
 | `cerebro/biblioteca_visual/graficos.jpg` | a abertura e os 12 gráficos info |
 | `cerebro/biblioteca_visual/cenarios_3d.jpg` | quarto e cozinha, de dia e de noite |
 | `cerebro/biblioteca_visual/estilos_guia.jpg` | inserts do guia do documentário: quadro de investigação, jornal, linha de dinheiro, mapa de rotas e tiras de papel |
+| `cerebro/biblioteca_visual/serie_jornada.jpg` | DIA N, cronômetro de prazo, caderno do Carlos e cartão de escolha do fim |
 | `cerebro/biblioteca_visual/elementos.jpg` | etiqueta, ícone, selo, zzz, título e cores na legenda |
 
 O plano exato que gerou cada quadro está em `cerebro/biblioteca_visual/indice.json`. Para usar um asset, copie esse trecho.
@@ -26,6 +27,7 @@ O plano exato que gerou cada quadro está em `cerebro/biblioteca_visual/indice.j
 Depois leia:
 - `cerebro/ESTILO.md`, a bíblia (gramática de planos, cores, curvas, câmera e campos de cada gráfico).
 - `biblioteca/referencias/dia1_30dias/README.md`, a análise quadro a quadro do vídeo de inspiração (timeline de 30 planos, ritmo e paleta).
+- `biblioteca/referencias/bunker_temporada/README.md`, as técnicas de série que prendem por horas (dia, ritual, inventário, regras, plantar e pagar, escolha no fim).
 
 ## 1. Ideia → plano (fórmulas de roteiro)
 As fórmulas vêm do guia "Os 11 agentes do Claude" (PDF e página): o agente roteirista e as 21 fórmulas de gancho.
@@ -96,6 +98,7 @@ Se algum item falhar, corrija com Edit (no plano ou no componente), produza de n
 
 Os episódios `epNN` seguem o `OPERACAO.md` (seções 4.2 e 4.3), com o mesmo estilo e as mesmas fórmulas:
 1. Escreva o roteiro longo (1.700–1.800 palavras), em etapas, conforme `canal/metodo_roteiro.md`: premissa, Story Circle, personagens, falas para o ouvido, storyboard e revisão de retenção. O "Texto na tela" de cada cena lista os números e as frases que vão virar gráfico, separados por " · ".
+   Use pelo menos 4 técnicas de série da seção G2 do método. Cabeçalhos opcionais: `**Dia por cena:**` e `**Prazo por cena:**`. Inserts: `CADERNO:` e `ESCOLHA:` (no fim).
    No cabeçalho, ponha `**Caixa por cena:**` e `**Patrimônio por cena:**` (formato e regra em `canal/placar.json`, `_caixa_patrimonio`). O placar mostra os dois do EP04 em diante.
 2. Rode `python3 motor/nota_roteiro.py episodios/epNN/roteiro.md` (85+/100, sem falha grave: gancho com nota, 7 batidas, rearmes e anti-IA). Depois rode `python3 motor/qa_roteiro.py` e depois `python motor/narrar_ep.py epNN`.
 3. Rode `node cerebro/longo.js epNN`. Ele decupa cada fala em planos de ~2,2 s no estilo da biblioteca e acrescenta o placar, a abertura e a chamada.

@@ -1,0 +1,44 @@
+{
+  "fonte": "YouTube LokQ3i8OtPA (compilação da Temporada 1 de uma série de stick figure em bunker, ~2h20, 1280x720, 30 fps); cópia temporária no Drive do dono, já apagada",
+  "uso": "estudo de técnica de série; não copiar personagem, nome, bordões, texto nem roteiro",
+  "paleta": {
+    "fundo_noite": "#11171F", "preto": "#04050A", "branco_legenda": "#EDEEF1", "papel": "#FBF5EA",
+    "madeira_escura": "#29241F", "terra": "#957F5C", "cinza_azulado": "#5D687D", "cinza_medio": "#535B6E",
+    "navy_card": ["#1E2736", "#1D2534", "#1F2635"], "ardosia": "#323947", "verde_escuro": "#1D2E28",
+    "destaque_legenda": "amarelo (1 palavra por frase)", "barras_codigo": "laranja", "relogio_digital": "vermelho"
+  },
+  "ritmo": {
+    "plano_mediana_s": 3.6, "plano_media_s": 6, "plano_max_s": 43,
+    "comparacao_rota": "nossa mediana é 2,2 s; eles seguram mais e deixam a ação acontecer dentro do plano",
+    "transicao": "corte seco; exterior de noite → interior em corte direto",
+    "acao_no_plano": "o personagem anda e a ação revela o objeto dentro do mesmo plano (lona sobe em arco e mostra as caixas em ~0,9 s)"
+  },
+  "fala": {
+    "ppm": 179, "palavras_por_frase_mediana": 8, "frases_curtas_ate_5_palavras": 0.30,
+    "pessoa": "segunda pessoa no presente ('você puxa a lona'); narrador coloca o público na pele do personagem",
+    "gancho": "hora exata + som ('5:47 da manhã. A sirene começa a tocar.'), repetida como ritual em marcos",
+    "estrutura": "contador de dias organiza a história ('Dia 64… Dia 485')",
+    "inventario": "números concretos e contas na tela (litros, quilos, divide o que sobra pelo consumo)",
+    "regras": "3 regras escritas na parede, citadas de novo nos momentos críticos",
+    "plantar_pagar": "um código/sinal apresentado cedo volta decidindo o final",
+    "licao": "nunca dita como moral; aparece na ação ('três pontos de apoio, sempre')",
+    "perguntas": "poucas (43 em 2 h); a forte é a do fim",
+    "fim_de_episodio": "escolha binária 'E você, X ou Y?' em cartão dividido"
+  },
+  "elementos_visuais": [
+    {"id": "cronometro_canto", "como": "relógio regressivo no canto superior direito, fundo escuro, números brancos, conta segundo a segundo durante uma janela de tempo da fala", "rota": "serie.cronometro"},
+    {"id": "etiqueta_dia", "como": "'DIA 443' no canto superior direito, discreto", "rota": "serie.etiquetaDia"},
+    {"id": "legenda_baixa", "como": "legenda pequena, branca, condensada, uma palavra em amarelo; fica parada enquanto a ação acontece", "rota": "já temos (Anton); manter 1 palavra colorida"},
+    {"id": "diario", "como": "página de caderno 'DIÁRIO DE BORDO' com letra de mão azul: inventário e anotações do dia", "rota": "serie.diario"},
+    {"id": "cartao_escolha", "como": "tela dividida em duas opções + 'E VOCÊ?' no fim do episódio", "rota": "serie.escolha"},
+    {"id": "cartao_info_navy", "como": "card azul-marinho com ícone simples (roda, escotilha)", "rota": "já temos (grade azul)"},
+    {"id": "barras_codigo", "como": "barras laranjas ▮▮▮ ▮▮ para um padrão/código", "rota": "não usado"},
+    {"id": "alerta_celular", "como": "notificação de celular na hora exata do gancho", "rota": "já temos (celular)"},
+    {"id": "relogio_digital", "como": "relógio digital vermelho / analógico '22:00 – 10 DA NOITE'", "rota": "serie.relogioAnimado"},
+    {"id": "onda_voz", "como": "forma de onda na tela de rádio quando alguém fala de longe", "rota": "futuro"},
+    {"id": "cone_luz", "como": "lâmpada com cone de luz no teto do interior (luz quente sobre fundo marrom)", "rota": "cenario3d luz pontual"}
+  ],
+  "planos_amostra": [
+    {"t": "26,3 s", "dur": 0.9, "descricao": "exterior noturno (casa com janela acesa, cerca) → corte seco para o porão; personagem anda da esquerda, a lona verde sobe em arco e revela caixas; cronômetro 7:46 fixo no canto; legenda 'VOCÊ PUXA A LONA'"}
+  ]
+}

@@ -48,6 +48,13 @@ F.push(['estilos_guia',[
   {tipo:'info',fala:'MAPA DE ROTAS',grafico:{tipo:'mapa',pontos:[{icone:'🏠',rotulo:'Cozinha',x:380,y:620},{icone:'🏭',rotulo:'Fornecedor',x:960,y:330},{icone:'🏢',rotulo:'Cliente',x:1540,y:620}]}},
   {tipo:'info',fala:'RECORTE DE PAPEL',grafico:{tipo:'tiras',linhas:['LER TUDO','ASSINAR SÓ O','QUE EU ENTENDO']}},
 ]]);
+// série com jornada (referência bunker_temporada): dia da jornada, prazo correndo, caderno e escolha do fim
+F.push(['serie_jornada',[
+  {tipo:'personagem',fala:'DIA 12 + PLACAR',expr:'determinado',escala:2.1,dia:12,placar:{pago:0,total:48000,meses:12,caixa:5520,patrimonio:-45480}},
+  {tipo:'personagem',fala:'PRAZO CORRENDO',expr:'preocupado',escala:2.1,dia:12,cronometro:{de:480,desde:0}},
+  {tipo:'info',fala:'CADERNO DO CARLOS',grafico:{tipo:'diario',titulo:'Caderno do Carlos',linhas:['Caixa: R$ 2.400','40 marmitas por dia','Carne: R$ 7,90 o kg','Sobra pra 6 dias'],riscar:[2]}},
+  {tipo:'info',fala:'E VOCÊ? ESCOLHA DO FIM',grafico:{tipo:'escolha',a:'PEGAR O|EMPRÉSTIMO',b:'CORTAR O|CARDÁPIO'}},
+]]);
 const planos=F.flatMap(([,ps])=>ps), DUR=2.4;
 fs.mkdirSync(B,{recursive:true});
 fs.writeFileSync(`${EPD}/plano.json`,JSON.stringify({slug:SLUG,titulo:'Catálogo visual',personagem:'carlos',cenario:'quarto',planos},null,1));
