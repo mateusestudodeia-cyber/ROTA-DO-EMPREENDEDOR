@@ -2,49 +2,49 @@
  {
   "parte": 1,
   "ini": 0.0,
-  "fim": 72.68,
-  "dur": 72.7,
+  "fim": 74.59,
+  "dur": 74.6,
   "abre": "Trinta mil reais.",
-  "fecha": "Só confirmou pelo telefone."
+  "fecha": "Ele não respondeu a pergunta."
  },
  {
   "parte": 2,
-  "ini": 72.68,
-  "fim": 148.76,
-  "dur": 76.1,
-  "abre": "Depois, quando a ligação acabou, percebeu que nada tinha sido escrito.",
-  "fecha": "O app prometia dinheiro em dois minutos."
+  "ini": 74.59,
+  "fim": 149.96,
+  "dur": 75.4,
+  "abre": "Só confirmou pelo telefone.",
+  "fecha": "Era pouco, mas era alguma coisa."
  },
  {
   "parte": 3,
-  "ini": 148.76,
-  "fim": 224.41,
+  "ini": 149.96,
+  "fim": 225.66,
   "dur": 75.7,
-  "abre": "Trinta mil reais, a nove por cento ao mês.",
-  "fecha": "O Carlos tinha vendido mais do que nunca."
+  "abre": "O app prometia dinheiro em dois minutos.",
+  "fecha": "Lucro no papel não paga a conta de amanhã."
  },
  {
   "parte": 4,
-  "ini": 224.41,
-  "fim": 297.6,
-  "dur": 73.2,
-  "abre": "Mas o dinheiro só ia entrar daqui a quarenta e cinco dias.",
+  "ini": 225.66,
+  "fim": 301.55,
+  "dur": 75.9,
+  "abre": "O Carlos tinha vendido mais do que nunca.",
   "fecha": "E ofereceu um adiantamento de três mil reais, na semana seguinte."
  },
  {
   "parte": 5,
-  "ini": 297.6,
-  "fim": 374.84,
-  "dur": 77.2,
+  "ini": 301.55,
+  "fim": 374.16,
+  "dur": 72.6,
   "abre": "O Henrique ficou em silêncio por alguns segundos.",
-  "fecha": "Tinha só comprado tempo, e tempo, para quem tem caixa curto, vale dinh"
+  "fecha": "Ele não tinha resolvido tudo."
  },
  {
   "parte": 6,
-  "ini": 374.84,
-  "fim": 447.47,
-  "dur": 72.6,
-  "abre": "No dia seguinte, o Carlos colocou o caderno na mesa e escreveu a prime",
+  "ini": 374.16,
+  "fim": 451.42,
+  "dur": 77.3,
+  "abre": "Tinha só comprado tempo, e tempo, para quem tem caixa curto, vale dinh",
   "fecha": "Qual das duas escolheria?"
  }
 ]
