@@ -18,12 +18,16 @@ Voz e som:
 - Narração: Kokoro (`pm_alex`), decisão do dono. Modelos em `modelos/`.
 - Efeitos e trilhas: `sfx/` e `musica/`, só material livre de direitos ou do próprio canal. Sem arquivo, o efeito é pulado.
 
-Skill de roteiro/pesquisa (opcional): `viral-blueprint`, versão **skill** apenas (a versão em script cobra por API). Copiar para `~/.claude/skills/`.
+Repositórios do rascunho, instalados em 08/12 (decisão do dono: incluir):
 
-**Não instalar agora:**
-- `agents-video-editing-skills` com `--rules`: grava um `CLAUDE.md`, que sobrescreveria as regras de economia de tokens deste repositório. Só instalar sem `--rules`, depois de decidir se faz falta.
-- `claude-video-skills` (make-video): não anima o personagem. O boneco é um desenho 2D gerado por código (`biblioteca/`, `cerebro/`), então esse stack não entra no fluxo.
-- `Video-Editing-Skill`: só como referência de leitura (`skills/short-form-video-editing/references/sound-design.md`). Não instalar, não usar o estilo visual nem o idioma dele.
+- `viral-blueprint` (versão skill): copiado para `~/.claude/skills/viral-blueprint`. Pesquisa de nicho, salva em `blueprints/`.
+- `agents-video-editing-skills`: instalado com `npx agents-video-editing-skills --agent claude` **sem `--rules`**, em `/home/user/canal-producao/.claude/skills/` (14 skills: legendas, mixagem, QA, exportação, voz, etc.). Não grava `CLAUDE.md`.
+- `claude-video-skills`: clonado em `/home/user/canal-producao-video/`. Dependências: a versão padrão usa AssemblyAI e OpenAI (pagos), então só o WhisperX local é usado. Ambiente próprio: `~/.venv-canal` (torch CPU + whisperx + python-dotenv). **Não instalar** `assemblyai`, `openai` nem `anthropic` (chaves pagas).
+- `Video-Editing-Skill`: clonado só para leitura, em `/home/user/canal-producao/referencias/Video-Editing-Skill`. Usar apenas `skills/short-form-video-editing/references/sound-design.md` como inspiração.
+
+Uso no fluxo: o render dos episódios continua no pipeline local (`motor/`, `cerebro/`). As skills novas servem para revisão de legenda, mixagem, QA e publicação; o `make-video` do claude-video-skills **não** substitui o render do boneco.
+
+Não instalar: `--rules` do agents-video-editing-skills (sobrescreve o `CLAUDE.md` deste repositório).
 
 ## 2. Regras inegociáveis
 
