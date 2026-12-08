@@ -34,7 +34,7 @@
   const azulejo=(base,linha)=>(x,w,h)=>{x.fillStyle=base;x.fillRect(0,0,w,h);x.strokeStyle=linha;x.lineWidth=6;for(let i=0;i<=8;i++){x.beginPath();x.moveTo(i*w/8,0);x.lineTo(i*w/8,h);x.stroke();x.beginPath();x.moveTo(0,i*h/8);x.lineTo(w,i*h/8);x.stroke()}};
   const madeira=(a,b)=>(x,w,h)=>{x.fillStyle=a;x.fillRect(0,0,w,h);x.strokeStyle=b;x.lineWidth=4;for(let i=0;i<10;i++){x.beginPath();x.moveTo(0,i*h/10);x.lineTo(w,i*h/10);x.stroke()}for(let i=0;i<30;i++){x.beginPath();const y=Math.random()*h;x.moveTo(Math.random()*w,y);x.lineTo(Math.random()*w,y+3);x.stroke()}};
 
-  function sala(g,{w=9,d=6,h=3.2,parede='#F3E3C3',rodape='#C98B5A',piso}){
+  function sala(g,{w=9,d=6,h=3.2,parede='#FFD27A',rodape='#C98B5A',piso}){
     const chao=new T.Mesh(new T.PlaneGeometry(w,d),new T.MeshLambertMaterial({map:piso}));chao.rotation.x=-Math.PI/2;chao.receiveShadow=true;g.add(chao);
     const mp=mtex(reboco(parede),[2,1]);
     const fundo=new T.Mesh(new T.PlaneGeometry(w,h),mp);fundo.position.set(0,h/2,-d/2);fundo.receiveShadow=true;g.add(fundo);
@@ -54,7 +54,7 @@
 
   const CENAS={
     cozinha(){const g=new T.Group();
-      sala(g,{parede:'#F6E7C8',piso:tex(ceramica('#EDE6D6','#CDBFA6'),[4,3])});
+      sala(g,{parede:'#FFC766',piso:tex(ceramica('#FFF0C2','#EDB85C'),[4,3])});
       // azulejo até a meia parede, atrás da bancada
       const az=new T.Mesh(new T.PlaneGeometry(9,1.5),new T.MeshLambertMaterial({map:textura(azulejo('#DDEFF2','#B7D3D9'),512,512,[6,1])}));az.position.set(0,.75,-2.99);g.add(az);
       // bancada em L + armários
@@ -77,7 +77,7 @@
       g.userData={fumaca,predios:vidro.userData.predios,lamp:cupula,cam:{pos:[0,1.65,6.2],alvo:[0,1.15,-1],fov:42}};
       return g},
     quarto(){const g=new T.Group();
-      sala(g,{w:8,parede:'#A8BFD8',rodape:'#8A5B3B',piso:tex(tabuas('#9A6A45','#5E3B22',6),[3,4])});
+      sala(g,{w:8,parede:'#6CC0F5',rodape:'#8A5B3B',piso:tex(tabuas('#9A6A45','#5E3B22',6),[3,4])});
       const vidro=janela(g,1.3,1.8,-3,{cortina:'#A0443A'});
       // cama, mesa de cabeceira, estante com livros, escrivaninha com notebook
       caixa(g,2.1,.35,1.3,'#7A5235',-2.2,.18,-2.2);caixaT(g,2,.2,1.25,mtex(tecido('#5579D2','#2E4C9A'),[2,2]),-2.2,.45,-2.2);caixa(g,.5,.15,1.1,'#FFFFFF',-3.05,.62,-2.2);caixa(g,.15,.9,1.3,'#7A5235',-3.25,.45,-2.2);
@@ -126,7 +126,7 @@
       // luz do dia ou da noite (mesmo cenário, outra paleta)
       const noite=luz==='noite';
       S.hemi.intensity=noite?.35:1.25; S.sol.intensity=noite?.15:1.6; S.sol.color.set(noite?0x8fa6ff:0xfff1d6);
-      S.lampada.intensity=noite?3.2:0; S.cena.background=cor(noite?'#141833':'#F6E7C8');
+      S.lampada.intensity=noite?3.2:0; S.cena.background=cor(noite?'#141833':'#FFE3A3');
       (S.g.userData.predios||[]).forEach((b,i)=>b.material.color.set(noite?['#2B3157','#232848','#323a66'][i%3]:['#7FA9C9','#6E98BA','#8DB5D2'][i%3]));
       S.g.traverse(o=>{if(o.material&&o.material.isMeshBasicMaterial&&o.geometry.parameters&&o.geometry.parameters.width>1)o.material.color.set(noite?'#1D2350':'#9BD3F2')});
       // vida no cenário: vapor das panelas sobe, tela do notebook pisca de leve

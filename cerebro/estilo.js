@@ -7,7 +7,7 @@ const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const FONTE='Anton,DejaVu Sans Condensed,sans-serif', EMOJI='Noto Color Emoji';
 // Paleta medida na referência (biblioteca/referencias/dia1_30dias/elementos.json)
-const COR={verm:'#F84038',amar:'#F8D008',verd:'#30C850',azul:'#40C0F8',branco:'#FFFFFF',tinta:'#1A1A1A',grade:'#0A1F42',card:'#0B3B6D',borda:'#7FD3F7'};
+const COR={verm:'#F84038',amar:'#F8D008',verd:'#30C850',azul:'#40C0F8',branco:'#FFFFFF',tinta:'#1A1A1A',grade:'#1556B3',card:'#0B3B6D',borda:'#7FD3F7'};
 const it=(t0,t1,fn)=>({tipo:'svg',t0,t1,anim:'none',svg:t=>fn(t)});
 const texto=(txt,x,y,sz,cor,t0,{contorno=COR.tinta}={})=>it(t0,null,t=>{const k=M.popIcone(t,t0,.22);
   return `<g transform="translate(${x},${y}) scale(${k.toFixed(3)})"><text font-family="${FONTE}" font-size="${sz}" fill="${cor}" text-anchor="middle" stroke="${contorno}" stroke-width="${sz/8}" stroke-linejoin="round" paint-order="stroke" letter-spacing="2">${esc(txt)}</text></g>`});
