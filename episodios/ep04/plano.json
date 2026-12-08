@@ -17,17 +17,6 @@
    "id": "intro"
   },
   {
-   "tipo": "abertura",
-   "rotulo": "EPISÓDIO",
-   "dia": 4,
-   "total": 4,
-   "sub": "ROTA DO EMPREENDEDOR",
-   "t0": 10.095,
-   "t1": 12.295,
-   "fala": "",
-   "id": "abertura"
-  },
-  {
    "tipo": "info",
    "grafico": {
     "tipo": "contador",
@@ -44,7 +33,7 @@
     "patrimonio": -45600
    },
    "dia": 8,
-   "t0": 12.295,
+   "t0": 10.095,
    "t1": 12.906,
    "fala": "Trinta mil reais. Até sexta.",
    "id": "1.0.0"

@@ -134,8 +134,9 @@ const PICO=new Set(['desesperado','surpreso','triste','bravo','preocupado','dete
 // abertura da série nos primeiros ~2 s (o gancho com número vem logo depois)
 // apresentação do Carlos (motor/intro_ep.py): plano próprio, fundo branco, antes de tudo; o episódio começa depois dela
 const SH=TL.intro?TL.intro.fim:0;
-const ab=Math.min(2.2,planos[0].t1-.3); planos[0].t0=+(SH+ab).toFixed(3);
-planos.unshift({tipo:'abertura',rotulo:'EPISÓDIO',dia:N,total:N,sub:'ROTA DO EMPREENDEDOR',t0:SH,t1:+(SH+ab).toFixed(3),fala:'',id:'abertura'});
+// com apresentação, o episódio começa logo depois dela (sem o cartão azul de abertura)
+const ab=TL.intro?0:Math.min(2.2,planos[0].t1-.3); planos[0].t0=+(SH+ab).toFixed(3);
+if(!TL.intro) planos.unshift({tipo:'abertura',rotulo:'EPISÓDIO',dia:N,total:N,sub:'ROTA DO EMPREENDEDOR',t0:SH,t1:+(SH+ab).toFixed(3),fala:'',id:'abertura'});
 if(TL.intro) planos.unshift({tipo:'personagem',quem:'carlos',expr:'falando',cenario:'branco',mov:'parado',t0:0,t1:SH,fala:'',id:'intro'});
 // cena de missões: fecha com checklist animado
 const cMis=Object.values(CENAS).find(c=>c.itens.some(x=>/^MISSÃO/i.test(x)));
