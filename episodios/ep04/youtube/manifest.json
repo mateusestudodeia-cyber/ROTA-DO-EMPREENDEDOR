@@ -1,0 +1,67 @@
+{
+  "video": "/home/user/rota-do-empreendedor/episodios/ep04/ep04.mp4",
+  "bytes": 60187479,
+  "duration": 457.6,
+  "size": "1920x1080",
+  "is_short": false,
+  "title": "Empréstimo com juros altos: o que fazer antes de dizer sim",
+  "title_chars": 58,
+  "description_bytes": 815,
+  "tags_chars": 85,
+  "chapters": [
+    [
+      "0:00",
+      "R$ 30.000 até sexta"
+    ],
+    [
+      "0:49",
+      "A voz do telefone"
+    ],
+    [
+      "1:30",
+      "O e-mail sem nome"
+    ],
+    [
+      "2:02",
+      "Pedir dói"
+    ],
+    [
+      "2:35",
+      "O atalho de 9% ao mês"
+    ],
+    [
+      "3:08",
+      "O sim de sempre"
+    ],
+    [
+      "3:44",
+      "O buraco do caixa"
+    ],
+    [
+      "4:18",
+      "A cozinha escura"
+    ],
+    [
+      "4:51",
+      "Negociar o tempo"
+    ],
+    [
+      "5:28",
+      "Por escrito"
+    ],
+    [
+      "6:02",
+      "A resposta"
+    ],
+    [
+      "6:32",
+      "A lição"
+    ]
+  ],
+  "category_id": 27,
+  "captions": null,
+  "warnings": [],
+  "notes": [
+    "No transcript given: no captions.srt. Run transcribe.py on the final video."
+  ]
+}
