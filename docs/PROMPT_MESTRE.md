@@ -95,3 +95,13 @@ Antes de qualquer rodada em lote, fazer um episódio de teste ponta a ponta e co
 - **Stack externo:** manter só o pipeline local (recomendado) ou testar algum repositório do `REPOSITORIOS.md` como plano B? Nenhum dos quatro do rascunho entra no fluxo sem conflito com o que já existe.
 - **Animação do personagem:** é o boneco 2D gerado por código deste repositório; não há animador externo.
 - **Formato do corte:** o `cortes.json` atual já é o formato usado; não precisa de adaptação.
+
+## 8. Onde cada repositório entra em cada episódio (vale para os próximos)
+
+- **Antes do roteiro:** `viral-blueprint` gera o blueprint do nicho em `blueprints/` (se tiver mais de 7 dias).
+- **Roteiro:** skill `video-planning` (agents-video-editing-skills) para estrutura e lista de cenas; referência `sound-design.md` do Video-Editing-Skill para planejar a sonorização por momento.
+- **Depois da narração:** WhisperX local (`~/.venv-canal`) transcreve o áudio final e compara com o roteiro, para confirmar que cada legenda aparece junto com a frase certa. Registrar o resultado no `qa_video`.
+- **Mixagem:** skill `audio-mixing` confere loudness (-14 LUFS) e ducking; registrar o valor medido.
+- **Verticais e publicação:** skills `vertical-shorts` e `platform-export` conferem formato e margens antes do `qa_partes.py`.
+- **QA final:** skill `video-qa` como checklist; o resultado vai no relatório de entrega.
+- **Miniatura:** a ser definido com os repositórios de thumb que o dono vai indicar.
