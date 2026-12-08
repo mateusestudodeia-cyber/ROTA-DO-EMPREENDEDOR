@@ -2,57 +2,49 @@
  {
   "parte": 1,
   "ini": 0.0,
-  "fim": 84.25,
-  "dur": 84.3,
+  "fim": 72.68,
+  "dur": 72.7,
   "abre": "Trinta mil reais.",
-  "fecha": "Sem nome de banco."
+  "fecha": "Só confirmou pelo telefone."
  },
  {
   "parte": 2,
-  "ini": 84.25,
-  "fim": 166.01,
-  "dur": 81.8,
-  "abre": "Sem endereço.",
-  "fecha": "Três mil oitocentos e vinte."
+  "ini": 72.68,
+  "fim": 148.76,
+  "dur": 76.1,
+  "abre": "Depois, quando a ligação acabou, percebeu que nada tinha sido escrito.",
+  "fecha": "O app prometia dinheiro em dois minutos."
  },
  {
   "parte": 3,
-  "ini": 166.01,
-  "fim": 249.57,
-  "dur": 83.6,
-  "abre": "Faltavam vinte e seis mil cento e oitenta.",
-  "fecha": "De novo."
+  "ini": 148.76,
+  "fim": 224.41,
+  "dur": 75.7,
+  "abre": "Trinta mil reais, a nove por cento ao mês.",
+  "fecha": "O Carlos tinha vendido mais do que nunca."
  },
  {
   "parte": 4,
-  "ini": 249.57,
-  "fim": 333.99,
-  "dur": 84.4,
-  "abre": "Tinha resistido ao atalho de madrugada.",
-  "fecha": "Do outro, um contrato que ia sugar o caixa por seis semanas."
+  "ini": 224.41,
+  "fim": 297.6,
+  "dur": 73.2,
+  "abre": "Mas o dinheiro só ia entrar daqui a quarenta e cinco dias.",
+  "fecha": "E ofereceu um adiantamento de três mil reais, na semana seguinte."
  },
  {
   "parte": 5,
-  "ini": 333.99,
-  "fim": 416.75,
-  "dur": 82.8,
-  "abre": "No meio, três mil oitocentos e vinte reais emprestados de gente que go",
-  "fecha": "Ele contou até dez de cabeça."
+  "ini": 297.6,
+  "fim": 374.84,
+  "dur": 77.2,
+  "abre": "O Henrique ficou em silêncio por alguns segundos.",
+  "fecha": "Tinha só comprado tempo, e tempo, para quem tem caixa curto, vale dinh"
  },
  {
   "parte": 6,
-  "ini": 416.75,
-  "fim": 501.04,
-  "dur": 84.3,
-  "abre": "— Quinze em quinze eu consigo. E adianto três mil.",
-  "fecha": "— Já? Nem precisava."
- },
- {
-  "parte": 7,
-  "ini": 501.04,
-  "fim": 585.36,
-  "dur": 84.3,
-  "abre": "— Precisava. Minha pressa não é conta sua.",
-  "fecha": "E você? Aceitaria o contrato do Henrique assim? Conta aqui embaixo."
+  "ini": 374.84,
+  "fim": 447.47,
+  "dur": 72.6,
+  "abre": "No dia seguinte, o Carlos colocou o caderno na mesa e escreveu a prime",
+  "fecha": "Qual das duas escolheria?"
  }
 ]
