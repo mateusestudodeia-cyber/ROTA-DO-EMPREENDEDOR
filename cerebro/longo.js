@@ -123,6 +123,8 @@ falas.forEach((f,k)=>{const C=CENAS[f.cena]||{itens:[],vis:'',emo:''}, fim=k+1<f
 // Pelo menos 3 tamanhos por cena; nunca o mesmo tamanho 3 vezes seguidas. direcao.json pode forçar 'enq' por plano.
 const ENQ={geral:{escala:1.3,y:900,forca:.25},medio:{escala:1.85},close:{escala:2.5,y:1130,mov:'dolly',forca:.6}};
 const PICO=new Set(['desesperado','surpreso','triste','bravo','preocupado','determinado','exausto','envergonhado','rindo']);
+// com apresentação: o primeiro plano depois dela nunca é contador em fundo azul; vira o Carlos na cena (mesmo tempo)
+if(TL.intro){const p1=planos.find(p=>p.tipo==='info'&&p.t0<=TL.intro.fim+.5); if(p1){ delete p1.grafico; delete p1.titulo; p1.tipo='personagem'; p1.quem='carlos'; p1.expr='preocupado'; }}
 {let ult=[], cenaA=null;
  for(const p of planos){ if(p.tipo!=='personagem'||p.com) {ult=[];continue}
    const cena=p.id.split('.')[0]; let e=p.enq;
