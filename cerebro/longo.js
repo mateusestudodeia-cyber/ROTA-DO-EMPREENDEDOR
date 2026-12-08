@@ -132,8 +132,11 @@ const PICO=new Set(['desesperado','surpreso','triste','bravo','preocupado','dete
    cenaA=cena; ult.push(e); Object.assign(p,ENQ[e],{enq:e});}
 }
 // abertura da série nos primeiros ~2 s (o gancho com número vem logo depois)
-const ab=Math.min(2.2,planos[0].t1-.3); planos[0].t0=+ab.toFixed(3);
-planos.unshift({tipo:'abertura',rotulo:'EPISÓDIO',dia:N,total:N,sub:'ROTA DO EMPREENDEDOR',t0:0,t1:+ab.toFixed(3),fala:'',id:'abertura'});
+// apresentação do Carlos (motor/intro_ep.py): plano próprio, fundo branco, antes de tudo; o episódio começa depois dela
+const SH=TL.intro?TL.intro.fim:0;
+const ab=Math.min(2.2,planos[0].t1-.3); planos[0].t0=+(SH+ab).toFixed(3);
+planos.unshift({tipo:'abertura',rotulo:'EPISÓDIO',dia:N,total:N,sub:'ROTA DO EMPREENDEDOR',t0:SH,t1:+(SH+ab).toFixed(3),fala:'',id:'abertura'});
+if(TL.intro) planos.unshift({tipo:'personagem',quem:'carlos',expr:'falando',cenario:'branco',mov:'parado',t0:0,t1:SH,fala:'',id:'intro'});
 // cena de missões: fecha com checklist animado
 const cMis=Object.values(CENAS).find(c=>c.itens.some(x=>/^MISSÃO/i.test(x)));
 if(cMis){const ult=planos.filter(p=>p.id.startsWith(cMis.n+'.')).pop(); if(ult){Object.assign(ult,{tipo:'info',titulo:'CHECKLIST',grafico:{tipo:'checklist',

@@ -38,7 +38,9 @@ SFX=[
  (['aplaus','todo mundo','trezentos','cem pedidos','pedidos'],'aplausos',.35),
  (['medo','pesad','silencio','ninguem','vazio'],'coracao',.35),
 ]
-MIN_GAP=float(os.environ.get("SFX_GAP","2.5"))
+MIN_GAP=float(os.environ.get("SFX_GAP","4.0"))  # menos efeitos: o áudio tem que ficar limpo para a narração
+SFX_VOL=float(os.environ.get("SFX_VOL","0.6"))  # volume dos efeitos automáticos
+SFX_IMPACTO=os.environ.get("SFX_IMPACTO","0")=="1"  # impacto em cada pausa longa: desligado por padrão (poluía)
 def main():
     md=open(f'{B}/roteiro.md',encoding='utf-8').read()
     cenas_md=re.split(r'\n## CENA ',md)[1:]
@@ -68,7 +70,7 @@ def main():
     for k,f in enumerate(tl):
         t=f['ini']; txt=norm(f['texto']); escolhido=None
         ant=tl[k-1]['fim'] if k else 0
-        if t-ant>=.9 and k>0:
+        if t-ant>=.9 and k>0 and SFX_IMPACTO:
             escolhido=('impacto_seco',.5)
         else:
             for chaves,nome,v in SFX:
@@ -77,7 +79,7 @@ def main():
         if not escolhido: continue
         if t-ultimo<MIN_GAP: continue
         if any(abs(t-m)<.4 for m in manuais): continue
-        novos.append({'t':round(t,3),'n':escolhido[0],'v':escolhido[1]}); ultimo=t
+        novos.append({'t':round(t,3),'n':escolhido[0],'v':round(escolhido[1]*SFX_VOL,3)}); ultimo=t
     cu['sfx']=[s for s in cu['sfx']]+novos
     json.dump(cu,open(f'{B}/build/cues.json','w'),ensure_ascii=False,indent=1)
     print(f'{ep}: trilhas {faixas}; efeitos automáticos: {len(novos)}')

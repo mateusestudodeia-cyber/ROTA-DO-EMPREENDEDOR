@@ -127,8 +127,9 @@ function montar(plano,{ini,fim}){
     if(p.tipo==='personagem'){
       // mesmo cenário 3D, luz de dia ou de noite; câmera quase parada (a referência corta seco; o 3D só "respira")
       const movs=['dolly','pan','sobe','dolly'], mov=p.mov||movs[ultimoPers++%movs.length];
-      const cen=p.cenario||cen3d, grade=cen==='grade';
+      const cen=p.cenario||cen3d, grade=cen==='grade', branco=cen==='branco';
       const a=grade?{t0,t1,itens:[],fixos:[],sfx:[],fundo:COR.grade,fundoAnimado:{cor:'rgba(110,170,255,.13)',esp:72,vx:10,vy:6},chao:null}
+                   :branco?{t0,t1,itens:[],fixos:[],sfx:[],fundo:'#FFFFFF',chao:null}
                    :{t0,t1,itens:[],fixos:[],sfx:[],fundo3d:{cena:cen,mov,luz:p.luz||'dia',forca:p.forca??.35}};
       const expr=p.expr||'neutro', x=p.x??(p.com?680:(p.icone||p.etiqueta||p.objeto?760:960)), s=p.escala||(p.com?1.6:1.85);
       if(p.com){const x2=x+560; a.itens.push({tipo:'svg',t0,t1,anim:'none',svg:`<ellipse cx="${x2}" cy="918" rx="200" ry="32" fill="#000" opacity=".22"/>`});

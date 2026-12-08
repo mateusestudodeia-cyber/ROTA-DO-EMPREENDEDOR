@@ -18,6 +18,7 @@ def put(buf,a,t,v=1.):
     j=min(len(buf),i+len(a)); buf[i:j]+=a[:j-i]*v
 voz=np.zeros(N,np.float32); sfx=np.zeros(N,np.float32); mus=np.zeros(N,np.float32)
 for f in TL['falas']: put(voz,ld(f['arquivo']),f['ini'])
+if TL.get('intro'): put(voz,ld(TL['intro']['arquivo']),TL['intro']['ini'])  # apresentação do Carlos (motor/intro_ep.py): só voz, sem música nem efeitos
 PICO={'slam':.2,'impact':.13,'caixa':.26,'risco':.82,'papel':.37,'porta':6.0,'panela':.23,'vibra':.38,'interruptor':.21,'lixo':.39,'erro':.06,'corrente':1.57,'moeda_rev':.9}
 MAXD={'porta':2.6,'caixa':1.4,'vibra':1.2}
 cache={}
@@ -62,6 +63,7 @@ for c in CU['trilha']:
 # ducking: música cai para 45% sob a voz
 env=np.abs(voz); w=int(.12*SR); env=np.convolve(env,np.ones(w,np.float32)/w,'same')
 duck=np.where(env>.008,.45,1.).astype(np.float32); w2=int(.15*SR); duck=np.convolve(duck,np.ones(w2,np.float32)/w2,'same')
+if TL.get('intro'): e0=int(TL['intro']['fim']*SR); mus[:e0]=0; sfx[:e0]=0  # apresentação: só a voz do Carlos
 mix=voz+sfx*.85+mus*duck
 mix/=max(1e-9,np.abs(mix).max())/0.89
 sf.write(f'{B}/mix.wav',mix,SR); print('mix ok', round(len(mix)/SR,1),'s')

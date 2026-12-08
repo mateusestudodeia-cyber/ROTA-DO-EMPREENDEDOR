@@ -96,7 +96,12 @@ function corPalavra(w){const k=SEM(w.replace(/[^\p{L}\p{N}$]/gu,''));if(!k)retur
   if(/\d/.test(k)||k==='r$'||NUMW.has(k))return V2?COR_V2.amar:'#F6D776';if(VERM.has(k))return V2?COR_V2.verm:'#FF5A3C';if(VERD.has(k))return V2?COR_V2.verd:'#5BD66B';if(V2&&AZUL.has(k))return COR_V2.azul;return null;}
 const esc2=x=>x.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 function legenda(t){
+  const I=TL.intro; // apresentação do Carlos: legenda própria, cor do Carlos (branca)
+  if(I&&t<I.fim) return legendaFala({texto:I.texto,ini:I.ini,fim:I.fim,quem:'carlos',enfase:false},t);
   const f=TL.falas.find(x=>t>=x.ini-.05&&t<=x.fim+.15); if(!f) return '';
+  return legendaFala(f,t);
+}
+function legendaFala(f,t){
   let txt=f.texto.replace(/^—\s*/,'— '); const MAX=V2?52:46; // v2: até 2 linhas de ~26 caracteres, como na referência
   if(txt.length>MAX+6){const pcs=[],np=Math.ceil(txt.length/MAX),alvo=txt.length/np;let acc='';for(const w of txt.split(' ')){const c=(acc+' '+w).trim();if(acc&&pcs.length<np-1&&(c.length>MAX||Math.abs(acc.trim().length-alvo)<Math.abs(c.length-alvo))){pcs.push(acc.trim());acc=w}else acc=c}pcs.push(acc.trim());
     const fr=cl((t-f.ini)/(f.fim-f.ini));let soma=0,tot=pcs.reduce((a,b)=>a+b.length,0);txt=pcs[pcs.length-1];var ini=f.ini;
