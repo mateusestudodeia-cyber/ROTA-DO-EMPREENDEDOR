@@ -87,6 +87,10 @@ const NUMW=new Set('dois tres quatro cinco seis sete oito nove dez onze doze tre
 // verde = solução, azul = tema/explicação. Valem só no estilo v2; o v1 mantém as cores antigas.
 const AZUL=new Set('custo custos preco precos margem caixa cnpj cpf contrato contratos juros estoque fluxo cliente clientes fornecedor nota fiscal capacidade gargalo processo planilha meta prazo banco credito cartao aluguel salario imposto impostos marmita marmitas'.split(' '));
 const COR_V2={verm:'#F84038',amar:'#F8D008',verd:'#30C850',azul:'#40C0F8'};
+// cor da legenda por personagem que fala (uma cor fixa por personagem, em todos os episódios). Carlos e narrador ficam brancos.
+// Cores escolhidas para não repetir as de palavra-chave (vermelho, amarelo, verde, azul).
+const COR_FALA={henrique:'#C58BFF',jairo:'#FF9F40',tiago:'#FF7AC6',rafa:'#5EEAD4',banco:'#9CA3FF',pai:'#FFB4A2',lucia:'#F0ABFC',bia:'#A7F3D0',atendente:'#FDBA74',marina:'#7DD3FC',marcao:'#D9F99D',rosa:'#F9A8D4'};
+const corFala=q=>(q&&COR_FALA[q])||'#FFFFFF';
 function corPalavra(w){const k=SEM(w.replace(/[^\p{L}\p{N}$]/gu,''));if(!k)return null;
   const X=global.__CORES_EXTRA;if(X)for(const w0 in X)if(SEM(w0)===k)return COR_V2[X[w0]]||X[w0];
   if(/\d/.test(k)||k==='r$'||NUMW.has(k))return V2?COR_V2.amar:'#F6D776';if(VERM.has(k))return V2?COR_V2.verm:'#FF5A3C';if(VERD.has(k))return V2?COR_V2.verd:'#5BD66B';if(V2&&AZUL.has(k))return COR_V2.azul;return null;}
@@ -105,11 +109,11 @@ function legenda(t){
     // quebra em 2 linhas equilibradas quando passa de 26 caracteres
     const ws=T.split(' '); let linhas=[T];
     if(T.length>26){let best=null;for(let i=1;i<ws.length;i++){const a=ws.slice(0,i).join(' '),b=ws.slice(i).join(' '),d=Math.max(a.length,b.length);if(!best||d<best[0])best=[d,a,b]}linhas=[best[1],best[2]]}
-    const lin=(L,y)=>{const sp=L.split(' ').map(w=>{const c=corPalavra(w);return `<tspan fill="${c||(f.enfase?COR_V2.amar:'#FFFFFF')}">${esc2(w)}</tspan>`}).join('<tspan> </tspan>');
+    const lin=(L,y)=>{const sp=L.split(' ').map(w=>{const c=corPalavra(w);return `<tspan fill="${c||(f.enfase?COR_V2.amar:corFala(f.quem))}">${esc2(w)}</tspan>`}).join('<tspan> </tspan>');
       return `<text y="${y+6}" x="5" font-family="Anton,DejaVu Sans Condensed,sans-serif" font-size="82" text-anchor="middle" fill="#000" opacity=".35" letter-spacing="1.5">${esc2(L)}</text><text y="${y}" font-family="Anton,DejaVu Sans Condensed,sans-serif" font-size="82" text-anchor="middle" stroke="#000" stroke-width="13" stroke-linejoin="round" paint-order="stroke" fill="#FFFFFF" letter-spacing="1.5">${sp}</text>`};
     const ys=linhas.length>1?[-46,46]:[0];
     return `<g transform="translate(960,${linhas.length>1?880:905}) scale(${sc.toFixed(3)})">${linhas.map((L,i)=>lin(L,ys[i])).join('')}</g>`;}
-  const cor=f.enfase?'#F6D776':'#FFFFFF', w=Math.min(1840,txt.length*25+80);
+  const cor=f.enfase?'#F6D776':corFala(f.quem), w=Math.min(1840,txt.length*25+80);
   return `<g transform="translate(960,1010)" opacity="${k}"><rect x="${-w/2}" y="-50" width="${w}" height="70" rx="14" fill="#1A1A1A" opacity=".82"/><text y="-2" font-family="DejaVu Sans" font-weight="800" font-size="42" text-anchor="middle" fill="${cor}">${txt.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</text></g>`;
 }
 function quadro(t){
