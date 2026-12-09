@@ -19,7 +19,7 @@
 ## 1. O canal (contexto mínimo)
 - Canal de empreendedorismo contado em histórias. Protagonista fixo: **Carlos Reis**, bonequinho de palito (topete de 3 fios,
   cachecol azul-petróleo). Elenco, arco e episódios já feitos: `canal/personagem.json`.
-- Tudo gratuito e com licença comercial. Narração: **Kokoro (voz `pm_alex`)** — decisão do usuário, não trocar.
+- Tudo gratuito e com licença comercial. Narração: **Piper `cadu` (pt_BR-cadu-medium, CC0)** — decisão do usuário em 09/12/2026 (padrão do canal a partir do EP04 refeito). A Kokoro `pm_alex` continua disponível com `VOZ=kokoro`.
 - Episódios ficam em `episodios/epNN/` (roteiro.md, cenas.js, epNN.mp4, thumb.png, publicacao.json, partes/).
 
 ## 2. Cronograma fixo de postagem (toda semana, terça a segunda)
@@ -105,7 +105,7 @@ Modelo vivo do estilo v2 (cartão, missão, selo, relógio, checklist): `canal/e
 - Atualize `canal/personagem.json` (seção `episodios`) com o resumo dos 2 novos.
 
 ### 4.3 Vídeos (para cada episódio)
-1. `motor/r.sh python motor/narrar_ep.py epNN` (voz **Kokoro pm_alex**, padrão do canal). Para usar outra voz: `VOZ=faber motor/r.sh python motor/narrar_ep.py epNN` (Piper, CC0; também `cadu`, `jeff`). Modelos Piper em `modelos/piper/`.
+1. `motor/r.sh python motor/narrar_ep.py epNN` (voz **Piper cadu**, padrão do canal). Para outra voz: `VOZ=kokoro` (Kokoro pm_alex), `VOZ=faber` ou `VOZ=jeff` (Piper, CC0). Modelos Piper em `modelos/piper/`. A apresentação do Carlos (`motor/intro_ep.py`) usa a mesma voz.
 2. **CENAS PELO CÉREBRO DO ESTILO (padrão a partir do EP03, aprovado pelo dono em 05/12/2026):** depois da narração, rode
    `node cerebro/longo.js epNN`. Ele lê o roteiro e o `build/timeline.json` e gera `plano.json` + `cenas.js` no estilo validado da biblioteca
    (`cerebro/biblioteca_visual/*.jpg`, skill `estilo-rota`): planos de ~2,2 s, Carlos 2D no cenário 3D (cozinha/quarto; outros lugares na grade azul),
