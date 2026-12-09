@@ -11,8 +11,18 @@ base=f'{B}/timeline_sem_intro.json'
 if not os.path.exists(base): shutil.copy(f'{B}/timeline.json',base)
 tl=json.load(open(base,encoding='utf-8'))
 vz=json.load(open('/home/user/estudio/canal/vozes.json',encoding='utf-8')).get('carlos',{})
-k=Kokoro('/home/user/estudio/modelos/kokoro-v1.0.onnx','/home/user/estudio/modelos/voices-v1.0.bin')
-a,sr=k.create(texto,voice=vz.get('voz','pm_alex'),speed=vz.get('vel',1.04),lang='pt-br')
+VOZ=os.environ.get('VOZ','cadu')
+if VOZ=='cadu':
+    # mesma voz Piper da narração (CC0)
+    import wave,io,unicodedata
+    from piper import PiperVoice, SynthesisConfig
+    pv=PiperVoice.load('/home/user/estudio/modelos/piper/pt_BR-cadu-medium.onnx')
+    buf=io.BytesIO()
+    with wave.open(buf,'wb') as w: pv.synthesize_wav(unicodedata.normalize('NFC',texto),w,SynthesisConfig(length_scale=1/vz.get('vel',1.0)))
+    buf.seek(0); a,sr=sf.read(buf,dtype='float32')
+else:
+    k=Kokoro('/home/user/estudio/modelos/kokoro-v1.0.onnx','/home/user/estudio/modelos/voices-v1.0.bin')
+    a,sr=k.create(texto,voice=vz.get('voz','pm_alex'),speed=vz.get('vel',1.04),lang='pt-br')
 a=np.asarray(a,dtype=np.float32)
 sf.write(f'{B}/intro.wav',a,sr)
 VOZ_EM=0.3; FOLGA=0.6; D=round(VOZ_EM+len(a)/sr+FOLGA,3)
