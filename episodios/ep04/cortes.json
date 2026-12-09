@@ -2,49 +2,49 @@
  {
   "parte": 1,
   "ini": 0.0,
-  "fim": 74.76,
-  "dur": 74.8,
+  "fim": 87.72,
+  "dur": 87.7,
   "abre": "Trinta mil reais.",
-  "fecha": "Que era só uma formalidade."
+  "fecha": "Você já ouviu essa frase antes, logo antes de um problema?"
  },
  {
   "parte": 2,
-  "ini": 74.76,
-  "fim": 153.88,
-  "dur": 79.1,
-  "abre": "Você já ouviu essa frase antes, logo antes de um problema?",
+  "ini": 87.72,
+  "fim": 171.88,
+  "dur": 84.2,
+  "abre": "Ele não respondeu a pergunta.",
   "fecha": "Os amigos emprestaram mil e trezentos reais, com boa vontade e com med"
  },
  {
   "parte": 3,
-  "ini": 153.88,
-  "fim": 229.04,
-  "dur": 75.2,
+  "ini": 171.88,
+  "fim": 258.11,
+  "dur": 86.2,
   "abre": "Era pouco, mas era alguma coisa.",
-  "fecha": "Venda não é caixa."
+  "fecha": "Lucro no papel não paga a conta de amanhã."
  },
  {
   "parte": 4,
-  "ini": 229.04,
-  "fim": 303.41,
-  "dur": 74.4,
-  "abre": "Lucro no papel não paga a conta de amanhã.",
-  "fecha": "\"Eu não consigo esperar quarenta e cinco dias. Mas consigo pagar a cad"
+  "ini": 258.11,
+  "fim": 344.83,
+  "dur": 86.7,
+  "abre": "O Carlos tinha vendido mais do que nunca.",
+  "fecha": "E ofereceu um adiantamento de três mil reais, na semana seguinte."
  },
  {
   "parte": 5,
-  "ini": 303.41,
-  "fim": 380.3,
-  "dur": 76.9,
-  "abre": "E ofereceu um adiantamento de três mil reais, na semana seguinte.",
-  "fecha": "Ele não tinha resolvido tudo."
+  "ini": 344.83,
+  "fim": 433.68,
+  "dur": 88.8,
+  "abre": "O Henrique ficou em silêncio por alguns segundos.",
+  "fecha": "Tinha só comprado tempo, e tempo, para quem tem caixa curto, vale dinh"
  },
  {
   "parte": 6,
-  "ini": 380.3,
-  "fim": 457.57,
-  "dur": 77.3,
-  "abre": "Tinha só comprado tempo, e tempo, para quem tem caixa curto, vale dinh",
+  "ini": 433.68,
+  "fim": 517.78,
+  "dur": 84.1,
+  "abre": "No dia seguinte, o Carlos colocou o caderno na mesa e escreveu a prime",
   "fecha": "Qual das duas escolheria?"
  }
 ]
