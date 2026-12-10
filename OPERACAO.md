@@ -363,6 +363,19 @@ A narração é um instrumento de atenção. Escreva o texto para o OUVIDO, não
 - Registre em `canal/aprendizados.md` (curto): o que teve mais alcance/engajamento e por quê (tema, título, gancho).
 - Use isso para escolher os temas, títulos e ganchos da nova semana. Se não houver métricas, registre "sem dados".
 
+## 4E. Guia de viralização (pesquisa de 10/12/2026 — aplicar em TODO título, thumb, roteiro, edição, descrição e parte)
+Detalhes e fontes em `docs/guia_viralizacao.md`. Cada regra tem a confiança da fonte: [P] primária, [S] secundária, [NC] não confirmada (aplicada como teste, medida nos números do canal).
+**Ordem de produção (MrBeast, memo vazado [S]):** título → miniatura → lista de cenas → gravação. O título e a miniatura são definidos antes do roteiro.
+**Título:** curto (até ~50 caracteres); promete algo concreto que o vídeo entrega [P: título preciso]; desperta uma pergunta que só o vídeo responde [S, Muller]; "I Survived" > "I Spent" [S]; exagere a promessa no rascunho e recue até o ponto em que ela ainda é verdadeira [S]; caixa-alta e emojis com moderação [P]; "How I" em vez de "How to" [NC].
+**Miniatura:** legível de relance no feed [S]; texto de 3 a 5 palavras, alto contraste [S]; título e miniatura se completam sem repetir [S, Muller "double barrel"]; uma ideia só; nada na frente do personagem (regra do dono); testar uma variação e comparar CTR [P].
+**Primeiros 30–60 s:** a promessa da embalagem aparece logo no início [S]; promessa de enredo + promessa de propósito nos primeiros 30 s [S, MrBeast]; mostrar o desfecho cedo e construir a tensão até ele [S, Rober]; começar pelo equívoco comum ou pelo acessível e deixar o difícil para depois [S, Muller]; "5 segundos para não sair" [NC].
+**Ritmo e edição:** sem momentos mortos [S]; cada corte se justifica [S, Rober]; escalada de apostas e re-engajamento por volta dos 3 e 6 min [S, MrBeast]; desacelerar, deixar as cenas respirarem e gritar menos [S, MrBeast, 2024].
+**Emoção:** cada episódio precisa causar uma emoção clara (espanto, humor ou indignação) [S, Rober]; confrontar a ideia errada do público, não só confirmá-la [S, Muller].
+**Final:** recompensa logo após o clímax, sem despedida longa [S].
+**Descrição e tags [S, blogs de SEO]:** palavra-chave principal na primeira frase, e as primeiras ~150 caracteres são as que aparecem nos resultados; 150 a 300 palavras com capítulos; 10 a 15 tags, até 500 caracteres no total.
+**Após publicar:** checar CTR nas primeiras 24 h, separado por Home e Inscrições [P]; se o CTR ficar abaixo da média do canal, testar outra miniatura ou título; comparar sempre com a média do próprio canal, não com benchmarks de terceiros [S]; responder comentários nas primeiras horas [S].
+**Não tratar como regra:** CTR de 3 a 10% como benchmark; "80% do ranking nas 48 horas" [NC]; a história do título do Veritasium trocado após conversa com o MrBeast [NC].
+
 ## 5. Regras gerais
 - **EP01 e EP02 não mudam nas redes** (agenda e vídeos já agendados ficam como estão; não trocar arquivos nem textos). O estilo v2 e todas as melhorias valem a partir do **EP03 e EP04**, produzidos no domingo 06/12; as partes de TikTok e Facebook deles saem a partir da terça 08/12 já com tudo (ritmo, legenda colorida, cartão e placar, selos, fundo animado, checklist, trilhas e efeitos).
 - Partes verticais do EP03 em diante: continuam no quadro vertical da marca (vídeo 16:9 no centro), mas já carregam o estilo v2 dentro do vídeo. Vídeo vertical nativo (1080×1920) é uma melhoria futura, só com aprovação do dono do canal.
