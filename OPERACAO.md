@@ -55,6 +55,7 @@ Agende no Buffer **somente** os posts de HOJE. Nunca agende dias futuros (o plan
 6. **Thumbnail do YouTube via Composio (tarefa agendada separada, terça e quinta às 18:40, depois do vídeo ir ao ar; a rotina diária das 07:41 NÃO tem o conector Composio e não faz esta etapa):** Para cada item `*-youtube` da `agenda.json` com `quando` já passado e o episódio ausente de `canal/thumbs_aplicadas.json`: `COMPOSIO_SEARCH_TOOLS` (youtube) → `YOUTUBE_LIST_CHANNEL_VIDEOS` (`mine:true`, conta `youtube_chora-topped`) → ache o `videoId` pelo título exato (se o vídeo ainda não aparece, termine e a próxima execução tenta de novo) → `YOUTUBE_UPDATE_THUMBNAIL` com `thumbnailUrl` = `https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/main/episodios/epNN/thumb.png` (1280x720, <2 MB, na main). Sucesso: registre `{"epNN": {"videoId", "aplicada_em"}}` em `canal/thumbs_aplicadas.json` e faça commit/push. Falhou: conte no relatório, sem loop.
 
 ## 4. Produção da semana seguinte (somente aos domingos)
+> **Regra de viralização (vale a partir dos episódios gerados no domingo 13/12/2026):** antes de escrever o roteiro, aplique a Seção 4B (retenção) e a Seção 4E (guia de viralização) para título, miniatura, primeiros 30 s, edição, final, descrição e tags. No relatório de domingo, diga quais regras da 4E foram aplicadas em cada episódio novo.
 ### 4.0 Precisa produzir?
 Próxima terça = T. Se `agenda.json` já tem itens com data ≥ T, registre "semana de T já produzida" e pule a Seção 4.
 
