@@ -1,1 +1,11 @@
-{"ep01": {"videoId": "MC1rE9haTBI", "aplicada_em": "2026-12-04"}, "ep02": {"videoId": "kW7mEXhXyb4", "aplicada_em": "2026-12-04"}}
+[
+  {
+    "episodio": "ep04",
+    "videoId": "4csWGvWfNdU",
+    "titulo": "R$ 30.000 até sexta… ou a dívida do pai FICA",
+    "thumb": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/main/episodios/ep04/thumb.png",
+    "opcao": "b",
+    "aplicada_em_utc": "2026-12-10T21:50Z",
+    "status": "ok"
+  }
+]
