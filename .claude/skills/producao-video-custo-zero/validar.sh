@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # Valida um vídeo vertical antes de qualquer upload.
-# Uso: bash validar.sh arquivo.mp4 [duracao_min=40] [duracao_max=56]
-# Sai com código 1 se qualquer checagem falhar.
+# Uso: bash validar.sh arquivo.mp4 [duracao_min=80] [duracao_max=600]
+# Mínimo de 80 s (1 min 20 s) para monetização. Sai com código 1 se algo falhar.
 set -uo pipefail
 
 f="${1:?uso: validar.sh arquivo.mp4 [min] [max]}"
-min="${2:-40}"
-max="${3:-56}"
+min="${2:-80}"
+max="${3:-600}"
 falhas=0
 
 ok()  { echo "OK     $1"; }

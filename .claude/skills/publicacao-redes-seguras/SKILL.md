@@ -1,56 +1,53 @@
 ---
 name: publicacao-redes-seguras
-description: Publicar ou agendar vídeos em Página do Facebook e TikTok pelo Composio, somente dentro das condições gratuitas e oficiais, com DRY_RUN por padrão, prévia, consentimento e identificador de idempotência. Use antes de qualquer envio, agendamento ou rascunho em rede social, ou ao checar se a conexão Composio está dentro da cota gratuita.
+description: Publicar os vídeos do canal no Facebook (Página) e no TikTok pelo Composio, logo após a geração e validação, dentro das regras oficiais das plataformas. Use ao postar, agendar ou checar a conexão Composio de Facebook ou TikTok, ou quando um vídeo estiver pronto para sair.
 ---
 
-# Publicação em redes sociais (condições seguras)
+# Publicação com Composio (Facebook e TikTok)
 
-## 0. Antes de tudo: o fluxo atual do canal
-`OPERACAO.md` (seção 3) define que a postagem diária é feita pelo **Buffer**, e que o Composio é usado para a thumbnail do YouTube. Esta skill descreve o caminho **Composio para Facebook e TikTok**, que só entra em uso se o dono habilitar esse destino. Até lá, a saída é o pacote local pronto para revisão e postagem manual. Não troque o Buffer por Composio sem a decisão do dono.
+## 0. Decisões do dono (vigentes)
+- **Composio é o caminho de postagem** para TikTok e Facebook. O `OPERACAO.md` (seção 3) ainda diz Buffer: a troca precisa ser registrada lá pelo dono.
+- **2 vídeos por dia**, às **12:00** e às **18:00** (America/Sao_Paulo).
+- **Postar logo após gerar e validar**: não há etapa de aprovação manual no fluxo normal.
+- **Mínimo de 1 min 20 s (80 s) por vídeo**, para que possam ser monetizados. Verifique os requisitos atuais dos programas de monetização de cada plataforma. Duração não garante monetização.
 
-## 1. Regras absolutas
-- **Nada de contornar a API ou a política.** Proibido: raspagem, cookies de navegador, automação de cliques ou toques, tokens extraídos de cookies, ou usar um MCP para burlar a API.
-- **Nada de custo novo.** Use só o plano **Composio For You** (Claude/MCP): US$ 0, sem cartão, até 10.000 chamadas de ferramentas por mês. Chamadas de apps param ao atingir a cota gratuita. Não use Instant Tools, geração hospedada, busca paga nem ferramentas cobradas por crédito. A cota de 100.000 chamadas do **Platform Hobby** é do SDK e não vale aqui.
-- Se o painel mostrar outro plano, cobrança, pedido de cartão ou uso de créditos: **pare e informe o bloqueio.** Não recarregue nem habilite cobrança.
-- **Sem chave de API da Anthropic.** Use a autenticação da assinatura Claude Pro. Se `ANTHROPIC_API_KEY` estiver definida, não use e peça ao dono para remover (valor nunca impresso).
+## 1. Limites das plataformas (confirmados pelo Composio)
+**TikTok**
+- O app TikTok precisa estar **auditado** pela TikTok para postar em público. Sem auditoria, a API aceita só `privacy_level = SELF_ONLY`, e o upload retorna 403 `unaudited_client_can_only_post_to_private_accounts`.
+- Vídeo `SELF_ONLY` **não é público e não rende monetização**. Por isso o TikTok fica bloqueado para postagem automática até a auditoria do app.
+- Publicação por URL (`TIKTOK_PUBLISH_VIDEO`) exige URL HTTPS pública e direta. Hospedagem paga não é permitida: se a única forma de ter URL for paga, não publique.
+- Antes de publicar, consulte `TIKTOK_QUERY_CREATOR_INFO` para as opções reais de privacidade da conta. Marque `is_aigc=true` em vídeo gerado por IA.
+- Não polling agressivo do status: use backoff (5 s → 10 s → 20 s), senão há erro 429.
 
-## 2. DRY_RUN por padrão
-Todo envio começa em `DRY_RUN=true`: exiba o vídeo, a legenda, a Página ou conta de destino, o horário e o tipo de ação. Espere autorização explícita **para aquele teste**. Depois de uma publicação confirmada e de o dono habilitar conscientemente a rotina, automatize **apenas esse destino**.
+**Facebook**
+- Só **Página do Facebook**, nunca perfil pessoal. A conexão precisa de acesso de gerenciamento à Página e da permissão `pages_manage_posts`.
+- `FACEBOOK_CREATE_VIDEO_POST` recebe `page_id` e exatamente uma fonte de mídia (`video` local ou `file_url` direta). Publica com `published=true`.
+- Guarde o id retornado (`data.id`) logo após a criação, para verificação posterior.
+- Erro de permissão (#10) pode aparecer na verificação mesmo com a publicação feita: confira no painel da Página.
 
-## 3. Facebook (somente Página)
-- Publique numa **Página do Facebook**, nunca num perfil pessoal.
-- Ferramentas Composio: `FACEBOOK_CREATE_VIDEO_POST` (vídeo) e `FACEBOOK_PUBLISH_PAGE_REEL` (Reels). O toolkit aceita arquivo local ou URL direta compatível. Prefira o arquivo local.
-- Permissões: a conexão precisa de acesso de gerenciamento à Página e da permissão `pages_manage_posts`. Confirme os escopos no consentimento do Facebook.
-- Reels: `video_state` pode ser `DRAFT`, `SCHEDULED` ou `PUBLISHED`. Agendar exige `scheduled_publish_time` em Unix UTC.
-- Até 90 s, Reel. Acima disso, post (`facebook_tipo`, como em `OPERACAO.md` 4.4).
-- Declare conteúdo gerado por IA e conteúdo comercial **conforme a situação real** e os campos suportados pela plataforma.
-- Se não houver app, token, permissão ou autorização da Página: a saída é o pacote local, não um atalho.
+## 2. Conexões (estado atual)
+- Facebook: link de conexão gerado; aguardando o dono autorizar. Após autorizar, confirme com `COMPOSIO_MANAGE_CONNECTIONS` (action `list`) que está ativa.
+- TikTok: o Composio não tem autenticação gerenciada. O dono precisa criar a configuração própria do app no painel do Composio (`dashboard.composio.dev/~/org/connect/apps/tiktok`) e depois conectar.
+- Nenhum destino pode ser usado antes de a conexão aparecer como **ativa**.
 
-## 4. TikTok (somente com app aprovado)
-- `TIKTOK_PUBLISH_VIDEO` exige uma **URL pública HTTPS direta**. `TIKTOK_UPLOAD_VIDEO` envia para a caixa de entrada ou inicia publicação direta. Ambos exigem um app OAuth do TikTok configurado pelo dono no Composio.
-- Publicação direta exige o app aprovado para `video.publish`. App não auditado fica limitado a `SELF_ONLY` (visível só para a conta).
-- Antes de qualquer ação, consulte `TIKTOK_QUERY_CREATOR_INFO` para obter as opções reais de privacidade. Use `is_aigc=true` para vídeo gerado por IA quando aplicável.
-- A publicação exige **prévia visível**, **consentimento** e a **escolha de privacidade pela pessoa**. Sem isso, não publique.
-- Ferramenta privada para as próprias contas ou da equipe não pode publicar de forma pública automática. Publicação automatizada só se app e caso de uso tiverem as aprovações necessárias.
-- Se a URL pública exigir hospedagem paga, **não publique**. Não crie conta de hospedagem nem publique URL privada.
+## 3. Regras que não mudam
+- **Nada de contornar a API.** Proibido: raspagem, cookies de navegador, automação de cliques, tokens extraídos de cookies, MCP para burlar limites.
+- **Cota gratuita:** plano Composio For You (US$ 0, sem cartão, 10.000 chamadas de ferramentas por mês). Não use ferramentas instantâneas pagas nem geração hospedada. Se o painel pedir cartão, plano pago ou recarga, **pare e informe**.
+- **Sem chave de API da Anthropic.** Use a autenticação da assinatura Claude Pro. Não use `ANTHROPIC_API_KEY` se estiver definida.
+- **Declarações:** conteúdo gerado por IA e comercial, conforme a situação real e os campos da plataforma. Nenhuma promessa de renda, nenhum número inventado.
 
-## 5. Quando faltar requisito
-Produza o pacote local em `producao_diaria/<pasta>/`:
-- `final.mp4` (já validado por `validar.sh`), `capa.jpg`, `legenda_publicacao.txt` com texto e hashtags.
-- Um `publicacao_manual.md` com o passo a passo para a pessoa postar no app oficial.
+## 4. Fluxo de cada postagem
+1. Vídeo gerado em `producao_diaria/AAAA-MM-DD-HHhh-<slug>/final.mp4`.
+2. `validar.sh` aprovado (inclui duração mínima de 80 s).
+3. Verificar que o destino está conectado e ativo.
+4. Publicar: Facebook com `FACEBOOK_CREATE_VIDEO_POST`; TikTok só se o app estiver auditado e o `privacy_level` for público. Caso contrário, registrar o bloqueio e não publicar.
+5. Registrar em `producao_diaria/publicacoes.log` (sem segredos): id do vídeo, destino, horário UTC e local, id retornado, status, erro.
+6. Idempotência: o id do vídeo (`AAAA-MM-DD-HHhh-<slug>`) é único. Nunca repita um id já publicado.
+7. Em erro: pare esse destino e notifique. Não repita sem verificar o status no destino.
 
-Entregue também o que bloqueou: status do OAuth, permissões da Página, aprovação do app TikTok, URL pública, cota Composio.
-
-## 6. Idempotência e registro
-- Use um **identificador por vídeo** (`AAAA-MM-DD-<slug>`) em todo envio. Repetir o mesmo id não pode postar de novo.
-- Registre em `producao_diaria/publicacoes.log` (sem segredos): id, destino, horário, status, erro.
-- **Em erro, pare e notifique.** Não repita a publicação sem antes verificar o status no destino.
-- Nunca grave tokens em arquivo, log, código ou relatório.
-
-## 7. Checklist antes de qualquer envio real
-- [ ] DRY_RUN exibido e aprovado para este vídeo específico.
-- [ ] `validar.sh` aprovado e revisão manual feita.
-- [ ] Destino é Página (Facebook) ou app aprovado (TikTok), e o dono habilitou esse destino.
-- [ ] Cota Composio For You confirmada; nenhuma cobrança ou crédito em uso.
-- [ ] Nenhuma promessa de renda, nenhum número inventado, marca de terceiros só com autorização.
-- [ ] Identificador de idempotência definido.
+## 5. Quando algo bloquear
+Não publique de forma improvisada. Entregue o pacote local em `producao_diaria/<pasta>/` (`final.mp4`, `legenda_publicacao.txt`, `publicacao_manual.md`) e informe o que bloqueou:
+- conexão Facebook não autorizada ou sem permissão `pages_manage_posts`;
+- conexão TikTok não criada, ou app TikTok não auditado (vídeos ficariam só como `SELF_ONLY`);
+- cota ou cobrança Composio;
+- URL pública ausente para TikTok.

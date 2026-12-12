@@ -48,7 +48,8 @@ Não guarde tokens nem senhas nesta pasta, nem em código, nem em logs. Se preci
 Não sobrescreva materiais do dono. Se a pasta já existir, crie outra com novo slug.
 
 ## 4. Duração e roteiro
-- Duração-alvo: **40–56 s**, com opção de encurtar se a história ficar mais forte.
+- Duração mínima: **80 s (1 min 20 s)** por vídeo, para monetização. Não encurte abaixo disso. Duração-alvo sugerida: 90–150 s.
+- Dois vídeos por dia (12:00 e 18:00). Produção precisa caber no horário: estime o tempo de render antes de agendar.
 - Planeje fala e imagem juntas. Frases que caibam em até dois segundos de leitura. Cenas curtas.
 - Gere uma versão com trilha normal e outra com trilha mais baixa, para comparar.
 - Não repita histórias. Mantenha um banco de roteiros aprovados e marque os já usados (ver `agendamento-diario-local`).
@@ -57,7 +58,7 @@ Não sobrescreva materiais do dono. Se a pasta já existir, crie outra com novo 
 ```bash
 bash .claude/skills/producao-video-custo-zero/validar.sh producao_diaria/<pasta>/final.mp4 | tee producao_diaria/<pasta>/qa_tecnico.txt
 ```
-O script confere: vídeo e áudio presentes, proporção 9:16 em vertical, 1080x1920, ~30 fps, duração na faixa, codec H.264 com AAC. Sai com erro se algo falhar.
+O script confere: vídeo e áudio presentes, proporção 9:16 em vertical, 1080x1920, ~30 fps, duração de no mínimo 80 s, codec H.264 com AAC. Sai com erro se algo falhar.
 
 Revisão manual (não é automática):
 - legendas sincronizadas, legíveis e fora das zonas de interface do app;

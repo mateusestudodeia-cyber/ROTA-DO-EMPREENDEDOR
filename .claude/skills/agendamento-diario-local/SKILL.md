@@ -1,54 +1,52 @@
 ---
 name: agendamento-diario-local
-description: Montar a rotina diária de produção de um vídeo vertical com agendador local (cron do SO), começando em DRY_RUN, sem presumir que a sessão Claude é um servidor e sem consumir a assinatura Claude Pro em loop. Use ao configurar, revisar ou desativar uma rotina diária; ao escolher a próxima premissa do banco de roteiros aprovados; ou ao perguntarem se a publicação diária já funciona sozinha.
+description: Agendar a produção e postagem de 2 vídeos por dia (12:00 e 18:00, America/Sao_Paulo), cada um gerado, validado e postado logo em seguida. Use ao configurar, revisar, pausar ou desativar essas rotinas; ao escolher a próxima premissa do banco de roteiros aprovados; ou ao perguntarem se a publicação já roda sozinha.
 ---
 
-# Agendamento diário local
+# Agendamento: 2 vídeos por dia (12:00 e 18:00)
 
-## 0. Verdades antes de configurar
-- **Uma sessão do Claude Code na nuvem é efêmera.** Não é servidor permanente. Uma aba aberta também não é.
-- O agendamento só faz sentido numa **máquina do dono**, ligada e com recursos suficientes no horário de execução. Se não houver máquina assim, entregue os comandos para execução manual e diga claramente: **publicação diária sem infraestrutura contínua não está pronta.**
-- O projeto já tem uma rotina diária das **07:41** (`OPERACAO.md`, seção 0). **Não crie outra** sem verificar: liste as rotinas existentes (`list_triggers`) e confirme com o dono.
-- Confirme na documentação vigente se chamadas automáticas do Claude Code são permitidas no plano Pro antes de agendar qualquer coisa. Se não estiver claramente permitido ou disponível no ambiente, **não agende** e crie o banco de roteiros para uso manual.
+## 0. Pedido do dono
+- **Dois vídeos por dia**, às **12:00** e às **18:00** (America/Sao_Paulo).
+- Cada um é **gerado, validado e postado logo depois** (sem espera por aprovação).
+- Cada vídeo tem **no mínimo 80 s** (1 min 20 s).
+- Postagem via Composio (skill `publicacao-redes-seguras`): Facebook (Página) e TikTok (só com app auditado).
 
-## 1. Configuração
-- `DRY_RUN=true` por padrão. Até o dono testar a geração, nada é publicado.
-- Horário configurável, guardado num arquivo de configuração **sem segredos**.
-- Use variáveis de ambiente locais. Nomes apenas em `.env.example`, sem valores.
-- Nunca use `claude auth` para trocar a assinatura por conta de API paga. Não aceite opções de créditos, uso extra ou recarga automática.
+## 1. Verdades antes de ligar
+- **Uma sessão do Claude Code na nuvem é efêmera.** Não é servidor permanente. Para rodar às 12:00 e às 18:00, precisa de um agendamento que inicie a execução e guarde os arquivos e o log. Sem isso, nada roda.
+- O projeto já tem uma rotina diária das **07:41** (`OPERACAO.md`, seção 0). Liste as rotinas existentes (`list_triggers`) antes de criar novas, e confirme com o dono se a rotina das 07:41 continua.
+- **Limite da assinatura Claude Pro:** cada execução consome o plano. Duas por dia é uso recorrente. Confirme na documentação vigente que chamadas automáticas são permitidas no plano; se não estiver claro, não ligue o agendamento. Minimize o uso do Claude em cada execução: geração de rascunho via Ollama local, Claude só na revisão final (regra do `CLAUDE.md`).
+- **TikTok sem auditoria só posta `SELF_ONLY`**, o que não gera monetização. Sem o app auditado, o vídeo do TikTok fica como pacote local e a postagem pública não acontece.
 
-## 2. O job diário (7 passos)
-1. Selecionar uma premissa ainda não usada do banco de roteiros aprovados (ver seção 3).
-2. Criar roteiro e storyboard com o método aprovado (`roteiro-original-retencao`), **sem chamar API paga**.
-3. Renderizar e montar o vídeo localmente com FFmpeg (`producao-video-custo-zero`).
-4. Validação técnica com `validar.sh` e criação de prévia.
-5. Publicar ou agendar na Página do Facebook via Composio **somente** quando o dono tiver habilitado esse destino e todos os acessos oficiais estiverem ativos (`publicacao-redes-seguras`).
-6. Para o TikTok, preparar o pacote para **revisão manual**. Só chamar ações de publicação se o app e o fluxo tiverem sido aprovados e o dono confirmar aquele vídeo.
-7. Gravar status e logs locais, sem segredos. Em erro, pare e notifique. Não repita a publicação sem verificar o status.
+## 2. Job de cada horário (12:00 e 18:00)
+1. Escolher a próxima premissa não usada do banco de roteiros aprovados.
+2. Gerar o roteiro e o storyboard de **80 s ou mais** (`roteiro-original-retencao`), com modelo local quando possível.
+3. Renderizar e montar com FFmpeg (`producao-video-custo-zero`), com narração e legendas.
+4. `validar.sh` com duração mínima de 80 s. Se reprovar, **não posta**: registra em `qa.txt` e avisa.
+5. Publicar no Facebook (Página) pelo Composio, logo após a validação.
+6. Publicar no TikTok pelo Composio **apenas** se o app estiver auditado e o destino ativo. Caso contrário, registrar o bloqueio.
+7. Gravar status, ids e erros em `producao_diaria/publicacoes.log`, sem segredos. Em erro, parar esse destino e notificar.
 
 ## 3. Banco de roteiros aprovados
-Não chame a API a cada dia para inventar uma história. Em vez disso:
-- Crie de uma vez um banco de roteiros **aprovados pelo dono**, em `producao_diaria/banco/`.
-- Mantenha `producao_diaria/estado.json` com as premissas **já usadas** e a data de cada uso.
-- O agendador local escolhe a próxima premissa não usada. Quando o banco acabar, pare e avise: não gere novos roteiros automaticamente.
-- Não repita história nem fórmula do vídeo anterior.
+Não chamar a API para inventar história a cada execução:
+- Ter um banco de roteiros de 80 s ou mais, aprovados pelo dono, em `producao_diaria/banco/`.
+- Manter `producao_diaria/estado.json` com as premissas já usadas e a data.
+- Cada execução escolhe a próxima não usada. Se o banco acabar, parar e avisar. Não gerar roteiros novos automaticamente.
+- Não repetir história nem fórmula do vídeo anterior.
 
-## 4. Exemplo de agendamento (cron, só depois de testar em DRY_RUN)
-```cron
-# MODELO, NÃO ATIVO. Só ative depois de o dono aprovar o job e testar em DRY_RUN.
-# CRON_TZ=America/Sao_Paulo
-# 50 7 * * * cd /caminho/do/projeto && DRY_RUN=true bash <script-do-job-aprovado>.sh >> producao_diaria/cron.log 2>&1
-```
-O job real ainda não existe. Ele precisa ser escrito e aprovado pelo dono antes de qualquer linha ser ativada. Não agende nada que use Claude se o plano não permitir.
+## 4. Configuração
+- `DRY_RUN=true` vale até o dono aprovar um teste completo. Com `DRY_RUN=false`, a postagem é real.
+- Horários fixos: `12:00` e `18:00` America/Sao_Paulo.
+- Variáveis locais, sem valores em arquivos versionados. Só nomes em `.env.example`.
+- Nunca usar `claude auth` para trocar a assinatura por conta de API paga. Nunca aceitar créditos, uso extra ou recarga automática.
 
-## 5. Desativar e limpar (entregue ao dono junto com a rotina)
-1. Remova a linha do cron: `crontab -e`.
-2. Apague tokens locais e variáveis de ambiente com credenciais, se existirem.
-3. Apague temporários: `producao_diaria/**/tmp*`.
-4. Confirme que `ANTHROPIC_API_KEY` não está definida, sem imprimir o valor.
+## 5. Pausar, desativar e limpar
+1. Desativar as duas rotinas (pausar primeiro, depois remover).
+2. Apagar tokens locais e credenciais temporárias, se existirem.
+3. Apagar temporários em `producao_diaria/**/tmp*`.
+4. Confirmar que `ANTHROPIC_API_KEY` não está definida (sem imprimir valor).
 
-## 6. Relatório no fim de cada execução
-- O que foi produzido (pasta, duração, validação).
-- Publicado, agendado ou pendente, com o motivo.
+## 6. Relatório por execução
+- Vídeo produzido: pasta, duração, resultado da validação.
+- Postado: destino, horário, id. Ou o motivo de não ter postado.
 - Erros e o que o dono precisa fazer.
-- Gasto novo: **zero**. Se houve qualquer cobrança, informe e pare.
+- Gasto novo: zero. Se houver cobrança ou pedido de cartão, parar e informar.

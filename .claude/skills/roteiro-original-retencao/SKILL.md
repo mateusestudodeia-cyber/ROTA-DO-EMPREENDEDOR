@@ -28,19 +28,21 @@ Cada resposta deve resolver uma pergunta e abrir outra ("o que aconteceu?", "que
 
 Não use sempre pobreza, traição amorosa, riqueza súbita ou vingança. Varie o tipo de dilema e a forma da resolução para não parecer fórmula repetida. Nunca crie vilões caricatos ou estereótipos de gênero: o conflito fica claro sem reduzir ninguém a caricatura.
 
-## 3. Ritmo para 40–56 s (referência: 45–52 s)
-| Tempo | Função |
-|---|---|
-| 0–2 s | Momento visual mais estranho ou urgente. A fala e a imagem já dizem o problema. |
-| 2–10 s | Conflito com uma frase curta e uma resposta que complica. |
-| 10–15 s | Aposta: consequência pessoal concreta. |
-| 15–24 s | Elemento novo que interrompe a rotina; o motivo da chegada fica claro. |
-| 24–34 s | Solução visual que responde ao problema, com reação e som sincronizados. |
-| 34–42 s | Liga a mudança a uma causa real. Nada de prometer renda nem milagre como prova. |
-| 42–48 s | Um CTA único e claro. |
-| 48–52 s | Cartela final curta, sem sacrificar a conclusão. |
+## 3. Ritmo para no mínimo 80 s (alvo 90–150 s)
+Os tempos abaixo são de um vídeo de 90 s. Para mais tempo, estenda os blocos de conflito e aposta, não a conclusão.
 
-Cada trecho precisa mover a história: criar problema, elevar o risco, mudar a situação, revelar informação ou pedir uma ação. Se uma linha só repete o que a imagem já mostra, corte.
+| Tempo (90 s) | Função |
+|---|---|
+| 0–3 s | Momento visual mais estranho ou urgente. A fala e a imagem já dizem o problema. |
+| 3–15 s | Conflito com uma frase curta e uma resposta que complica. |
+| 15–25 s | Aposta: consequência pessoal concreta. |
+| 25–40 s | Elemento novo que interrompe a rotina; o motivo da chegada fica claro. |
+| 40–60 s | Solução visual que responde ao problema, com reação e som sincronizados. |
+| 60–78 s | Liga a mudança a uma causa real. Nada de prometer renda nem milagre como prova. |
+| 78–85 s | Um CTA único e claro. |
+| 85–90 s | Cartela final curta, sem sacrificar a conclusão. |
+
+Cada trecho precisa mover a história: criar problema, elevar o risco, mudar a situação, revelar informação ou pedir uma ação. Vídeo de mais de 80 s precisa de **pelo menos uma virada extra** no meio, para o público não largar antes do fim. Se uma linha só repete o que a imagem já mostra, corte.
 
 ## 4. Personagens e fala
 - **Ficha de continuidade** por personagem: idade aproximada, rosto, cabelo, roupa, sotaque, voz, postura, paleta e um objeto-chave. Mantenha a mesma ficha em todos os planos.
