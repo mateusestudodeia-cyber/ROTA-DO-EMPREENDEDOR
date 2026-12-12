@@ -56,3 +56,12 @@ O nível de acabamento da referência provavelmente vem de **modelos de geraçã
 | C. Motion 2D em código (o teste atual) | baixa | custo zero, rápido, mas visualmente bem distante |
 
 Não implemente nenhum deles sem a escolha do proprietário.
+
+## Teste de Blender (2026-12-12, máquina de 4 núcleos, sem GPU)
+
+- Blender 4.0.2 (apt), sem OpenImageDenoise. Script: `virou-viral/assets/blender/teste_render.py`.
+- Cycles CPU 540x960, 64 amostras: ~65 s/quadro, com ruído → inviável.
+- EEVEE (via `xvfb-run`, Mesa llvmpipe) 1080x1920, 16 amostras: ~24,5 s/quadro em regime.
+- Vídeo de 80 s a 30 fps = 2.400 quadros ≈ 16 h de render por vídeo, só de render → 2 vídeos/dia não cabem aqui.
+- Visual: personagem 3D "massinha" original (óculos, cabelo cacheado, DOF), mais simples que a referência.
+- Caminhos: A (dono gera os planos 3D com ferramenta própria; pipeline monta/legenda/valida/posta), B (Blender local só para cenas simples, 12–15 fps e resolução menor), C (2D por código).
