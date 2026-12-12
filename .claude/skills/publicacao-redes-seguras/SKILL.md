@@ -8,7 +8,8 @@ description: Publicar os vídeos do canal no Facebook (Página) e no TikTok pelo
 ## 0. Decisões do dono (vigentes)
 - **Composio é o caminho de postagem** para TikTok e Facebook. O `OPERACAO.md` (seção 3) ainda diz Buffer: a troca precisa ser registrada lá pelo dono.
 - **2 vídeos por dia**, às **12:00** e às **18:00** (America/Sao_Paulo).
-- **Postar logo após gerar e validar**: não há etapa de aprovação manual no fluxo normal.
+- **Postar logo após gerar e validar**, depois que o destino for ativado. **O primeiro envio real de cada destino exige aprovação específica do proprietário** (regra do `virou-viral-manual`): mostre prévia, legenda, destino, privacidade e horário e espere o "pode postar". Só depois desse envio aprovado o fluxo passa a ser automático.
+- **Conector em uso:** o proprietário conectou o **Zernio** (contas Virou Viral: TikTok e Página do Facebook). As regras desta skill valem igual para o Zernio e para o Composio.
 - **Mínimo de 1 min 20 s (80 s) por vídeo**, para que possam ser monetizados. Verifique os requisitos atuais dos programas de monetização de cada plataforma. Duração não garante monetização.
 
 ## 1. Limites das plataformas (confirmados pelo Composio)

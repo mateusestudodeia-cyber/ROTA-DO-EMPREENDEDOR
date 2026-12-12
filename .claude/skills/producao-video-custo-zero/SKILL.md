@@ -33,6 +33,8 @@ Serviços de nuvem "gratuitos", APIs com créditos promocionais e MCPs de tercei
 ## 3. Saídas obrigatórias por vídeo
 Pasta: `producao_diaria/AAAA-MM-DD-<slug>/` (o `slug` é o identificador do dia; é a chave de idempotência da publicação).
 
+> **Perfil Virou Viral:** use a estrutura do `virou-viral-manual` (`virou-viral/episodios/AAAA-MM-DD_<slug>/`, criada por `criar_estrutura.sh`), que também inclui `continuidade.md`, `preview.mp4` e `manifest.json`. Os arquivos desta tabela valem em ambas.
+
 | Arquivo | Conteúdo |
 |---|---|
 | `roteiro.md` | premissa, falas, duração estimada, arco, CTA e ficha de continuidade (skill `roteiro-original-retencao`) |
