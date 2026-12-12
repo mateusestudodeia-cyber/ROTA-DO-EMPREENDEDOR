@@ -1,0 +1,41 @@
+QA do teste de 10 s — 2026-12-12
+
+== Checagem técnica (validar.sh, faixa do teste 5–15 s; o mínimo de produção é 80 s) ==
+Arquivo: final.mp4
+Duração: 10.000000 s
+Vídeo:   h264 1080x1920 @ 30/1
+OK     orientação vertical
+OK     proporção 9:16
+OK     resolução 1080x1920
+OK     taxa de quadros ~30 fps
+OK     codec de vídeo H.264
+OK     áudio AAC
+OK     duração dentro de 5–15 s
+
+RESULTADO: aprovado na checagem técnica (a revisão manual continua obrigatória)
+
+Áudio: média -24,0 dB, pico -4,1 dB (sem clipping).
+
+== Revisão (feita por folha de contato de 8 quadros e 1 quadro em tamanho cheio; o vídeo NÃO foi assistido em movimento) ==
+[ok] Problema compreensível nos primeiros 2 s (cadeado, chave, legenda).
+[ok] Consequência pessoal específica (caderno do Davi, escola).
+[ok] Legendas dentro da faixa segura, até 2 linhas, palavra-chave em amarelo.
+[ok] Sobrancelhas e boca mudam por plano (franzida, levantada, triste); lágrima no plano 3.
+[ok] Cor muda com a história (neutra, fria, quente).
+[ok] Nenhum asset de terceiros (ver assets_licenses.md).
+
+== Falhas e pendências conhecidas (bloqueiam uma versão publicável) ==
+[x] Sem voz: o diálogo é só legenda. Falta voz gravada pelo proprietário ou TTS local com licença.
+[x] Visual é 2D simples, não animação 3D como no manual. Blender não está instalado.
+[x] Plano 1: a ação da chave no cadeado é pouco legível (a mão não toca claramente o cadeado).
+[x] Plano 3: o ato de sentar parece mais um agachar; pés sobrepostos.
+[x] Plano 4: Rita entra cortada na borda e a mão dela não encosta claramente nele.
+[x] Sincronização labial inexistente (rosto sem fala animada).
+[x] Duração de 10 s: abaixo do mínimo de 80 s; é um trecho de abertura, sem payoff.
+
+Publicação: BLOQUEADA (é teste; DRY_RUN; sem aprovação do proprietário).
+
+== Aderência ao estilo-alvo (referência enviada depois do render) ==
+[x] O teste é 2D simples; o estilo-alvo é 3D estilizado, expressivo e cinematográfico (ver .claude/skills/virou-viral-manual/referencias/estilo_visual.md).
+[x] Legendas em frase de bloco; o estilo-alvo usa palavra a palavra (1–2 palavras, centro do quadro).
+[x] Sem plano-detalhe do objeto central e com pouca variação de enquadramento.

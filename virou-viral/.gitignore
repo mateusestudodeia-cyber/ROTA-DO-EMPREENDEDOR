@@ -1,0 +1,9 @@
+.env
+config.yaml
+modelos/
+renders/
+logs/
+*.key
+*.pem
+*.token
+__pycache__/

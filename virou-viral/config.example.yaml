@@ -1,0 +1,11 @@
+# Copie para config.yaml (ignorado pelo Git). Sem segredos aqui.
+dry_run: true
+fuso: America/Sao_Paulo
+horarios: ["12:00", "18:00"]
+duracao_minima_s: 80
+destinos:
+  facebook:
+    habilitado: false
+    pagina: ""        # Página que o proprietário controla e aprovou
+  tiktok:
+    habilitado: false # só com app aprovado para publicação pública

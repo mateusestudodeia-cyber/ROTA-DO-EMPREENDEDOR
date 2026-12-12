@@ -18,7 +18,7 @@ Este manual transforma a linguagem das referências em um processo próprio, rep
 | `publicacao-redes-seguras` | regras de TikTok e Facebook, idempotência |
 | `agendamento-diario-local` | rotina 12:00 e 18:00 |
 
-Detalhes deste manual estão em `referencias/`: `ferramentas.md`, `modelos.md`, `qualidade-e-metricas.md`.
+Detalhes deste manual estão em `referencias/`: `ferramentas.md`, `modelos.md`, `qualidade-e-metricas.md` e `estilo_visual.md` (**estilo visual-alvo definido pelo proprietário a partir de um vídeo de referência; leia antes de gerar qualquer imagem, animação ou legenda**).
 
 ## 1. Restrição do proprietário (absoluta)
 - **Não adicionar custos.** Use a assinatura Claude Pro já existente e ferramentas locais gratuitas, quando compatíveis com o computador.
