@@ -2,7 +2,7 @@
 
 Fonte: vídeo de referência enviado pelo proprietário em 12/12/2026 (38,6 s, 1080x1920, 30 fps, HEVC + AAC). É **estudo de estilo, não material para copiar**. O arquivo da referência não fica no repositório.
 
-Descrição oficial para qualquer pedido de imagem ou vídeo: **"animação 3D estilizada, expressiva e cinematográfica"**. Nunca peça "no estilo de" estúdio ou franquia (Pixar, Disney etc.).
+Descrição oficial para qualquer pedido de imagem ou vídeo: **"animação 3D semirrealista de personagens humanos, expressiva e cinematográfica"**. Nunca peça "no estilo de" estúdio ou franquia (Pixar, Disney etc.).
 
 ## O que a referência mostra (observado)
 **Personagens**
@@ -65,3 +65,17 @@ Não implemente nenhum deles sem a escolha do proprietário.
 - Vídeo de 80 s a 30 fps = 2.400 quadros ≈ 16 h de render por vídeo, só de render → 2 vídeos/dia não cabem aqui.
 - Visual: personagem 3D "massinha" original (óculos, cabelo cacheado, DOF), mais simples que a referência.
 - Caminhos: A (dono gera os planos 3D com ferramenta própria; pipeline monta/legenda/valida/posta), B (Blender local só para cenas simples, 12–15 fps e resolução menor), C (2D por código).
+
+
+## Atualização dos documentos (12/12/2026): alvo semirrealista
+
+O manual e o prompt atualizados fixam o alvo como **animação 3D semirrealista de personagens humanos**:
+- Proporções adultas plausíveis; pele com textura sutil (sem plástico); olhos expressivos sem ficarem enormes; cabelo com volume e fios; roupa com caimento e costura.
+- Atuação: microexpressões, piscadas, respiração, olhar que encontra o interlocutor, pausas antes de reagir, gestos com peso; boca sincronizada com a fala quando a ferramenta permitir.
+- Movimento com contato correto com chão e objetos; sem flutuar, deslizar, atravessar o corpo ou mudar de pose de repente.
+- Luz motivada, sombras de contato, reflexos coerentes, profundidade de campo discreta; câmera sem movimento gratuito.
+- **Não** usar como padrão: visual infantil, cabeçudo, de brinquedo ou anime, nem motion graphics simples como substituto silencioso. Se a máquina não alcançar o padrão, avisar o proprietário e propor reduzir planos, usar rigs/assets licenciados ou pausar.
+- Teste obrigatório antes de um episódio: personagem principal em 2 enquadramentos + 1 fala; avaliar rosto, boca, mãos, tecido, luz, movimento e continuidade; só ampliar se atingir o padrão.
+- Revisão final: assistir o vídeo inteiro em velocidade normal, não só quadros.
+
+**Consequência para os testes já feitos:** o personagem "massinha" do Blender e o teste 2D de 10 s **não atingem** esse alvo (cabeçudo/brinquedo). Servem apenas como teste de pipeline e de custo de render. Não apresentá-los como o estilo final.

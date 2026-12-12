@@ -45,7 +45,7 @@ Detalhes deste manual estão em `referencias/`: `ferramentas.md`, `modelos.md`, 
 8. Varie dilemas, personagens, relações, profissões, locais e tipos de resolução. Não repita em série pobreza, traição, vingança, presente caro ou riqueza súbita.
 9. Não apresente ficção como notícia, depoimento real, caso verificado ou promessa de resultado financeiro.
 10. Não invente visualizações, faturamento, testemunhos, conversões ou estatísticas para parecer prova social.
-11. Não copie falas, cenas, personagens, composição exata, música, marcas, logos ou identidade de uma franquia. Descreva a estética como "animação 3D estilizada, expressiva e cinematográfica".
+11. Não copie falas, cenas, personagens, composição exata, música, marcas, logos ou identidade de uma franquia. Descreva a estética como "animação 3D semirrealista de personagens humanos, expressiva e cinematográfica" (nunca "estilo Pixar/Disney").
 
 ## 4. Padrão técnico inicial
 Ponto de partida, **não exigência rígida** quando a ferramenta ou o hardware não permitirem. Confirme os limites atuais da ferramenta de geração, do render e das APIs de publicação antes de fixar parâmetros. Não transforme valores deste manual em parâmetros de ferramenta que não existam.

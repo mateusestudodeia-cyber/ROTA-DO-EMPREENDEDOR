@@ -70,7 +70,7 @@ Temas/elementos a evitar: [lista]
 Duração-alvo: no mínimo 80 segundos (decisão do proprietário), ajustável à história
 Formato: vertical 9:16
 Idioma: português brasileiro natural
-Estética: animação 3D estilizada, expressiva e cinematográfica, com identidade visual original
+Estética: animação 3D semirrealista de personagens humanos, com acabamento cinematográfico, pele e tecidos detalhados, atuação facial expressiva porém natural, movimentos com peso e continuidade entre planos; não usar visual infantil, cabeçudo, de brinquedo ou anime; identidade visual original
 CTA: [nenhum / ação única e pertinente]
 Recursos disponíveis: [Blender, ComfyUI local se validado, FFmpeg, áudio existente]
 
