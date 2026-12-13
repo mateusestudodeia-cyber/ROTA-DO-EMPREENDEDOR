@@ -1,0 +1,10 @@
+{
+  "slug": "2026-12-13_teste_flow",
+  "versao_ferramentas": {"rtk": "", "ffmpeg": "", "blender": "", "comfyui": ""},
+  "arquivos_origem": [],
+  "licencas": "ver assets_licenses.md",
+  "parametros_render": {"resolucao": "1080x1920", "fps": 30, "codec_video": "h264", "codec_audio": "aac"},
+  "formato_final": "mp4 9:16",
+  "gancho_versao": "A",
+  "estado_publicacao": {"dry_run": true, "destinos": [], "id_publicacao": ""}
+}

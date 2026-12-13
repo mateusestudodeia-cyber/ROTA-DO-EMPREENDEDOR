@@ -1,0 +1,1 @@
+(saída do validar.sh, revisão visual e pendências; bloqueie a publicação se algo falhar)
