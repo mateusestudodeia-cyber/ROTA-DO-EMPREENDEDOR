@@ -27,6 +27,8 @@ Você vai operar o Google Flow no meu navegador, já logado na minha conta, para
 Animação 3D semirrealista de personagens humanos, acabamento cinematográfico, proporções adultas plausíveis, pele com textura sutil, cabelo com fios, roupa com caimento e costura, atuação facial natural com piscadas e respiração, movimentos com peso e contato correto com chão e objetos, luz de cena motivada com sombras de contato, profundidade de campo discreta, vertical 9:16. Sem visual infantil, cabeçudo, de brinquedo ou anime. Sem texto, logos ou marcas dentro da imagem. Português brasileiro natural nas falas.
 
 ### Procedimento
+**Orçamento de créditos (fixo, conferir na tela).** O Flow dá 50 créditos por dia, sem acúmulo. Valores informados por fontes públicas, que podem ter mudado: Veo 3.1 Lite 10 créditos por clipe, Fast 20, Quality 100, igual para 4, 6 ou 8 s. Fast, Quality e Omni Flash 1.1 tinham aposentadoria anunciada para 5/12/2026, então use só o que a tela mostrar. Regras: gaste primeiro no modelo mais barato que passar no teste; nunca inicie uma geração se o saldo do dia for menor que o custo; ao zerar o saldo do dia, PARE, escreva em `estado_flow.md` quais planos faltam e retome no dia seguinte.
+
 **Etapa 0, conferir o Flow.** Abra o Flow, confirme que estou logado (sem digitar nada), anote: plano da conta, saldo de créditos, modelos disponíveis, duração máxima de cada clipe, formatos 9:16 aceitos e se há geração de áudio/fala. Me diga isso em 5 linhas e espere meu "ok" antes de gerar.
 
 **Etapa 1, personagem e cenário (referências).** Para cada personagem principal, gere UMA imagem de referência em plano médio com a ficha completa. Mostre-me o resultado. Só avance com personagem aprovado por mim. Salve cada referência com o nome `ref_<personagem>.png`.
@@ -39,9 +41,10 @@ Animação 3D semirrealista de personagens humanos, acabamento cinematográfico,
 3. Uma ação principal por plano. Planos mais curtos e bem atuados valem mais que muitos planos com defeito.
 4. Antes de gerar, escreva "plano N: saldo X, custo Y". Gere. Espere terminar.
 5. Avalie com a lista da Etapa 2 mais: direção do olhar, objeto na mesma mão, roupa igual, iluminação igual. Se reprovar, descreva a falha e proponha UM ajuste no pedido; gere no máximo 2 tentativas por plano e depois me consulte.
-6. Baixe o clipe aprovado com o nome `plano_NN_<enquadramento>.mp4` para a pasta de downloads e anote o nome exato do arquivo.
+6. Baixe o clipe aprovado com o nome `plano_NN_<enquadramento>.mp4` e anote o nome exato do arquivo.
+7. Salvamento (o navegador não grava direto no repositório): envie cada clipe aprovado para a pasta `Virou Viral/<AAAA-MM-DD_slug>/planos` do meu Google Drive (a mesma conta), se o Drive estiver aberto e eu autorizar. Sem Drive, deixe os arquivos na pasta de downloads e me avise para anexá-los na conversa do Claude Code. Dali o Claude Code grava em `virou-viral/episodios/<pasta>/planos/`.
 
-**Etapa 4, entrega.** Escreva um relatório curto em texto (não cole o vídeo): lista de planos aprovados com nome do arquivo e duração, tentativas gastas, créditos usados no total, falhas restantes e o que ficou sem gerar. Depois me diga para mover os arquivos para `virou-viral/episodios/<pasta>/planos/`. A montagem final (legenda palavra por palavra, voz, trilha, mixagem, validação) será feita pelo Claude Code no repositório.
+**Etapa 4, entrega.** Escreva um relatório curto em texto (não cole o vídeo): lista de planos aprovados com nome do arquivo e duração, tentativas gastas, créditos usados no total, falhas restantes e o que ficou sem gerar. Inclua o total de créditos gastos no dia e o saldo restante, e atualize `estado_flow.md` (planos prontos, planos faltando, créditos por dia). A montagem final (legenda palavra por palavra, voz, trilha, mixagem, validação) será feita pelo Claude Code no repositório.
 
 ### Quando parar e perguntar
 Login ou captcha; custo acima do saldo gratuito; mudança estranha na tela; rosto do personagem mudando entre planos; qualquer pedido do Flow para aceitar termos, comprar ou compartilhar. Em todos esses casos, descreva a tela e espere minha decisão.
@@ -53,3 +56,9 @@ Login ou captcha; custo acima do saldo gratuito; mudança estranha na tela; rost
 - Duração dos clipes, saldo e modelos mudam; a Etapa 0 lê isso na tela, nada foi presumido aqui.
 - Um vídeo de 80 s exige vários clipes. A conta de créditos pode não fechar com o plano gratuito para 2 vídeos por dia; a Etapa 0 e o relatório mostram o gasto real.
 - Automatizar a interface do Flow é usar um site como não foi desenhado para ser usado: confira os termos do Flow. O risco para a conta é do dono.
+
+## Conta de créditos (pesquisa de 13/12/2026, fontes públicas, confirmar na tela)
+- 50 créditos/dia gratuitos = 5 clipes Lite (10 cada) ou 2 clipes Fast (20 cada), clipes de 4 a 8 s. Em horário de pico a conta gratuita pode ser bloqueada.
+- Vídeo de 80 s com clipes de 8 s = no mínimo 10 clipes = 100 créditos (Lite) ou 200 (Fast), sem nenhuma repetição. Com retentativas, mais.
+- Logo: 1 vídeo de 80 s consome cerca de 2 dias de crédito gratuito (Lite) ou 4 dias (Fast). Dois vídeos por dia exigiriam 200 a 400 créditos por dia, de 4 a 8 vezes o que é gratuito.
+- Ainda sem fonte: custo de Nano Banana (imagens), do Scene Builder e se Lite tem a qualidade exigida.
