@@ -364,6 +364,11 @@ A narração é um instrumento de atenção. Escreva o texto para o OUVIDO, não
 - Registre em `canal/aprendizados.md` (curto): o que teve mais alcance/engajamento e por quê (tema, título, gancho).
 - Use isso para escolher os temas, títulos e ganchos da nova semana. Se não houver métricas, registre "sem dados".
 
+## 4F. Regras fixas de tela e personagem (DONO, 13/12/2026)
+- **Legenda:** só o que está sendo falado, palavra por palavra, na hora em que é falada. Nunca uma frase inteira ou um bloco de texto na tela para o público ler.
+- **Painel de texto do cenário** (dívida, caixa, patrimônio, dia): pode ficar na tela.
+- **Boca do personagem:** só se mexe enquanto a voz dele está tocando. Em silêncio, a boca fica parada. Implementado em `motor/render.js` (`falaAgora`) e `biblioteca/personagens.js` (expressão `falando`).
+
 ## 4E. Guia de viralização (pesquisa de 10/12/2026 — aplicar em TODO título, thumb, roteiro, edição, descrição e parte)
 Detalhes e fontes em `docs/guia_viralizacao.md`. Cada regra tem a confiança da fonte: [P] primária, [S] secundária, [NC] não confirmada (aplicada como teste, medida nos números do canal).
 **Ordem de produção (MrBeast, memo vazado [S]):** título → miniatura → lista de cenas → gravação. O título e a miniatura são definidos antes do roteiro.

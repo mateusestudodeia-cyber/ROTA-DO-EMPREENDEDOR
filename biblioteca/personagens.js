@@ -42,7 +42,7 @@ const EXPR={
   desesperado:()=>`<ellipse cx="-24" cy="-2" rx="14" ry="17" fill="#fff" stroke="${INK}" stroke-width="5"/><ellipse cx="24" cy="-2" rx="14" ry="17" fill="#fff" stroke="${INK}" stroke-width="5"/><circle cx="-24" cy="0" r="4" fill="${INK}"/><circle cx="24" cy="0" r="4" fill="${INK}"/>`+arc('M-38,-30 L-14,-36',5)+arc('M38,-30 L14,-36',5)+`<path d="M-18,24 q6,-6 12,0 q6,6 12,0 q6,-6 12,0 L18,40 Q0,46 -18,40Z" fill="${INK}"/><path d="M52,-28 q9,14 0,20 q-9,-6 0,-20z" fill="#7EC8F0"/>`,
   determinado:o=>olhos(o)+arc('M-36,-22 L-12,-17',7)+arc('M36,-22 L12,-17',7)+arc('M-14,30 Q4,36 18,24'),
   cansado:o=>arc('M-34,0 L-14,0',5)+arc('M14,0 L34,0',5)+arc('M-34,8 q10,5 20,0',3)+arc('M14,8 q10,5 20,0',3)+arc('M-10,32 Q0,28 10,32'),
-  falando:o=>olhos(o)+`<ellipse cx="0" cy="30" rx="12" ry="${7+5*Math.abs(Math.sin((o.t||0)*18))}" fill="${INK}"/>`,
+  falando:o=>olhos(o)+`<ellipse cx="0" cy="30" rx="12" ry="${o.fala?7+5*Math.abs(Math.sin((o.t||0)*18)):7}" fill="${INK}"/>`,
   // Expressões da referência "Dia 1/30" (biblioteca/referencias/dia1_30dias): olheiras, bochechas, dormindo.
   dormindo:()=>arc('M-34,-2 q10,8 20,0',5)+arc('M14,-2 q10,8 20,0',5)+arc('M-10,30 Q0,36 10,30',5),
   exausto:()=>OLHEIRAS+arc('M-34,-4 L-14,-4',6)+`<path d="M-34,-4 q10,12 20,0" fill="${INK}"/><path d="M14,-4 q10,12 20,0" fill="${INK}"/>`+arc('M-16,36 Q0,26 16,36'),
@@ -77,7 +77,7 @@ const CORPO=(tipo,bob)=>({
  * figura: desenha um personagem.
  * tipo: carlos|lucia|bia|tiago|marcao|bigode|jairo|rosa|henrique|pai|operario|motoboy
  */
-function figura({tipo='carlos',x=0,y=0,s=1,pose='em_pe',pose2=null,t=0,expr='neutro',piscar=false,espelhar=false,inclinar=0,bob=0,tempo=0,soCabeca=false,objetoMao=''}={}){
+function figura({tipo='carlos',x=0,y=0,s=1,pose='em_pe',pose2=null,t=0,expr='neutro',piscar=false,espelhar=false,inclinar=0,bob=0,tempo=0,soCabeca=false,objetoMao='',fala=false}={}){
   const a=pose2?mixPose(pose,pose2,t):mixPose(pose,pose,0);
   const sil=tipo==='pai'; const ink=sil?'#3A3A3A':INK;
   const o=[0,J.ombro+bob], q=[0,J.quadril+bob];
@@ -90,7 +90,7 @@ function figura({tipo='carlos',x=0,y=0,s=1,pose='em_pe',pose2=null,t=0,expr='neu
     +`<circle cx="${f(lm[0])}" cy="${f(lm[1])}" r="7" fill="${ink}"/><circle cx="${f(rm[0])}" cy="${f(rm[1])}" r="7" fill="${ink}"/>`;
   if(tipo==='bia'||objetoMao==='celular') corpo+=`<rect x="${f(rm[0]-10)}" y="${f(rm[1]-34)}" width="20" height="34" rx="4" fill="${INK}"/><rect x="${f(rm[0]-6)}" y="${f(rm[1]-30)}" width="12" height="24" rx="2" fill="#7EC8F0"/>`;
   if(objetoMao) corpo+=objetoMao==='celular'?'':`<g transform="translate(${f((lm[0]+rm[0])/2)},${f((lm[1]+rm[1])/2)})">${objetoMao}</g>`;
-  const rosto=sil?'':(EXPR[expr]||EXPR.neutro)({piscar,t:tempo});
+  const rosto=sil?'':(EXPR[expr]||EXPR.neutro)({piscar,t:tempo,fala});
   const cab=`<g transform="translate(${hc[0]},${f(hc[1])}) rotate(${inclinar})">${tipo==='henrique'||tipo==='rosa'||tipo==='marcao'||tipo==='operario'||tipo==='motoboy'?'':CAB[tipo]||''}
     <circle r="${R}" fill="${sil?'#3A3A3A':SKIN}" stroke="${ink}" stroke-width="9"/>${rosto}${['henrique','rosa','marcao','operario','motoboy'].includes(tipo)?CAB[tipo]:''}</g>`;
   if(soCabeca) return `<g transform="translate(${x},${y}) scale(${s}) translate(0,${-hc[1]})">${cab}</g>`;
