@@ -369,6 +369,12 @@ A narração é um instrumento de atenção. Escreva o texto para o OUVIDO, não
 - **Painel de texto do cenário** (dívida, caixa, patrimônio, dia): pode ficar na tela.
 - **Boca do personagem:** só se mexe enquanto a voz dele está tocando. Em silêncio, a boca fica parada. Implementado em `motor/render.js` (`falaAgora`) e `biblioteca/personagens.js` (expressão `falando`).
 
+## 4G. Abertura, trilha por emoção e final (DONO, 14/12/2026)
+- **Abertura em 3 tempos:** (1) TEASER de 5 a 8 s com o momento mais forte da história, com a frase "Veja só o que aconteceu…" ou equivalente, sem apresentação; (2) apresentação do Carlos em fundo branco, curta, que fala o nome do canal e a promessa do episódio; (3) a história começa. Nunca ir direto da apresentação para a trama sem teaser antes.
+- **Trilha pela emoção do momento, não por padrão:** teaser e perigo = `tensa` ou `urgencia`; mistério e investigação = `suspense` ou `misterio`; decisão difícil = `pulso_tenso`, com silêncio antes da escolha; alívio e resolução = `esperanca` ou `leve_otimista`. A trilha troca quando a emoção troca.
+- **Final com escolha obrigatória:** o último bloco traz `ESCOLHA: opção A / opção B` (cartão na tela, duas opções defensáveis) e a pergunta "E você?". Isso está no `canal/metodo_roteiro.md` (item 8) e o motor já desenha o cartão (`cerebro/longo.js`). Nenhum episódio sai sem ele.
+- Estas três regras valem para o próximo episódio produzido (EP05 em diante).
+
 ## 4E. Guia de viralização (pesquisa de 10/12/2026 — aplicar em TODO título, thumb, roteiro, edição, descrição e parte)
 Detalhes e fontes em `docs/guia_viralizacao.md`. Cada regra tem a confiança da fonte: [P] primária, [S] secundária, [NC] não confirmada (aplicada como teste, medida nos números do canal).
 **Ordem de produção (MrBeast, memo vazado [S]):** título → miniatura → lista de cenas → gravação. O título e a miniatura são definidos antes do roteiro.
