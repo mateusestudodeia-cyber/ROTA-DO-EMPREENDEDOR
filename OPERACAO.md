@@ -371,7 +371,8 @@ A narração é um instrumento de atenção. Escreva o texto para o OUVIDO, não
 
 ## 4G. Abertura, trilha por emoção e final (DONO, 14/12/2026)
 - **Abertura em 3 tempos:** (1) TEASER de 5 a 8 s com o momento mais forte da história, com a frase "Veja só o que aconteceu…" ou equivalente, sem apresentação; (2) apresentação do Carlos em fundo branco, curta, que fala o nome do canal e a promessa do episódio; (3) a história começa. Nunca ir direto da apresentação para a trama sem teaser antes.
-- **Trilha pela emoção do momento, não por padrão:** teaser e perigo = `tensa` ou `urgencia`; mistério e investigação = `suspense` ou `misterio`; decisão difícil = `pulso_tenso`, com silêncio antes da escolha; alívio e resolução = `esperanca` ou `leve_otimista`. A trilha troca quando a emoção troca.
+- **Regra absoluta (DONO, 14/12/2026): a música sempre retrata a emoção que se quer que a pessoa sinta naquele momento.** Nunca usar trilha por padrão ou por costume.
+- **Trilha pela emoção do momento:** teaser e perigo = `tensa` ou `urgencia`; mistério e investigação = `suspense` ou `misterio`; decisão difícil = `pulso_tenso`, com silêncio antes da escolha; alívio e resolução = `esperanca` ou `leve_otimista`. A trilha troca quando a emoção troca.
 - **Final com escolha obrigatória:** o último bloco traz `ESCOLHA: opção A / opção B` (cartão na tela, duas opções defensáveis) e a pergunta "E você?". Isso está no `canal/metodo_roteiro.md` (item 8) e o motor já desenha o cartão (`cerebro/longo.js`). Nenhum episódio sai sem ele.
 - Estas três regras valem para o próximo episódio produzido (EP05 em diante).
 
