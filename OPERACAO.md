@@ -370,11 +370,20 @@ A narração é um instrumento de atenção. Escreva o texto para o OUVIDO, não
 - **Boca do personagem:** só se mexe enquanto a voz dele está tocando. Em silêncio, a boca fica parada. Implementado em `motor/render.js` (`falaAgora`) e `biblioteca/personagens.js` (expressão `falando`).
 
 ## 4G. Abertura, trilha por emoção e final (DONO, 14/12/2026)
-- **Abertura em 3 tempos:** (1) TEASER de 5 a 8 s com o momento mais forte da história, com a frase "Veja só o que aconteceu…" ou equivalente, sem apresentação; (2) apresentação do Carlos em fundo branco, curta, que fala o nome do canal e a promessa do episódio; (3) a história começa. Nunca ir direto da apresentação para a trama sem teaser antes.
+- **[SUBSTITUÍDA pela 4H, 15/12/2026 — não usar teaser antes da apresentação]** Abertura em 3 tempos: (1) TEASER de 5 a 8 s com o momento mais forte da história, com a frase "Veja só o que aconteceu…" ou equivalente, sem apresentação; (2) apresentação do Carlos em fundo branco, curta, que fala o nome do canal e a promessa do episódio; (3) a história começa. Nunca ir direto da apresentação para a trama sem teaser antes.
 - **Regra absoluta (DONO, 14/12/2026): a música sempre retrata a emoção que se quer que a pessoa sinta naquele momento.** Nunca usar trilha por padrão ou por costume.
 - **Trilha pela emoção do momento:** teaser e perigo = `tensa` ou `urgencia`; mistério e investigação = `suspense` ou `misterio`; decisão difícil = `pulso_tenso`, com silêncio antes da escolha; alívio e resolução = `esperanca` ou `leve_otimista`. A trilha troca quando a emoção troca.
 - **Final com escolha obrigatória:** o último bloco traz `ESCOLHA: opção A / opção B` (cartão na tela, duas opções defensáveis) e a pergunta "E você?". Isso está no `canal/metodo_roteiro.md` (item 8) e o motor já desenha o cartão (`cerebro/longo.js`). Nenhum episódio sai sem ele.
 - Estas três regras valem para o próximo episódio produzido (EP05 em diante).
+
+## 4H. Padrão APROVADO pelo dono (15/12/2026) — abertura, passagem para a trama e boca ("gostei de tudo")
+Referência aprovada: a abertura do EP04 (introdução de fundo branco → corte seco para a cena da história com painel "DIA N") e os testes `gancho_v12_chamativo.mp4` e `ep04_40s_boca_pausas.mp4`. Vale para TODO episódio a partir do EP05.
+1. **Introdução de fundo branco, primeiro:** Carlos aparece em fundo branco, se apresenta ("Oi, eu sou o Carlos, e esta é a Rota do Empreendedor.") e, na mesma introdução, **solta as informações chamativas do episódio** (ex.: o valor da dívida, o prazo, a frase de impacto como "Quem tem pressa paga duas vezes."), sempre **em primeira pessoa** (ele fala da própria história: "eu devia…", "a escolha que eu fiz…") e termina engajando ("Fica comigo até o final…").
+2. **Depois, a passagem para a trama:** corte seco para a primeira cena da história (cenário 3D, painel DIA N/DÍVIDA/FALTAM/CAIXA/PATRIMÔNIO) e a narração começa. Sem teaser antes da apresentação.
+3. **Boca do personagem:** só mexe enquanto a voz DELE está tocando e **para em cada pausa da voz** (vírgulas, respiros, entre frases); no silêncio fica fechada e parada. Os intervalos vêm da energia do próprio áudio (`intervalosVoz` em `motor/render.js`); na apresentação do Carlos a expressão é sempre a de falar (`exprDe`). Commits `e6456d4` e `b91d629`.
+4. **Música pela emoção** (regra absoluta da 4G): `leve_otimista` na apresentação, `suspense`/`tensa` na trama, trocando conforme a emoção da cena; abaixa sob a voz (ducking).
+5. **Final:** cartão ESCOLHA ("A ou B?") + "E você?", como na 4G.
+6. **Legenda:** o clipe aprovado tem as legendas em frases coloridas (palavra-chave colorida), como no EP04 publicado. A regra de palavra por palavra (4F) foi usada nos testes de abertura; o dono ainda não decidiu qual vale para o episódio completo — perguntar antes do EP05.
 
 ## 4E. Guia de viralização (pesquisa de 10/12/2026 — aplicar em TODO título, thumb, roteiro, edição, descrição e parte)
 Detalhes e fontes em `docs/guia_viralizacao.md`. Cada regra tem a confiança da fonte: [P] primária, [S] secundária, [NC] não confirmada (aplicada como teste, medida nos números do canal).
