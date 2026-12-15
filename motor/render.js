@@ -5,8 +5,26 @@ const {figura}=require('../biblioteca/personagens');
 const {P,painel,balaoFala,T}=require('../biblioteca/cenarios');
 const EP=process.argv[2], BASE=`/home/user/estudio/episodios/${EP}`, BUILD=`${BASE}/build`;
 const TL=JSON.parse(fs.readFileSync(`${BUILD}/timeline.json`));
-// boca do personagem só se mexe enquanto a voz dele está tocando (falas + apresentação do Carlos)
-const falaAgora=(q,t)=>(TL.falas||[]).some(f=>f.quem===q&&t>=f.ini&&t<f.fim)||(!!TL.intro&&q==='carlos'&&t>=TL.intro.ini&&t<TL.intro.fim-0.6);  // fim da voz = fim da janela menos a folga (intro_ep.py)
+// boca do personagem só se mexe enquanto a voz dele está tocando, e PARA em cada pausa da voz (vírgulas, respiros):
+// os intervalos de voz vêm da energia do próprio áudio (falas do personagem + apresentação do Carlos).
+const {spawnSync}=require('child_process');
+function intervalosVoz(arq,off){
+  if(!arq||!fs.existsSync(arq)) return null;
+  const r=spawnSync('ffmpeg',['-v','error','-i',arq,'-f','s16le','-ac','1','-ar','16000','-'],{maxBuffer:1<<28});
+  if(r.status!==0||!r.stdout.length) return null;
+  const x=new Int16Array(r.stdout.buffer,r.stdout.byteOffset,Math.floor(r.stdout.length/2)), J=320, n=Math.floor(x.length/J), e=[];
+  for(let i=0;i<n;i++){let s2=0;for(let k=0;k<J;k++){const v=x[i*J+k]/32768;s2+=v*v;} e.push(Math.sqrt(s2/J));}
+  const thr=Math.max(0.01,0.12*Math.max(...e)), PAUSA=0.12/0.02, out=[]; let ini=-1,gap=0;
+  for(let i=0;i<=n;i++){const on=i<n&&e[i]>=thr;
+    if(on){if(ini<0)ini=i;gap=0;} else if(ini>=0){gap++; if(gap>=PAUSA||i>=n){if((i-gap+1-ini)>=3) out.push([off+ini*0.02,off+(i-gap+1)*0.02]);ini=-1;gap=0;}}}
+  return out;
+}
+const BOCA=[]; // {quem,ini,fim}
+(TL.falas||[]).filter(f=>f.quem).forEach(f=>{const iv=intervalosVoz(f.arquivo,f.ini); if(iv) iv.forEach(([a,b])=>BOCA.push({quem:f.quem,ini:a,fim:b})); else BOCA.push({quem:f.quem,ini:f.ini,fim:f.fim});});
+if(TL.intro){const iv=intervalosVoz(TL.intro.arquivo,TL.intro.ini); if(iv) iv.forEach(([a,b])=>BOCA.push({quem:'carlos',ini:a,fim:b})); else BOCA.push({quem:'carlos',ini:TL.intro.ini,fim:TL.intro.fim-0.6});}
+// na apresentação do Carlos a boca é a de falar (fechada nas pausas, aberta na voz), qualquer que seja a expressão da cena
+const exprDe=(q,e,t)=>(TL.intro&&q==='carlos'&&t<TL.intro.fim)?'falando':e;
+const falaAgora=(q,t)=>BOCA.some(f=>f.quem===q&&t>=f.ini&&t<f.fim);
 const FPS=30, W=1920, H=1080, CREAM='#FAF7F0';
 // Episódios a partir do EP03 usam o modo dinâmico (câmera automática e personagens sempre em movimento).
 const DINAMICO=process.env.DINAMICO!=='0'; // padrão: modo dinâmico (DINAMICO=0 desliga: versão 1 do EP01)
@@ -59,12 +77,12 @@ function desenha(el,t){
     const k=prev&&prev.pose!==st.pose?M.anim(t,tc,.32,'pico_suave'):1;
     let pose=prev&&k<1?prev.pose:st.pose, pose2=prev&&k<1?st.pose:null, bob=0;
     if(el.andar&&t>=el.andar[0]&&t<el.andar[1]){const c=(t*2.2)%1;pose='andando_a';pose2='andando_b';const ph=c<.5?c*2:2-c*2;bob=-Math.abs(Math.sin(t*Math.PI*2.2))*6;
-      return wrap(figura({tipo:el.quem,pose,pose2,t:io(ph),expr:st.expr,bob,espelhar:el.espelhar,tempo:t,fala:falaAgora(el.quem,t)}));}
+      return wrap(figura({tipo:el.quem,pose,pose2,t:io(ph),expr:exprDe(el.quem,st.expr,t),bob,espelhar:el.espelhar,tempo:t,fala:falaAgora(el.quem,t)}));}
     if(st.pular){bob=-Math.abs(Math.sin(t*12))*14}
     else bob+=M.respira(t,el.quem+el.x)*2.2; // respiração: período 3,4 s
     const pisc=M.piscando(t,el.quem+el.x);
     if(st.treme) bob+=Math.sin(t*60)*1.5;
-    body=figura({tipo:el.quem,pose,pose2,t:k,fala:falaAgora(el.quem,t),expr:st.expr,bob,espelhar:el.espelhar,piscar:pisc&&!['rindo','desesperado','cansado'].includes(st.expr),inclinar:st.inclinar||0,tempo:t,objetoMao:st.mao?(P[st.mao]?`<g transform="scale(.35)">${P[st.mao]({})}</g>`:st.mao):''});
+    body=figura({tipo:el.quem,pose,pose2,t:k,fala:falaAgora(el.quem,t),expr:exprDe(el.quem,st.expr,t),bob,espelhar:el.espelhar,piscar:pisc&&!['rindo','desesperado','cansado'].includes(st.expr),inclinar:st.inclinar||0,tempo:t,objetoMao:st.mao?(P[st.mao]?`<g transform="scale(.35)">${P[st.mao]({})}</g>`:st.mao):''});
   } else if(el.tipo==='prop'){ body=(P[el.nome]||(()=>''))(typeof el.args==='function'?el.args(t):(el.args||{})); }
   else if(el.tipo==='txt'){
     let txt=el.txt; if(el.anim==='digitar'){const n=Math.floor(cl((t-el.t0)/(el.dur||1.2))*txt.length);txt=txt.slice(0,n)+(n<el.txt.length&&Math.floor(t*8)%2?'|':'');}
