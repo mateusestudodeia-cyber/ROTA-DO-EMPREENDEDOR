@@ -1,0 +1,131 @@
+{
+ "slug": "teste_angulos",
+ "titulo": "Teste de ângulos, emoções e gestos",
+ "personagem": "carlos",
+ "cenario": "cozinha",
+ "gancho": {
+  "formula": 12,
+  "opcoes": [
+   {
+    "formula": 12,
+    "texto": "Dia um para testar a câmera do estúdio."
+   },
+   {
+    "formula": 4,
+    "texto": "O erro que todo criador comete com o enquadramento."
+   },
+   {
+    "formula": 8,
+    "texto": "E se a mesma cena ganhasse três ângulos diferentes?"
+   }
+  ]
+ },
+ "planos": [
+  {
+   "bloco": "gancho",
+   "tipo": "abertura",
+   "fala": "Dia um para testar a câmera do estúdio.",
+   "dia": 1,
+   "total": 30
+  },
+  {
+   "bloco": "gancho",
+   "tipo": "personagem",
+   "fala": "Olha de perto a cara de quem está preocupado.",
+   "expr": "preocupado",
+   "angulo": "close"
+  },
+  {
+   "bloco": "promessa",
+   "tipo": "personagem",
+   "fala": "Três ângulos diferentes numa mesma cena.",
+   "expr": "determinado",
+   "angulo": "geral"
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "info",
+   "fala": "O problema? O ângulo certo.",
+   "titulo": "MISSÃO 1",
+   "grafico": {
+    "tipo": "comparacao",
+    "a": "🌱",
+    "b": "🌽",
+    "rotA": "SEMENTE",
+    "rotB": "ESPIGA"
+   }
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "personagem",
+   "fala": "Agora de baixo, bem confiante.",
+   "expr": "confiante",
+   "angulo": "contra_plongee"
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "info",
+   "fala": "Missão dois: enxergar a cena de cima.",
+   "titulo": "MISSÃO 2",
+   "grafico": {
+    "tipo": "comparacao",
+    "a": "🌱",
+    "b": "🌽",
+    "rotA": "SEMENTE",
+    "rotB": "ESPIGA"
+   }
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "personagem",
+   "fala": "Aqui é o plano geral, com a casa inteira.",
+   "expr": "animado",
+   "angulo": "geral"
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "info",
+   "fala": "Missão três: o gesto conta a história.",
+   "titulo": "MISSÃO 3",
+   "grafico": {
+    "tipo": "comparacao",
+    "a": "🌱",
+    "b": "🌽",
+    "rotA": "SEMENTE",
+    "rotB": "ESPIGA"
+   }
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "personagem",
+   "fala": "De cima, cada gesto aparece melhor.",
+   "expr": "determinado",
+   "angulo": "plongee"
+  },
+  {
+   "bloco": "chamada",
+   "tipo": "personagem",
+   "fala": "Amanhã tem dia dois. Segue pra não perder.",
+   "expr": "confiante"
+  },
+  {
+   "bloco": "fecho",
+   "tipo": "info",
+   "fala": "Checklist do dia um concluído.",
+   "titulo": "DIA 1 CONCLUÍDO",
+   "grafico": {
+    "tipo": "comparacao",
+    "a": "🌱",
+    "b": "🌽",
+    "rotA": "SEMENTE",
+    "rotB": "ESPIGA"
+   }
+  },
+  {
+   "bloco": "fecho",
+   "tipo": "personagem",
+   "fala": "Dia um concluído. Até amanhã.",
+   "expr": "feliz"
+  }
+ ]
+}
