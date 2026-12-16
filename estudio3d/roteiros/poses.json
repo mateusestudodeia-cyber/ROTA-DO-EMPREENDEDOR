@@ -1,0 +1,7 @@
+{"fps": 24, "shots": [
+ {"dur": 1, "camera": "medio", "expr": "neutral", "gesto": "nenhum"},
+ {"dur": 1, "camera": "medio", "expr": "happy", "gesto": "acenar"},
+ {"dur": 1, "camera": "medio", "expr": "angry", "gesto": "apontar"},
+ {"dur": 1, "camera": "medio", "expr": "surprised", "gesto": "bracos_abertos"},
+ {"dur": 1, "camera": "medio", "expr": "relaxed", "gesto": "bracos_cruzados"}
+]}

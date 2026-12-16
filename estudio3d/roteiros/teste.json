@@ -1,0 +1,10 @@
+{
+  "fps": 24,
+  "shots": [
+    {"dur": 2.5, "camera": "plongee", "expr": "sad", "gesto": "nenhum", "fala": "Ninguém parou hoje."},
+    {"dur": 2.5, "camera": "travelling", "de": "geral", "ate": "medio", "expr": "surprised", "gesto": "bracos_abertos", "fala": "Espera, você voltou?"},
+    {"dur": 2.5, "camera": "close", "expr": "happy", "gesto": "nenhum", "fala": "Muito obrigado, de verdade."},
+    {"dur": 2.5, "camera": "contra_plongee", "expr": "relaxed", "gesto": "acenar", "fala": "Até amanhã, amigo."},
+    {"dur": 2.0, "camera": "medio", "expr": "angry", "gesto": "apontar", "fala": "Não esquece de mim."}
+  ]
+}

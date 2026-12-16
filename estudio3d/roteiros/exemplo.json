@@ -1,0 +1,19 @@
+{
+  "fps": 24,
+  "voz": "pf_dora",
+  "cenario": "loja",
+  "shots": [
+    {"dur": 3.0, "camera": "plongee", "expr": "sad", "gesto": "nenhum",
+     "fala": "Todo dia eu abria a loja e ninguém entrava."},
+    {"dur": 2.5, "camera": "travelling", "de": "geral", "ate": "medio", "expr": "surprised", "gesto": "bracos_abertos",
+     "fala": "Até que hoje alguém voltou."},
+    {"dur": 2.5, "camera": "close", "expr": "happy", "gesto": "nenhum",
+     "fala": "Ele disse que eu mudei o dia dele."},
+    {"dur": 2.5, "camera": "contra_plongee", "expr": "relaxed", "gesto": "bracos_cruzados",
+     "fala": "Então eu decidi continuar."},
+    {"dur": 2.5, "camera": "medio", "expr": "angry", "gesto": "apontar",
+     "fala": "E você, vai desistir agora?"},
+    {"dur": 2.5, "camera": "travelling", "de": "medio", "ate": "close", "expr": "happy", "gesto": "acenar",
+     "fala": "Amanhã a gente se vê."}
+  ]
+}
