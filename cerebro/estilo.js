@@ -1,5 +1,7 @@
 // CÉREBRO DO ESTILO — transforma um plano.json (qualquer tema) em cenas no estilo da referência "Dia 1/30".
 // Regras: cerebro/ESTILO.md. Uso no episódio: cenas.js = module.exports=api=>require('../../cerebro/estilo').montar(require('./plano.json'),api)
+// Ângulos de câmera do plano "personagem" (campo "angulo"): zoom s, centro x/y no quadro 1920x1080
+const ANGULOS={close:{s:1.45,x:960,y:430},contra_plongee:{s:1.12,x:960,y:470},plongee:{s:1.12,x:960,y:620},geral:{s:.82,x:960,y:600}};
 // Cada item de plano.planos vira UMA cena (um plano de câmera = uma fala = 1,5 a 3 s), alternando personagem e infográfico.
 const S2=require('../biblioteca/serie');
 const M=require('../biblioteca/movimento');
@@ -143,6 +145,8 @@ function montar(plano,{ini,fim}){
       if(p.placar) a.fixos.push(placarG(t0,t1,p.placar));
       if(p.dia!=null) a.fixos.push(S2.etiquetaDia(p.dia,t0,t1,{rotulo:p.diaRotulo||''}));
       if(p.cronometro) a.fixos.push(S2.cronometro(t0,t1,{de:p.cronometro.de,desde:p.cronometro.desde,y:p.dia!=null?120:40}));
+      // ângulo de câmera (opcional): aproximação 2D sobre o plano do personagem (zoom e deslocamento)
+      if(p.angulo&&ANGULOS[p.angulo]) a.cam=[{t:0,...ANGULOS[p.angulo]}]; // o render espera quadros-chave (lista)
       cenas.push(a);
     } else { // infográfico na grade azul-marinho animada
       const a={t0,t1,itens:[],fixos:[],sfx:[],fundo:COR.grade,fundoAnimado:{cor:'rgba(110,170,255,.13)',esp:72,vx:10,vy:6},chao:null};

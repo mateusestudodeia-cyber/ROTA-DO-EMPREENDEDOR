@@ -12,6 +12,7 @@ if(/^ep\d+$/.test(plano.slug||'')) erros.push('slug no formato epNN é reservado
   if(!p.fala) erros.push(`plano ${n}: sem fala`);
   const w=(p.fala||'').split(/\s+/).length; if(w>14) erros.push(`plano ${n}: fala com ${w} palavras (máx. 14; um plano dura 1,5 a 3 s)`);
   if(!['personagem','info','abertura'].includes(p.tipo)) erros.push(`plano ${n}: tipo deve ser personagem, info ou abertura`);
+  if(p.angulo&&!['close','contra_plongee','plongee','geral'].includes(p.angulo)) erros.push(`plano ${n}: angulo deve ser close, contra_plongee, plongee ou geral`);
   if(p.tipo==='info'&&!(p.grafico&&E.G[p.grafico.tipo])) erros.push(`plano ${n}: gráfico inválido (${Object.keys(E.G).join(', ')})`);
 });
 // gramática da referência: alternar personagem e infográfico (no máximo 3 do mesmo tipo seguidos)
