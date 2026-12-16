@@ -1,0 +1,9 @@
+torch
+diffusers
+transformers
+accelerate
+flask
+imageio
+imageio-ffmpeg
+sentencepiece
+safetensors
