@@ -9,7 +9,7 @@ for p in partes:
         f"[bg]drawbox=x=0:y=1230:w=1080:h=690:color=0xFAF7F0:t=fill[bg2];[bg2][v]overlay=0:620,"
         +",".join([dt('ROTA DO EMPREENDEDOR',250,52,'0xF6D776'),dt(f'EPISÓDIO {num}',340,84),dt(f'PARTE {k} DE {N}',450,64),
                    dt('Episódio completo no YouTube',1400,44,'0x1A1A1A'),dt('Rota do Empreendedor',1470,50,'0x1E88A8'),
-                   dt('Continua na próxima parte ▸' if k<N else 'Novo episódio toda terça e quinta',1620,40,'0x555555')]))
+                   dt('Continua na próxima parte ▸' if k<N else 'Novo episódio toda segunda, quarta e sexta',1620,40,'0x555555')]))
     subprocess.run(['ffmpeg','-loglevel','error','-y','-ss',str(p['ini']),'-to',str(p['fim']),'-i',f'{B}/{ep}.mp4','-filter_complex',vf,
         '-c:v','libx264','-preset','veryfast','-crf','21','-pix_fmt','yuv420p','-c:a','aac','-b:a','128k','-movflags','+faststart','-shortest',out],check=True)
     print('ok',out)

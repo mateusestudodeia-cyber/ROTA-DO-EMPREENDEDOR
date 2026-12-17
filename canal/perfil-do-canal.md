@@ -5,7 +5,7 @@ Modelo do guia "Os 11 agentes do Claude" (fabiano.app), preenchido para o nosso 
 - **Nicho em 1 frase:** empreendedorismo para quem está começando, ensinado numa série de ficção com o Carlos (boneco palito).
 - **Público:** 18 a 40 anos, demitido, CLT cansado ou com um bico; busca "como abrir um negócio com pouco dinheiro", "como calcular preço", "como sair das dívidas", "como ganhar dinheiro com IA".
 - **Formato:** vídeo longo de 7 a 10 min sem rosto (animação 2D narrada) + partes verticais de 60 a 96 s.
-- **Frequência:** 2 episódios por semana (YouTube terça e quinta 18h); TikTok e Facebook todo dia 12h e 18h.
+- **Frequência:** 3 episódios por semana (YouTube segunda, quarta e sexta 18h); TikTok e Facebook todo dia 12h e 18h.
 - **Tom de voz:** direto, frases curtas, com número, português falado; sem palavrão, sem sensacionalismo vazio.
 - **Canais de referência:** ver `canal/referencias.json` e `canal/titulos_referencia.md` (estudar padrão, nunca copiar).
 - **Números de hoje (YouTube Studio):** ESTIMATIVA, sem dados ainda (canal criado em 27/11/2026, 2 vídeos). Atualizar quando o dono entregar o arquivo do Modo avançado ou quando a análise de domingo ler as métricas.

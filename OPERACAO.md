@@ -22,21 +22,21 @@
 - Tudo gratuito e com licença comercial. Narração: **Piper `cadu` (pt_BR-cadu-medium, CC0)** — decisão do usuário em 09/12/2026 (padrão do canal a partir do EP04 refeito). A Kokoro `pm_alex` continua disponível com `VOZ=kokoro`.
 - Episódios ficam em `episodios/epNN/` (roteiro.md, cenas.js, epNN.mp4, thumb.png, publicacao.json, partes/).
 
-## 2. Cronograma fixo de postagem (toda semana, terça a segunda)
-| Dia | YouTube (vídeo completo) | TikTok + Facebook (mesmo vídeo vertical, textos diferentes) |
+## 2. Cronograma fixo de postagem (DONO, 17/12/2026: YouTube segunda, quarta e sexta; vídeos curtos todo dia)
+| Dia | YouTube (episódio completo) | TikTok + Facebook (Reels) |
 |---|---|---|
-| Terça | 1º episódio da semana, **18:00** | 1º ep — partes 1 (12:00) e 2 (18:00) |
-| Quarta | — | 1º ep — partes 3 e 4 (12:00 / 18:00) |
-| Quinta | 2º episódio da semana, **18:00** | 1º ep — partes 5 e 6 |
-| Sexta | — | 1º ep — partes 7 e 8 |
-| Sábado | — | 2º ep — partes 1 e 2 |
-| Domingo | — | 2º ep — partes 3 e 4 |
-| Segunda | — | 2º ep — partes 5 e 6 |
+| Segunda | 1º episódio da semana, **18:00** | curto das 12:00 e curto das 18:00 (Seção 3B) |
+| Terça | — | curto das 12:00 e curto das 18:00 |
+| Quarta | 2º episódio da semana, **18:00** | curto das 12:00 e curto das 18:00 |
+| Quinta | — | curto das 12:00 e curto das 18:00 |
+| Sexta | 3º episódio da semana, **18:00** | curto das 12:00 e curto das 18:00 |
+| Sábado | — | curto das 12:00 e curto das 18:00 |
+| Domingo | — | curto das 12:00 e curto das 18:00 (e produção da semana, Seção 4) |
 
-- 1º episódio da semana = 8 partes; 2º episódio = 6 partes. Horários sempre com fuso `-03:00`.
+- **3 episódios por semana no YouTube** (segunda, quarta e sexta, 18:00). TikTok e Facebook não recebem mais partes dos longos: só os curtos da Seção 3B. Horários sempre com fuso `-03:00`.
 - Tudo o que será postado está em `agenda.json` (cada item tem `quando`, `rede`, `video`, `titulo`, `texto`).
 - **Semana 1 (já pronta na agenda):** EP01 (ter 01/12 a sex 04/12) e EP02 (YouTube qui 03/12; partes sáb 05/12 a seg 07/12).
-- **A partir de domingo 06/12:** todo domingo produz os 2 episódios da semana seguinte (EP03+EP04 → 08/12 a 14/12, etc.).
+- **A partir do domingo 20/12:** todo domingo produz os **3 episódios** da semana seguinte (segunda, quarta e sexta; EP05, EP06 e EP07 → 21, 23 e 25/12, etc.). Até então valeu a regra antiga (terça e quinta).
 
 ## 3. Postagem do dia (Buffer)
 Agende no Buffer **somente** os posts de HOJE. Nunca agende dias futuros (o plano gratuito permite só 10 agendados).
@@ -52,10 +52,10 @@ Agende no Buffer **somente** os posts de HOJE. Nunca agende dias futuros (o plan
    - facebook: `metadata.facebook = {type: facebook_tipo}` ('reel' até 90 s; 'post' acima disso)
    - tiktok: `metadata.tiktok = {title: titulo, isAiGenerated: true}` (o usuário pediu a marcação de IA)
 5. Não edite nem apague posts existentes. Não poste nada fora da agenda. (Thumbnail do YouTube: ver regra abaixo, é colocada via Composio.)
-6. **Thumbnail do YouTube — REGRA DO DONO (10/12/2026): a thumb é colocada NA MESMA HORA em que o vídeo vai ao ar.** Assim que o vídeo do episódio for publicado no YouTube (ou ao agendar o upload), aplique a thumb `thumb.png` (da `main`) no mesmo passo, com `YOUTUBE_UPDATE_THUMBNAIL`, antes de dar o passo seguinte. Não deixe a thumb para depois. A tarefa agendada abaixo fica só como rede de segurança, para o caso de a thumb não ter sido aplicada no momento da publicação:** (tarefa agendada separada, terça e quinta às 18:40, depois do vídeo ir ao ar; a rotina diária das 07:41 NÃO tem o conector Composio e não faz esta etapa): Para cada item `*-youtube` da `agenda.json` com `quando` já passado e o episódio ausente de `canal/thumbs_aplicadas.json`: `COMPOSIO_SEARCH_TOOLS` (youtube) → `YOUTUBE_LIST_CHANNEL_VIDEOS` (`mine:true`, conta `youtube_chora-topped`) → ache o `videoId` pelo título exato (se o vídeo ainda não aparece, termine e a próxima execução tenta de novo) → `YOUTUBE_UPDATE_THUMBNAIL` com `thumbnailUrl` = `https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/main/episodios/epNN/thumb.png` (1280x720, <2 MB, na main). Sucesso: registre `{"epNN": {"videoId", "aplicada_em"}}` em `canal/thumbs_aplicadas.json` e faça commit/push. Falhou: conte no relatório, sem loop.
+6. **Thumbnail do YouTube — REGRA DO DONO (10/12/2026): a thumb é colocada NA MESMA HORA em que o vídeo vai ao ar.** Assim que o vídeo do episódio for publicado no YouTube (ou ao agendar o upload), aplique a thumb `thumb.png` (da `main`) no mesmo passo, com `YOUTUBE_UPDATE_THUMBNAIL`, antes de dar o passo seguinte. Não deixe a thumb para depois. A tarefa agendada abaixo fica só como rede de segurança, para o caso de a thumb não ter sido aplicada no momento da publicação:** (tarefa agendada separada, segunda, quarta e sexta às 18:40, depois do vídeo ir ao ar; a rotina diária das 07:41 NÃO tem o conector Composio e não faz esta etapa): Para cada item `*-youtube` da `agenda.json` com `quando` já passado e o episódio ausente de `canal/thumbs_aplicadas.json`: `COMPOSIO_SEARCH_TOOLS` (youtube) → `YOUTUBE_LIST_CHANNEL_VIDEOS` (`mine:true`, conta `youtube_chora-topped`) → ache o `videoId` pelo título exato (se o vídeo ainda não aparece, termine e a próxima execução tenta de novo) → `YOUTUBE_UPDATE_THUMBNAIL` com `thumbnailUrl` = `https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/main/episodios/epNN/thumb.png` (1280x720, <2 MB, na main). Sucesso: registre `{"epNN": {"videoId", "aplicada_em"}}` em `canal/thumbs_aplicadas.json` e faça commit/push. Falhou: conte no relatório, sem loop.
 
 ## 3B. Vídeos curtos diários para TikTok e Facebook (DONO, 17/12/2026) — substitui as "partes" dos episódios longos
-**Regra do dono:** TikTok e Facebook NÃO recebem mais partes cortadas dos episódios longos. Recebem **vídeos curtos feitos só para o formato curto**, com roteiro, gancho e edição próprios: **2 por dia, um às 12:00 e outro às 18:00, cada um postado no TikTok e no Facebook (Reels)**, todos os dias, gerados e postados na rotina das 07:41. O YouTube continua só com os episódios longos (terça e quinta).
+**Regra do dono:** TikTok e Facebook NÃO recebem mais partes cortadas dos episódios longos. Recebem **vídeos curtos feitos só para o formato curto**, com roteiro, gancho e edição próprios: **2 por dia, um às 12:00 e outro às 18:00, cada um postado no TikTok e no Facebook (Reels)**, todos os dias, gerados e postados na rotina das 07:41. O YouTube continua só com os episódios longos (segunda, quarta e sexta).
 **Interruptor de segurança:** esta seção só roda se existir o arquivo `canal/curtos/ATIVO` (criado pelo dono ao aprovar os testes). Sem ele, registre "curtos desligados" no relatório e siga o resto.
 **Passo a passo (cada dia, antes da postagem da Seção 3):**
 1. Escolha 2 temas de `canal/curtos/banco_temas.md` que não estejam em `canal/curtos/historico.json`, com fórmulas de gancho diferentes entre si e diferentes do último vídeo (`formula_anterior`).
@@ -70,17 +70,17 @@ Agende no Buffer **somente** os posts de HOJE. Nunca agende dias futuros (o plan
 Padrão de edição dos curtos (`motor/curto.py`): vídeo no meio sobre ele mesmo desfocado, legenda grande de uma palavra (já no 1º quadro), soco de zoom nas palavras-chave, cor na palavra-chave, barra de progresso, final com a pergunta "E você?" para gerar comentário.
 
 ## 4. Produção da semana seguinte (somente aos domingos)
-> **MUDANÇA DO DONO (17/12/2026):** a partir da produção do domingo 20/12, NÃO gere partes (`motor/cortes.py`, `motor/vertical.py`, `motor/qa_partes.py`) nem acrescente itens `tiktok`/`facebook` de partes na `agenda.json`. O episódio longo vai só ao YouTube (terça e quinta). TikTok e Facebook recebem apenas os vídeos curtos diários da Seção 3B. Onde esta seção falar de partes, ignore.
+> **MUDANÇA DO DONO (17/12/2026):** a partir da produção do domingo 20/12, NÃO gere partes (`motor/cortes.py`, `motor/vertical.py`, `motor/qa_partes.py`) nem acrescente itens `tiktok`/`facebook` de partes na `agenda.json`. Os episódios longos vão só ao YouTube (segunda, quarta e sexta). TikTok e Facebook recebem apenas os vídeos curtos diários da Seção 3B. Onde esta seção falar de partes, ignore.
 > **Regra de viralização (vale a partir dos episódios gerados no domingo 13/12/2026):** antes de escrever o roteiro, aplique a Seção 4B (retenção) e a Seção 4E (guia de viralização) para título, miniatura, primeiros 30 s, edição, final, descrição e tags. No relatório de domingo, diga quais regras da 4E foram aplicadas em cada episódio novo.
 ### 4.0 Precisa produzir?
-Próxima terça = T. Se `agenda.json` já tem itens com data ≥ T, registre "semana de T já produzida" e pule a Seção 4.
+Próxima segunda = T. Se `agenda.json` já tem itens com data ≥ T, registre "semana de T já produzida" e pule a Seção 4.
 
 ### 4.0b Produção retomável (proteção contra limite de uso)
 - Antes de cada etapa, veja o que já existe e **pule o que já está pronto**: `roteiro.md` → `build/timeline.json` →
   `cenas.js` → `epNN.mp4` → `thumb.png` → `publicacao.json` → `partes/` → itens na agenda.
 - **Ao terminar cada etapa, faça commit e push imediatamente** ("epNN: roteiro pronto", "epNN: vídeo pronto"…).
   Assim, se a sessão parar por limite de uso, nada se perde e a próxima execução (segunda) continua de onde parou.
-- Só acrescente os itens em `agenda.json` quando os 2 episódios e todas as partes estiverem prontos (agenda nunca
+- Só acrescente os itens em `agenda.json` quando os 3 episódios (vídeo, thumb e publicacao.json) estiverem prontos (agenda nunca
   aponta para vídeo inexistente).
 - Economia: leia só o necessário, não repita renders já feitos, use as contact sheets em vez de olhar vídeos.
 
@@ -188,7 +188,7 @@ O render liga o estilo v2 sozinho para `epNN` com NN ≥ 3 (`ESTILO=v1|v2` forç
    - Trilha: automática pela emoção (ver ÁUDIO acima). Use **silêncio** no momento de maior tensão do clímax (`silencios` na cena).
    - Legendas automáticas embaixo; trechos marcados com [ÊNFASE] saem em amarelo.
    - Textos e balões nunca cortados na borda nem cobrindo rostos (confira na contact sheet).
-   - Final de todo episódio: cartão "PRÓXIMO EP." no canto, com o dia (terça/quinta).
+   - Final de todo episódio: cartão "PRÓXIMO EP." no canto, com o dia (segunda/quarta/sexta).
 3. QA antes do render: `motor/r.sh node motor/render.js epNN --quadros t1,t2,…` (16 quadros espalhados; com o cérebro, compare com `cerebro/biblioteca_visual/*.jpg`) — e depois do render `bash cerebro/conferir.sh epNN` (1 quadro por cena) → contact sheet 4x4 a 480x270
    (`motor/r.sh ffmpeg -loglevel error … tile=4x4`). Olhe só a contact sheet; corrija sobreposições e textos cortados.
 4. `motor/r.sh ./motor/produzir.sh epNN` (o próprio script já passa cada etapa pelo RTK) → `episodios/epNN/epNN.mp4`. Confira duração e volume (−14 LUFS ±1).
@@ -250,7 +250,7 @@ Por padrão o render do motor já desenha tudo (v2). A camada HyperFrames troca 
 - 2º ep da semana: `python motor/cortes.py epNN 6 96` (saída completa) e `motor/r.sh python motor/vertical.py epNN <número do ep>`.
 
 ### 4.5 Agenda (acrescente em `agenda.json`, sem mexer nos itens antigos)
-- YouTube: 1º ep na terça T 18:00; 2º ep na quinta T+2 18:00 (`texto` = descrição; `titulo` do publicacao.json).
+- YouTube: 1º ep na segunda T 18:00; 2º ep na quarta T+2 18:00; 3º ep na sexta T+4 18:00 (`texto` = descrição; `titulo` do publicacao.json).
 - Partes conforme a Seção 2. Cada parte gera 2 itens com o MESMO vídeo e textos DIFERENTES, escritos a partir do que
   acontece naquela parte (ver `cortes.json`):
   - tiktok: `titulo` curto e chocante (≤ 70 caracteres) + `texto` com "Parte X/N" e hashtags.
@@ -423,5 +423,5 @@ Detalhes e fontes em `docs/guia_viralizacao.md`. Cada regra tem a confiança da 
 
 ## 6. Relatório curto (no fim de toda execução)
 - Postagem: o que foi agendado hoje (rede, horário) ou "nada para hoje"; erros.
-- Domingo: títulos dos 2 episódios, durações, nº de itens adicionados à agenda; problemas.
-- Domingo (thumbs): a thumb de cada episódio novo é aplicada pela tarefa separada de terça e quinta 18:40 (regra 3.6); no relatório, só diga qual thumb foi aplicada e em qual vídeo (ou o erro).
+- Domingo: títulos dos 3 episódios, durações, nº de itens adicionados à agenda; problemas.
+- Domingo (thumbs): a thumb de cada episódio novo é aplicada pela tarefa separada de segunda, quarta e sexta 18:40 (regra 3.6); no relatório, só diga qual thumb foi aplicada e em qual vídeo (ou o erro).

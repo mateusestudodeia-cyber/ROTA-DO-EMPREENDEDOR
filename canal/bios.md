@@ -3,10 +3,10 @@
 ## Instagram (até 150 caracteres)
 Empreendedorismo contado em histórias 📖
 O Carlos erra, aprende e cresce — e você aprende junto.
-🎬 Episódio novo toda terça e quinta ⬇️
+🎬 Episódio novo toda segunda, quarta e sexta ⬇️
 
 ## TikTok (até 80 caracteres)
-Empreendedorismo em histórias 📖 Episódio novo toda terça e quinta ⬇️
+Empreendedorismo em histórias 📖 Episódio novo toda segunda, quarta e sexta ⬇️
 
 ## Facebook — apresentação (até 101 caracteres)
 Empreendedorismo contado em histórias. Um personagem, decisões reais e erros que ensinam.
@@ -18,7 +18,7 @@ O Carlos foi demitido, jurou nunca mais voltar pra fila de emprego e decidiu emp
 
 Em cada vídeo, um conceito real de negócio, ensinado dentro da história: precificação, margem de lucro, fluxo de caixa, capacidade de produção, vendas, contratação, negociação e muito mais.
 
-🎬 Episódio novo toda terça e quinta.
+🎬 Episódio novo toda segunda, quarta e sexta.
 Se você tem um negócio, quer ter um ou só gosta de uma boa história, se inscreve e acompanha a jornada do Carlos.
 
 Personagens, empresas e valores das histórias são fictícios e ilustrativos.
