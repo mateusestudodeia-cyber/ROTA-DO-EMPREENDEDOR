@@ -26,8 +26,11 @@ export const Mapa: React.FC<{cena: any; p: number; f: number; fps: number; desfo
   const cam = camNo(cena, p);
   const proj = projecao(cam);
   const path = geoPath(proj);
-  const terras = useMemo(() => PAISES, []);
-  const fundo = path({type: 'FeatureCollection', features: terras} as any) || '';
+  const terras = useMemo(() => PAISES.filter((x) => x.properties?.name !== 'Antarctica'), []);
+  // cada país separado: se o d3 inverter um polígono no recorte (pinta o oceano todo), só ele é descartado
+  const LIMITE = 0.2 * Math.pow(2 * Math.PI * proj.scale(), 2);
+  const seguro = (g: any) => { const d = path(g) || ''; return d && path.area(g) < LIMITE ? d : ''; };
+  const fundo = terras.map(seguro).join(' ');
   const grade = path(geoGraticule10()) || '';
 
   const camadas: React.ReactNode[] = [];
@@ -36,7 +39,7 @@ export const Mapa: React.FC<{cena: any; p: number; f: number; fps: number; desfo
   (cena.destaques || []).forEach((d: any, i: number) => {
     const a = fase(p, d.de ?? 0, (d.de ?? 0) + 0.18);
     if (a <= 0) return;
-    const dd = alvo(d).map((x) => path(x) || '').join(' ');
+    const dd = alvo(d).map(seguro).join(' ');
     camadas.push(
       <g key={'d' + i} opacity={a}>
         <path d={dd} fill="none" stroke={d.cor} strokeOpacity={0.28} strokeWidth={14} strokeLinejoin="round" />
