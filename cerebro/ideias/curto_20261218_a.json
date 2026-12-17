@@ -1,0 +1,605 @@
+{
+ "slug": "curto_20261218_a",
+ "titulo": "Testei 3 jeitos de ganhar dinheiro em 3 dias",
+ "personagem": "carlos",
+ "cenario": "cozinha",
+ "formula_anterior": 12,
+ "gancho": {
+  "formula": 15,
+  "opcoes": [
+   {
+    "formula": 15,
+    "texto": "Quanto rende cada jeito de ganhar dinheiro, hora por hora."
+   },
+   {
+    "formula": 12,
+    "texto": "Três jeitos de ganhar dinheiro. Três dias. Trezentos e trinta reais."
+   },
+   {
+    "formula": 21,
+    "texto": "Aposto que você não sabe qual paga mais por hora."
+   }
+  ]
+ },
+ "hud": {
+  "rotulo": "NO BOLSO",
+  "pre": "R$ ",
+  "pontos": [
+   [
+    10,
+    95
+   ],
+   [
+    17,
+    240
+   ],
+   [
+    24,
+    330
+   ]
+  ]
+ },
+ "planos": [
+  {
+   "bloco": "gancho",
+   "tipo": "info",
+   "fala": "Três jeitos de ganhar dinheiro. Três dias. Trezentos e trinta reais.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 330,
+    "pre": "R$ ",
+    "suf": " EM 3 DIAS",
+    "cor": "verd",
+    "icone": "💰"
+   },
+   "cores": {
+    "três": "amar",
+    "trezentos": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "gancho",
+   "tipo": "personagem",
+   "fala": "Um deles paga bem mais por hora.",
+   "expr": "surpreso",
+   "icone": "⏱️",
+   "cores": {
+    "bem": "amar",
+    "hora": "azul"
+   }
+  },
+  {
+   "bloco": "gancho",
+   "tipo": "info",
+   "fala": "Adivinha qual?",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "QUAL PAGA",
+     "MAIS POR HORA?"
+    ]
+   },
+   "cores": {
+    "qual": "amar"
+   }
+  },
+  {
+   "bloco": "promessa",
+   "tipo": "personagem",
+   "fala": "Vem comigo, que a conta vai ser completa.",
+   "expr": "determinado",
+   "cores": {
+    "conta": "azul"
+   }
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "info",
+   "fala": "Dia um: vender brigadeiro no trabalho.",
+   "grafico": {
+    "tipo": "icone",
+    "icone": "🍫",
+    "tam": 340
+   },
+   "cores": {
+    "brigadeiro": "amar"
+   }
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "personagem",
+   "fala": "Chocolate e embalagem custaram vinte e cinco.",
+   "expr": "pensativo",
+   "icone": "🍫",
+   "cores": {
+    "custaram": "verm",
+    "vinte": "amar"
+   }
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "info",
+   "fala": "Vinte e cinco reais de custo.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 25,
+    "pre": "R$ ",
+    "suf": " DE CUSTO",
+    "cor": "verm",
+    "icone": "🧾"
+   },
+   "cores": {
+    "custo": "verm"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "personagem",
+   "fala": "Levei quarenta brigadeiros e vendi tudo.",
+   "expr": "animado",
+   "icone": "🛍️",
+   "cores": {
+    "vendi": "verd",
+    "quarenta": "amar"
+   }
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "info",
+   "fala": "Quarenta a três reais. Cento e vinte.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 120,
+    "pre": "R$ ",
+    "suf": " ENTRARAM",
+    "cor": "verd",
+    "icone": "💵"
+   },
+   "cores": {
+    "cento": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "info",
+   "fala": "Tirando o custo, sobraram noventa e cinco.",
+   "grafico": {
+    "tipo": "anel",
+    "texto": "R$ 95",
+    "sub": "SOBROU",
+    "cor": "verd",
+    "icone": "💰"
+   },
+   "cores": {
+    "sobraram": "verd",
+    "noventa": "amar"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "personagem",
+   "fala": "Foram três horas de trabalho.",
+   "expr": "cansado",
+   "icone": "⏱️",
+   "cores": {
+    "três": "amar",
+    "horas": "azul"
+   }
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "personagem",
+   "fala": "Parece bom? Espera o dia dois.",
+   "expr": "preocupado",
+   "cores": {
+    "dois": "amar"
+   }
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "personagem",
+   "fala": "Dia dois: lavar carro na vizinhança.",
+   "expr": "animado",
+   "icone": "🚗",
+   "cores": {
+    "lavar": "azul",
+    "carro": "amar"
+   }
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "info",
+   "fala": "Quinze reais de sabão e pano.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 15,
+    "pre": "R$ ",
+    "suf": " DE CUSTO",
+    "cor": "verm",
+    "icone": "🧽"
+   },
+   "cores": {
+    "quinze": "amar",
+    "sabão": "verm"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "personagem",
+   "fala": "Lavei quatro carros a quarenta cada.",
+   "expr": "determinado",
+   "icone": "🧽",
+   "cores": {
+    "quatro": "amar",
+    "quarenta": "amar"
+   }
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "info",
+   "fala": "Cento e sessenta reais entraram.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 160,
+    "pre": "R$ ",
+    "suf": " ENTRARAM",
+    "cor": "verd",
+    "icone": "💵"
+   },
+   "cores": {
+    "cento": "verd",
+    "entraram": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "info",
+   "fala": "Menos o custo, sobraram cento e quarenta e cinco.",
+   "grafico": {
+    "tipo": "anel",
+    "texto": "R$ 145",
+    "sub": "SOBROU",
+    "cor": "verd",
+    "icone": "💰"
+   },
+   "cores": {
+    "sobraram": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "personagem",
+   "fala": "Quatro horas, e as costas pediram socorro.",
+   "expr": "exausto",
+   "icone": "⏱️",
+   "cores": {
+    "quatro": "amar",
+    "costas": "verm"
+   }
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "personagem",
+   "fala": "O terceiro dia me surpreendeu.",
+   "expr": "surpreso",
+   "cores": {
+    "terceiro": "amar",
+    "surpreendeu": "azul"
+   }
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "personagem",
+   "fala": "Dia três: revender peças de brechó.",
+   "expr": "animado",
+   "icone": "👕",
+   "cores": {
+    "revender": "azul",
+    "brechó": "amar"
+   }
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "info",
+   "fala": "Sessenta reais pagos nas peças.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 60,
+    "pre": "R$ ",
+    "suf": " DE CUSTO",
+    "cor": "verm",
+    "icone": "🏷️"
+   },
+   "cores": {
+    "sessenta": "amar",
+    "pagos": "verm"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "personagem",
+   "fala": "Postei fotos e vendi cinco por trinta.",
+   "expr": "feliz",
+   "icone": "📱",
+   "cores": {
+    "vendi": "verd",
+    "cinco": "amar",
+    "trinta": "amar"
+   }
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "info",
+   "fala": "Cento e cinquenta reais entraram.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 150,
+    "pre": "R$ ",
+    "suf": " ENTRARAM",
+    "cor": "verd",
+    "icone": "💵"
+   },
+   "cores": {
+    "cento": "verd",
+    "cinquenta": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "info",
+   "fala": "Sobraram noventa reais.",
+   "grafico": {
+    "tipo": "anel",
+    "texto": "R$ 90",
+    "sub": "SOBROU",
+    "cor": "verd",
+    "icone": "💰"
+   },
+   "cores": {
+    "sobraram": "verd",
+    "noventa": "amar"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "personagem",
+   "fala": "E foram só duas horas de trabalho.",
+   "expr": "feliz",
+   "icone": "⏱️",
+   "cores": {
+    "duas": "amar",
+    "horas": "azul"
+   }
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "personagem",
+   "fala": "Mas e se eu somasse tudo isso?",
+   "expr": "surpreso",
+   "cores": {
+    "somasse": "azul"
+   }
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "info",
+   "fala": "Trezentos e trinta reais em três dias.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 330,
+    "pre": "R$ ",
+    "suf": " EM 3 DIAS",
+    "cor": "verd",
+    "icone": "💰"
+   },
+   "cores": {
+    "trezentos": "verd",
+    "três": "amar"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "personagem",
+   "fala": "Agora a conta que todo mundo faz.",
+   "expr": "pensativo",
+   "cores": {
+    "conta": "azul"
+   }
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "info",
+   "fala": "Se eu fizesse isso todo dia.",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "SE EU FIZESSE",
+     "ISSO TODO DIA…"
+    ]
+   },
+   "cores": {
+    "todo": "amar"
+   }
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "info",
+   "fala": "Brigadeiro todo dia: dois mil oitocentos e cinquenta no mês.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 2850,
+    "pre": "R$ ",
+    "suf": " NO MÊS",
+    "cor": "verd",
+    "icone": "🍫"
+   },
+   "cores": {
+    "brigadeiro": "amar",
+    "dois": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "personagem",
+   "fala": "Parece muito, né?",
+   "expr": "animado",
+   "cores": {
+    "muito": "amar"
+   }
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "info",
+   "fala": "Carro todo dia: quatro mil trezentos e cinquenta.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 4350,
+    "pre": "R$ ",
+    "suf": " NO MÊS",
+    "cor": "verd",
+    "icone": "🚗"
+   },
+   "cores": {
+    "carro": "amar",
+    "quatro": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "info",
+   "fala": "Brechó todo dia: dois mil e setecentos.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 2700,
+    "pre": "R$ ",
+    "suf": " NO MÊS",
+    "cor": "verd",
+    "icone": "👕"
+   },
+   "cores": {
+    "brechó": "amar",
+    "dois": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco5",
+   "tipo": "personagem",
+   "fala": "Mas o que importa é o valor da hora.",
+   "expr": "confiante",
+   "cores": {
+    "hora": "azul"
+   }
+  },
+  {
+   "bloco": "bloco5",
+   "tipo": "info",
+   "fala": "Brigadeiro, trinta e dois por hora. Carro, trinta e seis.",
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "REAIS POR HORA",
+    "valores": [
+     32,
+     36,
+     45
+    ],
+    "rotulos": [
+     "BRIGADEIRO",
+     "CARRO",
+     "BRECHÓ"
+    ],
+    "cor": "verd"
+   },
+   "cores": {
+    "brigadeiro": "amar",
+    "carro": "amar"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco5",
+   "tipo": "info",
+   "fala": "O brechó pagou quarenta e cinco por hora.",
+   "grafico": {
+    "tipo": "anel",
+    "texto": "R$ 45",
+    "sub": "POR HORA",
+    "cor": "verd",
+    "icone": "⏱️"
+   },
+   "cores": {
+    "brechó": "amar",
+    "quarenta": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco5",
+   "tipo": "personagem",
+   "fala": "Quem diria? O mais rápido pagou melhor.",
+   "expr": "surpreso",
+   "cores": {
+    "rápido": "azul",
+    "melhor": "verd"
+   }
+  },
+  {
+   "bloco": "bloco5",
+   "tipo": "personagem",
+   "fala": "A conta fecha. O difícil é repetir todo dia.",
+   "expr": "determinado",
+   "cores": {
+    "difícil": "verm",
+    "todo": "amar"
+   }
+  },
+  {
+   "bloco": "chamada",
+   "tipo": "personagem",
+   "fala": "Escolhe um e começa pequeno ainda hoje.",
+   "expr": "confiante",
+   "cores": {
+    "começa": "verd",
+    "hoje": "amar"
+   }
+  },
+  {
+   "bloco": "fecho",
+   "tipo": "info",
+   "fala": "E você? Qual desses você tentaria primeiro?",
+   "grafico": {
+    "tipo": "escolha",
+    "a": "BRIGADEIRO|OU CARRO",
+    "b": "BRECHÓ|ONLINE",
+    "pergunta": "E VOCÊ?"
+   },
+   "cores": {
+    "você": "amar"
+   }
+  }
+ ]
+}

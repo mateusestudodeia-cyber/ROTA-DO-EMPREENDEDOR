@@ -1,16 +1,25 @@
 [
- {
-  "slug": "curto_20261217_a",
-  "tema": "Quanto sobra de verdade numa marmita de 15 reais (custo x preço)",
-  "formula": 15,
-  "data": "2026-12-17",
-  "horario": "12:00"
- },
- {
-  "slug": "curto_20261217_b",
-  "tema": "3 perguntas antes de vender fiado (caixa e prazo)",
-  "formula": 12,
-  "data": "2026-12-17",
-  "horario": "18:00"
- }
+  {
+    "slug": "curto_20261217_a",
+    "tema": "Quanto sobra de verdade numa marmita de 15 reais (custo x preço)",
+    "formula": 15,
+    "data": "2026-12-17",
+    "horario": "12:00"
+  },
+  {
+    "slug": "curto_20261217_b",
+    "tema": "3 perguntas antes de vender fiado (caixa e prazo)",
+    "formula": 12,
+    "data": "2026-12-17",
+    "horario": "18:00"
+  },
+  {
+    "slug": "curto_20261218_a",
+    "tema": "V2: 3 jeitos de ganhar dinheiro em 3 dias (qual paga mais por hora)",
+    "formula": 15,
+    "data": "2026-12-18",
+    "horario": "12:00",
+    "nota_viral": 8,
+    "duracao_s": 92
+  }
 ]
