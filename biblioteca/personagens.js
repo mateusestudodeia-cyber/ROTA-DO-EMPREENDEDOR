@@ -77,6 +77,8 @@ const CORPO=(tipo,bob)=>({
  * figura: desenha um personagem.
  * tipo: carlos|lucia|bia|tiago|marcao|bigode|jairo|rosa|henrique|pai|operario|motoboy
  */
+// enquanto a voz toca, qualquer expressão fala: tampa a boca da expressão e desenha a boca abrindo e fechando (nas pausas volta a boca da expressão)
+const bocaFala=t=>`<ellipse cx="0" cy="34" rx="27" ry="22" fill="${SKIN}"/><ellipse cx="0" cy="32" rx="11" ry="${3+9*Math.abs(Math.sin((t||0)*18))}" fill="${INK}"/>`;
 function figura({tipo='carlos',x=0,y=0,s=1,pose='em_pe',pose2=null,t=0,expr='neutro',piscar=false,espelhar=false,inclinar=0,bob=0,tempo=0,soCabeca=false,objetoMao='',fala=false}={}){
   const a=pose2?mixPose(pose,pose2,t):mixPose(pose,pose,0);
   const sil=tipo==='pai'; const ink=sil?'#3A3A3A':INK;
@@ -90,7 +92,7 @@ function figura({tipo='carlos',x=0,y=0,s=1,pose='em_pe',pose2=null,t=0,expr='neu
     +`<circle cx="${f(lm[0])}" cy="${f(lm[1])}" r="7" fill="${ink}"/><circle cx="${f(rm[0])}" cy="${f(rm[1])}" r="7" fill="${ink}"/>`;
   if(tipo==='bia'||objetoMao==='celular') corpo+=`<rect x="${f(rm[0]-10)}" y="${f(rm[1]-34)}" width="20" height="34" rx="4" fill="${INK}"/><rect x="${f(rm[0]-6)}" y="${f(rm[1]-30)}" width="12" height="24" rx="2" fill="#7EC8F0"/>`;
   if(objetoMao) corpo+=objetoMao==='celular'?'':`<g transform="translate(${f((lm[0]+rm[0])/2)},${f((lm[1]+rm[1])/2)})">${objetoMao}</g>`;
-  const rosto=sil?'':(EXPR[expr]||EXPR.neutro)({piscar,t:tempo,fala});
+  const rosto=sil?'':(EXPR[expr]||EXPR.neutro)({piscar,t:tempo,fala})+((fala&&expr!=='falando'&&!sil)?bocaFala(tempo):'');
   const cab=`<g transform="translate(${hc[0]},${f(hc[1])}) rotate(${inclinar})">${tipo==='henrique'||tipo==='rosa'||tipo==='marcao'||tipo==='operario'||tipo==='motoboy'?'':CAB[tipo]||''}
     <circle r="${R}" fill="${sil?'#3A3A3A':SKIN}" stroke="${ink}" stroke-width="9"/>${rosto}${['henrique','rosa','marcao','operario','motoboy'].includes(tipo)?CAB[tipo]:''}</g>`;
   if(soCabeca) return `<g transform="translate(${x},${y}) scale(${s}) translate(0,${-hc[1]})">${cab}</g>`;

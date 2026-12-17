@@ -20,7 +20,8 @@ function intervalosVoz(arq,off){
   return out;
 }
 const BOCA=[]; // {quem,ini,fim}
-(TL.falas||[]).filter(f=>f.quem).forEach(f=>{const iv=intervalosVoz(f.arquivo,f.ini); if(iv) iv.forEach(([a,b])=>BOCA.push({quem:f.quem,ini:a,fim:b})); else BOCA.push({quem:f.quem,ini:f.ini,fim:f.fim});});
+const NARR=process.env.NARRADOR||null; // vídeos curtos: o próprio Carlos narra (NARRADOR=carlos), então a boca dele acompanha a narração
+(TL.falas||[]).filter(f=>f.quem||NARR).forEach(f=>{const q=f.quem||NARR, iv=intervalosVoz(f.arquivo,f.ini); if(iv) iv.forEach(([a,b])=>BOCA.push({quem:q,ini:a,fim:b})); else BOCA.push({quem:q,ini:f.ini,fim:f.fim});});
 if(TL.intro){const iv=intervalosVoz(TL.intro.arquivo,TL.intro.ini); if(iv) iv.forEach(([a,b])=>BOCA.push({quem:'carlos',ini:a,fim:b})); else BOCA.push({quem:'carlos',ini:TL.intro.ini,fim:TL.intro.fim-0.6});}
 // na apresentação do Carlos a boca é a de falar (fechada nas pausas, aberta na voz), qualquer que seja a expressão da cena
 const exprDe=(q,e,t)=>(TL.intro&&q==='carlos'&&t<TL.intro.fim)?'falando':e;
@@ -36,6 +37,7 @@ const M=require('../biblioteca/movimento'); // curvas bézier do estilo (pico, f
 // CAMADAS=base: o render NÃO desenha textos de destaque, contadores, legenda nem marca. Esses itens vão para a camada de edição (HyperFrames),
 // gerada do MESMO cenas.js por motor/hf_edicao.js. Cada elemento é desenhado em um lugar só (nada em duplicidade).
 const BASE_ONLY=process.env.CAMADAS==='base';
+const SEM_LEG=process.env.SEM_LEGENDA==='1'; // vídeos curtos: a legenda palavra por palavra é desenhada depois, na versão vertical (motor/curto.py)
 // ---------- API de tempo para a planilha ----------
 const porCena={}; TL.falas.forEach(f=>(porCena[f.cena]=porCena[f.cena]||[]).push(f));
 const cenasIds=Object.keys(porCena).map(Number).sort((a,b)=>a-b);
@@ -164,7 +166,7 @@ ${c.fundo3d?'':`<rect width="${W}" height="${H}" fill="${fundo}"/>`}
 ${c.fundoAnimado&&!c.fundo3d?`<g>${S2.gradeAnimada(t,typeof c.fundoAnimado==='object'?c.fundoAnimado:{})}</g>`:''}
 <g ${ftag}><g transform="${tr}"><g transform="translate(${960+sx},${540+sy}) scale(${(cam.s*drift).toFixed(4)}) translate(${-cam.x},${-cam.y})"><g id="ancora">${chao}${itens}</g></g>${fixos}</g></g>
 ${flash?`<rect width="${W}" height="${H}" fill="#fff" opacity="${flash.toFixed(2)}"/>`:''}${preto?`<rect width="${W}" height="${H}" fill="#000" opacity="${preto.toFixed(2)}"/>`:''}
-${BASE_ONLY?'':legenda(t)}${V2&&!BASE_ONLY?S2.marca():''}</svg>`;
+${(BASE_ONLY||SEM_LEG)?'':legenda(t)}${V2&&!BASE_ONLY&&!SEM_LEG?S2.marca():''}</svg>`;
 }
 // Cenário 3D por trás dos personagens 2D (biblioteca/cenario3d.js): c.fundo3d={cena:'cozinha'|'quarto',mov:'dolly'|'pan'|'orbita'|'sobe'|'parado',luz:'dia'|'noite'}.
 function g3d(t){const c=CENAS.find(s=>t>=s.t0&&t<s.t1)||CENAS[CENAS.length-1]; if(!c.fundo3d) return null;

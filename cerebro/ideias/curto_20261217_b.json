@@ -1,0 +1,24 @@
+{
+  "slug": "curto_20261217_b",
+  "titulo": "3 perguntas antes de vender fiado",
+  "personagem": "carlos",
+  "cenario": "cozinha",
+  "formula_anterior": 15,
+  "gancho": {"formula": 12, "opcoes": [
+    {"formula": 12, "texto": "Três perguntas antes de vender fiado."},
+    {"formula": 4, "texto": "O erro de quem vende fiado sem marcar a data."},
+    {"formula": 9, "texto": "Não venda fiado antes de ver isso."}]},
+  "planos": [
+    {"bloco":"gancho","tipo":"personagem","fala":"Três perguntas antes de vender fiado.","expr":"preocupado","icone":"📒","cores":{"três":"amar","fiado":"verm"}},
+    {"bloco":"gancho","tipo":"info","fala":"Fiado é emprestar o seu caixa.","grafico":{"tipo":"frase","linhas":["FIADO É","EMPRESTAR","O SEU CAIXA"]},"cores":{"emprestar":"verm","caixa":"amar"}},
+    {"bloco":"promessa","tipo":"personagem","fala":"Responda as três e você não se enrola.","expr":"determinado","cores":{"três":"amar","enrola":"verm"}},
+    {"bloco":"bloco1","tipo":"info","titulo":"PERGUNTA 1","fala":"Pergunta um: quando essa pessoa vai pagar?","grafico":{"tipo":"calendario","titulo":"DATA PARA PAGAR","dia":10},"cores":{"quando":"azul"}},
+    {"bloco":"bloco1","tipo":"personagem","fala":"Sem data marcada, fiado vira presente.","expr":"pensativo","icone":"🎁","cores":{"presente":"verm","data":"azul"}},
+    {"bloco":"bloco2","tipo":"personagem","fala":"Pergunta dois: se atrasar, o meu caixa aguenta?","expr":"surpreso","cores":{"atrasar":"verm","caixa":"amar"}},
+    {"bloco":"bloco2","tipo":"info","fala":"Quinhentos reais parados são compras que você não faz.","grafico":{"tipo":"contador","de":0,"ate":500,"pre":"R$ ","suf":" PRESOS","icone":"🔒","cor":"verm"},"cores":{"quinhentos":"amar","parados":"verm"},"ficcao":true},
+    {"bloco":"bloco3","tipo":"info","titulo":"PERGUNTA 3","fala":"Pergunta três: eu venderia de novo pra essa pessoa?","grafico":{"tipo":"comparacao","a":"🙂","b":"😬","rotA":"PAGA EM DIA","rotB":"SEMPRE ATRASA"},"cores":{"venderia":"azul"}},
+    {"bloco":"bloco3","tipo":"personagem","fala":"Se a resposta for não, venda só à vista.","expr":"confiante","cores":{"não":"verm","vista":"verd"}},
+    {"bloco":"chamada","tipo":"personagem","fala":"Salva esse vídeo pra lembrar na hora da venda.","expr":"animado","icone":"🔖","cores":{"salva":"verd"}},
+    {"bloco":"fecho","tipo":"info","fala":"E você? Vende fiado ou só à vista?","grafico":{"tipo":"escolha","a":"VENDE|FIADO","b":"SÓ|À VISTA","pergunta":"E VOCÊ?"},"cores":{"você":"amar"}}
+  ]
+}

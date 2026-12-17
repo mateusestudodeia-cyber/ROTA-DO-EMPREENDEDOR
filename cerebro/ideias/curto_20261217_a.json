@@ -1,0 +1,25 @@
+{
+  "slug": "curto_20261217_a",
+  "titulo": "Quanto sobra de verdade numa marmita de 15 reais",
+  "personagem": "carlos",
+  "cenario": "cozinha",
+  "gancho": {"formula": 15, "opcoes": [
+    {"formula": 15, "texto": "Quanto sobra de verdade numa marmita de quinze reais."},
+    {"formula": 4, "texto": "O erro que faz quem vende marmita trabalhar de graça."},
+    {"formula": 10, "texto": "O motivo real de o dinheiro da marmita sumir."}]},
+  "planos": [
+    {"bloco":"gancho","tipo":"personagem","fala":"Marmita de quinze reais. Quanto sobra de verdade?","expr":"preocupado","icone":"🍱","cores":{"quinze":"amar","sobra":"verm"}},
+    {"bloco":"gancho","tipo":"info","fala":"Quinze reais é o preço, não o lucro.","grafico":{"tipo":"etiqueta","texto":"R$ 15"},"cores":{"preço":"azul","lucro":"verd"},"ficcao":true},
+    {"bloco":"promessa","tipo":"personagem","fala":"Em trinta segundos você faz essa conta.","expr":"determinado","cores":{"trinta":"amar","conta":"azul"}},
+    {"bloco":"bloco1","tipo":"info","titulo":"MISSÃO 1","fala":"Missão um: somar o custo de verdade.","grafico":{"tipo":"checklist","titulo":"O QUE ENTRA NA MARMITA","itens":["COMIDA","EMBALAGEM","GÁS","ENTREGA"]},"cores":{"custo":"verm"}},
+    {"bloco":"bloco1","tipo":"personagem","fala":"Comida, embalagem, gás e a entrega.","expr":"pensativo","icone":"🛵","cores":{"entrega":"azul"}},
+    {"bloco":"bloco1","tipo":"info","fala":"Digamos que isso dê treze reais.","grafico":{"tipo":"contador","de":0,"ate":13,"pre":"R$ ","suf":" DE CUSTO","icone":"🧾","cor":"verm"},"cores":{"treze":"amar"},"ficcao":true},
+    {"bloco":"bloco2","tipo":"personagem","fala":"Só que ninguém para pra fazer essa subtração.","expr":"surpreso","cores":{"subtração":"verm"}},
+    {"bloco":"bloco2","tipo":"info","fala":"Quinze menos treze. Sobram dois reais.","grafico":{"tipo":"anel","texto":"R$ 2","sub":"SOBRAM","icone":"💰","cor":"verm"},"cores":{"dois":"verm"},"ficcao":true},
+    {"bloco":"bloco2","tipo":"personagem","fala":"Dois reais pra pagar o seu próprio trabalho.","expr":"exausto","luz":"noite","cores":{"trabalho":"verm"}},
+    {"bloco":"bloco3","tipo":"personagem","fala":"Mas e se o preço subir só dois reais?","expr":"animado","icone":"📈","cores":{"subir":"verd"}},
+    {"bloco":"bloco3","tipo":"info","fala":"A sobra de dois vira quatro. Ela dobra.","grafico":{"tipo":"contador","de":2,"ate":4,"pre":"R$ ","suf":" DE SOBRA","icone":"💰","cor":"verd"},"cores":{"dobra":"verd","quatro":"verd"},"ficcao":true},
+    {"bloco":"chamada","tipo":"personagem","fala":"Antes de baixar o preço, faça essa conta.","expr":"confiante","cores":{"conta":"azul"}},
+    {"bloco":"fecho","tipo":"info","fala":"E você? Sobe o preço ou vende mais barato?","grafico":{"tipo":"escolha","a":"SOBE|O PREÇO","b":"VENDE|MAIS BARATO","pergunta":"E VOCÊ?"},"cores":{"você":"amar"}}
+  ]
+}

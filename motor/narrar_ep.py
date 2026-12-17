@@ -24,6 +24,7 @@ if V2 and not FABER:
     if _R=='acelerado': PAUSA={'CURTA':.3,'LONGA':.5,'DRAMÁTICA':.9}; GAP_CENA=.35; VEL_BASE=1.08
     else: PAUSA={'CURTA':.35,'LONGA':.6,'DRAMÁTICA':1.0}; GAP_CENA=.45; VEL_BASE=0.9
     print(f'ritmo v2 {_R}: velocidade {VEL_BASE}, pausas curta/longa/dramática {PAUSA["CURTA"]}/{PAUSA["LONGA"]}/{PAUSA["DRAMÁTICA"]}')
+if os.environ.get('VEL'): VEL_BASE=float(os.environ['VEL'])  # vídeos curtos: velocidade base explícita
 if os.environ.get('GAP_CENA'): GAP_CENA=float(os.environ['GAP_CENA'])  # cérebro do estilo: cortes secos, quase sem respiro entre planos
 PIPER_MODELOS={'faber':'pt_BR-faber-medium','cadu':'pt_BR-cadu-medium','jeff':'pt_BR-jeff-medium'}
 if VOZ in PIPER_MODELOS:
