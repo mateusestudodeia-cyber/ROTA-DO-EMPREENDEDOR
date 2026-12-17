@@ -54,3 +54,22 @@ Regras (valem mais aqui, porque o tema é dinheiro):
 40. Vender café na rua ou no evento: a conta do copo
 41. Pet shop de bairro: banho e tosa, quantos por dia fecham o aluguel
 42. Trabalhar de entregador: o ganho depois de combustível e manutenção
+
+## EXPLICA e MOTIVA (dono, 17/12/2026): entender o dinheiro e ter coragem de agir
+Dois formatos além da "Conta da Ideia". Tom: direto e animador, sempre com UMA ação pequena para fazer hoje. Motivar é dar o primeiro passo concreto, nunca prometer resultado ("você vai ficar rico" é proibido).
+- **EXPLICA (conceito em 25 s):** uma palavra de dinheiro/negócio explicada com exemplo de padaria ou marmita.
+- **MOTIVA (atitude + passo):** uma crença que trava ("não tenho capital") + a virada + o passo de hoje.
+51. Lucro, faturamento e margem: a diferença em 25 segundos (explica)
+52. O que é capital de giro, com exemplo de feira (explica)
+53. Juros compostos: por que o tempo trabalha a seu favor ou contra (explica, conta com números de exemplo)
+54. Renda ativa x renda passiva: o que é de verdade (explica, sem promessa)
+55. Custo fixo x custo variável (explica)
+56. MEI: o que é e para quem serve (explica; só com fonte oficial: gov.br, conferir antes)
+57. "Não tenho dinheiro para começar": o que dá para vender com R$ 100 (motiva, com conta de exemplo)
+58. O primeiro cliente: como conseguir o seu sem aparecer (motiva, passo do dia)
+59. Medo de vender: 3 frases que tiram a vergonha (motiva)
+60. Quem começa pequeno e anota tudo cresce: o hábito do caderno (motiva)
+61. Errar barato: teste a ideia com 5 pessoas antes de gastar (motiva + passo)
+62. Você não precisa de ideia nova: melhore uma que já existe no seu bairro (motiva)
+63. Constância: 1 venda por dia em 30 dias (motiva, conta de exemplo)
+64. Separar dinheiro pessoal do dinheiro do negócio: o primeiro passo (explica + passo)
