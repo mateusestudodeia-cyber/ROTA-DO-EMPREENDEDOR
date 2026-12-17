@@ -33,3 +33,24 @@ Gancho: fórmulas 4, 8, 9, 10, 12, 13, 14, 15 e 21 de `canal/ganchos.md` (as mai
 28. Quando dizer não a um pedido que dá prejuízo
 29. Capital de giro: por que o lucro não paga a conta de amanhã
 30. Fechar o dia: 5 minutos que mostram o rumo do negócio
+
+## SÉRIE "A CONTA DA IDEIA" (dono, 17/12/2026): ideias de ganhar dinheiro que as pessoas querem ver
+Formato: o Carlos pega UMA ideia de renda que o público procura e faz a conta na tela: quanto custa, quanto cobra, quantas vendas por dia fecham o mês, onde a ideia quebra. Gancho com a pergunta que a pessoa faz ("Dá pra tirar R$ 3.000 por mês com X?") e veredito claro no fim ("dá, se… / não dá, porque…").
+Regras (valem mais aqui, porque o tema é dinheiro):
+- É SIMULAÇÃO com números de exemplo, nunca "eu testei e ganhei". Nada de resultado real inventado, nem de pessoa real, nem de renda garantida. O vídeo mostra o aviso "Números de exemplo, não é garantia de ganho" (o motor `curto.py` põe sozinho quando o plano tem `ficcao:true`).
+- Todo plano com número leva `"ficcao":true`. A conta tem que bater (some e confira antes de gravar). Mostre também o PIOR caso e o que pode dar errado.
+- Sem as promessas barradas pelo validador: "renda extra", "dinheiro fácil", "sem esforço", "garantido", "fique rico". Prefira "sobrar", "tirar", "fechar a conta".
+- Teste de ideia = teste de CONTA (sensibilidade): "e se vender 30% menos?", "e se o fornecedor subir R$ 2?". Teste real com dinheiro de verdade só se o dono fizer e mandar os números.
+
+31. Vender marmita: quantas por dia para sobrar R$ 3.000 no mês
+32. Doce no trabalho: brigadeiro a R$ 3, quanto sobra em 100 unidades
+33. Lavar carro em casa: quanto cobrar para valer a hora
+34. Revender roupa de brechó: a margem real depois do tempo e do frete
+35. Freelance: quanto cobrar por hora para não trabalhar de graça
+36. Vender no Instagram com anúncio: a conta do custo por venda
+37. Dropshipping: frete, taxa da plataforma e anúncio comem quanto?
+38. Aluguel de equipamento (furadeira, caixa de som): em quantos meses se paga
+39. Aulas particulares: 10 alunos a R$ 80, e se 3 saírem?
+40. Vender café na rua ou no evento: a conta do copo
+41. Pet shop de bairro: banho e tosa, quantos por dia fecham o aluguel
+42. Trabalhar de entregador: o ganho depois de combustível e manutenção

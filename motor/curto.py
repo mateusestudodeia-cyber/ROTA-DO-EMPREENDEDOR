@@ -75,6 +75,8 @@ pulsos = sorted(set([round(palavras[0][1], 2)] + pulsos))
 P = '+'.join(f"if(between(t,{a},{a + 0.22}),0.07*(1-(t-{a})/0.22),0)" for a in pulsos) or '0'
 dt = [f"drawtext=fontfile={FONT}:text='{esc(w)}':fontcolor={c}:fontsize=150:borderw=12:bordercolor=black"
       f":x=(w-text_w)/2:y=1500:enable='between(t,{a},{b})'" for w, a, b, c in palavras]
+if any(p.get('ficcao') for p in PL):  # números de exemplo: aviso na tela (simulação, não promessa de ganho)
+    dt.append(f"drawtext=fontfile={FONT}:text='SIMULAÇÃO COM NÚMEROS DE EXEMPLO · NÃO É GARANTIA DE GANHO':fontcolor=white@0.85:fontsize=25:borderw=3:bordercolor=black:x=(w-text_w)/2:y=1735")
 dt.append(f"drawtext=fontfile={FONT}:text='ROTA DO EMPREENDEDOR':fontcolor=0xF8D008:fontsize=52:borderw=6:bordercolor=black:x=(w-text_w)/2:y=170")
 # cartão ESCOLHA ocupa a largura toda: nele o quadro entra inteiro (sem cortar as laterais)
 esc_ini = next((TL['falas'][i]['ini'] for i, p in enumerate(PL) if (p.get('grafico') or {}).get('tipo') == 'escolha' and i < len(TL['falas'])), DUR + 1)
