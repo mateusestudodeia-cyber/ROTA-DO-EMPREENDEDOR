@@ -68,6 +68,11 @@ for k, (w, a, b, c) in enumerate(eventos):
     fim = eventos[k + 1][1] if k + 1 < len(eventos) and eventos[k + 1][1] - b < 0.6 else b + 0.05
     palavras.append((w, a, max(fim, a + 0.08), c))
 
+palavras[0] = (palavras[0][0], 0.0, palavras[0][2], palavras[0][3])  # 1º quadro já tem texto (sem som, o gancho aparece de cara)
+# punch-in: o quadro "bate" 7 por cento para dentro no começo de cada palavra-chave colorida e da 1ª palavra (micro-surpresa a cada poucos segundos)
+pulsos = [a for (w, a, b, c) in palavras if c != '0xFFFFFF'][:24]
+pulsos = sorted(set([round(palavras[0][1], 2)] + pulsos))
+P = '+'.join(f"if(between(t,{a},{a + 0.22}),0.07*(1-(t-{a})/0.22),0)" for a in pulsos) or '0'
 dt = [f"drawtext=fontfile={FONT}:text='{esc(w)}':fontcolor={c}:fontsize=150:borderw=12:bordercolor=black"
       f":x=(w-text_w)/2:y=1500:enable='between(t,{a},{b})'" for w, a, b, c in palavras]
 dt.append(f"drawtext=fontfile={FONT}:text='ROTA DO EMPREENDEDOR':fontcolor=0xF8D008:fontsize=52:borderw=6:bordercolor=black:x=(w-text_w)/2:y=170")
@@ -75,9 +80,9 @@ dt.append(f"drawtext=fontfile={FONT}:text='ROTA DO EMPREENDEDOR':fontcolor=0xF8D
 esc_ini = next((TL['falas'][i]['ini'] for i, p in enumerate(PL) if (p.get('grafico') or {}).get('tipo') == 'escolha' and i < len(TL['falas'])), DUR + 1)
 fc = (f"[0:v]split=3[a][b][c];"
       f"[a]scale=-2:1920,crop=1080:1920,boxblur=40:6,eq=brightness=-0.28[bg];"
-      f"[b]crop=1560:1080:180:0,scale=1080:748[fg];"
+      f"[b]crop=1560:1080:180:0,scale=w='1080*(1+{P})':h='748*(1+{P})':eval=frame[fg];"
       f"[c]scale=1080:608[fe];"
-      f"[bg][fg]overlay=0:390:enable='lt(t,{esc_ini})'[v0];[v0][fe]overlay=0:500:enable='gte(t,{esc_ini})'[v1];"
+      f"[bg][fg]overlay=x='(W-w)/2':y='390+(748-h)/2':enable='lt(t,{esc_ini})'[v0];[v0][fe]overlay=0:500:enable='gte(t,{esc_ini})'[v1];"
       f"color=c=white@0.9:s=1080x14:d={DUR}[bar];[v1][bar]overlay=x='-1080+1080*t/{DUR}':y=1840[v2];"
       f"[v2]" + ",".join(dt) + "[v]")
 fs = f'{B}/build/curto_fc.txt'
