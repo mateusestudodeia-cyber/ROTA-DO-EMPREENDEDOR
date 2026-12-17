@@ -57,6 +57,7 @@ Agende no Buffer **somente** os posts de HOJE. Nunca agende dias futuros (o plan
 ## 3B. Vídeos curtos diários para TikTok e Facebook (DONO, 17/12/2026) — substitui as "partes" dos episódios longos
 
 > **Padrão aprovado pelo dono (17/12/2026):** vídeo-modelo `curto_20261218_a` (92 s, 40 planos, placar NO BOLSO, zoom contínuo em todo plano, soco de zoom nas palavras-chave, clarão e tremida nas revelações, pop a cada corte). Todo curto diário segue esse padrão: mínimo 90 s, nada parado.
+> **Dissecação dos curtos:** antes de produzir, ler `docs/dissecao_curtos.md` (mudança visual a cada ~2 s, Carlos reage, final com recompensa).
 **Regra do dono:** TikTok e Facebook NÃO recebem mais partes cortadas dos episódios longos. Recebem **vídeos curtos feitos só para o formato curto**, com roteiro, gancho e edição próprios: **2 por dia, um às 12:00 e outro às 18:00, cada um postado no TikTok e no Facebook (Reels)**, todos os dias, gerados e postados na rotina das 07:41. O YouTube continua só com os episódios longos (segunda, quarta e sexta).
 **Interruptor de segurança:** esta seção só roda se existir o arquivo `canal/curtos/ATIVO` (criado pelo dono ao aprovar os testes). Sem ele, registre "curtos desligados" no relatório e siga o resto.
 **Passo a passo (cada dia, antes da postagem da Seção 3):**
