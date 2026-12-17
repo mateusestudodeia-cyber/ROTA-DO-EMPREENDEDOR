@@ -1,0 +1,520 @@
+{
+ "slug": "curto_20261218_b",
+ "titulo": "R$ 100 sobraram do salário: o caminho que faz render",
+ "personagem": "carlos",
+ "cenario": "cozinha",
+ "formula_anterior": 15,
+ "gancho": {
+  "formula": 21,
+  "opcoes": [
+   {
+    "formula": 21,
+    "texto": "Aposto que você nunca pensou em como fazer cem reais render."
+   },
+   {
+    "formula": 12,
+    "texto": "Cem reais. Era só o que sobrava do meu salário."
+   },
+   {
+    "formula": 15,
+    "texto": "Um caminho que faz o dinheiro render, passo a passo."
+   }
+  ]
+ },
+ "hud": {
+  "rotulo": "NO BOLSO",
+  "pre": "R$ ",
+  "pontos": [
+   [
+    11,
+    60
+   ],
+   [
+    18,
+    220
+   ]
+  ]
+ },
+ "planos": [
+  {
+   "bloco": "gancho",
+   "tipo": "info",
+   "fala": "Cem reais. Era só o que sobrava do meu salário.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 100,
+    "pre": "R$ ",
+    "suf": " SOBRARAM",
+    "cor": "verd",
+    "icone": "💰"
+   },
+   "cores": {
+    "cem": "verd",
+    "sobrava": "amar"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "gancho",
+   "tipo": "personagem",
+   "fala": "Mas achei um caminho que faz esse dinheiro render.",
+   "expr": "surpreso",
+   "cores": {
+    "caminho": "amar",
+    "render": "verd"
+   }
+  },
+  {
+   "bloco": "gancho",
+   "tipo": "info",
+   "fala": "Aposto que você nunca pensou nisso.",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "O CAMINHO QUE",
+     "QUASE NINGUÉM VÊ"
+    ]
+   },
+   "cores": {
+    "aposto": "amar"
+   }
+  },
+  {
+   "bloco": "promessa",
+   "tipo": "personagem",
+   "fala": "Vem comigo ver as contas, passo a passo.",
+   "expr": "determinado",
+   "cores": {
+    "contas": "azul"
+   }
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "info",
+   "fala": "Salário de dois mil. Depois das contas, sobraram cem.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 2000,
+    "pre": "R$ ",
+    "suf": " DE SALÁRIO",
+    "cor": "amar",
+    "icone": "💼"
+   },
+   "cores": {
+    "dois": "amar",
+    "cem": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "info",
+   "fala": "Aluguel, mercado e luz levaram quase tudo.",
+   "grafico": {
+    "tipo": "anel",
+    "texto": "R$ 100",
+    "sub": "SOBROU",
+    "cor": "verm",
+    "icone": "😬"
+   },
+   "cores": {
+    "aluguel": "amar",
+    "tudo": "verm"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "personagem",
+   "fala": "Guardando tudo, eu levaria um ano para juntar mil e duzentos.",
+   "expr": "cansado",
+   "cores": {
+    "ano": "amar",
+    "mil": "verd"
+   },
+   "icone": "⏱️"
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "personagem",
+   "fala": "Tinha que existir outro caminho além de só guardar.",
+   "expr": "preocupado",
+   "cores": {
+    "outro": "amar",
+    "caminho": "azul"
+   }
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "personagem",
+   "fala": "Primeiro caminho: comprar produto e revender.",
+   "expr": "determinado",
+   "cores": {
+    "primeiro": "amar",
+    "revender": "azul"
+   }
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "info",
+   "fala": "Gastei cem em camisetas. Revendi tudo por cento e sessenta.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 160,
+    "pre": "R$ ",
+    "suf": " VENDIDO",
+    "cor": "verd",
+    "icone": "👕"
+   },
+   "cores": {
+    "cem": "amar",
+    "sessenta": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "info",
+   "fala": "Lucro de sessenta reais. Mas levou quinze dias.",
+   "grafico": {
+    "tipo": "anel",
+    "texto": "R$ 60",
+    "sub": "LUCRO",
+    "cor": "verd",
+    "icone": "📦"
+   },
+   "cores": {
+    "sessenta": "verd",
+    "quinze": "verm"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "personagem",
+   "fala": "Quatro reais por dia. Produto prende seu dinheiro no estoque.",
+   "expr": "cansado",
+   "cores": {
+    "quatro": "verm",
+    "estoque": "amar"
+   }
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "personagem",
+   "fala": "Aí veio a ideia: vender algo que eu já sei fazer.",
+   "expr": "surpreso",
+   "cores": {
+    "ideia": "amar",
+    "sei": "verd"
+   },
+   "icone": "💡"
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "info",
+   "fala": "Serviço não tem estoque. O custo é só o seu tempo.",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "SERVIÇO",
+     "NÃO TEM ESTOQUE"
+    ]
+   },
+   "cores": {
+    "serviço": "verd",
+    "estoque": "amar"
+   }
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "personagem",
+   "fala": "Eu sei montar planilha. Ofereci para três lojas do bairro.",
+   "expr": "confiante",
+   "cores": {
+    "planilha": "azul",
+    "três": "amar"
+   }
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "info",
+   "fala": "Cobrei oitenta reais. Duas lojas toparam.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 160,
+    "pre": "R$ ",
+    "suf": " ENTRARAM",
+    "cor": "verd",
+    "icone": "💵"
+   },
+   "cores": {
+    "oitenta": "amar",
+    "duas": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "info",
+   "fala": "Custo zero. Os cento e sessenta ficaram inteiros.",
+   "grafico": {
+    "tipo": "anel",
+    "texto": "R$ 160",
+    "sub": "SOBROU",
+    "cor": "verd",
+    "icone": "💰"
+   },
+   "cores": {
+    "zero": "amar",
+    "sessenta": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "personagem",
+   "fala": "Duas tardes de trabalho. Mais que quinze dias de revenda.",
+   "expr": "surpreso",
+   "cores": {
+    "duas": "amar",
+    "quinze": "verm"
+   }
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "info",
+   "fala": "Revenda, quatro reais por dia. Serviço, oitenta por tarde.",
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "REAIS POR DIA DE TRABALHO",
+    "valores": [
+     4,
+     80
+    ],
+    "rotulos": [
+     "REVENDA",
+     "SERVIÇO"
+    ],
+    "cor": "verd"
+   },
+   "cores": {
+    "quatro": "verm",
+    "oitenta": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "personagem",
+   "fala": "Agora a conta que ninguém faz: e se eu repetisse?",
+   "expr": "determinado",
+   "cores": {
+    "conta": "azul",
+    "repetisse": "amar"
+   }
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "info",
+   "fala": "Duas tardes por semana, oito por mês. Seiscentos e quarenta.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 640,
+    "pre": "R$ ",
+    "suf": " NO MÊS",
+    "cor": "verd",
+    "icone": "📅"
+   },
+   "cores": {
+    "oito": "amar",
+    "seiscentos": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "info",
+   "fala": "Quase um terço do meu salário, só com duas tardes.",
+   "grafico": {
+    "tipo": "anel",
+    "texto": "1/3",
+    "sub": "DO SALÁRIO",
+    "cor": "amar",
+    "icone": "💼"
+   },
+   "cores": {
+    "terço": "verd",
+    "salário": "amar"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "personagem",
+   "fala": "O difícil é achar cliente. Então eu fui atrás.",
+   "expr": "preocupado",
+   "cores": {
+    "difícil": "verm",
+    "cliente": "amar"
+   }
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "info",
+   "fala": "Passo um: escolha algo que você já sabe fazer.",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "PASSO 1:",
+     "ESCOLHA O QUE VOCÊ SABE"
+    ]
+   },
+   "cores": {
+    "um": "amar",
+    "sabe": "verd"
+   }
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "info",
+   "fala": "Passo dois: ofereça para três pessoas por perto.",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "PASSO 2:",
+     "OFEREÇA PARA 3 PESSOAS"
+    ]
+   },
+   "cores": {
+    "dois": "amar",
+    "três": "verd"
+   }
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "info",
+   "fala": "Passo três: cobre e peça indicação a cada cliente.",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "PASSO 3:",
+     "COBRE E PEÇA INDICAÇÃO"
+    ]
+   },
+   "cores": {
+    "três": "amar",
+    "indicação": "verd"
+   }
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "personagem",
+   "fala": "Quem vende o que sabe nunca começa do zero.",
+   "expr": "confiante",
+   "cores": {
+    "sabe": "verd",
+    "zero": "amar"
+   }
+  },
+  {
+   "bloco": "bloco5",
+   "tipo": "personagem",
+   "fala": "Com o dinheiro, estudei uma habilidade que paga mais.",
+   "expr": "determinado",
+   "cores": {
+    "estudei": "azul",
+    "mais": "verd"
+   },
+   "icone": "📚"
+  },
+  {
+   "bloco": "bloco5",
+   "tipo": "info",
+   "fala": "Planilha, oitenta reais. Site simples, trezentos. Cada nível paga mais.",
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "VALOR POR TRABALHO",
+    "valores": [
+     80,
+     300
+    ],
+    "rotulos": [
+     "PLANILHA",
+     "SITE SIMPLES"
+    ],
+    "cor": "verd"
+   },
+   "cores": {
+    "oitenta": "amar",
+    "trezentos": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco5",
+   "tipo": "personagem",
+   "fala": "Percebe? O dinheiro não veio do salário. Veio da habilidade.",
+   "expr": "surpreso",
+   "cores": {
+    "habilidade": "verd",
+    "salário": "amar"
+   }
+  },
+  {
+   "bloco": "bloco5",
+   "tipo": "info",
+   "fala": "Habilidade se repete. Estoque acaba.",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "HABILIDADE SE REPETE",
+     "ESTOQUE ACABA"
+    ]
+   },
+   "cores": {
+    "habilidade": "verd",
+    "acaba": "verm"
+   }
+  },
+  {
+   "bloco": "bloco5",
+   "tipo": "personagem",
+   "fala": "Revenda ajuda a começar. Serviço ajuda a crescer.",
+   "expr": "confiante",
+   "cores": {
+    "revenda": "amar",
+    "crescer": "verd"
+   }
+  },
+  {
+   "bloco": "chamada",
+   "tipo": "personagem",
+   "fala": "Escolhe uma coisa que você sabe e oferece hoje.",
+   "expr": "confiante",
+   "cores": {
+    "escolhe": "verd",
+    "hoje": "amar"
+   }
+  },
+  {
+   "bloco": "fecho",
+   "tipo": "info",
+   "fala": "E você? O que sabe fazer que alguém pagaria?",
+   "grafico": {
+    "tipo": "escolha",
+    "a": "REVENDER|PRODUTO",
+    "b": "VENDER|SERVIÇO",
+    "pergunta": "E VOCÊ?"
+   },
+   "cores": {
+    "você": "amar"
+   }
+  }
+ ]
+}

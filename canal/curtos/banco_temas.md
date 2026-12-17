@@ -13,6 +13,8 @@ Pedido do dono: temas virais, muito bem pensados. Ninguém garante viralizar; o 
 8) Cabe numa frase de 6 palavras na tela e no título?
 **Medir:** quando o Buffer liberar métricas, registre em `canal/curtos/historico.json` a nota do tema e o resultado (conclusão e tempo médio); repita o que subir, corte o que não subir.
 
+**Formato HISTÓRIA+ENSINA (pedido do dono, 18/12):** o Carlos VIVE uma situação com número real (salário, sobra, tentativa), a história avança por "mas → então" (um problema leva ao próximo), e no meio mostra OUTRO CAMINHO de ganhar/crescer, comparado em números com o primeiro; fecha com 3 passos e pergunta. Modelo: `curto_20261218_b`. Fontes (blogs, não prova): história + virada + final satisfatório se repetem nas análises de Shorts.
+
 ## Fila (cada tema já vem com o gancho e o formato; o Carlos é o personagem; contas conferidas)
 V1. **R$ 100 em 24 horas: o que dá pra fazer?** (desafio, 3 rodadas, placar no bolso; revelação: qual rodada rendeu mais) — 8/8
 V2. **3 jeitos de ganhar dinheiro em 3 dias: qual paga mais por hora?** (comparação com virada; vídeo-modelo `curto_20261218_a`) — 8/8
