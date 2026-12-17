@@ -1,0 +1,365 @@
+{
+  "slug": "001_saia_da_fila",
+  "titulo_post": "Ser diferente não é problema. É o seu maior atalho.",
+  "voz": "pm_alex",
+  "velocidade": 1.0,
+  "folga": 0.38,
+  "trilha": "ref_tdah",
+  "fontes": [
+    "Silvio Santos começou como camelô no Rio vendendo capas para título de eleitor (biografias e reportagens: g1, Folha, Memória Globo)"
+  ],
+  "beats": [
+    {
+      "fala": "Ser diferente não é problema. É o seu maior atalho.",
+      "titulo": "SER DIFERENTE NÃO É PROBLEMA.\nÉ O SEU MAIOR ATALHO.",
+      "rotulo": "ATALHO",
+      "cena": {
+        "tipo": "multidao",
+        "cam": [
+          [
+            0,
+            1.6,
+            9
+          ],
+          [
+            0,
+            1.5,
+            7.2
+          ]
+        ],
+        "alvo": [
+          0,
+          1.2,
+          0
+        ]
+      }
+    },
+    {
+      "fala": "Desde cedo te mandaram entrar na fila: estuda, arruma emprego, paga boleto e espera.",
+      "rotulo": "ENTRA NA FILA",
+      "cena": {
+        "tipo": "fila",
+        "cam": [
+          [
+            6,
+            3,
+            8
+          ],
+          [
+            4,
+            2.4,
+            5
+          ]
+        ],
+        "alvo": [
+          0,
+          1,
+          -4
+        ],
+        "sai": false
+      }
+    },
+    {
+      "fala": "Todo mundo andando na mesma direção.",
+      "rotulo": "MESMA DIREÇÃO",
+      "cena": {
+        "tipo": "multidao",
+        "andando": true,
+        "cam": [
+          [
+            0,
+            9,
+            10
+          ],
+          [
+            0,
+            7,
+            6
+          ]
+        ],
+        "alvo": [
+          0,
+          0,
+          -2
+        ]
+      }
+    },
+    {
+      "fala": "Só que a fila anda devagar. E termina sempre no mesmo lugar.",
+      "rotulo": "MESMO LUGAR",
+      "cena": {
+        "tipo": "fila",
+        "cam": [
+          [
+            0,
+            1.4,
+            6
+          ],
+          [
+            0,
+            1.6,
+            2
+          ]
+        ],
+        "alvo": [
+          0,
+          1.2,
+          -20
+        ],
+        "sai": false,
+        "parede": true
+      }
+    },
+    {
+      "fala": "Na fila, você é número. Fora dela, você é nome.",
+      "rotulo": "NÚMERO × NOME",
+      "cena": {
+        "tipo": "divisao",
+        "cam": [
+          [
+            0,
+            4,
+            13
+          ],
+          [
+            0,
+            3.5,
+            11
+          ]
+        ],
+        "alvo": [
+          0,
+          1,
+          0
+        ],
+        "rotulos3d": [
+          "NÚMERO",
+          "NOME"
+        ]
+      }
+    },
+    {
+      "fala": "Enquanto a maioria passa a noite rolando a tela, você aprende uma habilidade que paga.",
+      "rotulo": "HABILIDADE QUE PAGA",
+      "cena": {
+        "tipo": "foco",
+        "objeto": "livro",
+        "cam": [
+          [
+            3,
+            2,
+            6
+          ],
+          [
+            1.5,
+            1.6,
+            4
+          ]
+        ],
+        "alvo": [
+          0,
+          1.3,
+          0
+        ]
+      }
+    },
+    {
+      "fala": "Eles compram pra parecer rico. Você guarda pra ficar rico.",
+      "rotulo": "PARECER × FICAR",
+      "cena": {
+        "tipo": "moedas",
+        "cam": [
+          [
+            0,
+            2.5,
+            8
+          ],
+          [
+            0,
+            2.2,
+            5.5
+          ]
+        ],
+        "alvo": [
+          0,
+          1.4,
+          0
+        ]
+      }
+    },
+    {
+      "fala": "Um cara comum troca hora por dinheiro. Você faz o dinheiro trabalhar por você.",
+      "rotulo": "DINHEIRO TRABALHANDO",
+      "cena": {
+        "tipo": "moedas",
+        "crescer": true,
+        "cam": [
+          [
+            -5,
+            1,
+            7
+          ],
+          [
+            -3,
+            3,
+            6
+          ]
+        ],
+        "alvo": [
+          0,
+          1.8,
+          0
+        ]
+      }
+    },
+    {
+      "fala": "O Silvio Santos começou como camelô, vendendo capinha de título de eleitor na rua.",
+      "rotulo": "COMEÇOU NA RUA",
+      "cena": {
+        "tipo": "torre",
+        "cam": [
+          [
+            4,
+            1.5,
+            7
+          ],
+          [
+            5,
+            6,
+            14
+          ]
+        ],
+        "alvo": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "fala": "Ele não venceu apesar de ser diferente. Venceu por ser.",
+      "rotulo": "VENCEU POR SER",
+      "cena": {
+        "tipo": "foco",
+        "cam": [
+          [
+            0,
+            0.4,
+            4.5
+          ],
+          [
+            0,
+            0.3,
+            3.4
+          ]
+        ],
+        "alvo": [
+          0,
+          1.8,
+          0
+        ],
+        "aura": 1.6
+      }
+    },
+    {
+      "fala": "Mas calma. Sair da fila sem plano é só se perder sozinho.",
+      "rotulo": "SEM PLANO",
+      "cena": {
+        "tipo": "vazio",
+        "cam": [
+          [
+            0,
+            12,
+            8
+          ],
+          [
+            0,
+            14,
+            6
+          ]
+        ],
+        "alvo": [
+          0,
+          0,
+          0
+        ]
+      },
+      "sfx": "boom_grave"
+    },
+    {
+      "fala": "Aprende uma habilidade. Corta o que te distrai. E todo dia, dá um passo pequeno.",
+      "rotulo": "1 PASSO POR DIA",
+      "cena": {
+        "tipo": "escada",
+        "cam": [
+          [
+            7,
+            3,
+            6
+          ],
+          [
+            6,
+            8,
+            1
+          ]
+        ],
+        "alvo": [
+          0,
+          4,
+          -5
+        ]
+      }
+    },
+    {
+      "fala": "Treina o corpo. Treina a mente. E para de pedir permissão, porra!",
+      "rotulo": "SEM PERMISSÃO",
+      "cena": {
+        "tipo": "foco",
+        "cam": [
+          [
+            0,
+            1.2,
+            7
+          ],
+          [
+            0,
+            1.4,
+            3.2
+          ]
+        ],
+        "alvo": [
+          0,
+          1.4,
+          0
+        ],
+        "aura": 2.2
+      },
+      "sfx": "impact"
+    },
+    {
+      "fala": "Você não nasceu pra fila. Nasceu pra abrir caminho!",
+      "rotulo": "ABRA CAMINHO",
+      "cena": {
+        "tipo": "final",
+        "cam": [
+          [
+            0,
+            1.5,
+            10
+          ],
+          [
+            0,
+            1.5,
+            5.5
+          ]
+        ],
+        "alvo": [
+          0,
+          1.3,
+          0
+        ]
+      },
+      "sfx": "impact"
+    }
+  ]
+}

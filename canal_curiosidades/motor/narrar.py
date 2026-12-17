@@ -94,8 +94,9 @@ def main(pasta):
             palavras.append({'w': w, 'ini': round(t + a0, 3), 'fim': round(t + a1, 3), 'beat': bi,
                              'enfase': norm(w) in enf})
         beats.append({'ini': round(t, 3), 'fim': round(t + dur, 3), 'casadas': sum(1 for r in rec)})
-        trechos += [x, np.zeros(int(FOLGA * SR), np.float32)]
-        t += dur + FOLGA
+        folga = rot.get('folga', FOLGA)
+        trechos += [x, np.zeros(int(folga * SR), np.float32)]
+        t += dur + folga
         print(f'beat {bi:02d} {dur:5.2f}s  {b["fala"][:50]}', file=sys.stderr)
 
     (pasta / 'audio').mkdir(exist_ok=True)
