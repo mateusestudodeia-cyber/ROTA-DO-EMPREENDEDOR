@@ -84,6 +84,11 @@ en = lambda iv: '+'.join(f"between(t,{a:.3f},{b:.3f})" for a, b in iv) or '0'
 # ---- edição dopaminérgica: soco de zoom nas palavras-chave, tremida e clarão nas revelações de número ----
 pulsos = sorted(set([round(palavras[0][1], 2)] + [a for (w, a, b, c) in palavras if c != '0xFFFFFF']))[:40]
 P = '+'.join(f"if(between(t,{a},{a + 0.22}),0.07*(1-(t-{a})/0.22),0)" for a in pulsos) or '0'
+# movimento contínuo: nenhum plano fica parado (zoom lento entrando/saindo, alternando a cada corte)
+DER = '+'.join((f"if(between(t,{ini_pl[i]:.3f},{fim_pl[i]:.3f}),0.06*(t-{ini_pl[i]:.3f})/{max(fim_pl[i]-ini_pl[i],0.3):.3f},0)" if i % 2 == 0 else
+                f"if(between(t,{ini_pl[i]:.3f},{fim_pl[i]:.3f}),0.06*(1-(t-{ini_pl[i]:.3f})/{max(fim_pl[i]-ini_pl[i],0.3):.3f}),0)")
+               for i in range(min(len(ini_pl), len(fim_pl)))) or '0'
+P = f"({P})+({DER})"
 rev = [ini_pl[i] for i, t in enumerate(tipo_pl) if t in ('contador', 'anel') and i < len(ini_pl)]
 SH = '+'.join(f"if(between(t,{a:.3f},{a + 0.28:.3f}),12*sin(90*t)*(1-(t-{a:.3f})/0.28),0)" for a in rev) or '0'
 FL = '+'.join(f"if(between(t,{a:.3f},{a + 0.10:.3f}),0.28*(1-(t-{a:.3f})/0.10),0)" for a in rev) or '0'
