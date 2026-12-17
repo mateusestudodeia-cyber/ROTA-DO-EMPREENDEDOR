@@ -8,9 +8,16 @@ const ease = (x: number) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 
 const lerp3 = (a: number[], b: number[], k: number) => a.map((v, i) => v + (b[i] - v) * k);
 
 const Camera: React.FC<{cena: any; p: number; padrao: number[][]; alvo: number[]}> = ({cena, p, padrao, alvo}) => {
-  const {camera} = useThree();
-  const [a, b] = cena.cam || padrao;
+  const {camera, size} = useThree();
+  const vert = size.height > size.width;
+  const al0 = cena.alvo || alvo;
+  // no vertical a cena lateral (divisão) precisa de câmera mais afastada para caber os dois grupos
+  const longe = vert ? (cena.zoom_vertical ?? (cena.tipo === 'divisao' ? 1.5 : 1)) : 1;
+  const [a, b] = (cena.cam || padrao).map((c: number[]) => c.map((v, i) => al0[i] + (v - al0[i]) * longe));
   const pos = lerp3(a, b, ease(p));
+  const cam = camera as any;
+  if (vert) cam.setViewOffset(size.width, size.height, 0, size.height * 0.08, size.width, size.height);  // sobe a cena: espaço p/ pílula
+  else if (cam.view) cam.clearViewOffset();
   camera.position.set(pos[0], pos[1], pos[2]);
   const al = cena.alvo || alvo;
   camera.lookAt(al[0], al[1], al[2]);

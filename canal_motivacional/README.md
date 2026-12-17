@@ -26,7 +26,14 @@ e frase final. Segunda pessoa o tempo todo, frases de ~8 palavras.
 ```bash
 # 1. escrever episodios/<nnn_slug>/roteiro.json (beats: fala, rotulo, cena{tipo, cam, alvo, ...})
 /home/user/estudio/.venv/bin/python motor/produzir.py episodios/<nnn_slug>
+# vertical 9:16 (Shorts/Reels/TikTok) -> <slug>_9x16.mp4
+/home/user/estudio/.venv/bin/python motor/produzir.py episodios/<nnn_slug> --vertical
 ```
+**Voz:** Cadu (Piper `pt_BR-cadu-medium`, CC0) — no roteiro: `"voz": "cadu", "velocidade": 0.92, "piper_ruido": 0.4,
+"duck": -10`. Medido com whisper sem dica: ~3,7% de palavras erradas (clara). Voz passa por passa-alta, compressor e
++3 dB em 3 kHz; a trilha leva −4 dB em 2,8 kHz e abaixa 10 dB sob a fala. Modelo: `modelos/piper/` (baixar de
+huggingface `rhasspy/piper-voices`, pt/pt_BR/cadu/medium). Kokoro continua valendo com `"voz": "pm_alex"`.
+
 Cenas disponíveis (`motor/src/cenas.tsx`): `multidao` (andando opcional), `fila` (parede), `divisao`
 (rotulos3d), `foco` (objeto livro, aura), `moedas` (crescer), `torre`, `vazio`, `escada`, `final`.
 Câmera: `cam: [[x,y,z] início, [x,y,z] fim]`, `alvo: [x,y,z]`.

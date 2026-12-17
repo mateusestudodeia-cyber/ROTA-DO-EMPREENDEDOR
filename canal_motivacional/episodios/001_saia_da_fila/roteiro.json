@@ -1,9 +1,9 @@
 {
   "slug": "001_saia_da_fila",
   "titulo_post": "Ser diferente não é problema. É o seu maior atalho.",
-  "voz": "pm_alex",
-  "velocidade": 1.0,
-  "folga": 0.38,
+  "voz": "cadu",
+  "velocidade": 0.92,
+  "folga": 0.28,
   "trilha": "ref_tdah",
   "fontes": [
     "Silvio Santos começou como camelô no Rio vendendo capas para título de eleitor (biografias e reportagens: g1, Folha, Memória Globo)"
@@ -361,5 +361,8 @@
       },
       "sfx": "impact"
     }
-  ]
+  ],
+  "piper_ruido": 0.4,
+  "piper_ritmo": 0.6,
+  "duck": -10
 }

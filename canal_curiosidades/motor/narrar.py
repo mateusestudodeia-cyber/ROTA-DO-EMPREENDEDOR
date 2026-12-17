@@ -66,18 +66,50 @@ def alinhar(palavras_roteiro, reconhecidas, dur):
     return tempos
 
 
+PIPER = {'cadu': 'pt_BR-cadu-medium', 'faber': 'pt_BR-faber-medium', 'jeff': 'pt_BR-jeff-medium'}
+
+
+def sintetizador(rot):
+    """voz do roteiro: nome Kokoro (pm_alex…) ou Piper (cadu/faber/jeff). Devolve f(texto) -> áudio float32 em SR."""
+    voz = rot.get('voz', 'pm_alex')
+    vel = rot.get('velocidade', 1.1)
+    if voz in PIPER:
+        import io
+        import wave
+        from piper import PiperVoice, SynthesisConfig
+        pv = PiperVoice.load(f'{MODELOS}/piper/{PIPER[voz]}.onnx')
+        # noise_scale menor = articulação mais limpa (menos "embolado"); noise_w controla a variação de duração
+        cfg = SynthesisConfig(length_scale=1 / vel, noise_scale=rot.get('piper_ruido', 0.45),
+                              noise_w_scale=rot.get('piper_ritmo', 0.6))
+
+        def gera(txt):
+            buf = io.BytesIO()
+            with wave.open(buf, 'wb') as w:
+                pv.synthesize_wav(unicodedata.normalize('NFC', txt), w, syn_config=cfg)
+            buf.seek(0)
+            a, sr = sf.read(buf, dtype='float32')
+            n = int(len(a) * SR / sr)
+            return np.interp(np.linspace(0, len(a) - 1, n), np.arange(len(a)), a).astype(np.float32)
+        return gera
+    k = Kokoro(f'{MODELOS}/kokoro-v1.0.onnx', f'{MODELOS}/voices-v1.0.bin')
+
+    def gera(txt):
+        x, sr = k.create(txt, voice=voz, speed=vel, lang='pt-br')
+        assert sr == SR
+        return np.asarray(x, dtype=np.float32)
+    return gera
+
+
 def main(pasta):
     pasta = Path(pasta)
     rot = json.loads((pasta / 'roteiro.json').read_text())
-    k = Kokoro(f'{MODELOS}/kokoro-v1.0.onnx', f'{MODELOS}/voices-v1.0.bin')
+    gera = sintetizador(rot)
     from faster_whisper import WhisperModel
     wm = WhisperModel('small', device='cpu', compute_type='int8')
 
     trechos, beats, palavras, t = [], [], [], 0.0
     for bi, b in enumerate(rot['beats']):
-        x, sr = k.create(b['fala'], voice=rot.get('voz', 'pm_alex'), speed=rot.get('velocidade', 1.1), lang='pt-br')
-        assert sr == SR
-        x = aparar(np.asarray(x, dtype=np.float32))
+        x = aparar(gera(b['fala']))
         dur = len(x) / SR
         segs, _ = wm.transcribe(x, language='pt', word_timestamps=True, beam_size=1,
                                 initial_prompt=b['fala'], vad_filter=False)

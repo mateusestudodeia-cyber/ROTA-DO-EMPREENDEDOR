@@ -1,6 +1,8 @@
 """Produz um episódio do canal motivacional (estilo 3D: multidão cinza, herói ciano), do roteiro ao MP4.
 
-Uso: python produzir.py <pasta_do_episodio> [--refazer-voz] [--so-video]
+Uso: python produzir.py <pasta_do_episodio> [--refazer-voz] [--so-video] [--vertical]
+
+--vertical: 1080x1920 para Shorts/Reels/TikTok, sai em <slug>_9x16.mp4
 
 1. narrar.py (motor do canal de curiosidades): voz Kokoro + tempo de cada palavra
 2. props.json: roteiro + tempos
@@ -87,7 +89,7 @@ def quadros_corrompidos(video, cortes):
     return ruins
 
 
-def main(pasta, refazer_voz=False, so_video=False):
+def main(pasta, refazer_voz=False, so_video=False, vertical=False):
     pasta = Path(pasta).resolve()
     rot = json.loads((pasta / 'roteiro.json').read_text())
     slug = rot['slug']
@@ -100,9 +102,10 @@ def main(pasta, refazer_voz=False, so_video=False):
                                                  ensure_ascii=False))
     cortes = [round(b['ini'] * 30) for b in beats]
 
-    mudo = pasta / 'video_mudo.mp4'
+    comp, sufixo = ('Vertical', '_9x16') if vertical else ('Episodio', '')
+    mudo = pasta / f'video_mudo{sufixo}.mp4'
     for conc in (4, 2, 1):
-        sh(['npx', 'remotion', 'render', 'src/index.tsx', 'Episodio', str(mudo), '--props', str(pasta / 'props.json'),
+        sh(['npx', 'remotion', 'render', 'src/index.tsx', comp, str(mudo), '--props', str(pasta / 'props.json'),
             '--codec', 'h264', '--crf', '18', '--concurrency', str(conc), '--browser-executable', CHROMIUM,
             '--gl', 'angle', '--log', 'error', '--timeout', '120000'], cwd=AQUI)
         ruins = quadros_corrompidos(mudo, cortes)
@@ -119,10 +122,13 @@ def main(pasta, refazer_voz=False, so_video=False):
     total = dur + 0.6
     trilha = CANAL / 'trilhas' / f"{rot.get('trilha', 'ref_tdah')}.flac"
     sh(f'ffmpeg -loglevel error -y -stream_loop -1 -i "{trilha}" -t {total:.2f} -ar {SR} -ac 2 '
-       f'-af "afade=t=out:st={total - 1.2:.2f}:d=1.2" "{aud}/musica.wav"')
-    sh(f'ffmpeg -loglevel error -y -i "{aud}/narracao.wav" -ar {SR} -ac 2 "{aud}/voz48.wav"')
+       f'-af "afade=t=out:st={total - 1.2:.2f}:d=1.2,equalizer=f=2800:t=q:w=1:g=-4" "{aud}/musica.wav"')  # abre espaço p/ a voz
+    # voz na frente: corta grave embolado, comprime de leve e dá presença em 3 kHz (inteligibilidade)
+    sh(f'ffmpeg -loglevel error -y -i "{aud}/narracao.wav" -af "highpass=f=90,'
+       f'acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=3,equalizer=f=3000:t=q:w=1.2:g=3" '
+       f'-ar {SR} -ac 2 "{aud}/voz48.wav"')
     cfg = {'operation': 'duck', 'primary_audio': str(aud / 'voz48.wav'), 'secondary_audio': str(aud / 'musica.wav'),
-           'duck_level': -6, 'output_path': str(aud / 'voz_musica.wav')}
+           'duck_level': rot.get('duck', -6), 'output_path': str(aud / 'voz_musica.wav')}
     sh([str(OM / '.venv/bin/python'), '-c',
         'import json,sys; from tools.tool_registry import registry; registry.discover(); '
         'r=registry._tools["audio_mixer"].execute(json.loads(sys.argv[1])); '
@@ -131,11 +137,11 @@ def main(pasta, refazer_voz=False, so_video=False):
     sh(f'ffmpeg -loglevel error -y -i "{aud}/voz_musica.wav" -i "{aud}/sfx.wav" '
        f'-filter_complex "[0:a][1:a]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9" '
        f'-ar {SR} "{aud}/final.wav"')
-    final = pasta / f'{slug}.mp4'
+    final = pasta / f'{slug}{sufixo}.mp4'
     sh(f'ffmpeg -loglevel error -y -i "{mudo}" -i "{aud}/final.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k '
        f'-shortest -movflags +faststart "{final}"')
     print(final)
 
 
 if __name__ == '__main__':
-    main(sys.argv[1], '--refazer-voz' in sys.argv, '--so-video' in sys.argv)
+    main(sys.argv[1], '--refazer-voz' in sys.argv, '--so-video' in sys.argv, '--vertical' in sys.argv)
