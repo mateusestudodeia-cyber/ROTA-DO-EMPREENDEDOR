@@ -1,0 +1,597 @@
+{
+ "slug": "curto_v1_100_em_24h",
+ "titulo": "R$ 100 em 24 horas: qual jeito paga mais?",
+ "personagem": "carlos",
+ "cenario": "cozinha",
+ "formula_anterior": 21,
+ "gancho": {
+  "formula": 12,
+  "opcoes": [
+   {
+    "formula": 12,
+    "texto": "Cem reais. Vinte e quatro horas. Quanto eu viro?"
+   },
+   {
+    "formula": 21,
+    "texto": "Aposto que você acha que não dá pra ganhar nada em um dia."
+   },
+   {
+    "formula": 15,
+    "texto": "Três jeitos de usar cem reais. Um deles surpreende."
+   }
+  ]
+ },
+ "hud": {
+  "rotulo": "NO BOLSO",
+  "pre": "R$ ",
+  "pontos": [
+   [
+    9,
+    100
+   ],
+   [
+    16,
+    200
+   ],
+   [
+    25,
+    240
+   ]
+  ]
+ },
+ "planos": [
+  {
+   "bloco": "gancho",
+   "tipo": "info",
+   "fala": "Cem reais. Vinte e quatro horas.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 100,
+    "pre": "R$ ",
+    "suf": " PARA 24 HORAS",
+    "cor": "amar",
+    "icone": "⏱️"
+   },
+   "cores": {
+    "cem": "verd",
+    "vinte": "amar"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "gancho",
+   "tipo": "personagem",
+   "fala": "Quanto eu consigo fazer virar?",
+   "expr": "surpreso",
+   "cores": {
+    "quanto": "amar",
+    "virar": "verd"
+   }
+  },
+  {
+   "bloco": "gancho",
+   "tipo": "info",
+   "fala": "Três jeitos. Um deles paga o dobro por hora.",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "3 JEITOS",
+     "1 PAGA O DOBRO"
+    ]
+   },
+   "cores": {
+    "três": "amar",
+    "dobro": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "promessa",
+   "tipo": "personagem",
+   "fala": "Vem comigo, que eu mostro cada conta.",
+   "expr": "determinado",
+   "cores": {
+    "conta": "azul"
+   }
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "personagem",
+   "fala": "Primeiro: manhã de calor, água gelada.",
+   "expr": "determinado",
+   "cores": {
+    "primeiro": "amar",
+    "calor": "verm"
+   }
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "info",
+   "fala": "Cem reais em cinquenta latas.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 100,
+    "pre": "R$ ",
+    "suf": " EM LATAS",
+    "cor": "amar",
+    "icone": "🥤"
+   },
+   "cores": {
+    "cem": "amar",
+    "cinquenta": "azul"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "personagem",
+   "fala": "Gelo, isopor e uma esquina cheia.",
+   "expr": "confiante",
+   "cores": {
+    "gelo": "azul"
+   }
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "info",
+   "fala": "Vendi a quatro reais. Cinquenta latas.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 200,
+    "pre": "R$ ",
+    "suf": " VENDIDOS",
+    "cor": "verd",
+    "icone": "💵"
+   },
+   "cores": {
+    "quatro": "amar",
+    "cinquenta": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "info",
+   "fala": "Tirando o custo, sobraram cem.",
+   "grafico": {
+    "tipo": "anel",
+    "texto": "R$ 100",
+    "sub": "LUCRO",
+    "cor": "verd",
+    "icone": "💰"
+   },
+   "cores": {
+    "custo": "amar",
+    "cem": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "personagem",
+   "fala": "Mas foram cinco horas em pé no sol.",
+   "expr": "cansado",
+   "cores": {
+    "mas": "amar",
+    "cinco": "verm"
+   },
+   "icone": "⏱️"
+  },
+  {
+   "bloco": "bloco1",
+   "tipo": "info",
+   "fala": "Isso dá vinte reais por hora.",
+   "grafico": {
+    "tipo": "anel",
+    "texto": "R$ 20",
+    "sub": "POR HORA",
+    "cor": "amar",
+    "icone": "⏱️"
+   },
+   "cores": {
+    "vinte": "amar"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "personagem",
+   "fala": "Será que dá pra ganhar mais com menos?",
+   "expr": "preocupado",
+   "cores": {
+    "mais": "verd",
+    "menos": "amar"
+   }
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "personagem",
+   "fala": "À tarde, vendi o que eu sei fazer.",
+   "expr": "surpreso",
+   "cores": {
+    "sei": "verd"
+   },
+   "icone": "💡"
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "info",
+   "fala": "Currículo bem feito, vinte e cinco reais.",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "CURRÍCULO",
+     "R$ 25"
+    ]
+   },
+   "cores": {
+    "currículo": "azul",
+    "vinte": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "personagem",
+   "fala": "Mandei mensagem para dez conhecidos.",
+   "expr": "confiante",
+   "cores": {
+    "dez": "amar"
+   }
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "info",
+   "fala": "Quatro toparam. Cem reais, custo zero.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 100,
+    "pre": "R$ ",
+    "suf": " ENTRARAM",
+    "cor": "verd",
+    "icone": "📄"
+   },
+   "cores": {
+    "quatro": "amar",
+    "zero": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "personagem",
+   "fala": "Duas horas de trabalho, sentado.",
+   "expr": "determinado",
+   "cores": {
+    "duas": "amar",
+    "sentado": "azul"
+   }
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "info",
+   "fala": "Cinquenta reais por hora.",
+   "grafico": {
+    "tipo": "anel",
+    "texto": "R$ 50",
+    "sub": "POR HORA",
+    "cor": "verd",
+    "icone": "⏱️"
+   },
+   "cores": {
+    "cinquenta": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco2",
+   "tipo": "info",
+   "fala": "Lata, vinte. Currículo, cinquenta.",
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "REAIS POR HORA",
+    "valores": [
+     20,
+     50
+    ],
+    "rotulos": [
+     "ÁGUA",
+     "CURRÍCULO"
+    ],
+    "cor": "verd"
+   },
+   "cores": {
+    "lata": "amar",
+    "cinquenta": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "personagem",
+   "fala": "À noite, a terceira tentativa.",
+   "expr": "determinado",
+   "cores": {
+    "terceira": "amar"
+   }
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "info",
+   "fala": "Uma aula particular de uma hora.",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "AULA",
+     "1 HORA · R$ 40"
+    ]
+   },
+   "cores": {
+    "aula": "azul",
+    "quarenta": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "personagem",
+   "fala": "Ensinei a usar planilha no celular.",
+   "expr": "confiante",
+   "cores": {
+    "planilha": "azul"
+   }
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "info",
+   "fala": "Quarenta reais por uma hora.",
+   "grafico": {
+    "tipo": "anel",
+    "texto": "R$ 40",
+    "sub": "POR HORA",
+    "cor": "verd",
+    "icone": "📚"
+   },
+   "cores": {
+    "quarenta": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "personagem",
+   "fala": "Menos que o currículo, mas sem custo.",
+   "expr": "preocupado",
+   "cores": {
+    "menos": "amar",
+    "custo": "verd"
+   }
+  },
+  {
+   "bloco": "bloco3",
+   "tipo": "info",
+   "fala": "Somando tudo, o dia rendeu duzentos e quarenta.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 240,
+    "pre": "R$ ",
+    "suf": " NO BOLSO",
+    "cor": "verd",
+    "icone": "🏆"
+   },
+   "cores": {
+    "duzentos": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "personagem",
+   "fala": "Agora a conta que ninguém faz.",
+   "expr": "determinado",
+   "cores": {
+    "conta": "azul",
+    "ninguém": "amar"
+   }
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "personagem",
+   "fala": "E se o dia se repetisse?",
+   "expr": "surpreso",
+   "cores": {
+    "repetisse": "amar"
+   }
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "info",
+   "fala": "Cinco dias assim: mil e duzentos.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 1200,
+    "pre": "R$ ",
+    "suf": " EM 5 DIAS",
+    "cor": "verd",
+    "icone": "📅"
+   },
+   "cores": {
+    "cinco": "amar",
+    "mil": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "info",
+   "fala": "Doze vezes os cem reais do começo.",
+   "grafico": {
+    "tipo": "anel",
+    "texto": "12x",
+    "sub": "OS 100 DO INÍCIO",
+    "cor": "amar",
+    "icone": "📈"
+   },
+   "cores": {
+    "doze": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "personagem",
+   "fala": "Claro, o difícil é ter cliente todo dia.",
+   "expr": "preocupado",
+   "cores": {
+    "difícil": "verm",
+    "cliente": "amar"
+   }
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "info",
+   "fala": "Passo um: veja o que você já sabe.",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "PASSO 1:",
+     "O QUE VOCÊ JÁ SABE"
+    ]
+   },
+   "cores": {
+    "um": "amar",
+    "sabe": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "info",
+   "fala": "Passo dois: ofereça para dez pessoas.",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "PASSO 2:",
+     "OFEREÇA PARA 10"
+    ]
+   },
+   "cores": {
+    "dois": "amar",
+    "dez": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "personagem",
+   "fala": "Quem pergunta vende. Quem espera, não.",
+   "expr": "confiante",
+   "cores": {
+    "pergunta": "verd",
+    "espera": "verm"
+   }
+  },
+  {
+   "bloco": "bloco4",
+   "tipo": "info",
+   "fala": "Passo três: cobre e peça indicação.",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "PASSO 3:",
+     "COBRE E PEÇA INDICAÇÃO"
+    ]
+   },
+   "cores": {
+    "três": "amar",
+    "indicação": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco5",
+   "tipo": "personagem",
+   "fala": "O segredo não foi a água nem a aula.",
+   "expr": "surpreso",
+   "cores": {
+    "segredo": "amar"
+   }
+  },
+  {
+   "bloco": "bloco5",
+   "tipo": "info",
+   "fala": "Foi vender tempo bem pago, não estoque.",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "VENDER TEMPO",
+     "BEM PAGO"
+    ]
+   },
+   "cores": {
+    "tempo": "verd",
+    "estoque": "verm"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "bloco5",
+   "tipo": "personagem",
+   "fala": "Quanto mais você sabe, mais cada hora vale.",
+   "expr": "confiante",
+   "cores": {
+    "sabe": "verd",
+    "vale": "amar"
+   }
+  },
+  {
+   "bloco": "bloco5",
+   "tipo": "info",
+   "fala": "No fim, o dia terminou em duzentos e quarenta.",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 240,
+    "pre": "R$ ",
+    "suf": " NO BOLSO",
+    "cor": "verd",
+    "icone": "🏆"
+   },
+   "cores": {
+    "duzentos": "verd"
+   },
+   "ficcao": true
+  },
+  {
+   "bloco": "chamada",
+   "tipo": "personagem",
+   "fala": "Escolhe um jeito e testa ainda hoje.",
+   "expr": "confiante",
+   "cores": {
+    "escolhe": "verd",
+    "hoje": "amar"
+   }
+  },
+  {
+   "bloco": "fecho",
+   "tipo": "info",
+   "fala": "E você? Qual desses você testaria primeiro?",
+   "grafico": {
+    "tipo": "escolha",
+    "a": "ÁGUA|GELADA",
+    "b": "CURRÍCULO|E AULA",
+    "pergunta": "E VOCÊ?"
+   },
+   "cores": {
+    "você": "amar"
+   },
+   "ficcao": true
+  }
+ ]
+}
