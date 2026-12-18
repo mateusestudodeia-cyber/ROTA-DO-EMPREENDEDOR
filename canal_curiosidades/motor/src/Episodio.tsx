@@ -56,10 +56,12 @@ const Cartao: React.FC<{cena: any; p: number; dt: number; f: number; fps: number
       <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', paddingBottom: 380}}>
         {cena.emoji && <Img src={staticFile(`emoji/${cena.emoji}.png`)} style={{width: 430, height: 430,
           transform: `translateY(${flut}px) scale(${s}) rotate(${(1 - s) * -25}deg)`, filter: 'drop-shadow(0 30px 40px rgba(0,0,0,.55))'}} />}
-        {cena.texto && <div style={{fontFamily: FONTE, fontSize: 230, color: CORES.amarelo, lineHeight: 1, marginTop: 10,
+        {cena.texto && <div style={{fontFamily: FONTE, fontSize: Math.min(230, Math.floor(1000 / (String(cena.texto).length * 0.56))),
+          whiteSpace: 'nowrap', textAlign: 'center', color: CORES.amarelo, lineHeight: 1, marginTop: 10,
           transform: `scale(${0.7 + 0.3 * backOut(clamp((dt - 0.08) / 0.25))})`,
           textShadow: '0 10px 0 #000, 7px 7px 0 #000, -7px 7px 0 #000, 0 0 50px rgba(0,0,0,.5)'}}>{cena.texto}</div>}
-        {cena.sub && <div style={{fontFamily: FONTE, fontSize: 74, color: '#fff', letterSpacing: 3, opacity: clamp((dt - 0.3) / 0.2),
+        {cena.sub && <div style={{fontFamily: FONTE, fontSize: Math.min(74, Math.floor(1000 / (String(cena.sub).length * 0.62))),
+          whiteSpace: 'nowrap', textAlign: 'center', color: '#fff', letterSpacing: 3, opacity: clamp((dt - 0.3) / 0.2),
           textShadow: '0 5px 0 #000, 4px 4px 0 #000, -4px 4px 0 #000'}}>{cena.sub}</div>}
       </AbsoluteFill>
     </AbsoluteFill>

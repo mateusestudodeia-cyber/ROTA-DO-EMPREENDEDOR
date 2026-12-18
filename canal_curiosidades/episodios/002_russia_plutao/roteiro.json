@@ -108,9 +108,9 @@
       },
       "broll": {
         "fonte": "nasa",
-        "q": "Pluto New Horizons",
+        "q": "Pluto New Horizons heart Tombaugh Regio",
         "tipo": "photo",
-        "pick": 0,
+        "pick": 3,
         "de": 0,
         "ate": 1,
         "credito": "NASA · New Horizons",

@@ -40,7 +40,7 @@ EPS['002_russia_plutao'] = {
              emo('straight_ruler', '+550 MIL', 'KM² A MAIS'), enfase=['quinhentos', 'Minas'], sfx='impact'),
         beat('Como isso é possível? Porque a Rússia é um pedaço de terra firme no nosso planeta, e Plutão é um mundo inteiro, coberto de gelo, sem nenhum oceano.',
              emo('snowflake', 'GELO', 'DO TAMANHO DA RÚSSIA', fundo='mapa_borrado'), enfase=['gelo', 'oceano'],
-             broll={'fonte': 'nasa', 'q': 'Pluto New Horizons', 'tipo': 'photo', 'pick': 0, 'de': 0, 'ate': 1, 'credito': 'NASA · New Horizons'}),
+             broll={'fonte': 'nasa', 'q': 'Pluto New Horizons heart Tombaugh Regio', 'tipo': 'photo', 'pick': 3, 'de': 0, 'ate': 1, 'credito': 'NASA · New Horizons'}),
         beat('Em 2015, a sonda New Horizons passou perto dele e mandou fotos da superfície. Lá tem montanhas de gelo de água, planícies de nitrogênio congelado e um coração branco gigante.',
              emo('satellite', 'NEW HORIZONS', '2015', fundo='mapa_borrado'), enfase=['montanhas', 'coração'], sfx='whoosh'),
         beat('A Rússia também é grande demais para um fuso só. Ela tem onze fusos horários, e quando é meio-dia em Moscou, ainda é madrugada no extremo leste.',
