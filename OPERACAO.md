@@ -22,21 +22,23 @@
 - Tudo gratuito e com licença comercial. Narração: **Piper `cadu` (pt_BR-cadu-medium, CC0)** — decisão do usuário em 09/12/2026 (padrão do canal a partir do EP04 refeito). A Kokoro `pm_alex` continua disponível com `VOZ=kokoro`.
 - Episódios ficam em `episodios/epNN/` (roteiro.md, cenas.js, epNN.mp4, thumb.png, publicacao.json, partes/).
 
-## 2. Cronograma fixo de postagem (DONO, 17/12/2026: YouTube segunda, quarta e sexta; vídeos curtos todo dia)
-| Dia | YouTube (episódio completo) | TikTok + Facebook (Reels) |
+## 2. Cronograma fixo de postagem (DONO, 18/12/2026: YouTube segunda, quarta e sexta; partes no TikTok e Facebook nos dias seguintes)
+Cada episódio é postado inteiro no YouTube e, nos dias indicados, suas PARTES vão ao TikTok e ao Facebook (mesmo vídeo vertical, textos diferentes):
+| Dia | YouTube (vídeo completo, **18:00**) | TikTok + Facebook (partes) |
 |---|---|---|
-| Segunda | 1º episódio da semana, **18:00** | curto das 12:00 e curto das 18:00 (Seção 3B) |
-| Terça | — | curto das 12:00 e curto das 18:00 |
-| Quarta | 2º episódio da semana, **18:00** | curto das 12:00 e curto das 18:00 |
-| Quinta | — | curto das 12:00 e curto das 18:00 |
-| Sexta | 3º episódio da semana, **18:00** | curto das 12:00 e curto das 18:00 |
-| Sábado | — | curto das 12:00 e curto das 18:00 |
-| Domingo | — | curto das 12:00 e curto das 18:00 (e produção da semana, Seção 4) |
+| Segunda | 1º episódio da semana | partes do 1º ep (dia 1 de 2) |
+| Terça | — | partes do 1º ep (dia 2 de 2) |
+| Quarta | 2º episódio da semana | partes do 2º ep (dia 1 de 2) |
+| Quinta | — | partes do 2º ep (dia 2 de 2) |
+| Sexta | 3º episódio da semana | partes do 3º ep (dia 1 de 3) |
+| Sábado | — | partes do 3º ep (dia 2 de 3) |
+| Domingo | — | partes do 3º ep (dia 3 de 3) e produção da semana (Seção 4) |
 
-- **3 episódios por semana no YouTube** (segunda, quarta e sexta, 18:00). TikTok e Facebook não recebem mais partes dos longos: só os curtos da Seção 3B. Horários sempre com fuso `-03:00`.
-- Tudo o que será postado está em `agenda.json` (cada item tem `quando`, `rede`, `video`, `titulo`, `texto`).
+- **Quantas partes:** cada parte tem de 60 a 90 s (máximo 96 s), cortada numa pausa. O nº de partes N é o menor que cumpre isso: `N = ceil(duração_em_segundos / 85)`, ajustado para dividir por igual nos dias do episódio (1º e 2º eps: 2 dias; 3º ep: 3 dias, ou seja, N entre 6 e 9). As partes são distribuídas por igual: dias com 1 parte às 12:00; com 2 partes, 12:00 e 18:00; com 3 partes, 12:00, 15:00 e 18:00; com 4 partes, 10:00, 13:00, 16:00 e 19:00. Ordem sempre crescente (Parte 1, 2, 3…) ao longo dos dias do episódio.
+- **Os curtos diários da Seção 3B continuam DESLIGADOS** (sem `canal/curtos/ATIVO`).
+- Horários sempre com fuso `-03:00`. Tudo o que será postado está em `agenda.json` (cada item tem `quando`, `rede`, `video`, `titulo`, `texto`).
 - **Semana 1 (já pronta na agenda):** EP01 (ter 01/12 a sex 04/12) e EP02 (YouTube qui 03/12; partes sáb 05/12 a seg 07/12).
-- **A partir do domingo 20/12:** todo domingo produz os **3 episódios** da semana seguinte (segunda, quarta e sexta; EP05, EP06 e EP07 → 21, 23 e 25/12, etc.). Até então valeu a regra antiga (terça e quinta).
+- **A partir da semana de segunda 21/12:** todo domingo produz os **3 episódios** da semana seguinte (EP05, EP06 e EP07 → YouTube 21, 23 e 25/12; partes 21–22, 23–24 e 25–27/12, e assim por diante). O que já está na agenda (até 14/12) não muda.
 
 ## 3. Postagem do dia (Buffer)
 Agende no Buffer **somente** os posts de HOJE. Nunca agende dias futuros (o plano gratuito permite só 10 agendados).
@@ -74,7 +76,7 @@ Agende no Buffer **somente** os posts de HOJE. Nunca agende dias futuros (o plan
 Padrão de edição dos curtos (`motor/curto.py`): vídeo no meio sobre ele mesmo desfocado, legenda grande de uma palavra (já no 1º quadro), soco de zoom nas palavras-chave, cor na palavra-chave, barra de progresso, final com a pergunta "E você?" para gerar comentário.
 
 ## 4. Produção da semana seguinte (somente aos domingos)
-> **DONO, 18/12/2026: voltam as partes dos vídeos longos no TikTok e no Facebook; os curtos diários da Seção 3B estão DESLIGADOS (sem `canal/curtos/ATIVO`).**
+> **DONO, 18/12/2026: as partes dos longos voltam ao TikTok e ao Facebook no calendário da Seção 2 (1º ep: seg e ter; 2º ep: qua e qui; 3º ep: sex, sáb e dom). Os curtos diários da Seção 3B estão DESLIGADOS.**
 > **Regra de viralização (vale a partir dos episódios gerados no domingo 13/12/2026):** antes de escrever o roteiro, aplique a Seção 4B (retenção) e a Seção 4E (guia de viralização) para título, miniatura, primeiros 30 s, edição, final, descrição e tags. No relatório de domingo, diga quais regras da 4E foram aplicadas em cada episódio novo.
 ### 4.0 Precisa produzir?
 Próxima segunda = T. Se `agenda.json` já tem itens com data ≥ T, registre "semana de T já produzida" e pule a Seção 4.
@@ -250,12 +252,11 @@ Por padrão o render do motor já desenha tudo (v2). A camada HyperFrames troca 
 - Cada corte cai numa pausa entre falas, em momento de suspense (nunca no meio de frase). Cada parte começa numa frase nova e termina em frase completa.
 - Depois de `cortes.py` e `vertical.py`, rode `python3 motor/qa_partes.py epNN`: confere cobertura de 100%, sem lacuna nem sobreposição, corte em pausa, duração dos arquivos e máximo de 96 s. Reprovado = não agendar.
 - Na agenda, o número da parte tem que crescer com a data (`epNN-p1` na primeira data, `p2` na seguinte…). Conferir antes de dar push.
-- 1º ep da semana: `python motor/cortes.py epNN 8` (saída completa: preciso dela para as legendas) e `motor/r.sh python motor/vertical.py epNN <número do ep>`.
-- 2º ep da semana: `python motor/cortes.py epNN 6 96` (saída completa) e `motor/r.sh python motor/vertical.py epNN <número do ep>`.
+- Cada ep (1º, 2º e 3º): calcule N pela regra da Seção 2 (`ceil(duração/85)`, dividido por igual nos dias) e rode `python motor/cortes.py epNN N 96` (saída completa: preciso dela para as legendas) e `motor/r.sh python motor/vertical.py epNN <número do ep>`.
 
 ### 4.5 Agenda (acrescente em `agenda.json`, sem mexer nos itens antigos)
 - YouTube: 1º ep na segunda T 18:00; 2º ep na quarta T+2 18:00; 3º ep na sexta T+4 18:00 (`texto` = descrição; `titulo` do publicacao.json).
-- Partes conforme a Seção 2. Cada parte gera 2 itens com o MESMO vídeo e textos DIFERENTES, escritos a partir do que
+- Partes conforme a Seção 2 (dias e horários por quantidade de partes no dia). Cada parte gera 2 itens com o MESMO vídeo e textos DIFERENTES, escritos a partir do que
   acontece naquela parte (ver `cortes.json`):
   - tiktok: `titulo` curto e chocante (≤ 70 caracteres) + `texto` com "Parte X/N" e hashtags.
   - facebook: `texto` mais longo, com pergunta para comentários, "Parte X de N" e quando sai a próxima;
