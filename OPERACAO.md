@@ -34,7 +34,7 @@ Cada episódio é postado inteiro no YouTube e, nos dias indicados, suas PARTES 
 | Sábado | — | partes do 3º ep (dia 2 de 3) |
 | Domingo | — | partes do 3º ep (dia 3 de 3) e produção da semana (Seção 4) |
 
-- **Quantas partes:** cada parte tem de 60 a 90 s (máximo 96 s), cortada numa pausa. O nº de partes N é o menor que cumpre isso: `N = ceil(duração_em_segundos / 85)`, ajustado para dividir por igual nos dias do episódio (1º e 2º eps: 2 dias; 3º ep: 3 dias, ou seja, N entre 6 e 9). As partes são distribuídas por igual: dias com 1 parte às 12:00; com 2 partes, 12:00 e 18:00; com 3 partes, 12:00, 15:00 e 18:00; com 4 partes, 10:00, 13:00, 16:00 e 19:00. Ordem sempre crescente (Parte 1, 2, 3…) ao longo dos dias do episódio.
+- **Quantas partes:** cada parte tem de 60 a 90 s (máximo 96 s), cortada numa pausa. O nº de partes N é o menor que cumpre isso: `N = ceil(duração_em_segundos / 85)`, ajustado para dividir por igual nos dias do episódio (1º e 2º eps: 2 dias; 3º ep: 3 dias, ou seja, N entre 6 e 9). As partes são distribuídas por igual: dias com 1 parte às 12:00; com 2 partes, 12:00 e 18:00; com 3 partes, 12:00, 15:00 e 18:00; com 4 partes, 9:00, 12:00, 15:00 e 18:00. **Os horários de postagem do dia são só esses: 9:00, 12:00, 15:00 e 18:00 (máximo de 4 partes por dia).** Ordem sempre crescente (Parte 1, 2, 3…) ao longo dos dias do episódio.
 - **Os curtos diários da Seção 3B continuam DESLIGADOS** (sem `canal/curtos/ATIVO`).
 - Horários sempre com fuso `-03:00`. Tudo o que será postado está em `agenda.json` (cada item tem `quando`, `rede`, `video`, `titulo`, `texto`).
 - **Semana 1 (já pronta na agenda):** EP01 (ter 01/12 a sex 04/12) e EP02 (YouTube qui 03/12; partes sáb 05/12 a seg 07/12).
