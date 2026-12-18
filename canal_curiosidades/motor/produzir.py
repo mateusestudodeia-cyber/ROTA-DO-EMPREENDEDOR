@@ -67,6 +67,14 @@ def eventos_sfx(beats):
             n = c['ladrilhar']['n']
             for k in range(n):
                 ev.append((ini + (0.08 + k / n * 0.62) * span, 'pop', 0.55))
+        brs = b.get('broll') or []
+        cortes = set()
+        for br in (brs if isinstance(brs, list) else [brs]):  # cortes do b-roll: swoosh, como corte de verdade
+            if br.get('arquivo'):
+                cortes |= {round(br.get('de', 0), 3), round(br.get('ate', 1), 3)}
+        for c in sorted(cortes):
+            if 0.02 < c < 0.98:
+                ev.append((ini + c * span - 0.06, 'swoosh_rapido', 0.9))
         if c.get('contador'):
             ev.append((ini + 0.75 * span, 'boom_grave', 0.9))
     return ev

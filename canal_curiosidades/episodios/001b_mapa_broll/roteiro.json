@@ -1,0 +1,438 @@
+{
+  "slug": "001b_mapa_broll",
+  "titulo_youtube": "Esse MAPA mente pra você desde a ESCOLA",
+  "voz": "pm_alex",
+  "velocidade": 1.12,
+  "musica": "misterio",
+  "fontes": [
+    "Britannica — Why Does Greenland Look So Big on Some Maps? (Groenlândia 2.166.086 km²; África > 30 mi km²)",
+    "Statistics Greenland / União Africana via newworldmap.org (África 30,37 mi km²; razão ~14×)",
+    "IBGE Quadro Geográfico 2025 (Brasil 8.509.360 km²)",
+    "US Census Bureau via sizeofeverything.com (EUA contíguos 8.081.871 km²)",
+    "The Verge 05/08/2018 e Geography Worlds (Google Maps usa Web Mercator, derivado do Mercator de 1569)"
+  ],
+  "beats": [
+    {
+      "fala": "Esse mapa mente pra você desde a escola.",
+      "enfase": [
+        "mente",
+        "escola"
+      ],
+      "sfx": "impact",
+      "titulo": "ESSE MAPA MENTE",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": 10,
+            "lat": 25,
+            "zoom": 1.0
+          },
+          {
+            "lon": 10,
+            "lat": 25,
+            "zoom": 1.12
+          }
+        ],
+        "carimbo": "MENTIRA"
+      }
+    },
+    {
+      "fala": "Olha a Groenlândia. Parece do tamanho da África inteira.",
+      "enfase": [
+        "Groenlândia",
+        "África"
+      ],
+      "sfx": "whoosh",
+      "titulo": "GROENLÂNDIA = ÁFRICA?",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": -40,
+            "lat": 72,
+            "zoom": 2.2
+          },
+          {
+            "lon": -10,
+            "lat": 40,
+            "zoom": 1.15
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Greenland",
+            "cor": "#38e1ff",
+            "de": 0
+          },
+          {
+            "grupo": "africa",
+            "cor": "#ff9f1c",
+            "de": 0.45
+          }
+        ],
+        "rotulos": [
+          {
+            "txt": "GROENLÂNDIA",
+            "lon": -42,
+            "lat": 66,
+            "cor": "#38e1ff",
+            "de": 0.1
+          },
+          {
+            "txt": "ÁFRICA",
+            "lon": 20,
+            "lat": 5,
+            "cor": "#ff9f1c",
+            "de": 0.55
+          }
+        ]
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "Greenland ice sheet",
+        "tipo": "video",
+        "pick": 8,
+        "inicio": 27,
+        "de": 0,
+        "ate": 0.36,
+        "credito": "NASA",
+        "arquivo": "broll/001b_mapa_broll/b01.mp4"
+      }
+    },
+    {
+      "fala": "Pera... será?",
+      "enfase": [
+        "será"
+      ],
+      "sfx": "glitch_digital",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "face_with_monocle",
+        "texto": "PERA...",
+        "fundo": "mapa_borrado"
+      }
+    },
+    {
+      "fala": "Se eu arrastar a Groenlândia até o Equador, olha o que acontece.",
+      "enfase": [
+        "arrastar",
+        "Equador"
+      ],
+      "sfx": "subida_tensao",
+      "titulo": "ARRASTANDO PRO EQUADOR",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": -10,
+            "lat": 40,
+            "zoom": 1.15
+          },
+          {
+            "lon": 5,
+            "lat": 15,
+            "zoom": 1.25
+          }
+        ],
+        "destaques": [
+          {
+            "grupo": "africa",
+            "cor": "#ff9f1c",
+            "de": 0
+          }
+        ],
+        "mover": {
+          "pais": "Greenland",
+          "cor": "#38e1ff",
+          "para": [
+            20,
+            8
+          ],
+          "de": 0.25,
+          "ate": 1.0
+        },
+        "equador": true
+      }
+    },
+    {
+      "fala": "Ela encolhe.",
+      "enfase": [
+        "encolhe"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": 18,
+            "lat": 6,
+            "zoom": 1.5
+          },
+          {
+            "lon": 18,
+            "lat": 6,
+            "zoom": 1.8
+          }
+        ],
+        "destaques": [
+          {
+            "grupo": "africa",
+            "cor": "#ff9f1c",
+            "de": 0
+          }
+        ],
+        "fixos": [
+          {
+            "pais": "Greenland",
+            "cor": "#38e1ff",
+            "em": [
+              20,
+              8
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fala": "A África é catorze vezes maior.",
+      "enfase": [
+        "catorze"
+      ],
+      "sfx": "boom_grave",
+      "titulo": "14× MAIOR",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": 18,
+            "lat": 16,
+            "zoom": 1.3
+          },
+          {
+            "lon": 18,
+            "lat": 16,
+            "zoom": 1.38
+          }
+        ],
+        "destaques": [
+          {
+            "grupo": "africa",
+            "cor": "#ff9f1c",
+            "de": 0
+          }
+        ],
+        "ladrilhar": {
+          "pais": "Greenland",
+          "cor": "#38e1ff",
+          "n": 14
+        },
+        "contador": {
+          "de": 1,
+          "para": 14,
+          "sufixo": "×"
+        }
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "Africa from space",
+        "tipo": "photo",
+        "pick": 19,
+        "de": 0,
+        "ate": 0.32,
+        "credito": "NASA · Apollo 17",
+        "arquivo": "broll/001b_mapa_broll/b05.jpg"
+      }
+    },
+    {
+      "fala": "E não é só ela. O Brasil parece pequeno perto dos Estados Unidos.",
+      "enfase": [
+        "Brasil",
+        "pequeno"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": -75,
+            "lat": 15,
+            "zoom": 1.25
+          },
+          {
+            "lon": -80,
+            "lat": 20,
+            "zoom": 1.35
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Brazil",
+            "cor": "#2ee86f",
+            "de": 0
+          },
+          {
+            "pais": "United States of America",
+            "cor": "#ff4d6d",
+            "de": 0.35
+          }
+        ]
+      }
+    },
+    {
+      "fala": "Mas o Brasil é maior que os Estados Unidos sem o Alasca.",
+      "enfase": [
+        "maior",
+        "Alasca"
+      ],
+      "sfx": "subida_tensao",
+      "titulo": "BRASIL > EUA*",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": -95,
+            "lat": 30,
+            "zoom": 1.5
+          },
+          {
+            "lon": -98,
+            "lat": 38,
+            "zoom": 1.9
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "United States of America",
+            "cor": "#ff4d6d",
+            "de": 0
+          }
+        ],
+        "mover": {
+          "pais": "Brazil",
+          "cor": "#2ee86f",
+          "para": [
+            -98,
+            40
+          ],
+          "de": 0.15,
+          "ate": 0.85
+        },
+        "nota": "*sem o Alasca e o Havaí · 8,5 vs 8,1 milhões de km²"
+      }
+    },
+    {
+      "fala": "O culpado tem nome: Gerardus Mercator. Em 1569, ele desenhou esse mapa pra navegação.",
+      "enfase": [
+        "Mercator",
+        "1569"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sailboat",
+        "texto": "1569",
+        "sub": "GERARDUS MERCATOR",
+        "fundo": "mapa_borrado"
+      },
+      "broll": [
+        {
+          "fonte": "commons",
+          "q": "Gerardus Mercator",
+          "tipo": "photo",
+          "pick": 2,
+          "de": 0.14,
+          "ate": 0.4,
+          "credito": "Rijksmuseum · domínio público",
+          "pan": -1
+        },
+        {
+          "fonte": "commons",
+          "q": "Mercator world map",
+          "tipo": "photo",
+          "pick": 0,
+          "de": 0.69,
+          "ate": 1,
+          "credito": "Mercator, 1569 · domínio público"
+        }
+      ]
+    },
+    {
+      "fala": "Pra manter as rotas retas, ele esticou tudo perto dos polos.",
+      "enfase": [
+        "esticou",
+        "polos"
+      ],
+      "sfx": "subida_tensao",
+      "titulo": "QUANTO MAIS LONGE DO EQUADOR, MAIOR",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": 0,
+            "lat": 38,
+            "zoom": 0.72
+          },
+          {
+            "lon": 0,
+            "lat": 42,
+            "zoom": 0.8
+          }
+        ],
+        "tissot": true,
+        "equador": true
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "Arctic sea ice",
+        "tipo": "video",
+        "pick": 10,
+        "inicio": 8,
+        "de": 0,
+        "ate": 0.45,
+        "credito": "NASA",
+        "arquivo": "broll/001b_mapa_broll/b09.mp4"
+      }
+    },
+    {
+      "fala": "E sabe qual é o mapa mais usado do mundo hoje?",
+      "enfase": [
+        "mais",
+        "usado"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "mobile_phone",
+        "texto": "?",
+        "fundo": "mapa_borrado"
+      }
+    },
+    {
+      "fala": "O do seu celular. O Google Maps usa uma versão desse mesmo mapa de 1569.",
+      "enfase": [
+        "celular",
+        "1569"
+      ],
+      "sfx": "impact",
+      "titulo": "AINDA HOJE",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": 10,
+            "lat": 25,
+            "zoom": 1.0
+          },
+          {
+            "lon": 10,
+            "lat": 25,
+            "zoom": 1.1
+          }
+        ],
+        "celular": true,
+        "carimbo": "MENTIRA"
+      }
+    }
+  ]
+}

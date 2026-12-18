@@ -49,6 +49,23 @@ uv run /home/user/0xpratzyy/dissect/plugins/dissect/skills/dissect/scripts/disse
 | `mapa` | `cam` [início, fim] {lon, lat, zoom}; `destaques` [{pais\|grupo, cor, de}]; `mover` {pais, para:[lon,lat], de, ate} (tamanho real); `fixos`; `ladrilhar` {pais, n}; `contador` {de, para, sufixo}; `tissot`; `equador`; `rotulos`; `carimbo`; `celular`; `nota` |
 | `cartao` | `emoji` (arquivo em `motor/public/emoji`), `texto`, `sub` |
 
+## B-roll real (vídeo e foto de acervo livre)
+Regra (do `/broll-director` do motion-script): nos primeiros 10 s pelo menos 2 elementos dinâmicos; nunca dois b-rolls
+iguais seguidos; b-roll curto (1–2 s) cortando para a animação que explica. O b-roll mostra a coisa real, o mapa explica.
+
+1. No beat do roteiro: `"broll": {"fonte": "nasa|commons|met", "q": "busca em inglês", "tipo": "video|photo",
+   "pick": 0, "inicio": 0, "de": 0, "ate": 0.4, "credito": "NASA"}` — ou uma lista, para vários no mesmo beat.
+   `de`/`ate` = fração do beat (use o tempo das palavras em `tempos.json` para cortar na palavra certa).
+2. `python motor/broll.py episodios/<ep> --listar` → candidatos com licença; escolha o `pick`.
+3. Com `"so_baixar": true`, o vídeo bruto vem com `folha_bruto.jpg` (12 quadros com tempo) para escolher o `inicio`.
+4. `python motor/broll.py episodios/<ep>` → recorta 9:16, Ken Burns no Remotion, swoosh e flash nos cortes,
+   evidência de licença em `creditos_broll.json`, conferência em `broll_folha.jpg`. Depois `produzir.py`.
+
+Busca/licença: `stock.py` do repo dev-isaacmello/extreme-motion-design (MIT), clonado em `/home/user/dev-isaacmello/`.
+Só CC0/domínio público (Commons), acervo NASA (crédito pedido, não exigido), domínio público do Met. **Cuidado:** vídeos
+da NASA às vezes trazem planos de terceiros ("Courtesy …") — não use esses trechos. Wikimedia limita requisições (429);
+o `broll.py` espera e tenta de novo. Pexels ficou de fora (emissão de chave pausada); Pixabay precisa de chave.
+
 ## Ferramentas instaladas (fora do repositório, reinstalar com `motor/instalar.sh`)
 
 - **OpenMontage** (`/home/user/openmontageinc/openmontage`, AGPLv3):

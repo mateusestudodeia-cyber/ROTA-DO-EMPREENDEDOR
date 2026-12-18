@@ -1,5 +1,5 @@
 import React, {useEffect, useState} from 'react';
-import {AbsoluteFill, Easing, Img, staticFile, useCurrentFrame, useVideoConfig, continueRender, delayRender} from 'remotion';
+import {AbsoluteFill, Easing, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig, continueRender, delayRender} from 'remotion';
 import {Mapa} from './Mapa';
 import {Legenda} from './Legenda';
 import {CORES, FONTE, H, TITULO_Y, W} from './estilo';
@@ -66,6 +66,28 @@ const Cartao: React.FC<{cena: any; p: number; dt: number; f: number; fps: number
   );
 };
 
+/** B-roll real (vídeo ou foto) cobrindo a cena num trecho do beat: entra com soco, Ken Burns, sai com corte+flash. */
+const BRoll: React.FC<{br: any; ini: number; span: number; dt: number; fps: number}> = ({br, ini, span, dt, fps}) => {
+  const t0 = (br.de ?? 0) * span, t1 = (br.ate ?? 1) * span;
+  if (!br.arquivo || dt < t0 || dt >= t1) return null;
+  const k = clamp((dt - t0) / Math.max(0.1, t1 - t0));
+  const zoom = 1.12 + 0.1 * k;                       // Ken Burns: empurra devagar
+  const px = (br.pan ?? 1) * (k - 0.5) * 40;          // e desliza de lado
+  const estilo: React.CSSProperties = {width: '100%', height: '100%', objectFit: 'cover',
+    transform: `scale(${zoom}) translateX(${px}px)`, filter: 'saturate(1.12) contrast(1.06)'};
+  const video = br.arquivo.endsWith('.mp4');
+  return (
+    <AbsoluteFill style={{background: '#000'}}>
+      {video
+        ? <Sequence from={Math.round((ini + t0) * fps)} layout="none"><OffthreadVideo src={staticFile(br.arquivo)} muted style={estilo} /></Sequence>
+        : <Img src={staticFile(br.arquivo)} style={estilo} />}
+      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 55%, rgba(0,0,0,.55) 100%)'}} />
+      {br.credito && <div style={{position: 'absolute', right: 40, top: 1760, fontFamily: 'Arial, sans-serif', fontSize: 24,
+        color: 'rgba(255,255,255,.6)', letterSpacing: 1}}>{br.credito}</div>}
+    </AbsoluteFill>
+  );
+};
+
 export const Episodio: React.FC<{beats: any[]; palavras: any[]; duracao: number}> = ({beats, palavras}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -89,7 +111,12 @@ export const Episodio: React.FC<{beats: any[]; palavras: any[]; duracao: number}
   const soco = bi === 0 ? 1 : 1 + 0.1 * (1 - Easing.out(Easing.cubic)(clamp(dt / 0.25)));
   const deriva = 1 + 0.035 * p;
   const tremor = IMPACTO.has(b.sfx) && !cena.carimbo ? sacudir(dt, 16) : cena.carimbo ? sacudir(dt - 0.42, 22) : '';
-  const flash = bi === 0 ? 0 : 0.55 * (1 - clamp(dt / 0.14));
+  const brs: any[] = (Array.isArray(b.broll) ? b.broll : b.broll ? [b.broll] : []).filter((x: any) => x.arquivo);
+  const span = fimVis - ini;
+  // cada entrada e saída de b-roll no meio do beat é um corte: pisca como os cortes de beat
+  const cortesBr = brs.flatMap((x) => [(x.de ?? 0) * span, (x.ate ?? 1) * span]).filter((c) => c > 0.05 && c < span - 0.05);
+  const flash = Math.max(bi === 0 ? 0 : 0.55 * (1 - clamp(dt / 0.14)),
+    ...cortesBr.map((c) => (dt >= c ? 0.5 * (1 - clamp((dt - c) / 0.14)) : 0)));
 
   let cel: React.CSSProperties = {};
   let moldura = null;
@@ -109,6 +136,7 @@ export const Episodio: React.FC<{beats: any[]; palavras: any[]; duracao: number}
           {cena.tipo === 'cartao' && <Cartao cena={cena} p={p} dt={dt} f={f} fps={fps} />}
         </AbsoluteFill>
         {moldura}
+        {brs.map((x, k) => <BRoll key={k} br={x} ini={ini} span={span} dt={dt} fps={fps} />)}
         {cena.carimbo && <Carimbo txt={cena.carimbo} dt={dt} />}
         {cena.contador && <Contador c={cena.contador} p={p} />}
       </AbsoluteFill>
