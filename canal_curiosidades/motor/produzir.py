@@ -119,6 +119,9 @@ def main(pasta, refazer_voz=False, so_video=False, so_audio=False):
     dur = tempos['duracao']
     props = {'beats': beats, 'palavras': tempos['palavras'], 'duracao': dur}
     (pasta / 'props.json').write_text(json.dumps(props, ensure_ascii=False))
+    sys.path.insert(0, str(AQUI))
+    import emoji
+    emoji.garantir_roteiro(beats)   # baixa do fluentui-emoji o que faltar
 
     mudo = pasta / 'video_mudo.mp4'
     for conc in (() if so_audio and mudo.exists() else (4, 2, 1)):
