@@ -25,7 +25,7 @@ EPS = {}
 
 EPS['002_russia_plutao'] = {
     'slug': '002_russia_plutao', 'titulo_youtube': 'Plutão é MAIOR que a Rússia? (sim, e ninguém te contou)',
-    'voz': 'pm_alex', 'velocidade': 1.1, 'musica': 'misterio',
+    'voz': 'pm_alex', 'velocidade': 1.0, 'musica': 'misterio',
     'fontes': ['Área da Rússia ~17,1 milhões de km² e de Plutão ~17,6 milhões de km² (NASA/New Horizons; compilações verificadas em 18/12/2026)'],
     'beats': [
         beat('Plutão tem mais superfície que a Rússia. Sim, o planeta anão, o menor da lista, ganha do maior país do mundo.',
@@ -57,7 +57,7 @@ EPS['002_russia_plutao'] = {
 
 EPS['003_buraco_mundo'] = {
     'slug': '003_buraco_mundo', 'titulo_youtube': 'Se você cavasse um buraco até o outro lado do mundo, o que acontecia?',
-    'voz': 'pm_alex', 'velocidade': 1.1, 'musica': 'suspense',
+    'voz': 'pm_alex', 'velocidade': 1.0, 'musica': 'suspense',
     'fontes': ['Kola Superdeep Borehole: 12.262 m (Wikipedia; Scientific American)', 'Tempo de queda ~38 a 42 min conforme o modelo (cálculo idealizado de túnel através da Terra)',
                'Antípoda do Brasil: aproximadamente Filipinas (Pacífico, perto de 14° N, 128° E)'],
     'beats': [
@@ -91,7 +91,7 @@ EPS['003_buraco_mundo'] = {
 
 EPS['004_fossa_marianas'] = {
     'slug': '004_fossa_marianas', 'titulo_youtube': 'O Everest caberia DENTRO deste buraco no oceano',
-    'voz': 'pm_alex', 'velocidade': 1.1, 'musica': 'tensa',
+    'voz': 'pm_alex', 'velocidade': 1.0, 'musica': 'tensa',
     'fontes': ['Challenger Deep, Fossa das Marianas: 10.935 m (NOAA/geografia)', 'Fundo do mar mapeado em alta resolução: ~25% (GEBCO, 2023; conferir antes de publicar)', 'Everest: 8.849 m', 'Peixe-caracol a 8.145 m: BBC News, 2017',
                'Saco plástico no fundo: BBC News, 2019', 'Número de pessoas que chegaram ao fundo: ~27 até 2024 (conferir antes de publicar)'],
     'beats': [
@@ -105,6 +105,8 @@ EPS['004_fossa_marianas'] = {
              emo('water_wave', '1.000 X', 'A PRESSÃO DA SUPERFÍCIE'), enfase=['mil vezes', 'tonelada'], sfx='impacto_seco', titulo='1 TONELADA POR CM²'),
         beat('Nenhum corpo humano aguenta essa pressão sozinho. Quem vai lá precisa de um submarino especial, com paredes muito grossas e uma esfera pequena, para não ser esmagado.',
              emo('warning', 'SEM SUBMARINO', 'VOCÊ É ESMAGADO'), enfase=['submarino', 'esmagado'], sfx='impact'),
+        beat('Se você descesse a esse ponto de elevador, a pressão ia aumentando a cada metro. Cada dez metros de água acrescentam o peso de mais uma atmosfera, que é a pressão que você sente no nível do mar.',
+             emo('straight_ruler', '10 M', '= +1 ATMOSFERA'), enfase=['pressão', 'atmosfera'], sfx='tick'),
         beat('Mesmo assim, gente já chegou lá. Até 2024, cerca de vinte e sete pessoas tinham estado no fundo do Challenger Deep.',
              emo('stopwatch', '27', 'PESSOAS NO FUNDO'), enfase=['vinte e sete', 'fundo'], sfx='tick'),
         beat('E tem vida lá. Um peixe-caracol, rosa e gelatinoso, foi filmado a oito mil cento e quarenta e cinco metros, recorde de profundidade para peixes.',
@@ -120,7 +122,7 @@ EPS['004_fossa_marianas'] = {
 
 EPS['005_sol_sumir'] = {
     'slug': '005_sol_sumir', 'titulo_youtube': 'Se o Sol sumisse agora, você demoraria 8 minutos pra notar',
-    'voz': 'pm_alex', 'velocidade': 1.1, 'musica': 'suspense',
+    'voz': 'pm_alex', 'velocidade': 1.0, 'musica': 'suspense',
     'fontes': ['Luz do Sol até a Terra: 8 min 20 s (NASA)', 'Sol = 99,86% da massa do Sistema Solar (NASA)',
                'Planetas, luas, asteroides e cometas juntos: 0,14% da massa (NASA)'],
     'beats': [

@@ -2,7 +2,7 @@
   "slug": "004_fossa_marianas",
   "titulo_youtube": "O Everest caberia DENTRO deste buraco no oceano",
   "voz": "pm_alex",
-  "velocidade": 1.1,
+  "velocidade": 1.0,
   "musica": "tensa",
   "fontes": [
     "Challenger Deep, Fossa das Marianas: 10.935 m (NOAA/geografia)",
@@ -90,6 +90,21 @@
         "texto": "SEM SUBMARINO",
         "fundo": "mapa_borrado",
         "sub": "VOCÊ É ESMAGADO"
+      }
+    },
+    {
+      "fala": "Se você descesse a esse ponto de elevador, a pressão ia aumentando a cada metro. Cada dez metros de água acrescentam o peso de mais uma atmosfera, que é a pressão que você sente no nível do mar.",
+      "enfase": [
+        "pressão",
+        "atmosfera"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "10 M",
+        "fundo": "mapa_borrado",
+        "sub": "= +1 ATMOSFERA"
       }
     },
     {

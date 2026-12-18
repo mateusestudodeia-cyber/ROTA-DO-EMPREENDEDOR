@@ -1,0 +1,17 @@
+# Backlog de temas (curiosidades, 80–95 s)
+
+Regra: tema que contraria a intuição + número que se compara a algo do dia a dia + mapa, espaço ou corpo.
+Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TAVILY_SEARCH, ~US$ 0,008 cada).
+
+1. A Groenlândia é maior que a África? (já feito: ep 001)
+2. Plutão tem mais área que a Rússia (ep 002)
+3. Cavar até o outro lado do mundo (ep 003)
+4. O Everest cabe na Fossa das Marianas (ep 004)
+5. Se o Sol sumisse (ep 005)
+6. Quanto pesa a atmosfera em cima da sua cabeça?
+7. Por que os aviões voam numa rota "curva" no mapa (círculo máximo)?
+8. Quantos planetas caberiam dentro do Sol?
+9. O que é a Lua de Japão nas costas? (ver fatos antes)
+10. Quanto tempo a luz do Sol leva até a Lua? (2 s, verificar)
+11. A maior montanha do Sistema Solar (Olympus Mons vs Everest)
+12. Quantos cérebros de baleia caberiam no seu crânio? (verificar)
