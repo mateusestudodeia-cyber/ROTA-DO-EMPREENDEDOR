@@ -34,7 +34,7 @@ Cada episódio é postado inteiro no YouTube e, nos dias indicados, suas PARTES 
 | Sábado | — | partes do 3º ep (dia 2 de 3) |
 | Domingo | — | partes do 3º ep (dia 3 de 3) e produção da semana (Seção 4) |
 
-- **Quantas partes:** cada parte tem de 60 a 90 s (máximo 96 s), cortada numa pausa. O nº de partes N é o menor que cumpre isso: `N = ceil(duração_em_segundos / 85)`, ajustado para dividir por igual nos dias do episódio (1º e 2º eps: 2 dias; 3º ep: 3 dias, ou seja, N entre 6 e 9). As partes são distribuídas por igual: dias com 1 parte às 12:00; com 2 partes, 12:00 e 18:00; com 3 partes, 12:00, 15:00 e 18:00; com 4 partes, 9:00, 12:00, 15:00 e 18:00. **Os horários de postagem do dia são só esses: 9:00, 12:00, 15:00 e 18:00 (máximo de 4 partes por dia).** Ordem sempre crescente (Parte 1, 2, 3…) ao longo dos dias do episódio.
+- **Quantas partes (DONO, 18/12/2026):** só 2 horários por dia, **12:00 e 18:00**, nas duas redes. Então 1º e 2º episódios = **4 partes** (2 dias × 2); 3º episódio = **6 partes** (3 dias × 2). Cada parte = duração do episódio ÷ N, cortada numa pausa (em um episódio de 8 a 10 min, as partes ficam com cerca de 1:20 a 2:30). Ordem crescente (Parte 1, 2, 3…): a primeira do dia às 12:00 e a segunda às 18:00.
 - **Os curtos diários da Seção 3B continuam DESLIGADOS** (sem `canal/curtos/ATIVO`).
 - Horários sempre com fuso `-03:00`. Tudo o que será postado está em `agenda.json` (cada item tem `quando`, `rede`, `video`, `titulo`, `texto`).
 - **Semana 1 (já pronta na agenda):** EP01 (ter 01/12 a sex 04/12) e EP02 (YouTube qui 03/12; partes sáb 05/12 a seg 07/12).
@@ -250,9 +250,9 @@ Por padrão o render do motor já desenha tudo (v2). A camada HyperFrames troca 
 **As partes são o próprio episódio, em sequência, até completá-lo. Nunca trechos aleatórios, nunca resumo, nunca um "melhores momentos".**
 - Parte 1 começa em 0:00; cada parte começa exatamente onde a anterior terminou; a última vai até o fim. Postar na ordem (Parte 1, 2, 3…) até o episódio completo.
 - Cada corte cai numa pausa entre falas, em momento de suspense (nunca no meio de frase). Cada parte começa numa frase nova e termina em frase completa.
-- Depois de `cortes.py` e `vertical.py`, rode `python3 motor/qa_partes.py epNN`: confere cobertura de 100%, sem lacuna nem sobreposição, corte em pausa, duração dos arquivos e máximo de 96 s. Reprovado = não agendar.
+- Depois de `cortes.py` e `vertical.py`, rode `python3 motor/qa_partes.py epNN`: confere cobertura de 100%, sem lacuna nem sobreposição, corte em pausa, duração dos arquivos e máximo de 180 s por parte (limite da Seção 2). Reprovado = não agendar.
 - Na agenda, o número da parte tem que crescer com a data (`epNN-p1` na primeira data, `p2` na seguinte…). Conferir antes de dar push.
-- Cada ep (1º, 2º e 3º): calcule N pela regra da Seção 2 (`ceil(duração/85)`, dividido por igual nos dias) e rode `python motor/cortes.py epNN N 96` (saída completa: preciso dela para as legendas) e `motor/r.sh python motor/vertical.py epNN <número do ep>`.
+- Cada ep: N = 4 (1º e 2º ep) ou 6 (3º ep), conforme a Seção 2, e rode `python motor/cortes.py epNN N 180` (teto de 180 s por parte; parte acima de 90 s vai como `facebook_tipo` = 'post', pois reel só até 90 s) (saída completa: preciso dela para as legendas) e `motor/r.sh python motor/vertical.py epNN <número do ep>`.
 
 ### 4.5 Agenda (acrescente em `agenda.json`, sem mexer nos itens antigos)
 - YouTube: 1º ep na segunda T 18:00; 2º ep na quarta T+2 18:00; 3º ep na sexta T+4 18:00 (`texto` = descrição; `titulo` do publicacao.json).

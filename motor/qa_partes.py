@@ -29,7 +29,7 @@ else:
     verificado = 'cortes NÃO conferíveis pela linha do tempo (partes feitas de outra versão do episódio): ouça o começo e o fim de cada parte'
     avisos.append(verificado)
 for p in cortes:
-    if p['dur'] > 96: falhas.append(f"parte {p['parte']} com {p['dur']}s (máx. 96)")
+    if p['dur'] > 180: falhas.append(f"parte {p['parte']} com {p['dur']}s (máx. 180)")
     f = f"{B}/partes/{ep}_parte{p['parte']}.mp4"
     if not os.path.exists(f): falhas.append(f"falta o arquivo {os.path.basename(f)}")
     elif abs(dur(f) - p['dur']) > 0.4: falhas.append(f"{os.path.basename(f)} tem {dur(f):.1f}s e o corte diz {p['dur']}s")
