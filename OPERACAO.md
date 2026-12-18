@@ -74,7 +74,7 @@ Agende no Buffer **somente** os posts de HOJE. Nunca agende dias futuros (o plan
 Padrão de edição dos curtos (`motor/curto.py`): vídeo no meio sobre ele mesmo desfocado, legenda grande de uma palavra (já no 1º quadro), soco de zoom nas palavras-chave, cor na palavra-chave, barra de progresso, final com a pergunta "E você?" para gerar comentário.
 
 ## 4. Produção da semana seguinte (somente aos domingos)
-> **MUDANÇA DO DONO (17/12/2026):** a partir da produção do domingo 20/12, NÃO gere partes (`motor/cortes.py`, `motor/vertical.py`, `motor/qa_partes.py`) nem acrescente itens `tiktok`/`facebook` de partes na `agenda.json`. Os episódios longos vão só ao YouTube (segunda, quarta e sexta). TikTok e Facebook recebem apenas os vídeos curtos diários da Seção 3B. Onde esta seção falar de partes, ignore.
+> **DONO, 18/12/2026: voltam as partes dos vídeos longos no TikTok e no Facebook; os curtos diários da Seção 3B estão DESLIGADOS (sem `canal/curtos/ATIVO`).**
 > **Regra de viralização (vale a partir dos episódios gerados no domingo 13/12/2026):** antes de escrever o roteiro, aplique a Seção 4B (retenção) e a Seção 4E (guia de viralização) para título, miniatura, primeiros 30 s, edição, final, descrição e tags. No relatório de domingo, diga quais regras da 4E foram aplicadas em cada episódio novo.
 ### 4.0 Precisa produzir?
 Próxima segunda = T. Se `agenda.json` já tem itens com data ≥ T, registre "semana de T já produzida" e pule a Seção 4.
