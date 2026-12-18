@@ -1,0 +1,256 @@
+{
+  "slug": "003_buraco_mundo",
+  "titulo_youtube": "Se você cavasse um buraco até o outro lado do mundo, o que acontecia?",
+  "voz": "pm_alex",
+  "velocidade": 1.1,
+  "musica": "suspense",
+  "fontes": [
+    "Kola Superdeep Borehole: 12.262 m (Wikipedia; Scientific American)",
+    "Tempo de queda ~38 a 42 min conforme o modelo (cálculo idealizado de túnel através da Terra)",
+    "Antípoda do Brasil: aproximadamente Filipinas (Pacífico, perto de 14° N, 128° E)"
+  ],
+  "beats": [
+    {
+      "fala": "Se você cavasse um buraco reto até o outro lado do mundo, o que acontecia? Essa pergunta tem uma resposta que ninguém espera.",
+      "enfase": [
+        "buraco",
+        "outro",
+        "espera"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "hole",
+        "texto": "BURACO",
+        "fundo": "mapa_borrado",
+        "sub": "ATÉ O OUTRO LADO"
+      },
+      "titulo": "ATÉ O OUTRO LADO"
+    },
+    {
+      "fala": "Primeiro, o problema prático. O buraco mais fundo já feito pelo homem fica na Península de Kola, no norte da Rússia, e tem doze quilômetros e duzentos e sessenta metros.",
+      "enfase": [
+        "doze",
+        "Rússia"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": 40,
+            "lat": 62,
+            "zoom": 1.4
+          },
+          {
+            "lon": 38,
+            "lat": 68,
+            "zoom": 2.2
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Russia",
+            "cor": "#ff9f1c",
+            "de": 0
+          }
+        ],
+        "rotulos": [
+          {
+            "txt": "KOLA · 12,2 KM",
+            "lon": 33,
+            "lat": 68,
+            "cor": "#ff9f1c",
+            "de": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "fala": "A Terra tem doze mil e setecentos quilômetros de diâmetro. Ou seja, o recorde humano é menos de um milésimo do caminho até o centro.",
+      "enfase": [
+        "milésimo",
+        "centro"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "< 1/1000",
+        "fundo": "mapa_borrado",
+        "sub": "DO CAMINHO"
+      }
+    },
+    {
+      "fala": "Então vamos imaginar um túnel perfeito, sem atrito, sem calor e sem ar. Você pula lá de cima e começa a cair.",
+      "enfase": [
+        "perfeito",
+        "cair"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "SEM ATRITO",
+        "fundo": "mapa_borrado",
+        "sub": "SEM AR"
+      }
+    },
+    {
+      "fala": "Você ganha velocidade de sobra. Quando passa pelo centro, está a quase oito quilômetros por segundo, mais de vinte e oito mil por hora.",
+      "enfase": [
+        "oito",
+        "vinte"
+      ],
+      "sfx": "boom_grave",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "rocket",
+        "texto": "28 MIL",
+        "fundo": "mapa_borrado",
+        "sub": "KM/H NO CENTRO"
+      },
+      "titulo": "28 MIL KM/H"
+    },
+    {
+      "fala": "Aí começa a parte estranha. Você não para no centro, porque a velocidade te leva para o lado de lá, e você sobe quase até a mesma altura onde começou.",
+      "enfase": [
+        "estranha",
+        "sobe"
+      ],
+      "sfx": "whoosh_subida",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "VAI E VEM",
+        "fundo": "mapa_borrado",
+        "sub": "PARA SEMPRE"
+      }
+    },
+    {
+      "fala": "Quanto tempo leva essa viagem? Entre trinta e oito e quarenta e dois minutos, dependendo do modelo de densidade da Terra.",
+      "enfase": [
+        "quarenta",
+        "minutos"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "stopwatch",
+        "texto": "42 MIN",
+        "fundo": "mapa_borrado",
+        "sub": "NO MODELO IDEAL"
+      },
+      "titulo": "42 MINUTOS"
+    },
+    {
+      "fala": "Mas o centro não é um vazio. Tem ferro líquido em volta de um núcleo sólido, com temperatura perto de cinco mil graus.",
+      "enfase": [
+        "ferro",
+        "cinco mil"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "fire",
+        "texto": "5.000 °C",
+        "fundo": "mapa_borrado",
+        "sub": "NO NÚCLEO"
+      }
+    },
+    {
+      "fala": "Ou seja, na vida real você não chegaria nem perto do centro. Mas se fosse possível, o outro lado seria o ponto exato oposto de onde você saiu.",
+      "enfase": [
+        "oposto",
+        "Brasil"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": -55,
+            "lat": -12,
+            "zoom": 1.3
+          },
+          {
+            "lon": -55,
+            "lat": -12,
+            "zoom": 1.5
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Brazil",
+            "cor": "#2ee86f",
+            "de": 0
+          }
+        ],
+        "rotulos": [
+          {
+            "txt": "BRASIL",
+            "lon": -52,
+            "lat": -10,
+            "cor": "#2ee86f",
+            "de": 0
+          }
+        ]
+      }
+    },
+    {
+      "fala": "Se você cavasse no Brasil, sairia no Pacífico, perto das Filipinas. É o que os geógrafos chamam de antípoda.",
+      "enfase": [
+        "Filipinas",
+        "antípoda"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": 125,
+            "lat": 14,
+            "zoom": 1.8
+          },
+          {
+            "lon": 127,
+            "lat": 14,
+            "zoom": 2.1
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Philippines",
+            "cor": "#ff4d6d",
+            "de": 0
+          }
+        ],
+        "rotulos": [
+          {
+            "txt": "ANTÍPODA: FILIPINAS",
+            "lon": 122,
+            "lat": 16,
+            "cor": "#ff4d6d",
+            "de": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "fala": "Então, da próxima vez que ouvir a pergunta do buraco, lembra: o outro lado do Brasil é o mar, perto das Filipinas.",
+      "enfase": [
+        "China",
+        "Brasil"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "NÃO É A CHINA",
+        "fundo": "mapa_borrado",
+        "sub": "PERGUNTA CERTA"
+      },
+      "titulo": "O OUTRO LADO"
+    }
+  ]
+}

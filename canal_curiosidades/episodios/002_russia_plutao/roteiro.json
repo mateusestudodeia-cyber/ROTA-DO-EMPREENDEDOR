@@ -1,0 +1,227 @@
+{
+  "slug": "002_russia_plutao",
+  "titulo_youtube": "Plutão é MAIOR que a Rússia? (sim, e ninguém te contou)",
+  "voz": "pm_alex",
+  "velocidade": 1.1,
+  "musica": "misterio",
+  "fontes": [
+    "Área da Rússia ~17,1 milhões de km² e de Plutão ~17,6 milhões de km² (NASA/New Horizons; compilações verificadas em 18/12/2026)"
+  ],
+  "beats": [
+    {
+      "fala": "Plutão tem mais superfície que a Rússia. Sim, o planeta anão, o menor da lista, ganha do maior país do mundo.",
+      "enfase": [
+        "Plutão",
+        "Rússia"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "ringed_planet",
+        "texto": "PLUTÃO",
+        "fundo": "mapa_borrado",
+        "sub": "17,6 MI DE KM²"
+      },
+      "titulo": "PLUTÃO > RÚSSIA?"
+    },
+    {
+      "fala": "Você aprendeu na escola que a Rússia é o país mais extenso do planeta. E é verdade, com quase dezessete milhões e cem mil quilômetros quadrados.",
+      "enfase": [
+        "Rússia",
+        "maior"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": 90,
+            "lat": 62,
+            "zoom": 1.1
+          },
+          {
+            "lon": 90,
+            "lat": 62,
+            "zoom": 1.35
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Russia",
+            "cor": "#ff9f1c",
+            "de": 0
+          }
+        ],
+        "rotulos": [
+          {
+            "txt": "RÚSSIA · 17,1 MI KM²",
+            "lon": 60,
+            "lat": 62,
+            "cor": "#ff9f1c",
+            "de": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "fala": "Agora olha Plutão. Ele tem cerca de dezessete milhões e seiscentos mil quilômetros quadrados de superfície.",
+      "enfase": [
+        "Plutão"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "ringed_planet",
+        "texto": "17,6 MI",
+        "fundo": "mapa_borrado",
+        "sub": "KM² DE PLUTÃO"
+      }
+    },
+    {
+      "fala": "A diferença é de quase quinhentos e cinquenta mil quilômetros quadrados. Quase o tamanho do estado de Minas Gerais inteiro.",
+      "enfase": [
+        "quinhentos",
+        "Minas"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "+550 MIL",
+        "fundo": "mapa_borrado",
+        "sub": "KM² A MAIS"
+      }
+    },
+    {
+      "fala": "Como isso é possível? Porque a Rússia é um pedaço de terra firme no nosso planeta, e Plutão é um mundo inteiro, coberto de gelo, sem nenhum oceano.",
+      "enfase": [
+        "gelo",
+        "oceano"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "snowflake",
+        "texto": "GELO",
+        "fundo": "mapa_borrado",
+        "sub": "DO TAMANHO DA RÚSSIA"
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "Pluto New Horizons",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0,
+        "ate": 1,
+        "credito": "NASA · New Horizons",
+        "arquivo": "broll/002_russia_plutao/b04.jpg"
+      }
+    },
+    {
+      "fala": "Em 2015, a sonda New Horizons passou perto dele e mandou fotos da superfície. Lá tem montanhas de gelo de água, planícies de nitrogênio congelado e um coração branco gigante.",
+      "enfase": [
+        "montanhas",
+        "coração"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "satellite",
+        "texto": "NEW HORIZONS",
+        "fundo": "mapa_borrado",
+        "sub": "2015"
+      }
+    },
+    {
+      "fala": "A Rússia também é grande demais para um fuso só. Ela tem onze fusos horários, e quando é meio-dia em Moscou, ainda é madrugada no extremo leste.",
+      "enfase": [
+        "onze",
+        "fuso"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "11 FUSOS",
+        "fundo": "mapa_borrado",
+        "sub": "HORÁRIOS NA RÚSSIA"
+      }
+    },
+    {
+      "fala": "Por que ele não é mais planeta? Porque não limpou a vizinhança da própria órbita. Ele é um planeta anão, e isso não muda nada no tamanho dele.",
+      "enfase": [
+        "anão",
+        "quilômetro"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "?",
+        "fundo": "mapa_borrado",
+        "sub": "PLANETA ANÃO"
+      }
+    },
+    {
+      "fala": "E a Rússia, no mapa, parece imensa. Mas em área, ela perde para um corpo que quase ninguém visita.",
+      "enfase": [
+        "Rússia",
+        "perde"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": 100,
+            "lat": 62,
+            "zoom": 1.2
+          },
+          {
+            "lon": 110,
+            "lat": 60,
+            "zoom": 1.3
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Russia",
+            "cor": "#ff9f1c",
+            "de": 0
+          }
+        ]
+      }
+    },
+    {
+      "fala": "Então, quando alguém disser que a Rússia é enorme, lembre: no espaço, a área depende de onde você olha.",
+      "enfase": [
+        "enorme",
+        "olha"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "DEPENDE",
+        "fundo": "mapa_borrado",
+        "sub": "DE ONDE VOCÊ OLHA"
+      },
+      "titulo": "O GRANDE E O PEQUENO"
+    },
+    {
+      "fala": "Plutão é pequeno demais para ser planeta, mas grande demais para ser ignorado.",
+      "enfase": [
+        "grande",
+        "ignorado"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "PLUTÃO",
+        "fundo": "mapa_borrado",
+        "sub": "AINDA ESTÁ AÍ"
+      }
+    }
+  ]
+}

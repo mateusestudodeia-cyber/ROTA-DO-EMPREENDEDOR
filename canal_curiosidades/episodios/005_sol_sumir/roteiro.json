@@ -1,0 +1,179 @@
+{
+  "slug": "005_sol_sumir",
+  "titulo_youtube": "Se o Sol sumisse agora, você demoraria 8 minutos pra notar",
+  "voz": "pm_alex",
+  "velocidade": 1.1,
+  "musica": "suspense",
+  "fontes": [
+    "Luz do Sol até a Terra: 8 min 20 s (NASA)",
+    "Sol = 99,86% da massa do Sistema Solar (NASA)",
+    "Planetas, luas, asteroides e cometas juntos: 0,14% da massa (NASA)"
+  ],
+  "beats": [
+    {
+      "fala": "Se o Sol sumisse agora, você só perceberia daqui a oito minutos e vinte segundos. A luz demora esse tempo para chegar até nós.",
+      "enfase": [
+        "sumisse",
+        "oito",
+        "vinte"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sun",
+        "texto": "8 MIN 20 S",
+        "fundo": "mapa_borrado",
+        "sub": "PARA A LUZ CHEGAR"
+      },
+      "titulo": "E SE O SOL SUMIR?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Solar Dynamics Observatory sun",
+        "tipo": "video",
+        "pick": 3,
+        "de": 0.5,
+        "ate": 0.9,
+        "credito": "NASA · SDO",
+        "arquivo": "broll/005_sol_sumir/b00.mp4"
+      }
+    },
+    {
+      "fala": "Durante esse tempo, nada muda no céu. A Terra continua girando, e a órbita continua exatamente igual, como se o Sol ainda estivesse ali.",
+      "enfase": [
+        "nada",
+        "exatamente"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "NADA MUDA",
+        "fundo": "mapa_borrado",
+        "sub": "ATÉ AGORA"
+      }
+    },
+    {
+      "fala": "A Terra não cai em cima de ninguém. Ela segue pela inércia, o mesmo princípio que faz uma bola de boliche continuar rolando sem ninguém empurrar.",
+      "enfase": [
+        "inércia",
+        "boliche"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "INÉRCIA",
+        "fundo": "mapa_borrado",
+        "sub": "SEM EMPURRÃO"
+      }
+    },
+    {
+      "fala": "Depois disso, a Terra segue em linha reta, pela tangente da órbita. Sem o Sol, não há mais o que a segure na curva.",
+      "enfase": [
+        "linha reta",
+        "segure"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "rocket",
+        "texto": "LINHA RETA",
+        "fundo": "mapa_borrado",
+        "sub": "PARA O ESPAÇO"
+      }
+    },
+    {
+      "fala": "As plantas são as primeiras a sentir. Sem luz, a fotossíntese para, e em poucas semanas a base da cadeia alimentar começa a desaparecer.",
+      "enfase": [
+        "primeiras",
+        "fotossíntese"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "seedling",
+        "texto": "PLANTAS",
+        "fundo": "mapa_borrado",
+        "sub": "PARAM DE VEZ"
+      }
+    },
+    {
+      "fala": "O céu fica escuro, e a temperatura começa a cair rápido. Os oceanos guardam calor por um tempo, mas um dia vão congelar de cima a baixo.",
+      "enfase": [
+        "escuro",
+        "congelar"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "snowflake",
+        "texto": "ESCURO",
+        "fundo": "mapa_borrado",
+        "sub": "E GELADO"
+      },
+      "titulo": "O PLANETA ESFRIA"
+    },
+    {
+      "fala": "Por que o Sol manda tanto? Porque ele concentra quase toda a massa do Sistema Solar: noventa e nove vírgula oitenta e seis por cento.",
+      "enfase": [
+        "noventa e nove",
+        "massa"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sun",
+        "texto": "99,86%",
+        "fundo": "mapa_borrado",
+        "sub": "DA MASSA DO SISTEMA"
+      },
+      "titulo": "99,86%"
+    },
+    {
+      "fala": "Os planetas, as luas, os asteroides e os cometas, somados, ficam com apenas zero vírgula catorze por cento.",
+      "enfase": [
+        "zero",
+        "catorze"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "ringed_planet",
+        "texto": "0,14%",
+        "fundo": "mapa_borrado",
+        "sub": "O RESTO DE TUDO"
+      }
+    },
+    {
+      "fala": "Isso quer dizer que o Sol não é só uma estrela no meio do caminho. Ele é quase tudo o que gira ao redor dele.",
+      "enfase": [
+        "quase tudo",
+        "gira"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "QUASE TUDO",
+        "fundo": "mapa_borrado",
+        "sub": "GIRA EM TORNO DELE"
+      }
+    },
+    {
+      "fala": "E no fim, a Terra só deixa de sentir o Sol depois de oito minutos. Mas a parte mais estranha é que, até lá, ela ainda acha que está tudo bem.",
+      "enfase": [
+        "estranha",
+        "bem"
+      ],
+      "sfx": "boom_grave",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "NINGUÉM",
+        "fundo": "mapa_borrado",
+        "sub": "PERCEBE ATÉ LÁ"
+      },
+      "titulo": "ATÉ LÁ, TUDO BEM"
+    }
+  ]
+}

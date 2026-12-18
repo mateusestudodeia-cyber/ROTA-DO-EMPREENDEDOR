@@ -1,0 +1,24 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.mp4",
+    "file": "bruto.mp4",
+    "checked_at": "2026-12-18T14:43:29",
+    "role": "video",
+    "title": "Two Weeks in the Life of a Sunspot",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/GSFC_20170804_SDO_m12105_SunSpot",
+    "file_url": "https://images-assets.nasa.gov/video/GSFC_20170804_SDO_m12105_SunSpot/GSFC_20170804_SDO_m12105_SunSpot~large.mp4",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "GSFC",
+      "date_created": "2017-08-04T00:00:00Z",
+      "secondary_creator": "Genna Duberstein, Tom Bridgman, Karen Fox, Kathalina Tran"
+    },
+    "modifications": "sem alteração"
+  }
+]

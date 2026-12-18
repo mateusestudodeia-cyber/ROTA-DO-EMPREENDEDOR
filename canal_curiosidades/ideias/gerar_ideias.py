@@ -27,16 +27,20 @@ def pedir(quantidade):
     prompt = f"""{PADROES}
 
 Gere {quantidade} ideias de vídeos de 80 a 100 segundos, ordenadas da mais viral para a menos viral.
-Responda SOMENTE um JSON com a lista "ideias", cada item com:
+Responda SOMENTE um array JSON (lista de objetos), sem texto antes ou depois. Cada objeto tem:
 - "titulo": título curto
 - "gancho": primeira frase falada (até 12 palavras)
 - "pergunta": a pergunta que o vídeo responde
-- "fatos_chave": 3 fatos com número (precisam ser verificáveis)
+- "fatos_chave": 3 fatos com número (precisam ser verificáveis; não invente)
 - "visual": mapa, espaço, corpo, dinheiro, comparação ou outro
 - "motivo_viral": por que isso prende (uma frase)
 """
     texto = llm._generate_response(prompt, app_config=config.app, request_timeout=900, max_retries=1)
-    return llm._extract_embedded_json(llm._strip_code_fence(texto), '{')
+    texto = llm._strip_code_fence(texto)
+    dados = llm._extract_embedded_json(texto, '[' if texto.lstrip().startswith('[') or '[' in texto[:200] else '{')
+    if isinstance(dados, dict):
+        dados = dados.get('ideias', [dados])
+    return {'ideias': dados}
 
 
 if __name__ == '__main__':

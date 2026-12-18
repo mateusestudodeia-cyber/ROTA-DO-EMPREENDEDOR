@@ -1,0 +1,156 @@
+"""Escreve os roteiros dos episódios 002–005 (temas escolhidos e checados na pesquisa de 18/12/2026)."""
+import json
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent / 'episodios'
+
+def emo(nome, texto, sub=None, fundo='mapa_borrado'):
+    c = {'tipo': 'cartao', 'emoji': nome, 'texto': texto, 'fundo': fundo}
+    if sub: c['sub'] = sub
+    return c
+
+def mapa(pais, cor, cam, rotulos=None, extra=None):
+    c = {'tipo': 'mapa', 'cam': cam, 'destaques': [{'pais': pais, 'cor': cor, 'de': 0}]}
+    if rotulos: c['rotulos'] = rotulos
+    if extra: c.update(extra)
+    return c
+
+def beat(fala, cena, enfase=(), sfx='whoosh', titulo=None, broll=None):
+    b = {'fala': fala, 'enfase': list(enfase), 'sfx': sfx, 'cena': cena}
+    if titulo: b['titulo'] = titulo
+    if broll: b['broll'] = broll
+    return b
+
+EPS = {}
+
+EPS['002_russia_plutao'] = {
+    'slug': '002_russia_plutao', 'titulo_youtube': 'Plutão é MAIOR que a Rússia? (sim, e ninguém te contou)',
+    'voz': 'pm_alex', 'velocidade': 1.1, 'musica': 'misterio',
+    'fontes': ['Área da Rússia ~17,1 milhões de km² e de Plutão ~17,6 milhões de km² (NASA/New Horizons; compilações verificadas em 18/12/2026)'],
+    'beats': [
+        beat('Plutão tem mais superfície que a Rússia. Sim, o planeta anão, o menor da lista, ganha do maior país do mundo.',
+             emo('ringed_planet', 'PLUTÃO', '17,6 MI DE KM²'), enfase=['Plutão', 'Rússia'], sfx='impact', titulo='PLUTÃO > RÚSSIA?'),
+        beat('Você aprendeu na escola que a Rússia é o país mais extenso do planeta. E é verdade, com quase dezessete milhões e cem mil quilômetros quadrados.',
+             mapa('Russia', '#ff9f1c', [{'lon': 90, 'lat': 62, 'zoom': 1.1}, {'lon': 90, 'lat': 62, 'zoom': 1.35}],
+                  rotulos=[{'txt': 'RÚSSIA · 17,1 MI KM²', 'lon': 60, 'lat': 62, 'cor': '#ff9f1c', 'de': 0.2}]), enfase=['Rússia', 'maior']),
+        beat('Agora olha Plutão. Ele tem cerca de dezessete milhões e seiscentos mil quilômetros quadrados de superfície.',
+             emo('ringed_planet', '17,6 MI', 'KM² DE PLUTÃO'), enfase=['Plutão'], sfx='subida_tensao'),
+        beat('A diferença é de quase quinhentos e cinquenta mil quilômetros quadrados. Quase o tamanho do estado de Minas Gerais inteiro.',
+             emo('straight_ruler', '+550 MIL', 'KM² A MAIS'), enfase=['quinhentos', 'Minas'], sfx='impact'),
+        beat('Como isso é possível? Porque a Rússia é um pedaço de terra firme no nosso planeta, e Plutão é um mundo inteiro, coberto de gelo, sem nenhum oceano.',
+             emo('snowflake', 'GELO', 'DO TAMANHO DA RÚSSIA', fundo='mapa_borrado'), enfase=['gelo', 'oceano'],
+             broll={'fonte': 'nasa', 'q': 'Pluto New Horizons', 'tipo': 'photo', 'pick': 0, 'de': 0, 'ate': 1, 'credito': 'NASA · New Horizons'}),
+        beat('Em 2015, a sonda New Horizons passou perto dele e mandou fotos da superfície. Lá tem montanhas de gelo de água, planícies de nitrogênio congelado e um coração branco gigante.',
+             emo('satellite', 'NEW HORIZONS', '2015', fundo='mapa_borrado'), enfase=['montanhas', 'coração'], sfx='whoosh'),
+        beat('A Rússia também é grande demais para um fuso só. Ela tem onze fusos horários, e quando é meio-dia em Moscou, ainda é madrugada no extremo leste.',
+             emo('globe_showing_americas', '11 FUSOS', 'HORÁRIOS NA RÚSSIA'), enfase=['onze', 'fuso'], sfx='tick'),
+        beat('Por que ele não é mais planeta? Porque não limpou a vizinhança da própria órbita. Ele é um planeta anão, e isso não muda nada no tamanho dele.',
+             emo('thinking_face', '?', 'PLANETA ANÃO'), enfase=['anão', 'quilômetro'], sfx='pop'),
+        beat('E a Rússia, no mapa, parece imensa. Mas em área, ela perde para um corpo que quase ninguém visita.',
+             mapa('Russia', '#ff9f1c', [{'lon': 100, 'lat': 62, 'zoom': 1.2}, {'lon': 110, 'lat': 60, 'zoom': 1.3}]), enfase=['Rússia', 'perde']),
+        beat('Então, quando alguém disser que a Rússia é enorme, lembre: no espaço, a área depende de onde você olha.',
+             emo('globe_showing_americas', 'DEPENDE', 'DE ONDE VOCÊ OLHA'), enfase=['enorme', 'olha'], sfx='impact', titulo='O GRANDE E O PEQUENO'),
+        beat('Plutão é pequeno demais para ser planeta, mas grande demais para ser ignorado.',
+             emo('sparkles', 'PLUTÃO', 'AINDA ESTÁ AÍ'), enfase=['grande', 'ignorado'], sfx='tick'),
+    ],
+}
+
+EPS['003_buraco_mundo'] = {
+    'slug': '003_buraco_mundo', 'titulo_youtube': 'Se você cavasse um buraco até o outro lado do mundo, o que acontecia?',
+    'voz': 'pm_alex', 'velocidade': 1.1, 'musica': 'suspense',
+    'fontes': ['Kola Superdeep Borehole: 12.262 m (Wikipedia; Scientific American)', 'Tempo de queda ~38 a 42 min conforme o modelo (cálculo idealizado de túnel através da Terra)',
+               'Antípoda do Brasil: aproximadamente Filipinas (Pacífico, perto de 14° N, 128° E)'],
+    'beats': [
+        beat('Se você cavasse um buraco reto até o outro lado do mundo, o que acontecia? Essa pergunta tem uma resposta que ninguém espera.',
+             emo('hole', 'BURACO', 'ATÉ O OUTRO LADO'), enfase=['buraco', 'outro', 'espera'], sfx='impact', titulo='ATÉ O OUTRO LADO'),
+        beat('Primeiro, o problema prático. O buraco mais fundo já feito pelo homem fica na Península de Kola, no norte da Rússia, e tem doze quilômetros e duzentos e sessenta metros.',
+             mapa('Russia', '#ff9f1c', [{'lon': 40, 'lat': 62, 'zoom': 1.4}, {'lon': 38, 'lat': 68, 'zoom': 2.2}],
+                  rotulos=[{'txt': 'KOLA · 12,2 KM', 'lon': 33, 'lat': 68, 'cor': '#ff9f1c', 'de': 0.1}]), enfase=['doze', 'Rússia']),
+        beat('A Terra tem doze mil e setecentos quilômetros de diâmetro. Ou seja, o recorde humano é menos de um milésimo do caminho até o centro.',
+             emo('globe_showing_americas', '< 1/1000', 'DO CAMINHO', fundo='mapa_borrado'), enfase=['milésimo', 'centro'], sfx='subida_tensao'),
+        beat('Então vamos imaginar um túnel perfeito, sem atrito, sem calor e sem ar. Você pula lá de cima e começa a cair.',
+             emo('thinking_face', 'SEM ATRITO', 'SEM AR'), enfase=['perfeito', 'cair'], sfx='whoosh'),
+        beat('Você ganha velocidade de sobra. Quando passa pelo centro, está a quase oito quilômetros por segundo, mais de vinte e oito mil por hora.',
+             emo('rocket', '28 MIL', 'KM/H NO CENTRO'), enfase=['oito', 'vinte'], sfx='boom_grave', titulo='28 MIL KM/H'),
+        beat('Aí começa a parte estranha. Você não para no centro, porque a velocidade te leva para o lado de lá, e você sobe quase até a mesma altura onde começou.',
+             emo('sparkles', 'VAI E VEM', 'PARA SEMPRE', fundo='mapa_borrado'), enfase=['estranha', 'sobe'], sfx='whoosh_subida'),
+        beat('Quanto tempo leva essa viagem? Entre trinta e oito e quarenta e dois minutos, dependendo do modelo de densidade da Terra.',
+             emo('stopwatch', '42 MIN', 'NO MODELO IDEAL'), enfase=['quarenta', 'minutos'], sfx='tick', titulo='42 MINUTOS'),
+        beat('Mas o centro não é um vazio. Tem ferro líquido em volta de um núcleo sólido, com temperatura perto de cinco mil graus.',
+             emo('fire', '5.000 °C', 'NO NÚCLEO'), enfase=['ferro', 'cinco mil'], sfx='impact'),
+        beat('Ou seja, na vida real você não chegaria nem perto do centro. Mas se fosse possível, o outro lado seria o ponto exato oposto de onde você saiu.',
+             mapa('Brazil', '#2ee86f', [{'lon': -55, 'lat': -12, 'zoom': 1.3}, {'lon': -55, 'lat': -12, 'zoom': 1.5}],
+                  rotulos=[{'txt': 'BRASIL', 'lon': -52, 'lat': -10, 'cor': '#2ee86f', 'de': 0}]), enfase=['oposto', 'Brasil']),
+        beat('Se você cavasse no Brasil, sairia no Pacífico, perto das Filipinas. É o que os geógrafos chamam de antípoda.',
+             mapa('Philippines', '#ff4d6d', [{'lon': 125, 'lat': 14, 'zoom': 1.8}, {'lon': 127, 'lat': 14, 'zoom': 2.1}],
+                  rotulos=[{'txt': 'ANTÍPODA: FILIPINAS', 'lon': 122, 'lat': 16, 'cor': '#ff4d6d', 'de': 0.2}]), enfase=['Filipinas', 'antípoda'], sfx='impact'),
+        beat('Então, da próxima vez que ouvir a pergunta do buraco, lembra: o outro lado do Brasil é o mar, perto das Filipinas.',
+             emo('thinking_face', 'NÃO É A CHINA', 'PERGUNTA CERTA', fundo='mapa_borrado'), enfase=['China', 'Brasil'], sfx='pop', titulo='O OUTRO LADO'),
+    ],
+}
+
+EPS['004_fossa_marianas'] = {
+    'slug': '004_fossa_marianas', 'titulo_youtube': 'O Everest caberia DENTRO deste buraco no oceano',
+    'voz': 'pm_alex', 'velocidade': 1.1, 'musica': 'tensa',
+    'fontes': ['Challenger Deep, Fossa das Marianas: 10.935 m (NOAA/geografia)', 'Fundo do mar mapeado em alta resolução: ~25% (GEBCO, 2023; conferir antes de publicar)', 'Everest: 8.849 m', 'Peixe-caracol a 8.145 m: BBC News, 2017',
+               'Saco plástico no fundo: BBC News, 2019', 'Número de pessoas que chegaram ao fundo: ~27 até 2024 (conferir antes de publicar)'],
+    'beats': [
+        beat('O monte mais alto do mundo caberia inteiro dentro de um buraco no oceano. E ainda sobraria água em cima dele.',
+             emo('snow-capped_mountain', 'EVEREST', '8.849 M'), enfase=['alto', 'caberia', 'sobraria'], sfx='impact', titulo='DENTRO DO OCEANO'),
+        beat('Esse buraco se chama Fossa das Marianas, no Oceano Pacífico. O ponto mais fundo dela, chamado Challenger Deep, tem dez mil novecentos e trinta e cinco metros.',
+             emo('hole', '10.935 M', 'CHALLENGER DEEP'), enfase=['Marianas', 'dez mil'], sfx='subida_tensao', titulo='10.935 METROS'),
+        beat('Coloque o Everest lá dentro e o topo dele ainda fica mais de dois mil metros abaixo da superfície do mar.',
+             emo('straight_ruler', '+2.086 M', 'DE ÁGUA POR CIMA'), enfase=['dois mil', 'abaixo'], sfx='whoosh'),
+        beat('Lá embaixo, a pressão é mais de mil vezes a da superfície. É como ter uma tonelada apertando cada centímetro quadrado do seu corpo.',
+             emo('water_wave', '1.000 X', 'A PRESSÃO DA SUPERFÍCIE'), enfase=['mil vezes', 'tonelada'], sfx='impacto_seco', titulo='1 TONELADA POR CM²'),
+        beat('Nenhum corpo humano aguenta essa pressão sozinho. Quem vai lá precisa de um submarino especial, com paredes muito grossas e uma esfera pequena, para não ser esmagado.',
+             emo('warning', 'SEM SUBMARINO', 'VOCÊ É ESMAGADO'), enfase=['submarino', 'esmagado'], sfx='impact'),
+        beat('Mesmo assim, gente já chegou lá. Até 2024, cerca de vinte e sete pessoas tinham estado no fundo do Challenger Deep.',
+             emo('stopwatch', '27', 'PESSOAS NO FUNDO'), enfase=['vinte e sete', 'fundo'], sfx='tick'),
+        beat('E tem vida lá. Um peixe-caracol, rosa e gelatinoso, foi filmado a oito mil cento e quarenta e cinco metros, recorde de profundidade para peixes.',
+             emo('fish', 'PEIXE ROSA', '8.145 M'), enfase=['peixe', 'recorde'], sfx='pop', titulo='PEIXE A 8 KM'),
+        beat('Num mergulho de 2019, a equipe encontrou um saco plástico no fundo. Lá embaixo, o lixo chegou antes da gente.',
+             emo('wastebasket', 'PLÁSTICO', 'NO FUNDO DO MAR'), enfase=['plástico', 'lixo', 'antes'], sfx='impact'),
+        beat('O mais assustador: cerca de três quartos do fundo do mar ainda não foram mapeados em alta resolução. Ou seja, a maior parte do oceano é quase desconhecida.',
+             emo('satellite', 'PÉSSIMO MAPA', 'DO OCEANO', fundo='mapa_borrado'), enfase=['assustador', 'Marte'], sfx='subida_tensao'),
+        beat('Então, da próxima vez que olhar o mar, lembra: debaixo dele tem um abismo que engoliria o Everest.',
+             emo('exploding_head', 'AO CONTRÁRIO', 'DO EVEREST'), enfase=['abismo', 'contrário'], sfx='boom_grave', titulo='O MAR ESCONDE'),
+    ],
+}
+
+EPS['005_sol_sumir'] = {
+    'slug': '005_sol_sumir', 'titulo_youtube': 'Se o Sol sumisse agora, você demoraria 8 minutos pra notar',
+    'voz': 'pm_alex', 'velocidade': 1.1, 'musica': 'suspense',
+    'fontes': ['Luz do Sol até a Terra: 8 min 20 s (NASA)', 'Sol = 99,86% da massa do Sistema Solar (NASA)',
+               'Planetas, luas, asteroides e cometas juntos: 0,14% da massa (NASA)'],
+    'beats': [
+        beat('Se o Sol sumisse agora, você só perceberia daqui a oito minutos e vinte segundos. A luz demora esse tempo para chegar até nós.',
+             emo('sun', '8 MIN 20 S', 'PARA A LUZ CHEGAR'), enfase=['sumisse', 'oito', 'vinte'], sfx='impact', titulo='E SE O SOL SUMIR?',
+             broll={'fonte': 'nasa', 'q': 'Solar Dynamics Observatory sun', 'tipo': 'video', 'pick': 3, 'de': 0.5, 'ate': 0.9, 'credito': 'NASA · SDO'}),
+        beat('Durante esse tempo, nada muda no céu. A Terra continua girando, e a órbita continua exatamente igual, como se o Sol ainda estivesse ali.',
+             emo('thinking_face', 'NADA MUDA', 'ATÉ AGORA'), enfase=['nada', 'exatamente'], sfx='tick'),
+        beat('A Terra não cai em cima de ninguém. Ela segue pela inércia, o mesmo princípio que faz uma bola de boliche continuar rolando sem ninguém empurrar.',
+             emo('globe_showing_americas', 'INÉRCIA', 'SEM EMPURRÃO'), enfase=['inércia', 'boliche'], sfx='whoosh'),
+        beat('Depois disso, a Terra segue em linha reta, pela tangente da órbita. Sem o Sol, não há mais o que a segure na curva.',
+             emo('rocket', 'LINHA RETA', 'PARA O ESPAÇO'), enfase=['linha reta', 'segure'], sfx='whoosh'),
+        beat('As plantas são as primeiras a sentir. Sem luz, a fotossíntese para, e em poucas semanas a base da cadeia alimentar começa a desaparecer.',
+             emo('seedling', 'PLANTAS', 'PARAM DE VEZ'), enfase=['primeiras', 'fotossíntese'], sfx='pop'),
+        beat('O céu fica escuro, e a temperatura começa a cair rápido. Os oceanos guardam calor por um tempo, mas um dia vão congelar de cima a baixo.',
+             emo('snowflake', 'ESCURO', 'E GELADO'), enfase=['escuro', 'congelar'], sfx='subida_tensao', titulo='O PLANETA ESFRIA'),
+        beat('Por que o Sol manda tanto? Porque ele concentra quase toda a massa do Sistema Solar: noventa e nove vírgula oitenta e seis por cento.',
+             emo('sun', '99,86%', 'DA MASSA DO SISTEMA'), enfase=['noventa e nove', 'massa'], sfx='impact', titulo='99,86%'),
+        beat('Os planetas, as luas, os asteroides e os cometas, somados, ficam com apenas zero vírgula catorze por cento.',
+             emo('ringed_planet', '0,14%', 'O RESTO DE TUDO'), enfase=['zero', 'catorze'], sfx='pop'),
+        beat('Isso quer dizer que o Sol não é só uma estrela no meio do caminho. Ele é quase tudo o que gira ao redor dele.',
+             emo('globe_showing_americas', 'QUASE TUDO', 'GIRA EM TORNO DELE'), enfase=['quase tudo', 'gira'], sfx='whoosh'),
+        beat('E no fim, a Terra só deixa de sentir o Sol depois de oito minutos. Mas a parte mais estranha é que, até lá, ela ainda acha que está tudo bem.',
+             emo('exploding_head', 'NINGUÉM', 'PERCEBE ATÉ LÁ'), enfase=['estranha', 'bem'], sfx='boom_grave', titulo='ATÉ LÁ, TUDO BEM'),
+    ],
+}
+
+for slug, ep in EPS.items():
+    pasta = RAIZ / slug
+    pasta.mkdir(parents=True, exist_ok=True)
+    (pasta / 'roteiro.json').write_text(json.dumps(ep, ensure_ascii=False, indent=2))
+    palavras = sum(len(b['fala'].split()) for b in ep['beats'])
+    print(slug, len(ep['beats']), 'beats', palavras, 'palavras (~', round(palavras / 2.9), 's a 2,9 pal/s)')

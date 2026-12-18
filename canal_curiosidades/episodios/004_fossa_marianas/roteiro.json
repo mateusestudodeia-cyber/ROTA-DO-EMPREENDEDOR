@@ -1,0 +1,174 @@
+{
+  "slug": "004_fossa_marianas",
+  "titulo_youtube": "O Everest caberia DENTRO deste buraco no oceano",
+  "voz": "pm_alex",
+  "velocidade": 1.1,
+  "musica": "tensa",
+  "fontes": [
+    "Challenger Deep, Fossa das Marianas: 10.935 m (NOAA/geografia)",
+    "Fundo do mar mapeado em alta resolução: ~25% (GEBCO, 2023; conferir antes de publicar)",
+    "Everest: 8.849 m",
+    "Peixe-caracol a 8.145 m: BBC News, 2017",
+    "Saco plástico no fundo: BBC News, 2019",
+    "Número de pessoas que chegaram ao fundo: ~27 até 2024 (conferir antes de publicar)"
+  ],
+  "beats": [
+    {
+      "fala": "O monte mais alto do mundo caberia inteiro dentro de um buraco no oceano. E ainda sobraria água em cima dele.",
+      "enfase": [
+        "alto",
+        "caberia",
+        "sobraria"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "snow-capped_mountain",
+        "texto": "EVEREST",
+        "fundo": "mapa_borrado",
+        "sub": "8.849 M"
+      },
+      "titulo": "DENTRO DO OCEANO"
+    },
+    {
+      "fala": "Esse buraco se chama Fossa das Marianas, no Oceano Pacífico. O ponto mais fundo dela, chamado Challenger Deep, tem dez mil novecentos e trinta e cinco metros.",
+      "enfase": [
+        "Marianas",
+        "dez mil"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "hole",
+        "texto": "10.935 M",
+        "fundo": "mapa_borrado",
+        "sub": "CHALLENGER DEEP"
+      },
+      "titulo": "10.935 METROS"
+    },
+    {
+      "fala": "Coloque o Everest lá dentro e o topo dele ainda fica mais de dois mil metros abaixo da superfície do mar.",
+      "enfase": [
+        "dois mil",
+        "abaixo"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "+2.086 M",
+        "fundo": "mapa_borrado",
+        "sub": "DE ÁGUA POR CIMA"
+      }
+    },
+    {
+      "fala": "Lá embaixo, a pressão é mais de mil vezes a da superfície. É como ter uma tonelada apertando cada centímetro quadrado do seu corpo.",
+      "enfase": [
+        "mil vezes",
+        "tonelada"
+      ],
+      "sfx": "impacto_seco",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "water_wave",
+        "texto": "1.000 X",
+        "fundo": "mapa_borrado",
+        "sub": "A PRESSÃO DA SUPERFÍCIE"
+      },
+      "titulo": "1 TONELADA POR CM²"
+    },
+    {
+      "fala": "Nenhum corpo humano aguenta essa pressão sozinho. Quem vai lá precisa de um submarino especial, com paredes muito grossas e uma esfera pequena, para não ser esmagado.",
+      "enfase": [
+        "submarino",
+        "esmagado"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "warning",
+        "texto": "SEM SUBMARINO",
+        "fundo": "mapa_borrado",
+        "sub": "VOCÊ É ESMAGADO"
+      }
+    },
+    {
+      "fala": "Mesmo assim, gente já chegou lá. Até 2024, cerca de vinte e sete pessoas tinham estado no fundo do Challenger Deep.",
+      "enfase": [
+        "vinte e sete",
+        "fundo"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "stopwatch",
+        "texto": "27",
+        "fundo": "mapa_borrado",
+        "sub": "PESSOAS NO FUNDO"
+      }
+    },
+    {
+      "fala": "E tem vida lá. Um peixe-caracol, rosa e gelatinoso, foi filmado a oito mil cento e quarenta e cinco metros, recorde de profundidade para peixes.",
+      "enfase": [
+        "peixe",
+        "recorde"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "fish",
+        "texto": "PEIXE ROSA",
+        "fundo": "mapa_borrado",
+        "sub": "8.145 M"
+      },
+      "titulo": "PEIXE A 8 KM"
+    },
+    {
+      "fala": "Num mergulho de 2019, a equipe encontrou um saco plástico no fundo. Lá embaixo, o lixo chegou antes da gente.",
+      "enfase": [
+        "plástico",
+        "lixo",
+        "antes"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "wastebasket",
+        "texto": "PLÁSTICO",
+        "fundo": "mapa_borrado",
+        "sub": "NO FUNDO DO MAR"
+      }
+    },
+    {
+      "fala": "O mais assustador: cerca de três quartos do fundo do mar ainda não foram mapeados em alta resolução. Ou seja, a maior parte do oceano é quase desconhecida.",
+      "enfase": [
+        "assustador",
+        "Marte"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "satellite",
+        "texto": "PÉSSIMO MAPA",
+        "fundo": "mapa_borrado",
+        "sub": "DO OCEANO"
+      }
+    },
+    {
+      "fala": "Então, da próxima vez que olhar o mar, lembra: debaixo dele tem um abismo que engoliria o Everest.",
+      "enfase": [
+        "abismo",
+        "contrário"
+      ],
+      "sfx": "boom_grave",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "AO CONTRÁRIO",
+        "fundo": "mapa_borrado",
+        "sub": "DO EVEREST"
+      },
+      "titulo": "O MAR ESCONDE"
+    }
+  ]
+}

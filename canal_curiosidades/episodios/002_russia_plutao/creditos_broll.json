@@ -1,0 +1,24 @@
+[
+  {
+    "beat": 4,
+    "id": "b04",
+    "arquivo": "b04.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-18T14:43:27",
+    "role": "photo",
+    "title": "New Horizons Sees Pluto",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA09234",
+    "file_url": "https://images-assets.nasa.gov/image/PIA09234/PIA09234~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2007-04-02T23:50:04Z",
+      "secondary_creator": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest   Research Institute"
+    },
+    "modifications": "sem alteração"
+  }
+]
