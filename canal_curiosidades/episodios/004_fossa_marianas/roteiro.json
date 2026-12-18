@@ -6,11 +6,11 @@
   "musica": "tensa",
   "fontes": [
     "Challenger Deep, Fossa das Marianas: 10.935 m (NOAA/geografia)",
-    "Fundo do mar mapeado em alta resolução: ~25% (GEBCO, 2023; conferir antes de publicar)",
+    "Fundo do mar mapeado com padrões modernos: 27,3% (Seabed 2030/GEBCO, jun/2025; verificado em 18/12/2026)",
     "Everest: 8.849 m",
     "Peixe-caracol a 8.145 m: BBC News, 2017",
     "Saco plástico no fundo: BBC News, 2019",
-    "Número de pessoas que chegaram ao fundo: ~27 até 2024 (conferir antes de publicar)"
+    "Pessoas no fundo do Challenger Deep: 27 até julho de 2022, lista mais citada; o total real é maior e não há contagem oficial (verificado em 18/12/2026)"
   ],
   "beats": [
     {
@@ -108,7 +108,7 @@
       }
     },
     {
-      "fala": "Mesmo assim, gente já chegou lá. Até 2024, cerca de vinte e sete pessoas tinham estado no fundo do Challenger Deep.",
+      "fala": "Mesmo assim, gente já chegou lá. Até 2022, a lista mais citada contava vinte e sete pessoas no fundo do Challenger Deep, e esse número só cresce.",
       "enfase": [
         "vinte e sete",
         "fundo"
@@ -119,7 +119,7 @@
         "emoji": "stopwatch",
         "texto": "27",
         "fundo": "mapa_borrado",
-        "sub": "PESSOAS NO FUNDO"
+        "sub": "PESSOAS ATÉ 2022"
       }
     },
     {
@@ -155,7 +155,7 @@
       }
     },
     {
-      "fala": "O mais assustador: cerca de três quartos do fundo do mar ainda não foram mapeados em alta resolução. Ou seja, a maior parte do oceano é quase desconhecida.",
+      "fala": "O mais assustador: quase três quartos do fundo do mar ainda não foram mapeados com os padrões atuais. Ou seja, a maior parte do oceano é quase desconhecida.",
       "enfase": [
         "assustador",
         "Marte"
