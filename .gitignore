@@ -14,3 +14,7 @@ musica/*.wav
 !musica/pad.wav
 !musica/tensa.wav
 episodios/catalogo_visual/
+
+# vídeos gerados dos episódios de curiosidades 002 em diante (regerados pelo motor; o destino é o Zernio)
+canal_curiosidades/episodios/00[2-9]_*/*.mp4
+canal_curiosidades/episodios/0[1-9][0-9]_*/*.mp4
