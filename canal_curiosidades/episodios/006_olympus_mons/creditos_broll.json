@@ -1,0 +1,24 @@
+[
+  {
+    "beat": 6,
+    "id": "b06",
+    "arquivo": "b06.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-18T18:09:38",
+    "role": "photo",
+    "title": "Olympus Mons Escarpment",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA16651",
+    "file_url": "https://images-assets.nasa.gov/image/PIA16651/PIA16651~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2013-01-01T16:30:42Z",
+      "secondary_creator": "NASA/JPL/ASU"
+    },
+    "modifications": "sem alteração"
+  }
+]

@@ -1,5 +1,6 @@
 """Escreve os roteiros dos episódios 002–005 (temas escolhidos e checados na pesquisa de 18/12/2026)."""
 import json
+import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent / 'episodios'
@@ -150,7 +151,42 @@ EPS['005_sol_sumir'] = {
     ],
 }
 
+EPS['006_olympus_mons'] = {
+    'slug': '006_olympus_mons', 'titulo_youtube': 'A montanha de Marte que faz o Everest parecer uma colina',
+    'voz': 'pm_alex', 'velocidade': 1.0, 'musica': 'suspense',
+    'fontes': ['Olympus Mons: 21,9 km de altura, ~2,5x o Everest (ESA); Everest 8.849 m (China/Nepal, 2020)',
+               'Base ~600 km, inclinação média ~5°, caldeira ~80x60 km, lavas de 2 a 25 milhões de anos (compilações verificadas em 18/12/2026)',
+               'Sem placas tectônicas e gravidade de 38% da terrestre explicam o tamanho (Space.com e compilações)'],
+    'beats': [
+        beat('Em Marte existe um vulcão que faz o Everest parecer uma colina. Ele se chama Olympus Mons e é duas vezes e meia mais alto que a montanha mais alta da Terra.',
+             emo('volcano', 'OLYMPUS MONS', '2,5x O EVEREST'), enfase=['Marte', 'duas vezes e meia'], sfx='impact', titulo='O VULCÃO GIGANTE'),
+        beat('O Everest tem oito mil oitocentos e quarenta e nove metros acima do nível do mar, o ponto mais alto da Terra.',
+             emo('mountain', '8.849 M', 'O EVEREST'), enfase=['oito mil', 'mais alto'], sfx='tick'),
+        beat('Olympus Mons chega a vinte e um vírgula nove quilômetros, segundo a Agência Espacial Europeia.',
+             emo('volcano', '21,9 KM', 'DE ALTURA'), enfase=['vinte e um', 'quilômetros'], sfx='subida_tensao'),
+        beat('Mas a altura é só metade da história. A base tem cerca de seiscentos quilômetros de largura, uma área comparada à do estado americano do Arizona.',
+             emo('globe_showing_americas', '600 KM', 'DE LARGURA'), enfase=['seiscentos', 'Arizona'], sfx='whoosh'),
+        beat('E a subida é suave. A inclinação média das encostas é de uns cinco graus, parecida com uma ladeira longa. Por isso ele parece espalhado, e não pontudo.',
+             emo('straight_ruler', '5°', 'INCLINAÇÃO MÉDIA'), enfase=['suave', 'cinco graus'], sfx='pop'),
+        beat('Ele é um vulcão em escudo. Foi construído por lava fluida que escorreu e foi se empilhando, camada sobre camada, durante bilhões de anos.',
+             emo('fire', 'LAVA', 'EM CAMADAS'), enfase=['escudo', 'bilhões'], sfx='whoosh', titulo='BILHÕES DE ANOS'),
+        beat('Em volta da base, há um paredão de vários quilômetros de altura. Em alguns trechos, as medidas se aproximam de oito quilômetros, quase a altura do Everest.',
+             emo('mountain', '~8 KM', 'DE PAREDÃO'), enfase=['paredão', 'oito'], sfx='impact',
+             broll={'fonte': 'nasa', 'q': 'Olympus Mons Mars', 'tipo': 'photo', 'pick': 10, 'de': 0, 'ate': 1, 'credito': 'NASA · Mars'}),
+        beat('Por que ele ficou tão grande? Primeiro, Marte não tem placas tectônicas em movimento. O vulcão ficou sobre o mesmo ponto quente, recebendo lava durante bilhões de anos.',
+             emo('thinking_face', '?', 'SEM PLACAS'), enfase=['tão grande', 'mesmo ponto'], sfx='tick'),
+        beat('Segundo, a gravidade de Marte é só trinta e oito por cento da nossa. Uma montanha desse tamanho seria esmagada pelo próprio peso aqui na Terra.',
+             emo('globe_showing_americas', '38%', 'DA GRAVIDADE'), enfase=['trinta e oito', 'esmagada'], sfx='boom_grave', titulo='38% DA GRAVIDADE'),
+        beat('As lavas mais jovens têm entre dois e vinte e cinco milhões de anos. Para um planeta, é recente, então ele talvez não esteja morto, só adormecido.',
+             emo('sparkles', 'ADORMECIDO', 'NÃO EXTINTO'), enfase=['recente', 'adormecido'], sfx='subida_tensao'),
+        beat('Então, da próxima vez que alguém disser que o Everest é gigante, lembre: no Sistema Solar, ele não passa de um degrau.',
+             emo('exploding_head', 'UM DEGRAU', 'NO SISTEMA SOLAR'), enfase=['gigante', 'degrau'], sfx='impact', titulo='SÓ UM DEGRAU'),
+    ],
+}
+
 for slug, ep in EPS.items():
+    if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
+        continue
     pasta = RAIZ / slug
     pasta.mkdir(parents=True, exist_ok=True)
     (pasta / 'roteiro.json').write_text(json.dumps(ep, ensure_ascii=False, indent=2))

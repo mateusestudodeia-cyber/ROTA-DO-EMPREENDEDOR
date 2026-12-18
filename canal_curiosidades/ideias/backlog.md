@@ -13,5 +13,5 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 8. Quantos planetas caberiam dentro do Sol?
 9. O que é a Lua de Japão nas costas? (ver fatos antes)
 10. Quanto tempo a luz do Sol leva até a Lua? (2 s, verificar)
-11. A maior montanha do Sistema Solar (Olympus Mons vs Everest)
+11. A maior montanha do Sistema Solar (Olympus Mons vs Everest) (ep 006)
 12. Quantos cérebros de baleia caberiam no seu crânio? (verificar)

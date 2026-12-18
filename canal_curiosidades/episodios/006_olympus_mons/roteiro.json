@@ -1,0 +1,193 @@
+{
+  "slug": "006_olympus_mons",
+  "titulo_youtube": "A montanha de Marte que faz o Everest parecer uma colina",
+  "voz": "pm_alex",
+  "velocidade": 1.0,
+  "musica": "suspense",
+  "fontes": [
+    "Olympus Mons: 21,9 km de altura, ~2,5x o Everest (ESA); Everest 8.849 m (China/Nepal, 2020)",
+    "Base ~600 km, inclinação média ~5°, caldeira ~80x60 km, lavas de 2 a 25 milhões de anos (compilações verificadas em 18/12/2026)",
+    "Sem placas tectônicas e gravidade de 38% da terrestre explicam o tamanho (Space.com e compilações)"
+  ],
+  "beats": [
+    {
+      "fala": "Em Marte existe um vulcão que faz o Everest parecer uma colina. Ele se chama Olympus Mons e é duas vezes e meia mais alto que a montanha mais alta da Terra.",
+      "enfase": [
+        "Marte",
+        "duas vezes e meia"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "volcano",
+        "texto": "OLYMPUS MONS",
+        "fundo": "mapa_borrado",
+        "sub": "2,5x O EVEREST"
+      },
+      "titulo": "O VULCÃO GIGANTE"
+    },
+    {
+      "fala": "O Everest tem oito mil oitocentos e quarenta e nove metros acima do nível do mar, o ponto mais alto da Terra.",
+      "enfase": [
+        "oito mil",
+        "mais alto"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "mountain",
+        "texto": "8.849 M",
+        "fundo": "mapa_borrado",
+        "sub": "O EVEREST"
+      }
+    },
+    {
+      "fala": "Olympus Mons chega a vinte e um vírgula nove quilômetros, segundo a Agência Espacial Europeia.",
+      "enfase": [
+        "vinte e um",
+        "quilômetros"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "volcano",
+        "texto": "21,9 KM",
+        "fundo": "mapa_borrado",
+        "sub": "DE ALTURA"
+      }
+    },
+    {
+      "fala": "Mas a altura é só metade da história. A base tem cerca de seiscentos quilômetros de largura, uma área comparada à do estado americano do Arizona.",
+      "enfase": [
+        "seiscentos",
+        "Arizona"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "600 KM",
+        "fundo": "mapa_borrado",
+        "sub": "DE LARGURA"
+      }
+    },
+    {
+      "fala": "E a subida é suave. A inclinação média das encostas é de uns cinco graus, parecida com uma ladeira longa. Por isso ele parece espalhado, e não pontudo.",
+      "enfase": [
+        "suave",
+        "cinco graus"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "5°",
+        "fundo": "mapa_borrado",
+        "sub": "INCLINAÇÃO MÉDIA"
+      }
+    },
+    {
+      "fala": "Ele é um vulcão em escudo. Foi construído por lava fluida que escorreu e foi se empilhando, camada sobre camada, durante bilhões de anos.",
+      "enfase": [
+        "escudo",
+        "bilhões"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "fire",
+        "texto": "LAVA",
+        "fundo": "mapa_borrado",
+        "sub": "EM CAMADAS"
+      },
+      "titulo": "BILHÕES DE ANOS"
+    },
+    {
+      "fala": "Em volta da base, há um paredão de vários quilômetros de altura. Em alguns trechos, as medidas se aproximam de oito quilômetros, quase a altura do Everest.",
+      "enfase": [
+        "paredão",
+        "oito"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "mountain",
+        "texto": "~8 KM",
+        "fundo": "mapa_borrado",
+        "sub": "DE PAREDÃO"
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "Olympus Mons Mars",
+        "tipo": "photo",
+        "pick": 10,
+        "de": 0,
+        "ate": 1,
+        "credito": "NASA · Mars",
+        "arquivo": "broll/006_olympus_mons/b06.jpg"
+      }
+    },
+    {
+      "fala": "Por que ele ficou tão grande? Primeiro, Marte não tem placas tectônicas em movimento. O vulcão ficou sobre o mesmo ponto quente, recebendo lava durante bilhões de anos.",
+      "enfase": [
+        "tão grande",
+        "mesmo ponto"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "?",
+        "fundo": "mapa_borrado",
+        "sub": "SEM PLACAS"
+      }
+    },
+    {
+      "fala": "Segundo, a gravidade de Marte é só trinta e oito por cento da nossa. Uma montanha desse tamanho seria esmagada pelo próprio peso aqui na Terra.",
+      "enfase": [
+        "trinta e oito",
+        "esmagada"
+      ],
+      "sfx": "boom_grave",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "38%",
+        "fundo": "mapa_borrado",
+        "sub": "DA GRAVIDADE"
+      },
+      "titulo": "38% DA GRAVIDADE"
+    },
+    {
+      "fala": "As lavas mais jovens têm entre dois e vinte e cinco milhões de anos. Para um planeta, é recente, então ele talvez não esteja morto, só adormecido.",
+      "enfase": [
+        "recente",
+        "adormecido"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "ADORMECIDO",
+        "fundo": "mapa_borrado",
+        "sub": "NÃO EXTINTO"
+      }
+    },
+    {
+      "fala": "Então, da próxima vez que alguém disser que o Everest é gigante, lembre: no Sistema Solar, ele não passa de um degrau.",
+      "enfase": [
+        "gigante",
+        "degrau"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "UM DEGRAU",
+        "fundo": "mapa_borrado",
+        "sub": "NO SISTEMA SOLAR"
+      },
+      "titulo": "SÓ UM DEGRAU"
+    }
+  ]
+}
