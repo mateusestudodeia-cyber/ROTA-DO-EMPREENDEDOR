@@ -30,7 +30,7 @@
         "fonte": "nasa",
         "q": "Solar Dynamics Observatory sun",
         "tipo": "video",
-        "pick": 3,
+        "pick": 7,
         "de": 0.5,
         "ate": 0.9,
         "credito": "NASA · SDO",
@@ -112,6 +112,21 @@
         "sub": "E GELADO"
       },
       "titulo": "O PLANETA ESFRIA"
+    },
+    {
+      "fala": "E nem a Lua ajudaria. Ela não tem luz própria, só reflete a luz do Sol. Sem o Sol, ela também ficaria escura, e a noite seria completa.",
+      "enfase": [
+        "Lua",
+        "completa"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "crescent_moon",
+        "texto": "LUA",
+        "fundo": "mapa_borrado",
+        "sub": "TAMBÉM APAGA"
+      }
     },
     {
       "fala": "Por que o Sol manda tanto? Porque ele concentra quase toda a massa do Sistema Solar: noventa e nove vírgula oitenta e seis por cento.",

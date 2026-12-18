@@ -129,7 +129,7 @@ EPS['005_sol_sumir'] = {
     'beats': [
         beat('Se o Sol sumisse agora, você só perceberia daqui a oito minutos e vinte segundos. A luz demora esse tempo para chegar até nós.',
              emo('sun', '8 MIN 20 S', 'PARA A LUZ CHEGAR'), enfase=['sumisse', 'oito', 'vinte'], sfx='impact', titulo='E SE O SOL SUMIR?',
-             broll={'fonte': 'nasa', 'q': 'Solar Dynamics Observatory sun', 'tipo': 'video', 'pick': 3, 'de': 0.5, 'ate': 0.9, 'credito': 'NASA · SDO'}),
+             broll={'fonte': 'nasa', 'q': 'Solar Dynamics Observatory sun', 'tipo': 'video', 'pick': 7, 'de': 0.5, 'ate': 0.9, 'credito': 'NASA · SDO'}),
         beat('Durante esse tempo, nada muda no céu. A Terra continua girando, e a órbita continua exatamente igual, como se o Sol ainda estivesse ali.',
              emo('thinking_face', 'NADA MUDA', 'ATÉ AGORA'), enfase=['nada', 'exatamente'], sfx='tick'),
         beat('A Terra não cai em cima de ninguém. Ela segue pela inércia, o mesmo princípio que faz uma bola de boliche continuar rolando sem ninguém empurrar.',
@@ -140,6 +140,8 @@ EPS['005_sol_sumir'] = {
              emo('seedling', 'PLANTAS', 'PARAM DE VEZ'), enfase=['primeiras', 'fotossíntese'], sfx='pop'),
         beat('O céu fica escuro, e a temperatura começa a cair rápido. Os oceanos guardam calor por um tempo, mas um dia vão congelar de cima a baixo.',
              emo('snowflake', 'ESCURO', 'E GELADO'), enfase=['escuro', 'congelar'], sfx='subida_tensao', titulo='O PLANETA ESFRIA'),
+        beat('E nem a Lua ajudaria. Ela não tem luz própria, só reflete a luz do Sol. Sem o Sol, ela também ficaria escura, e a noite seria completa.',
+             emo('crescent_moon', 'LUA', 'TAMBÉM APAGA'), enfase=['Lua', 'completa'], sfx='pop'),
         beat('Por que o Sol manda tanto? Porque ele concentra quase toda a massa do Sistema Solar: noventa e nove vírgula oitenta e seis por cento.',
              emo('sun', '99,86%', 'DA MASSA DO SISTEMA'), enfase=['noventa e nove', 'massa'], sfx='impact', titulo='99,86%'),
         beat('Os planetas, as luas, os asteroides e os cometas, somados, ficam com apenas zero vírgula catorze por cento.',
