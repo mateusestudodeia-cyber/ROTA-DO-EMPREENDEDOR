@@ -569,6 +569,16 @@
    "ficcao": true
   },
   {
+   "bloco": "bloco5",
+   "tipo": "personagem",
+   "fala": "Tudo isso em um único dia, só com cem reais.",
+   "expr": "surpreso",
+   "cores": {
+    "único": "amar",
+    "cem": "verd"
+   }
+  },
+  {
    "bloco": "chamada",
    "tipo": "personagem",
    "fala": "Escolhe um jeito e testa ainda hoje.",
