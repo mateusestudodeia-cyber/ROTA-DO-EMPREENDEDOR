@@ -1,0 +1,68 @@
+[
+  {
+    "beat": 1,
+    "id": "b01",
+    "arquivo": "b01.mp4",
+    "file": "bruto.mp4",
+    "checked_at": "2026-12-18T00:43:51",
+    "role": "video",
+    "title": "NASA Views Laser Landscapes of Helheim Glacier",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/GSFC_20170728_Helheim_m12204",
+    "file_url": "https://images-assets.nasa.gov/video/GSFC_20170728_Helheim_m12204/GSFC_20170728_Helheim_m12204~large.mp4",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "GSFC",
+      "date_created": "2017-07-28T00:00:00Z",
+      "secondary_creator": "Jefferson Beck, Greg Shirah, Cindy Starr, Joe MacGregor, Kristin Poinar, Michael Studinger, Ian Howat, Ian Joughin, Twila Moon, Maria-Jose Vinas Garcia, Patrick Lynch"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 5,
+    "id": "b05",
+    "arquivo": "b05.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-18T00:44:04",
+    "role": "photo",
+    "title": "View of Africa and Madagascar from the Apollo 17 spacecraft",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/as17-148-22717",
+    "file_url": "https://images-assets.nasa.gov/image/as17-148-22717/as17-148-22717~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "1972-12-09T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 9,
+    "id": "b09",
+    "arquivo": "b09.mp4",
+    "file": "bruto.mp4",
+    "checked_at": "2026-12-18T00:44:26",
+    "role": "video",
+    "title": "IceBridge Rendezvous with an Ice-Bound Vessel",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/GSFC_20150326_OIB_m11827_Ice_Bound_Rendezvous",
+    "file_url": "https://images-assets.nasa.gov/video/GSFC_20150326_OIB_m11827_Ice_Bound_Rendezvous/GSFC_20150326_OIB_m11827_Ice_Bound_Rendezvous~medium.mp4",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "GSFC",
+      "date_created": "2015-03-26T00:00:00Z",
+      "secondary_creator": "Jefferson Beck"
+    },
+    "modifications": "sem alteração"
+  }
+]

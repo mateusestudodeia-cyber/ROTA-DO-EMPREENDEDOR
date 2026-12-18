@@ -1,6 +1,6 @@
 """Produz um episódio do canal de curiosidades, do roteiro ao MP4 final.
 
-Uso: python produzir.py <pasta_do_episodio> [--refazer-voz] [--so-video]
+Uso: python produzir.py <pasta_do_episodio> [--refazer-voz] [--so-video] [--so-audio]
 
 1. narrar.py: voz Kokoro + tempo de cada palavra (se ainda não existir)
 2. props.json: roteiro + tempos para o Remotion
@@ -72,9 +72,9 @@ def eventos_sfx(beats):
         for br in (brs if isinstance(brs, list) else [brs]):  # cortes do b-roll: swoosh, como corte de verdade
             if br.get('arquivo'):
                 cortes |= {round(br.get('de', 0), 3), round(br.get('ate', 1), 3)}
-        for c in sorted(cortes):
-            if 0.02 < c < 0.98:
-                ev.append((ini + c * span - 0.06, 'swoosh_rapido', 0.9))
+        for fr in sorted(cortes):
+            if 0.02 < fr < 0.98:
+                ev.append((ini + fr * span - 0.06, 'swoosh_rapido', 0.9))
         if c.get('contador'):
             ev.append((ini + 0.75 * span, 'boom_grave', 0.9))
     return ev
@@ -108,7 +108,7 @@ def quadros_corrompidos(video):
     return ruins
 
 
-def main(pasta, refazer_voz=False, so_video=False):
+def main(pasta, refazer_voz=False, so_video=False, so_audio=False):
     pasta = Path(pasta).resolve()
     rot = json.loads((pasta / 'roteiro.json').read_text())
     slug = rot['slug']
@@ -121,7 +121,7 @@ def main(pasta, refazer_voz=False, so_video=False):
     (pasta / 'props.json').write_text(json.dumps(props, ensure_ascii=False))
 
     mudo = pasta / 'video_mudo.mp4'
-    for conc in (4, 2, 1):
+    for conc in (() if so_audio and mudo.exists() else (4, 2, 1)):
         sh(['npx', 'remotion', 'render', 'src/index.tsx', 'Episodio', str(mudo), '--props', str(pasta / 'props.json'),
             '--codec', 'h264', '--crf', '18', '--concurrency', str(conc), '--browser-executable', CHROMIUM,
             '--log', 'error', '--timeout', '120000'], cwd=AQUI)
@@ -130,7 +130,8 @@ def main(pasta, refazer_voz=False, so_video=False):
             break
         print(f'quadros corrompidos {ruins}: renderizando de novo com menos abas', file=sys.stderr)
     else:
-        raise SystemExit(f'quadros corrompidos mesmo com 1 aba: {ruins}')
+        if not (so_audio and mudo.exists()):
+            raise SystemExit(f'quadros corrompidos mesmo com 1 aba: {ruins}')
     if so_video:
         return
 
@@ -160,4 +161,4 @@ def main(pasta, refazer_voz=False, so_video=False):
 
 
 if __name__ == '__main__':
-    main(sys.argv[1], '--refazer-voz' in sys.argv, '--so-video' in sys.argv)
+    main(sys.argv[1], '--refazer-voz' in sys.argv, '--so-video' in sys.argv, '--so-audio' in sys.argv)
