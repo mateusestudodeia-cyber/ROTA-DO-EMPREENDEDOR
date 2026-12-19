@@ -188,7 +188,7 @@ EPS['006_olympus_mons'] = {
 
 EPS['007_atmosfera_cabeca'] = {
     'slug': '007_atmosfera_cabeca', 'titulo_youtube': 'Quanto pesa o ar em cima da sua cabeça? (você nunca sentiu)',
-    'voz': 'pm_alex', 'velocidade': 1.0, 'musica': 'misterio',
+    'voz': 'pm_alex', 'velocidade': 1.0, 'musica': 'tensa',
     'fontes': ['Pressão ao nível do mar 101.325 Pa = 101.325 N/m² (≈10,3 t por m²) (padrão ISO/atmosfera padrão; compilações verificadas em 19/12/2026)',
                'Massa total da atmosfera ≈ 5,15 × 10^18 kg (NCAR, citado pela NASA e compilações verificadas em 19/12/2026)',
                'Superfície corporal de adulto ≈ 1,7 m² (valor médio usual; cálculo: 1,7 × 10,3 t ≈ 17 t)'],
