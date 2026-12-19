@@ -155,7 +155,7 @@ EPS['005_sol_sumir'] = {
 
 EPS['006_olympus_mons'] = {
     'slug': '006_olympus_mons', 'titulo_youtube': 'A montanha de Marte que faz o Everest parecer uma colina',
-    'voz': 'pm_alex', 'velocidade': 1.0, 'musica': 'suspense',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'suspense',
     'fontes': ['Olympus Mons: 21,9 km de altura, ~2,5x o Everest (ESA); Everest 8.849 m (China/Nepal, 2020)',
                'Base ~600 km, inclinação média ~5°, caldeira ~80x60 km, lavas de 2 a 25 milhões de anos (compilações verificadas em 18/12/2026)',
                'Sem placas tectônicas e gravidade de 38% da terrestre explicam o tamanho (Space.com e compilações)'],
