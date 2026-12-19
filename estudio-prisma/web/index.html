@@ -1,0 +1,41 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estúdio Prisma</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>◭ Estúdio Prisma</h1><nav id="abas">
+<button data-a="criar" class="on">Criar vídeo</button><button data-a="trabalhos">Trabalhos</button>
+<button data-a="biblioteca">Biblioteca</button><button data-a="auto">Autonomia e sistema</button></nav></header>
+<div id="banner"></div>
+<main>
+<section id="criar">
+ <div class="col">
+  <h2>1. Ideia</h2>
+  <textarea id="ideia" maxlength="1200" placeholder="Ex.: Um barco de papel navegando numa poça depois da chuva, sem pessoas."></textarea>
+  <button id="btnPreparar">Preparar cena →</button>
+  <div id="cenaBox" hidden>
+   <h2>2. Preparar cena <small>(revise e edite)</small></h2>
+   <p class="aviso" id="avisoCena"></p>
+   <div class="grid2" id="camposCena"></div>
+   <p>Prompt enviado ao modelo: <code id="promptFinal"></code></p>
+  </div>
+ </div>
+ <div class="col" id="cfgBox" hidden>
+  <h2>3. Configurar</h2>
+  <label>Resolução <select id="res"></select></label>
+  <label>Orientação <select id="ori"><option value="p">Paisagem (16:9)</option><option value="r">Retrato (9:16)</option></select></label>
+  <label>Duração <select id="qd"></select></label>
+  <label>Passos de difusão <input id="passos" type="number" min="4" max="50" value="20"></label>
+  <label>Guia (CFG) <input id="guia" type="number" min="1" max="10" step="0.5" value="5"></label>
+  <label>Semente <input id="semente" type="number" min="0" value="0"></label>
+  <label>Projeto / coleção <input id="projeto" maxlength="60" placeholder="opcional"></label>
+  <label class="dis">Imagem de referência <input type="file" disabled> <small id="semRef"></small></label>
+  <div id="resumo" class="resumo"></div>
+  <button id="btnGerar" class="forte">Adicionar à fila</button>
+  <hr><h3>Várias ideias de uma vez</h3>
+  <textarea id="lote" placeholder="Uma ideia por linha. Usam a configuração acima."></textarea>
+  <button id="btnLote">Adicionar lote à fila</button>
+  <p class="aviso">Adicionar à fila não inicia nada sozinho: em “Trabalhos” você roda um agora, ou liga a execução automática em “Autonomia”.</p>
+ </div>
+</section>
+<section id="trabalhos" hidden><div id="listaT"></div></section>
+<section id="biblioteca" hidden><label>Projeto <select id="filtroProj"><option value="">Todos</option></select></label><div id="grade"></div></section>
+<section id="auto" hidden><div id="autoBox"></div></section>
+</main><script src="app.js"></script></body></html>
