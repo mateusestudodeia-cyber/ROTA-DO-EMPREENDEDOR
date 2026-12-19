@@ -1,0 +1,139 @@
+{
+  "slug": "007_atmosfera_cabeca",
+  "titulo_youtube": "Quanto pesa o ar em cima da sua cabeça? (você nunca sentiu)",
+  "voz": "pm_alex",
+  "velocidade": 1.0,
+  "musica": "misterio",
+  "fontes": [
+    "Pressão ao nível do mar 101.325 Pa = 101.325 N/m² (≈10,3 t por m²) (padrão ISO/atmosfera padrão; compilações verificadas em 19/12/2026)",
+    "Massa total da atmosfera ≈ 5,15 × 10^18 kg (NCAR, citado pela NASA e compilações verificadas em 19/12/2026)",
+    "Superfície corporal de adulto ≈ 1,7 m² (valor médio usual; cálculo: 1,7 × 10,3 t ≈ 17 t)"
+  ],
+  "beats": [
+    {
+      "fala": "Agora mesmo, existe um peso em cima da sua cabeça que você nunca sentiu. É o ar. E ele pesa muito mais do que parece.",
+      "enfase": [
+        "peso",
+        "muito mais"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "?",
+        "fundo": "mapa_borrado",
+        "sub": "O PESO DO AR"
+      },
+      "titulo": "O PESO DO AR"
+    },
+    {
+      "fala": "O ar tem massa. Toda a coluna de ar, do chão até o limite da atmosfera, empurra para baixo tudo o que está embaixo dela. Ela é tão real quanto qualquer objeto sólido, mesmo que você não a enxergue.",
+      "enfase": [
+        "massa",
+        "tão real"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "AR TEM MASSA",
+        "fundo": "mapa_borrado",
+        "sub": "DE VERDADE"
+      }
+    },
+    {
+      "fala": "Ao nível do mar, cada metro quadrado de superfície aguenta cerca de dez toneladas de ar. É como um caminhão carregado apoiado em um quadrado de um metro.",
+      "enfase": [
+        "dez toneladas",
+        "caminhão"
+      ],
+      "sfx": "boom_grave",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "10 T",
+        "fundo": "mapa_borrado",
+        "sub": "POR M²"
+      },
+      "titulo": "10 TONELADAS"
+    },
+    {
+      "fala": "E o seu corpo? Um adulto tem cerca de um metro e setenta quadrados de pele. Multiplique, e o ar empurra você com algo perto de dezessete toneladas. Você não sente nada disso, porque é um peso que nunca para de existir.",
+      "enfase": [
+        "um metro e setenta",
+        "dezessete toneladas"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "17 T",
+        "fundo": "mapa_borrado",
+        "sub": "NO SEU CORPO"
+      },
+      "titulo": "17 TONELADAS"
+    },
+    {
+      "fala": "Por que você não é esmagado? Porque o seu corpo tem pressão interna que equilibra a de fora. Os dois empurrões se anulam, e por isso você anda, respira e fica de pé sem esforço.",
+      "enfase": [
+        "pressão interna",
+        "se anulam"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "EQUILÍBRIO",
+        "fundo": "mapa_borrado",
+        "sub": "DENTRO E FORA"
+      }
+    },
+    {
+      "fala": "E a atmosfera inteira? Ela tem uma massa de cerca de cinco quatrilhões de toneladas. A maior parte fica nos primeiros dez quilômetros acima de você.",
+      "enfase": [
+        "cinco quatrilhões",
+        "dez quilômetros"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "5 QUATRILHÕES",
+        "fundo": "mapa_borrado",
+        "sub": "DE TONELADAS"
+      },
+      "titulo": "A ATMOSFERA INTEIRA"
+    },
+    {
+      "fala": "Quanto mais alto você sobe, menos ar sobra em cima de você. A pressão cai pela metade a cada cinco quilômetros e meio, aproximadamente. É por isso que o ar rarefeito deixa quem escala montanha sem fôlego.",
+      "enfase": [
+        "menos ar",
+        "metade"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "mountain",
+        "texto": "5,5 KM",
+        "fundo": "mapa_borrado",
+        "sub": "PARA CAIR À METADE"
+      }
+    },
+    {
+      "fala": "Então, da próxima vez que sentir o vento no rosto, lembre: você vive debaixo de um oceano de ar. Ele parece leve, mas não é. Cada passo que você dá acontece debaixo dessa carga, o tempo todo.",
+      "enfase": [
+        "oceano de ar",
+        "não é"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "OCEANO DE AR",
+        "fundo": "mapa_borrado",
+        "sub": "SOBRE VOCÊ"
+      },
+      "titulo": "UM OCEANO SOBRE VOCÊ"
+    }
+  ]
+}

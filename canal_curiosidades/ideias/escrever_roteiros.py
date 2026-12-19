@@ -186,6 +186,32 @@ EPS['006_olympus_mons'] = {
     ],
 }
 
+EPS['007_atmosfera_cabeca'] = {
+    'slug': '007_atmosfera_cabeca', 'titulo_youtube': 'Quanto pesa o ar em cima da sua cabeça? (você nunca sentiu)',
+    'voz': 'pm_alex', 'velocidade': 1.0, 'musica': 'misterio',
+    'fontes': ['Pressão ao nível do mar 101.325 Pa = 101.325 N/m² (≈10,3 t por m²) (padrão ISO/atmosfera padrão; compilações verificadas em 19/12/2026)',
+               'Massa total da atmosfera ≈ 5,15 × 10^18 kg (NCAR, citado pela NASA e compilações verificadas em 19/12/2026)',
+               'Superfície corporal de adulto ≈ 1,7 m² (valor médio usual; cálculo: 1,7 × 10,3 t ≈ 17 t)'],
+    'beats': [
+        beat('Agora mesmo, existe um peso em cima da sua cabeça que você nunca sentiu. É o ar. E ele pesa muito mais do que parece.',
+             emo('thinking_face', '?', 'O PESO DO AR'), enfase=['peso', 'muito mais'], sfx='impact', titulo='O PESO DO AR'),
+        beat('O ar tem massa. Toda a coluna de ar, do chão até o limite da atmosfera, empurra para baixo tudo o que está embaixo dela. Ela é tão real quanto qualquer objeto sólido, mesmo que você não a enxergue.',
+             emo('globe_showing_americas', 'AR TEM MASSA', 'DE VERDADE'), enfase=['massa', 'tão real'], sfx='whoosh'),
+        beat('Ao nível do mar, cada metro quadrado de superfície aguenta cerca de dez toneladas de ar. É como um caminhão carregado apoiado em um quadrado de um metro.',
+             emo('straight_ruler', '10 T', 'POR M²'), enfase=['dez toneladas', 'caminhão'], sfx='boom_grave', titulo='10 TONELADAS'),
+        beat('E o seu corpo? Um adulto tem cerca de um metro e setenta quadrados de pele. Multiplique, e o ar empurra você com algo perto de dezessete toneladas. Você não sente nada disso, porque é um peso que nunca para de existir.',
+             emo('exploding_head', '17 T', 'NO SEU CORPO'), enfase=['um metro e setenta', 'dezessete toneladas'], sfx='impact', titulo='17 TONELADAS'),
+        beat('Por que você não é esmagado? Porque o seu corpo tem pressão interna que equilibra a de fora. Os dois empurrões se anulam, e por isso você anda, respira e fica de pé sem esforço.',
+             emo('sparkles', 'EQUILÍBRIO', 'DENTRO E FORA'), enfase=['pressão interna', 'se anulam'], sfx='pop'),
+        beat('E a atmosfera inteira? Ela tem uma massa de cerca de cinco quatrilhões de toneladas. A maior parte fica nos primeiros dez quilômetros acima de você.',
+             emo('globe_showing_americas', '5 QUATRILHÕES', 'DE TONELADAS'), enfase=['cinco quatrilhões', 'dez quilômetros'], sfx='subida_tensao', titulo='A ATMOSFERA INTEIRA'),
+        beat('Quanto mais alto você sobe, menos ar sobra em cima de você. A pressão cai pela metade a cada cinco quilômetros e meio, aproximadamente. É por isso que o ar rarefeito deixa quem escala montanha sem fôlego.',
+             emo('mountain', '5,5 KM', 'PARA CAIR À METADE'), enfase=['menos ar', 'metade'], sfx='tick'),
+        beat('Então, da próxima vez que sentir o vento no rosto, lembre: você vive debaixo de um oceano de ar. Ele parece leve, mas não é. Cada passo que você dá acontece debaixo dessa carga, o tempo todo.',
+             emo('exploding_head', 'OCEANO DE AR', 'SOBRE VOCÊ'), enfase=['oceano de ar', 'não é'], sfx='impact', titulo='UM OCEANO SOBRE VOCÊ'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
