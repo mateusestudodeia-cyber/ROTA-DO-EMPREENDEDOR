@@ -75,6 +75,11 @@ Agende no Buffer **somente** os posts de HOJE. Nunca agende dias futuros (o plan
 8. Relatório curto: temas, fórmulas, durações, QA e os 4 posts agendados.
 Padrão de edição dos curtos (`motor/curto.py`): vídeo no meio sobre ele mesmo desfocado, legenda grande de uma palavra (já no 1º quadro), soco de zoom nas palavras-chave, cor na palavra-chave, barra de progresso, final com a pergunta "E você?" para gerar comentário.
 
+### Música de fundo (DONO, 19/12/2026): usar só a que combina com a emoção
+- Biblioteca extra CC0: `alvana-audio` (mapa em `musica/alvana_mapa.json`; baixar com `/home/user/estudio/.venv/bin/python motor/musicas_alvana.py`, os .wav ficam em `musica/alvana/`, fora do git; nunca usar a pasta `corporate`, que é CC BY).
+- A partir do EP05 o `audio_auto.py` usa o padrão `TRILHAS=alvana`: cada cena com emoção reconhecida (suspense, urgência, virada, triunfo, dinheiro, intimidade, melancolia, esperança, mistério, humor) recebe uma faixa dessa emoção; cena sem emoção reconhecida mantém a trilha original (sem música é melhor que música errada). Máximo de 4 faixas diferentes por vídeo, sem repetir a mesma faixa em emoções diferentes. EP01–04 e os curtos não mudam.
+- Conferência do relatório de domingo: para cada episódio novo, listar cena → emoção → faixa e dizer se a faixa serve ao que o espectador deve sentir; trocar no `alvana_mapa.json` o que não servir.
+
 ## 4. Produção da semana seguinte (somente aos domingos)
 > **DONO, 18/12/2026: as partes dos longos voltam ao TikTok e ao Facebook no calendário da Seção 2 (1º ep: seg e ter; 2º ep: qua e qui; 3º ep: sex, sáb e dom). Os curtos diários da Seção 3B estão DESLIGADOS.**
 > **Regra de viralização (vale a partir dos episódios gerados no domingo 13/12/2026):** antes de escrever o roteiro, aplique a Seção 4B (retenção) e a Seção 4E (guia de viralização) para título, miniatura, primeiros 30 s, edição, final, descrição e tags. No relatório de domingo, diga quais regras da 4E foram aplicadas em cada episódio novo.

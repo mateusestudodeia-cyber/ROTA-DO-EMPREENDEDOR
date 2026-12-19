@@ -15,3 +15,6 @@ python -c "import kokoro_onnx, earshot; print('ambiente ok')"
 # transcrição local (whisper.cpp): modelo multilíngue para a avaliação de experiência
 [ -s modelos/ggml-base.bin ] || curl -sL -o modelos/ggml-base.bin https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.bin
 command -v whisper-cli >/dev/null 2>&1 || echo 'AVISO: whisper-cli ausente (ver motor/percepcao/INSTALACAO.md)'
+
+# músicas CC0 do alvana-audio (opcional; sem elas o audio_auto cai para as trilhas originais)
+[ -f motor/musicas_alvana.py ] && .venv/bin/python motor/musicas_alvana.py || true

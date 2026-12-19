@@ -1,0 +1,14 @@
+{
+ "_fonte": "alvana-audio (github.com/seyedpouramir/alvana-audio), faixas CC0 (HoliznaCC0 e outros); NÃO usar a pasta corporate (CC BY). Escolha feita pelos metadados (clima, tags, intensidade, BPM); o dono ouviu uma amostra de 10 e aprovou usar todas, desde que combinem com a emoção.",
+ "_regra": "Emoção reconhecida na cena = pode usar faixa daqui. Emoção NÃO reconhecida (leve_otimista) = mantém a trilha original; sem música é melhor que música errada. No máximo 4 faixas diferentes por vídeo; faixa não se repete em cenas de emoções diferentes.",
+ "suspense":   ["dark/game-over-1","scifi/anxiety","ambient/cave-3"],
+ "urgencia":   ["synthwave/50-over-the-speed-limit","hiphop/hard-mode","synthwave/drama"],
+ "virada_epica": ["scifi/an-ocean-in-outer-space","intro/beginning-7","scifi/burning-in-the-atmosphere"],
+ "triunfo":    ["upbeat/a-small-town-on-pluto","upbeat/happy-dance","funk/breath"],
+ "dinheiro_groove": ["hiphop/coins","funk/eat","hiphop/legends"],
+ "pad_intimo": ["calm/love","calm/you-loved-me-once","ambient/cave-1"],
+ "melancolia": ["sad/cellar-door","sad/all-the-way-sad","sad/mixed-signals"],
+ "esperanca":  ["chill/childhood","chill/dreams","chill/day-jobs"],
+ "misterio":   ["ambient/cave-4","scifi/credit-cards","ambient/cave-5"],
+ "comedia":    ["chiptune/adventure-begins-loop","upbeat/bouncing","funk/make-funk"]
+}

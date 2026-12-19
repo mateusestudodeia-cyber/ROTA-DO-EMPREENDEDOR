@@ -12,14 +12,14 @@ SO_MUSICA='--so-musica' in sys.argv  # só trilhas, sem efeitos novos (versões 
 def norm(s): return unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()
 # Trilha: (palavras-chave na linha Emoção, faixa)
 TRILHA=[
- (['choque','medo','tens','ansied','desesper','pressao','angustia','panico'],'suspense'),
+ (['choque','medo','tens','ansied','desesper','pressao','angustia','panico','suspense','suspens','aperto'],'suspense'),
  (['urgen','pressa','corrida','caos','acelera'],'urgencia'),
  (['virada','revela','descoberta','choque de','reviravolta'],'virada_epica'),
  (['orgulho','euforia','vitoria','conquista','comemor','alegria','celebr','triunf'],'triunfo'),
  (['dinheiro','negocio','vend','lucro','conta','contas'],'dinheiro_groove'),
  (['ternura','intimo','familia','saudade','carinho','afeto'],'pad_intimo'),
- (['tristeza','cansaco','melancol','culpa','vergonha','derrota','perda'],'melancolia'),
- (['esperanca','desejo','ideia','determina','inspira','licao','sonho'],'esperanca'),
+ (['tristeza','cansaco','melancol','culpa','vergonha','derrota','perda','frustra'],'melancolia'),
+ (['esperanca','desejo','ideia','determina','inspira','licao','sonho','alivio','clareza','decisao'],'esperanca'),
  (['duvida','mistério','misterio','curiosidade','pergunta','intriga'],'misterio'),
  (['humor','ironia','ingenu','leve','divertid','piada'],'comedia'),
 ]
@@ -41,6 +41,24 @@ SFX=[
 MIN_GAP=float(os.environ.get("SFX_GAP","4.0"))  # menos efeitos: o áudio tem que ficar limpo para a narração
 SFX_VOL=float(os.environ.get("SFX_VOL","0.6"))  # volume dos efeitos automáticos
 SFX_IMPACTO=os.environ.get("SFX_IMPACTO","0")=="1"  # impacto em cada pausa longa: desligado por padrão (poluía)
+
+def trilha_alvana(emocoes):
+    """Troca a trilha por uma faixa CC0 do alvana SÓ onde a emoção da cena foi reconhecida e a faixa já foi baixada.
+    Emoção não reconhecida (leve_otimista) = trilha original. Máx. 4 faixas distintas; a mesma emoção reusa a mesma faixa no vídeo."""
+    mapa=json.load(open('/home/user/estudio/musica/alvana_mapa.json',encoding='utf-8'))
+    ORIG={'suspense':'tensa','urgencia':'tensa','virada_epica':'tensa','triunfo':'leve','leve_otimista':'leve','dinheiro_groove':'leve',
+          'pad_intimo':'pad','melancolia':'pad','esperanca':'leve_lenta','misterio':'leve_lenta','comedia':'leve','calma':'leve_lenta','pulso_tenso':'tensa'}
+    escolhida={}; out=[]
+    for e in emocoes:
+        if e in escolhida: out.append(escolhida[e]); continue
+        f=ORIG.get(e,'leve')
+        if e in mapa and e!=DEFAULT and len({v for v in escolhida.values() if v.startswith('alvana/')})<4:
+            cand=[c for c in mapa[e] if os.path.exists(f"/home/user/estudio/musica/alvana/{c.replace('/','__')}.wav")]
+            usadas={v for v in escolhida.values()}
+            cand=[c for c in cand if 'alvana/'+c.replace('/','__') not in usadas] or cand
+            if cand: f='alvana/'+cand[sum(map(ord,ep))%len(cand)].replace('/','__')
+        escolhida[e]=f; out.append(f)
+    return out
 def main():
     md=open(f'{B}/roteiro.md',encoding='utf-8').read()
     cenas_md=re.split(r'\n## CENA ',md)[1:]
@@ -55,7 +73,10 @@ def main():
             if any(k in txt for k in chaves): f=nome; break
         faixas.append(f)
     import os
-    if os.environ.get('TRILHAS','orig')=='orig':   # padrão do canal: trilhas originais (TRILHAS=nova usa a biblioteca de 12)   # trilhas originais (leve, leve_lenta, tensa, pad) para comparação
+    _m=re.match(r'ep(\d+)$',ep); PADRAO='alvana' if (_m and int(_m.group(1))>=5) else 'orig'   # EP05 em diante: músicas alvana quando combinarem; EP01-04 e curtos ficam como estão
+    if os.environ.get('TRILHAS',PADRAO)=='alvana':
+        faixas=trilha_alvana(faixas)
+    elif os.environ.get('TRILHAS',PADRAO)=='orig':   # padrão do canal: trilhas originais (TRILHAS=nova usa a biblioteca de 12)   # trilhas originais (leve, leve_lenta, tensa, pad) para comparação
         ORIG={'suspense':'tensa','urgencia':'tensa','virada_epica':'tensa','triunfo':'leve','leve_otimista':'leve','dinheiro_groove':'leve',
               'pad_intimo':'pad','melancolia':'pad','esperanca':'leve_lenta','misterio':'leve_lenta','comedia':'leve','calma':'leve_lenta','pulso_tenso':'tensa'}
         faixas=[ORIG.get(f,'leve') for f in faixas]
