@@ -7,5 +7,29 @@
     "opcao": "b",
     "aplicada_em_utc": "2026-12-10T21:50Z",
     "status": "ok"
+  },
+  {
+    "episodio": "ep01",
+    "videoId": "MC1rE9haTBI",
+    "titulo": "DEMITIDO, arriscou R$ 3.100 num negócio… e PERDEU DINHEIRO",
+    "thumb": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/main/episodios/ep01/thumb.png",
+    "aplicada_em_utc": "2026-12-19T15:45Z",
+    "status": "ok"
+  },
+  {
+    "episodio": "ep02",
+    "videoId": "kW7mEXhXyb4",
+    "titulo": "Faturou R$ 5.700 numa MANHÃ… e PERDEU DINHEIRO no mesmo dia",
+    "thumb": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/main/episodios/ep02/thumb.png",
+    "aplicada_em_utc": "2026-12-19T15:45Z",
+    "status": "ok"
+  },
+  {
+    "episodio": "ep03",
+    "videoId": "QIeLlaObFlM",
+    "titulo": "R$ 48.000 de dívida… e o pai NUNCA leu a última página",
+    "thumb": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/main/episodios/ep03/thumb.png",
+    "aplicada_em_utc": "2026-12-19T15:45Z",
+    "status": "ok"
   }
 ]
