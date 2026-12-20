@@ -9,7 +9,7 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 4. O Everest cabe na Fossa das Marianas (ep 004)
 5. Se o Sol sumisse (ep 005)
 6. Quanto pesa a atmosfera em cima da sua cabeça? (em produção: ep 007, 12/12h)
-7. Por que os aviões voam numa rota "curva" no mapa (círculo máximo)?
+7. Por que os aviões voam numa rota "curva" no mapa (círculo máximo)? (em produção: ep 009, 20/12 12h)
 8. Quantos planetas caberiam dentro do Sol? (feito: ep 008, 20/12 09h)
 9. O que é a Lua de Japão nas costas? (ver fatos antes)
 10. Quanto tempo a luz do Sol leva até a Lua? (2 s, verificar)
