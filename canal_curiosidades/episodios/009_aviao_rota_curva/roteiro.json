@@ -1,0 +1,206 @@
+{
+  "slug": "009_aviao_rota_curva",
+  "titulo_youtube": "Por que o avião faz uma curva estranha no mapa?",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "tensa",
+  "fontes": [
+    "Grande círculo = caminho mais curto entre dois pontos de uma esfera (MathWords; The Aviation Hub; GlobeAir), verificado em 20/12/2026",
+    "Projeção de Mercator estica regiões perto dos polos, por isso rotas que cruzam o Pacífico parecem curvas (Coordinately; explicações de navegação)",
+    "Voos entre EUA e Ásia passam com frequência pelo Alasca (ScienceTimes); companhias partem do grande círculo e ajustam por vento e espaço aéreo (The Aviation Hub)"
+  ],
+  "beats": [
+    {
+      "fala": "Olhe um mapa-múndi e um voo de Los Angeles para Tóquio parece fazer um desvio enorme pelo Alasca. Será que o piloto se perdeu?",
+      "enfase": [
+        "desvio enorme",
+        "perdeu"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "DESVIO?",
+        "fundo": "mapa_borrado",
+        "sub": "SERÁ?"
+      },
+      "titulo": "O DESVIO ESTRANHO"
+    },
+    {
+      "fala": "Não. O desvio é do mapa, não do avião. A Terra é redonda, e o caminho mais curto entre dois pontos sobre uma esfera se chama grande círculo.",
+      "enfase": [
+        "caminho mais curto",
+        "grande círculo"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "GRANDE",
+        "fundo": "mapa_borrado",
+        "sub": "CÍRCULO"
+      },
+      "titulo": "O MAPA ENGANA"
+    },
+    {
+      "fala": "Imagine esticar um barbante entre duas cidades num globo. Ele fica colado na superfície e forma exatamente esse caminho curvo.",
+      "enfase": [
+        "barbante",
+        "colado"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "BARBANTE",
+        "fundo": "mapa_borrado",
+        "sub": "NO GLOBO"
+      }
+    },
+    {
+      "fala": "O problema é o mapa. Quase todo mapa-múndi é uma projeção plana, e a mais famosa, a de Mercator, estica as regiões perto dos polos.",
+      "enfase": [
+        "projeção plana",
+        "Mercator"
+      ],
+      "sfx": "boom_grave",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "MAPA",
+        "fundo": "mapa_borrado",
+        "sub": "PLANO"
+      }
+    },
+    {
+      "fala": "Então o caminho mais curto sobre a esfera vira uma curva na folha de papel. Ele parece um desvio, mas não é.",
+      "enfase": [
+        "curva na folha",
+        "não é"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "CURVA",
+        "fundo": "mapa_borrado",
+        "sub": "NA FOLHA"
+      }
+    },
+    {
+      "fala": "Quanto mais perto dos polos, maior é esse esticamento. Por isso, trajetos no norte parecem ainda mais curvos.",
+      "enfase": [
+        "polos",
+        "mais curvos"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "mountain",
+        "texto": "POLOS",
+        "fundo": "mapa_borrado",
+        "sub": "ESTICAM"
+      }
+    },
+    {
+      "fala": "Pela rota mais curta sobre o globo, o voo de Los Angeles para Tóquio passa perto do Alasca.",
+      "enfase": [
+        "Alasca"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "ALASCA",
+        "fundo": "mapa_borrado",
+        "sub": "NO CAMINHO"
+      },
+      "titulo": "PELO ALASCA"
+    },
+    {
+      "fala": "Por isso, voos entre os Estados Unidos e a Ásia passam com frequência por essa região do planeta.",
+      "enfase": [
+        "passam com frequência"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "EUA → ÁSIA",
+        "fundo": "mapa_borrado",
+        "sub": "FREQUENTE"
+      }
+    },
+    {
+      "fala": "E a sua intuição erra justamente aqui: a linha reta no mapa engana. Sobre o globo, ela pode ser bem mais longa do que o arco.",
+      "enfase": [
+        "engana",
+        "bem mais longa"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "LINHA RETA",
+        "fundo": "mapa_borrado",
+        "sub": "ENGANA"
+      }
+    },
+    {
+      "fala": "No seu mapa, esse trajeto parece um arco enorme para cima. Mas ele é o caminho de menor distância para cruzar o Pacífico.",
+      "enfase": [
+        "arco enorme",
+        "menor distância"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "MENOR",
+        "fundo": "mapa_borrado",
+        "sub": "DISTÂNCIA"
+      },
+      "titulo": "O CAMINHO MAIS CURTO",
+      "broll": {
+        "fonte": "commons",
+        "q": "great circle route map",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "Wikimedia Commons · great circle"
+      }
+    },
+    {
+      "fala": "Na prática, as companhias de aviação começam o planejamento por esse arco. Depois ajustam a rota por causa de vento, clima e espaço aéreo.",
+      "enfase": [
+        "arco",
+        "ajustam"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "ARCO",
+        "fundo": "mapa_borrado",
+        "sub": "DE PARTIDA"
+      }
+    },
+    {
+      "fala": "Então, da próxima vez que o avião parecer fazer uma curva estranha no mapa, lembre: a Terra é redonda, e o mapa é que esconde o caminho mais curto.",
+      "enfase": [
+        "a Terra é redonda",
+        "esconde"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "MAPA",
+        "fundo": "mapa_borrado",
+        "sub": "ESCONDE"
+      },
+      "titulo": "A TERRA É REDONDA"
+    }
+  ]
+}

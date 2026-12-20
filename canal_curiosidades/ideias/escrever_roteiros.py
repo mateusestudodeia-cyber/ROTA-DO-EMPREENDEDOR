@@ -245,6 +245,41 @@ EPS['008_planetas_sol'] = {
     ],
 }
 
+EPS['009_aviao_rota_curva'] = {
+    'slug': '009_aviao_rota_curva', 'titulo_youtube': 'Por que o avião faz uma curva estranha no mapa?',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'tensa',
+    'fontes': ['Grande círculo = caminho mais curto entre dois pontos de uma esfera (MathWords; The Aviation Hub; GlobeAir), verificado em 20/12/2026',
+               'Projeção de Mercator estica regiões perto dos polos, por isso rotas que cruzam o Pacífico parecem curvas (Coordinately; explicações de navegação)',
+               'Voos entre EUA e Ásia passam com frequência pelo Alasca (ScienceTimes); companhias partem do grande círculo e ajustam por vento e espaço aéreo (The Aviation Hub)'],
+    'beats': [
+        beat('Olhe um mapa-múndi e um voo de Los Angeles para Tóquio parece fazer um desvio enorme pelo Alasca. Será que o piloto se perdeu?',
+             emo('thinking_face', 'DESVIO?', 'SERÁ?'), enfase=['desvio enorme', 'perdeu'], sfx='impact', titulo='O DESVIO ESTRANHO'),
+        beat('Não. O desvio é do mapa, não do avião. A Terra é redonda, e o caminho mais curto entre dois pontos sobre uma esfera se chama grande círculo.',
+             emo('globe_showing_americas', 'GRANDE', 'CÍRCULO'), enfase=['caminho mais curto', 'grande círculo'], sfx='whoosh', titulo='O MAPA ENGANA'),
+        beat('Imagine esticar um barbante entre duas cidades num globo. Ele fica colado na superfície e forma exatamente esse caminho curvo.',
+             emo('straight_ruler', 'BARBANTE', 'NO GLOBO'), enfase=['barbante', 'colado'], sfx='tick'),
+        beat('O problema é o mapa. Quase todo mapa-múndi é uma projeção plana, e a mais famosa, a de Mercator, estica as regiões perto dos polos.',
+             emo('globe_showing_americas', 'MAPA', 'PLANO'), enfase=['projeção plana', 'Mercator'], sfx='boom_grave'),
+        beat('Então o caminho mais curto sobre a esfera vira uma curva na folha de papel. Ele parece um desvio, mas não é.',
+             emo('sparkles', 'CURVA', 'NA FOLHA'), enfase=['curva na folha', 'não é'], sfx='pop'),
+        beat('Quanto mais perto dos polos, maior é esse esticamento. Por isso, trajetos no norte parecem ainda mais curvos.',
+             emo('mountain', 'POLOS', 'ESTICAM'), enfase=['polos', 'mais curvos'], sfx='tick'),
+        beat('Pela rota mais curta sobre o globo, o voo de Los Angeles para Tóquio passa perto do Alasca.',
+             emo('globe_showing_americas', 'ALASCA', 'NO CAMINHO'), enfase=['Alasca'], sfx='impact', titulo='PELO ALASCA'),
+        beat('Por isso, voos entre os Estados Unidos e a Ásia passam com frequência por essa região do planeta.',
+             emo('straight_ruler', 'EUA → ÁSIA', 'FREQUENTE'), enfase=['passam com frequência'], sfx='whoosh'),
+        beat('E a sua intuição erra justamente aqui: a linha reta no mapa engana. Sobre o globo, ela pode ser bem mais longa do que o arco.',
+             emo('thinking_face', 'LINHA RETA', 'ENGANA'), enfase=['engana', 'bem mais longa'], sfx='tick'),
+        beat('No seu mapa, esse trajeto parece um arco enorme para cima. Mas ele é o caminho de menor distância para cruzar o Pacífico.',
+             emo('exploding_head', 'MENOR', 'DISTÂNCIA'), enfase=['arco enorme', 'menor distância'], sfx='subida_tensao', titulo='O CAMINHO MAIS CURTO',
+             broll={'fonte': 'commons', 'q': 'great circle route map', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 1.0, 'credito': 'Wikimedia Commons · great circle'}),
+        beat('Na prática, as companhias de aviação começam o planejamento por esse arco. Depois ajustam a rota por causa de vento, clima e espaço aéreo.',
+             emo('straight_ruler', 'ARCO', 'DE PARTIDA'), enfase=['arco', 'ajustam'], sfx='pop'),
+        beat('Então, da próxima vez que o avião parecer fazer uma curva estranha no mapa, lembre: a Terra é redonda, e o mapa é que esconde o caminho mais curto.',
+             emo('exploding_head', 'MAPA', 'ESCONDE'), enfase=['a Terra é redonda', 'esconde'], sfx='impact', titulo='A TERRA É REDONDA'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
