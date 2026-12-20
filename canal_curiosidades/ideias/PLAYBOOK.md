@@ -82,3 +82,28 @@ Master limpo (sem marca d'água de outra rede). Título representa o vídeo; cap
 
 ## H. Definição de pronto (gate final)
 Responde a uma pergunta central; início combina com a conclusão; afirmações com apoio e atribuição; cada bloco acrescenta informação; cada imagem tem propósito e origem; narração natural e inteligível; legendas revistas; música/imagem/voz com uso permitido; corte não distorce pessoa nem fonte; título e capa precisos; arquivo realmente conferido (contact sheet + áudio); pendências registradas.
+
+---
+# Adendo 2 (guia 2, partes IV e V): falhas críticas, direitos, correção, métricas
+
+## I. Falhas críticas (qualquer uma BLOQUEIA o episódio, mesmo com roteiro elegante)
+1. Afirmar como fato algo que só tem comentário, rumor, repost ou fonte não aberta. "Um comentário afirma" ≠ "a empresa anunciou" ≠ "a regra está em vigor".
+2. Contar várias páginas que repetem o MESMO comunicado como "fontes independentes". Cadeia de origem comum = 1 fonte. O comunicado prova o que ele declara (anúncio), não implantação geral.
+3. Dizer que verificou/abriu/pesquisou o que não abriu. Estado honesto: "link fornecido, não acessado", "fonte não aberta".
+4. Tema volátil (decisão, regra, anúncio) sem data de corte; tratar relato indireto como confirmação; reaproveitar roteiro antigo como se fosse o presente. Vídeo com data de corte: título, tela e legenda também carregam a data.
+5. Citação recortada que apaga a ressalva ("com o critério provisório... não prova o resultado final"); chamar avaliação condicionada de "confissão". Citação = trecho com contexto ou paráfrase atribuída.
+6. Montagem que fabrica relação: reação de outra ocasião como resposta, imagem de arquivo/genérica como registro do evento, corte que sugere causa. Rotular "imagem de arquivo/ilustrativa" ou trocar por gráfico/cartão próprio.
+7. Erro de fonte compensado por roteiro bom, ou falta de autorização compensada por edição boa: não se compensa.
+Regra de ouro quando faltar fonte: bloqueie a frase, diga exatamente o que falta e ofereça a versão atribuída ("Segundo o trecho fornecido...", "O anúncio descreve X; o alcance em Y não está indicado"). Rigoroso, mas nunca inerte: sempre indique o próximo passo.
+
+## J. Direitos (música, voz, efeitos, imagens)
+Licença = autorização com escopo (titular, obra, tipo de uso, destinos, território, prazo, atribuição, repostagem), não selo de "livre". Crédito em legenda NÃO substitui autorização. Música de dentro de um app não prova que o arquivo exportado pode ir a outra rede. Master limpo = toda faixa presente tem uso autorizado para todos os destinos; guardar stems para trocar a trilha sem refazer o corte. Licença incerta → trilha própria, faixa documentada ou silêncio. Trilhas desta casa são geradas por musica/biblioteca.py (próprias); b-roll só de acervo livre (Commons CC0/domínio público, NASA, Met) com creditos_broll.json; olhar a folha de conferência (rosto reconhecível e marca exigem autorização). Voz sintética (Cadu, CC0) nunca é passada por gravação real.
+
+## K. Correção e atualização depois de publicar
+Gatilhos de reabertura: fonte primária mudou, documento confiável altera afirmação central, erro de pronúncia/legenda que muda sentido, problema de licença. Comentário crítico sozinho não prova erro: localizar a alegação e revisar a fonte. Classificar: erro material (interromper distribuição, corrigir) · contexto faltante (qualificar no local mais visível) · atualização posterior (marcar e considerar continuação) · dúvida não confirmada (não virar retratação) · problema técnico/direitos (trocar a faixa em todas as publicações). Nunca apagar em silêncio: comentário fixado, descrição corrigida ou vídeo de atualização; guardar o original e a justificativa.
+
+## L. Métricas e experimentos
+Pergunta antes do painel. Registrar duração, origem do tráfego, data da leitura, versão. Mudou capa + música + gancho juntos = não dá para saber qual causou. Teste observacional (sem randomizar) não prova causalidade; distribuição diferente = inconclusivo. Decisão reversível: "repetir em outras pautas antes de mudar o padrão". Nunca testar afirmação verdadeira contra enganosa nem música acusatória "para ver se converte". Retenção alta + comentários com a mesma dúvida = retenção sem compreensão. Revisão semanal: ouvir os trechos de queda, ler comentários como amostra enviesada, atualizar o playbook só com evidência repetida.
+
+## M. Diagnóstico rápido por sintoma
+Abertura chama atenção mas ninguém entende o tema → nomear o objeto cedo / mostrar 3 s sem contexto (não: mais flashes). Abertura clara mas sem curiosidade → isolar detalhe ou consequência real (não: "você não vai acreditar"). Público espera outro assunto → alinhar capa, texto, música e imagem ao mesmo tema (não: trocar só o título). Contexto longo derruba antes da pergunta → manter só o antecedente que altera a resposta. Muitos cortes e baixa compreensão → reduzir mudanças simultâneas (não: acelerar). Plano longo parece parado → revelar detalhe ou mudar escala.
