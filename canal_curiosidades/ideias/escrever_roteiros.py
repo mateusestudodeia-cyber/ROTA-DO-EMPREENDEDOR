@@ -287,7 +287,7 @@ EPS['010_luz_sol_lua'] = {
                'Distância média Terra-Lua 384.400 km; luz leva cerca de 1,28 s (NASA Moon Fact Sheet)',
                'Consequência: o Sol visto hoje é o de cerca de 8 minutos atrás (cálculo a partir das duas medidas acima)'],
     'beats': [
-        beat('Olha para o Sol agora. Você não está vendo o Sol de agora. A luz que chega aos seus olhos saiu dele há mais de oito minutos.',
+        beat('Pensa no Sol agora. Você não está vendo o Sol de agora. A luz que chega aos seus olhos saiu dele há mais de oito minutos.',
              emo('sun_with_face', 'SOL', 'AGORA?'), enfase=['não está vendo', 'oito minutos'], sfx='impact', titulo='O SOL DE AGORA?'),
         beat('Isso acontece porque a luz é rápida, mas não é instantânea. Ela viaja a cerca de trezentos mil quilômetros por segundo, a maior velocidade que existe.',
              emo('high_voltage', '300 MIL', 'KM POR SEGUNDO'), enfase=['rápida', 'trezentos mil'], sfx='whoosh'),
