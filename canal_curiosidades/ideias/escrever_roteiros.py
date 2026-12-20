@@ -212,6 +212,39 @@ EPS['007_atmosfera_cabeca'] = {
     ],
 }
 
+EPS['008_planetas_sol'] = {
+    'slug': '008_planetas_sol', 'titulo_youtube': 'Quantos planetas cabem dentro do Sol? A resposta assusta',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'tensa',
+    'fontes': ['Sol: diâmetro 1.391.000 km, ~109 Terras de largura; volume ~1.304.000 Terras (NASA, Sun Fact Sheet; NASA, Earth Fact Sheet) — verificado em 20/12/2026',
+               'Júpiter: volume ~1.321 vezes o da Terra (NASA, Planetary Fact Sheet); maior planeta do Sistema Solar (NASA)',
+               'Volume cresce com o cubo do raio (cálculo). Obs.: simulações de esferas empacotadas dão ~932.884 Terras; o roteiro usa o cálculo por volume, sem empacotamento'],
+    'beats': [
+        beat('Quantos planetas cabem dentro do Sol? A resposta parece erro de conta: mais de um milhão de Terras.',
+             emo('fire', '1,3 MILHÃO', 'DE TERRAS'), enfase=['mais de um milhão'], sfx='impact', titulo='QUANTAS TERRAS?',
+             broll={'fonte': 'nasa', 'q': 'Sun', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · Sun'}),
+        beat('Vamos por partes. Se você alinhar Terras lado a lado, cruzando o Sol de uma borda a outra, cabem cerca de cento e nove.',
+             emo('straight_ruler', '109', 'EM LINHA'), enfase=['cento e nove'], sfx='whoosh'),
+        beat('Mas a largura engana. Pelo volume, que é todo o espaço dentro dele, o Sol comporta cerca de um milhão e trezentas mil Terras.',
+             emo('globe_showing_americas', '1,3 MI', 'POR VOLUME'), enfase=['volume', 'um milhão e trezentas mil'], sfx='boom_grave', titulo='PELO VOLUME'),
+        beat('Por que a diferença é tão grande? O volume cresce no cubo do tamanho. Uma bola com o dobro do raio não tem o dobro de espaço: tem oito vezes mais.',
+             emo('exploding_head', '× 8', 'DOBRO DO RAIO'), enfase=['cubo', 'oito vezes'], sfx='tick'),
+        beat('O Sol tem cerca de um milhão e trezentos e noventa mil quilômetros de diâmetro. A Terra tem pouco mais de doze mil quilômetros.',
+             emo('straight_ruler', '1,39 MI KM', 'DE DIÂMETRO'), enfase=['um milhão', 'doze mil'], sfx='pop'),
+        beat('Agora Júpiter, o maior planeta do Sistema Solar. Por volume, cabem mil trezentas e vinte e uma Terras dentro dele.',
+             emo('globe_showing_americas', '1.321', 'TERRAS'), enfase=['maior planeta', 'mil trezentas'], sfx='subida_tensao', titulo='O GIGANTE JÚPITER',
+             broll={'fonte': 'nasa', 'q': 'Jupiter planet', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · Jupiter'}),
+        beat('Ou seja: o Sol é quase mil vezes maior que Júpiter, e Júpiter já é mais de mil vezes a Terra. Uma escada de tamanhos que não termina fácil de imaginar.',
+             emo('fire', '~1.000X', 'JÚPITER'), enfase=['quase mil vezes', 'mais de mil vezes'], sfx='impact'),
+        beat('Por que ele parece um disco pequenininho no céu? Porque está a cerca de cento e cinquenta milhões de quilômetros. De perto, é um recipiente de mais de um milhão de mundos do tamanho do seu.',
+             emo('sparkles', 'PEQUENO?', 'NÃO É'), enfase=['cento e cinquenta milhões', 'um milhão'], sfx='whoosh', titulo='DE LONGE ENGANA',
+             broll={'fonte': 'nasa', 'q': 'Sun corona', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · Sun'}),
+        beat('Esses números vêm de tabelas oficiais da NASA, publicadas para cada planeta do Sistema Solar. A conta é a mesma para todos eles: basta comparar o volume, e não a largura que aparece numa foto.',
+             emo('thinking_face', 'TABELA', 'OFICIAL'), enfase=['NASA', 'mesma'], sfx='tick'),
+        beat('Então, da próxima vez que alguém disser que a Terra é enorme, lembre: ela caberia mais de um milhão de vezes dentro de uma única estrela.',
+             emo('exploding_head', 'UMA ESTRELA', 'CABE 1 MI'), enfase=['mais de um milhão', 'única estrela'], sfx='impact', titulo='UMA ESTRELA'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
