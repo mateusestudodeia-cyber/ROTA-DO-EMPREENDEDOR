@@ -12,6 +12,6 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 7. Por que os aviões voam numa rota "curva" no mapa (círculo máximo)? (feito: ep 009, 20/12 15h)
 8. Quantos planetas caberiam dentro do Sol? (feito: ep 008, 20/12 09h)
 9. O que é a Lua de Japão nas costas? (ver fatos antes)
-10. Quanto tempo a luz do Sol leva até a Lua? (2 s, verificar)
+10. Quanto tempo a luz do Sol leva até a Lua? (em produção: ep 010, 20/12 18h; luz do Sol à Terra ~8 min 20 s, Lua ~1,28 s)
 11. A maior montanha do Sistema Solar (Olympus Mons vs Everest) (ep 006)
 12. Quantos cérebros de baleia caberiam no seu crânio? (verificar)

@@ -1,0 +1,168 @@
+{
+  "slug": "010_luz_sol_lua",
+  "titulo_youtube": "Você vê o Sol de mais de 8 minutos atrás",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "misterio",
+  "fontes": [
+    "Luz do Sol até a Terra: cerca de 8 min 20 s (NASA, distância média de 1 UA = 149,6 milhões de km; c = 299.792 km/s)",
+    "Distância média Terra-Lua 384.400 km; luz leva cerca de 1,28 s (NASA Moon Fact Sheet)",
+    "Consequência: o Sol visto hoje é o de cerca de 8 minutos atrás (cálculo a partir das duas medidas acima)"
+  ],
+  "beats": [
+    {
+      "fala": "Olha para o Sol agora. Você não está vendo o Sol de agora. A luz que chega aos seus olhos saiu dele há mais de oito minutos.",
+      "enfase": [
+        "não está vendo",
+        "oito minutos"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sun_with_face",
+        "texto": "SOL",
+        "fundo": "mapa_borrado",
+        "sub": "AGORA?"
+      },
+      "titulo": "O SOL DE AGORA?"
+    },
+    {
+      "fala": "Isso acontece porque a luz é rápida, mas não é instantânea. Ela viaja a cerca de trezentos mil quilômetros por segundo, a maior velocidade que existe.",
+      "enfase": [
+        "rápida",
+        "trezentos mil"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "high_voltage",
+        "texto": "300 MIL",
+        "fundo": "mapa_borrado",
+        "sub": "KM POR SEGUNDO"
+      }
+    },
+    {
+      "fala": "Só que o Sol fica a cerca de cento e cinquenta milhões de quilômetros da Terra. Quando você divide essa distância pela velocidade da luz, o resultado é quase quinhentos segundos.",
+      "enfase": [
+        "cento e cinquenta milhões",
+        "quinhentos segundos"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "150 MI KM",
+        "fundo": "mapa_borrado",
+        "sub": "ATÉ A TERRA"
+      }
+    },
+    {
+      "fala": "Quinhentos segundos são oito minutos e vinte segundos. Esse é o tempo médio que a luz do Sol leva para chegar até nós.",
+      "enfase": [
+        "oito minutos",
+        "vinte segundos"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "stopwatch",
+        "texto": "8 MIN 20 S",
+        "fundo": "mapa_borrado",
+        "sub": "MÉDIA"
+      }
+    },
+    {
+      "fala": "E a Lua? Ela está bem mais perto, a cerca de quatrocentos mil quilômetros. A luz dela leva pouco mais de um segundo para chegar.",
+      "enfase": [
+        "bem mais perto",
+        "um segundo"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "crescent_moon",
+        "texto": "1,28 S",
+        "fundo": "mapa_borrado",
+        "sub": "DA LUA À TERRA"
+      },
+      "titulo": "E A LUA?"
+    },
+    {
+      "fala": "Então, quando você olha para a Lua, vê como ela era há pouco mais de um segundo. Quando olha para o Sol, vê como ele era há oito minutos.",
+      "enfase": [
+        "era há pouco mais de um segundo",
+        "oito minutos"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "ANTES",
+        "fundo": "mapa_borrado",
+        "sub": "DE VER"
+      }
+    },
+    {
+      "fala": "Esse atraso tem uma consequência. Se algo mudasse no Sol agora, você só perceberia oito minutos depois, porque a notícia também viaja na velocidade da luz.",
+      "enfase": [
+        "só perceberia",
+        "oito minutos depois"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "SÓ 8 MIN",
+        "fundo": "mapa_borrado",
+        "sub": "DEPOIS"
+      }
+    },
+    {
+      "fala": "Por isso, cada vez que você olha para o céu, está olhando para um passado diferente. Para o Sol, o passado tem oito minutos.",
+      "enfase": [
+        "passado diferente",
+        "oito minutos"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "PASSADO",
+        "fundo": "mapa_borrado",
+        "sub": "DIFERENTE"
+      },
+      "titulo": "O CÉU É UM PASSADO"
+    },
+    {
+      "fala": "E os números podem parecer pequenos, mas fazem diferença. Eles mostram que a luz é rápida, mas o espaço é muito maior do que a nossa intuição diz.",
+      "enfase": [
+        "rápida",
+        "muito maior"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "ESPAÇO",
+        "fundo": "mapa_borrado",
+        "sub": "ENORME"
+      }
+    },
+    {
+      "fala": "Então, da próxima vez que olhar para o Sol, lembre: a luz que você vê saiu dele há mais de oito minutos. Qual desses números você não esperava?",
+      "enfase": [
+        "mais de oito minutos",
+        "não esperava"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "8 MIN 20 S",
+        "fundo": "mapa_borrado",
+        "sub": "DE VIAGEM"
+      },
+      "titulo": "A LUZ TEM IDADE"
+    }
+  ]
+}

@@ -280,6 +280,36 @@ EPS['009_aviao_rota_curva'] = {
     ],
 }
 
+EPS['010_luz_sol_lua'] = {
+    'slug': '010_luz_sol_lua', 'titulo_youtube': 'Você vê o Sol de mais de 8 minutos atrás',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'misterio',
+    'fontes': ['Luz do Sol até a Terra: cerca de 8 min 20 s (NASA, distância média de 1 UA = 149,6 milhões de km; c = 299.792 km/s)',
+               'Distância média Terra-Lua 384.400 km; luz leva cerca de 1,28 s (NASA Moon Fact Sheet)',
+               'Consequência: o Sol visto hoje é o de cerca de 8 minutos atrás (cálculo a partir das duas medidas acima)'],
+    'beats': [
+        beat('Olha para o Sol agora. Você não está vendo o Sol de agora. A luz que chega aos seus olhos saiu dele há mais de oito minutos.',
+             emo('sun_with_face', 'SOL', 'AGORA?'), enfase=['não está vendo', 'oito minutos'], sfx='impact', titulo='O SOL DE AGORA?'),
+        beat('Isso acontece porque a luz é rápida, mas não é instantânea. Ela viaja a cerca de trezentos mil quilômetros por segundo, a maior velocidade que existe.',
+             emo('high_voltage', '300 MIL', 'KM POR SEGUNDO'), enfase=['rápida', 'trezentos mil'], sfx='whoosh'),
+        beat('Só que o Sol fica a cerca de cento e cinquenta milhões de quilômetros da Terra. Quando você divide essa distância pela velocidade da luz, o resultado é quase quinhentos segundos.',
+             emo('straight_ruler', '150 MI KM', 'ATÉ A TERRA'), enfase=['cento e cinquenta milhões', 'quinhentos segundos'], sfx='tick'),
+        beat('Quinhentos segundos são oito minutos e vinte segundos. Esse é o tempo médio que a luz do Sol leva para chegar até nós.',
+             emo('stopwatch', '8 MIN 20 S', 'MÉDIA'), enfase=['oito minutos', 'vinte segundos'], sfx='impact'),
+        beat('E a Lua? Ela está bem mais perto, a cerca de quatrocentos mil quilômetros. A luz dela leva pouco mais de um segundo para chegar.',
+             emo('crescent_moon', '1,28 S', 'DA LUA À TERRA'), enfase=['bem mais perto', 'um segundo'], sfx='subida_tensao', titulo='E A LUA?'),
+        beat('Então, quando você olha para a Lua, vê como ela era há pouco mais de um segundo. Quando olha para o Sol, vê como ele era há oito minutos.',
+             emo('thinking_face', 'ANTES', 'DE VER'), enfase=['era há pouco mais de um segundo', 'oito minutos'], sfx='tick'),
+        beat('Esse atraso tem uma consequência. Se algo mudasse no Sol agora, você só perceberia oito minutos depois, porque a notícia também viaja na velocidade da luz.',
+             emo('sparkles', 'SÓ 8 MIN', 'DEPOIS'), enfase=['só perceberia', 'oito minutos depois'], sfx='whoosh'),
+        beat('Por isso, cada vez que você olha para o céu, está olhando para um passado diferente. Para o Sol, o passado tem oito minutos.',
+             emo('globe_showing_americas', 'PASSADO', 'DIFERENTE'), enfase=['passado diferente', 'oito minutos'], sfx='impact', titulo='O CÉU É UM PASSADO'),
+        beat('E os números podem parecer pequenos, mas fazem diferença. Eles mostram que a luz é rápida, mas o espaço é muito maior do que a nossa intuição diz.',
+             emo('straight_ruler', 'ESPAÇO', 'ENORME'), enfase=['rápida', 'muito maior'], sfx='pop'),
+        beat('Então, da próxima vez que olhar para o Sol, lembre: a luz que você vê saiu dele há mais de oito minutos. Qual desses números você não esperava?',
+             emo('exploding_head', '8 MIN 20 S', 'DE VIAGEM'), enfase=['mais de oito minutos', 'não esperava'], sfx='impact', titulo='A LUZ TEM IDADE'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
