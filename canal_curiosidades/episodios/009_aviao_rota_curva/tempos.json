@@ -1,64 +1,64 @@
 {
- "duracao": 87.1,
+ "duracao": 87.33,
  "beats": [
   {
    "ini": 0.0,
-   "fim": 6.915,
+   "fim": 7.117,
    "casadas": 25
   },
   {
-   "ini": 7.015,
-   "fim": 15.704,
+   "ini": 7.217,
+   "fim": 16.104,
    "casadas": 28
   },
   {
-   "ini": 15.803,
-   "fim": 22.885,
+   "ini": 16.204,
+   "fim": 23.253,
    "casadas": 20
   },
   {
-   "ini": 22.985,
-   "fim": 31.249,
+   "ini": 23.353,
+   "fim": 31.812,
    "casadas": 26
   },
   {
-   "ini": 31.349,
-   "fim": 37.689,
+   "ini": 31.912,
+   "fim": 38.073,
    "casadas": 22
   },
   {
-   "ini": 37.789,
-   "fim": 44.726,
+   "ini": 38.173,
+   "fim": 45.072,
    "casadas": 18
   },
   {
-   "ini": 44.826,
-   "fim": 49.679,
+   "ini": 45.172,
+   "fim": 50.095,
    "casadas": 18
   },
   {
-   "ini": 49.779,
-   "fim": 55.452,
+   "ini": 50.195,
+   "fim": 55.891,
    "casadas": 18
   },
   {
-   "ini": 55.552,
-   "fim": 63.15,
+   "ini": 55.991,
+   "fim": 63.607,
    "casadas": 26
   },
   {
-   "ini": 63.25,
-   "fim": 70.022,
+   "ini": 63.707,
+   "fim": 70.478,
    "casadas": 23
   },
   {
-   "ini": 70.122,
-   "fim": 78.643,
+   "ini": 70.578,
+   "fim": 79.031,
    "casadas": 24
   },
   {
-   "ini": 78.743,
-   "fim": 87.0,
+   "ini": 79.131,
+   "fim": 87.23,
    "casadas": 29
   }
  ],
@@ -66,1925 +66,1925 @@
   {
    "w": "Olhe",
    "ini": 0.0,
-   "fim": 0.243,
+   "fim": 0.216,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "um",
-   "ini": 0.243,
-   "fim": 0.31,
+   "ini": 0.216,
+   "fim": 0.297,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "mapa-múndi",
-   "ini": 0.31,
-   "fim": 1.079,
+   "ini": 0.297,
+   "fim": 0.986,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "e",
-   "ini": 1.079,
-   "fim": 1.133,
+   "ini": 0.986,
+   "fim": 1.04,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "um",
-   "ini": 1.133,
-   "fim": 1.2,
+   "ini": 1.04,
+   "fim": 1.094,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "voo",
-   "ini": 1.2,
-   "fim": 1.43,
+   "ini": 1.094,
+   "fim": 1.378,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "de",
-   "ini": 1.43,
-   "fim": 1.484,
+   "ini": 1.378,
+   "fim": 1.432,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "Los",
-   "ini": 1.484,
-   "fim": 1.74,
+   "ini": 1.432,
+   "fim": 1.635,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "Angeles",
-   "ini": 1.74,
-   "fim": 2.104,
+   "ini": 1.635,
+   "fim": 2.04,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "para",
-   "ini": 2.104,
-   "fim": 2.374,
+   "ini": 2.04,
+   "fim": 2.324,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "Tóquio",
-   "ini": 2.374,
-   "fim": 2.738,
+   "ini": 2.324,
+   "fim": 2.743,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "parece",
-   "ini": 2.738,
-   "fim": 2.927,
+   "ini": 2.743,
+   "fim": 2.959,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "fazer",
-   "ini": 2.927,
-   "fim": 3.345,
+   "ini": 2.959,
+   "fim": 3.405,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "um",
-   "ini": 3.345,
-   "fim": 3.466,
+   "ini": 3.405,
+   "fim": 3.5,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "desvio",
-   "ini": 3.466,
-   "fim": 3.777,
+   "ini": 3.5,
+   "fim": 3.81,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "enorme",
-   "ini": 3.777,
-   "fim": 4.073,
+   "ini": 3.81,
+   "fim": 4.121,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "pelo",
-   "ini": 4.073,
-   "fim": 4.33,
+   "ini": 4.121,
+   "fim": 4.364,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "Alasca.",
-   "ini": 4.33,
-   "fim": 4.883,
+   "ini": 4.364,
+   "fim": 4.905,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "Será",
-   "ini": 5.233,
-   "fim": 5.652,
+   "ini": 5.445,
+   "fim": 5.716,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "que",
-   "ini": 5.652,
-   "fim": 5.827,
+   "ini": 5.716,
+   "fim": 5.959,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "o",
-   "ini": 5.827,
-   "fim": 5.894,
+   "ini": 5.959,
+   "fim": 6.04,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "piloto",
-   "ini": 5.894,
-   "fim": 6.205,
+   "ini": 6.04,
+   "fim": 6.405,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "se",
-   "ini": 6.205,
-   "fim": 6.339,
+   "ini": 6.405,
+   "fim": 6.553,
    "beat": 0,
    "enfase": false
   },
   {
    "w": "perdeu?",
-   "ini": 6.339,
-   "fim": 6.865,
+   "ini": 6.553,
+   "fim": 7.067,
    "beat": 0,
    "enfase": true
   },
   {
    "w": "Não.",
-   "ini": 7.015,
-   "fim": 7.271,
+   "ini": 7.217,
+   "fim": 7.459,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "O",
-   "ini": 7.862,
-   "fim": 8.171,
+   "ini": 8.092,
+   "fim": 8.308,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "desvio",
-   "ini": 8.171,
-   "fim": 8.628,
+   "ini": 8.308,
+   "fim": 8.766,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "é",
-   "ini": 8.628,
-   "fim": 8.775,
+   "ini": 8.766,
+   "fim": 8.901,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "do",
-   "ini": 8.775,
-   "fim": 8.869,
+   "ini": 8.901,
+   "fim": 8.995,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "mapa,",
-   "ini": 8.869,
-   "fim": 9.245,
+   "ini": 8.995,
+   "fim": 9.345,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "não",
-   "ini": 9.581,
-   "fim": 9.675,
+   "ini": 9.695,
+   "fim": 9.857,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "do",
-   "ini": 9.675,
-   "fim": 9.823,
+   "ini": 9.857,
+   "fim": 10.032,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "avião.",
-   "ini": 9.823,
-   "fim": 10.132,
+   "ini": 10.032,
+   "fim": 10.382,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "A",
-   "ini": 10.737,
-   "fim": 10.858,
+   "ini": 10.962,
+   "fim": 11.11,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "Terra",
-   "ini": 10.858,
-   "fim": 11.126,
+   "ini": 11.11,
+   "fim": 11.406,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "é",
-   "ini": 11.126,
-   "fim": 11.314,
+   "ini": 11.406,
+   "fim": 11.608,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "redonda,",
-   "ini": 11.314,
-   "fim": 11.771,
+   "ini": 11.608,
+   "fim": 12.039,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "e",
-   "ini": 11.999,
-   "fim": 12.107,
+   "ini": 12.322,
+   "fim": 12.363,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "o",
-   "ini": 12.107,
-   "fim": 12.161,
-   "beat": 1,
-   "enfase": false
-  },
-  {
-   "w": "caminho",
-   "ini": 12.161,
+   "ini": 12.363,
    "fim": 12.416,
    "beat": 1,
    "enfase": false
   },
   {
-   "w": "mais",
+   "w": "caminho",
    "ini": 12.416,
-   "fim": 12.725,
+   "fim": 12.672,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "mais",
+   "ini": 12.672,
+   "fim": 13.009,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "curto",
-   "ini": 12.725,
-   "fim": 13.074,
+   "ini": 13.009,
+   "fim": 13.4,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "entre",
-   "ini": 13.074,
-   "fim": 13.222,
+   "ini": 13.4,
+   "fim": 13.561,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "dois",
-   "ini": 13.222,
-   "fim": 13.437,
+   "ini": 13.561,
+   "fim": 13.817,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "pontos",
-   "ini": 13.437,
-   "fim": 13.773,
+   "ini": 13.817,
+   "fim": 14.127,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "sobre",
-   "ini": 13.773,
-   "fim": 13.974,
+   "ini": 14.127,
+   "fim": 14.356,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "uma",
-   "ini": 13.974,
-   "fim": 14.122,
+   "ini": 14.356,
+   "fim": 14.504,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "esfera",
-   "ini": 14.122,
-   "fim": 14.391,
+   "ini": 14.504,
+   "fim": 14.774,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "se",
-   "ini": 14.391,
-   "fim": 14.592,
+   "ini": 14.774,
+   "fim": 14.962,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "chama",
-   "ini": 14.592,
-   "fim": 14.807,
+   "ini": 14.962,
+   "fim": 15.205,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "grande",
-   "ini": 14.807,
-   "fim": 15.17,
+   "ini": 15.205,
+   "fim": 15.569,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "círculo.",
-   "ini": 15.17,
-   "fim": 15.654,
+   "ini": 15.569,
+   "fim": 16.054,
    "beat": 1,
    "enfase": false
   },
   {
    "w": "Imagine",
-   "ini": 15.804,
-   "fim": 16.248,
+   "ini": 16.204,
+   "fim": 16.688,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "esticar",
-   "ini": 16.248,
-   "fim": 16.652,
+   "ini": 16.688,
+   "fim": 17.092,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "um",
-   "ini": 16.652,
-   "fim": 16.773,
+   "ini": 17.092,
+   "fim": 17.213,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "barbante",
-   "ini": 16.773,
-   "fim": 17.204,
+   "ini": 17.213,
+   "fim": 17.604,
    "beat": 2,
    "enfase": true
   },
   {
    "w": "entre",
-   "ini": 17.204,
-   "fim": 17.406,
+   "ini": 17.604,
+   "fim": 17.805,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "duas",
-   "ini": 17.406,
-   "fim": 17.743,
+   "ini": 17.805,
+   "fim": 18.115,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "cidades",
-   "ini": 17.743,
-   "fim": 18.201,
+   "ini": 18.115,
+   "fim": 18.586,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "num",
-   "ini": 18.201,
-   "fim": 18.376,
+   "ini": 18.586,
+   "fim": 18.721,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "globo.",
-   "ini": 18.376,
-   "fim": 18.888,
+   "ini": 18.721,
+   "fim": 19.232,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "Ele",
-   "ini": 19.4,
-   "fim": 19.589,
+   "ini": 19.771,
+   "fim": 19.932,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "fica",
-   "ini": 19.589,
-   "fim": 19.858,
+   "ini": 19.932,
+   "fim": 20.188,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "colado",
-   "ini": 19.858,
-   "fim": 20.343,
+   "ini": 20.188,
+   "fim": 20.632,
    "beat": 2,
    "enfase": true
   },
   {
    "w": "na",
-   "ini": 20.343,
-   "fim": 20.478,
+   "ini": 20.632,
+   "fim": 20.767,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "superfície",
-   "ini": 20.478,
-   "fim": 21.044,
+   "ini": 20.767,
+   "fim": 21.359,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "e",
-   "ini": 21.044,
-   "fim": 21.192,
+   "ini": 21.359,
+   "fim": 21.494,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "forma",
-   "ini": 21.192,
-   "fim": 21.313,
+   "ini": 21.494,
+   "fim": 21.601,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "exatamente",
-   "ini": 21.313,
-   "fim": 21.811,
+   "ini": 21.601,
+   "fim": 22.167,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "esse",
-   "ini": 21.811,
-   "fim": 22.027,
+   "ini": 22.167,
+   "fim": 22.396,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "caminho",
-   "ini": 22.027,
-   "fim": 22.296,
+   "ini": 22.396,
+   "fim": 22.665,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "curvo.",
-   "ini": 22.296,
-   "fim": 22.835,
+   "ini": 22.665,
+   "fim": 23.203,
    "beat": 2,
    "enfase": false
   },
   {
    "w": "O",
-   "ini": 22.985,
-   "fim": 23.107,
+   "ini": 23.353,
+   "fim": 23.461,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "problema",
-   "ini": 23.107,
-   "fim": 23.446,
+   "ini": 23.461,
+   "fim": 23.785,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "é",
-   "ini": 23.446,
-   "fim": 23.622,
+   "ini": 23.785,
+   "fim": 24.001,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "o",
-   "ini": 23.622,
-   "fim": 23.717,
+   "ini": 24.001,
+   "fim": 24.069,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "mapa.",
-   "ini": 23.717,
-   "fim": 23.988,
+   "ini": 24.069,
+   "fim": 24.406,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "Quase",
-   "ini": 24.612,
-   "fim": 24.937,
+   "ini": 24.959,
+   "fim": 25.283,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "todo",
-   "ini": 24.937,
-   "fim": 25.222,
+   "ini": 25.283,
+   "fim": 25.553,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "mapa-múndi",
-   "ini": 25.222,
-   "fim": 25.845,
+   "ini": 25.553,
+   "fim": 26.174,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "é",
-   "ini": 25.845,
-   "fim": 25.913,
+   "ini": 26.174,
+   "fim": 26.242,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "uma",
-   "ini": 25.913,
-   "fim": 26.021,
+   "ini": 26.242,
+   "fim": 26.336,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "projeção",
-   "ini": 26.021,
-   "fim": 26.523,
+   "ini": 26.336,
+   "fim": 26.876,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "plana,",
-   "ini": 26.523,
-   "fim": 27.173,
+   "ini": 26.876,
+   "fim": 27.564,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "e",
-   "ini": 27.241,
-   "fim": 27.282,
+   "ini": 27.632,
+   "fim": 27.659,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "a",
-   "ini": 27.282,
-   "fim": 27.336,
+   "ini": 27.659,
+   "fim": 27.713,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "mais",
-   "ini": 27.336,
-   "fim": 27.526,
+   "ini": 27.713,
+   "fim": 27.929,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "famosa,",
-   "ini": 27.526,
-   "fim": 28.109,
+   "ini": 27.929,
+   "fim": 28.563,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "a",
-   "ini": 28.325,
-   "fim": 28.393,
+   "ini": 28.739,
+   "fim": 28.874,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "de",
-   "ini": 28.393,
-   "fim": 28.529,
+   "ini": 28.874,
+   "fim": 28.982,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "Mercator,",
-   "ini": 28.529,
-   "fim": 29.084,
+   "ini": 28.982,
+   "fim": 29.522,
    "beat": 3,
    "enfase": true
   },
   {
    "w": "estica",
-   "ini": 29.342,
-   "fim": 29.694,
+   "ini": 29.791,
+   "fim": 30.129,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "as",
-   "ini": 29.694,
-   "fim": 29.789,
+   "ini": 30.129,
+   "fim": 30.223,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "regiões",
-   "ini": 29.789,
-   "fim": 30.128,
+   "ini": 30.223,
+   "fim": 30.574,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "perto",
-   "ini": 30.128,
-   "fim": 30.44,
+   "ini": 30.574,
+   "fim": 30.898,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "dos",
-   "ini": 30.44,
-   "fim": 30.738,
+   "ini": 30.898,
+   "fim": 31.182,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "polos.",
-   "ini": 30.738,
-   "fim": 31.199,
+   "ini": 31.182,
+   "fim": 31.762,
    "beat": 3,
    "enfase": false
   },
   {
    "w": "Então",
-   "ini": 31.349,
-   "fim": 31.591,
+   "ini": 31.912,
+   "fim": 32.168,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "o",
-   "ini": 31.591,
-   "fim": 31.766,
+   "ini": 32.168,
+   "fim": 32.329,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "caminho",
-   "ini": 31.766,
-   "fim": 31.954,
+   "ini": 32.329,
+   "fim": 32.518,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "mais",
-   "ini": 31.954,
-   "fim": 32.209,
+   "ini": 32.518,
+   "fim": 32.76,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "curto",
-   "ini": 32.209,
-   "fim": 32.585,
+   "ini": 32.76,
+   "fim": 33.137,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "sobre",
-   "ini": 32.585,
-   "fim": 32.841,
+   "ini": 33.137,
+   "fim": 33.393,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "a",
-   "ini": 32.841,
-   "fim": 33.029,
+   "ini": 33.393,
+   "fim": 33.595,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "esfera",
-   "ini": 33.029,
-   "fim": 33.204,
+   "ini": 33.595,
+   "fim": 33.756,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "vira",
-   "ini": 33.204,
-   "fim": 33.499,
+   "ini": 33.756,
+   "fim": 33.998,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "uma",
-   "ini": 33.499,
-   "fim": 33.567,
+   "ini": 33.998,
+   "fim": 34.079,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "curva",
-   "ini": 33.567,
-   "fim": 33.956,
+   "ini": 34.079,
+   "fim": 34.456,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "na",
-   "ini": 33.956,
-   "fim": 34.091,
+   "ini": 34.456,
+   "fim": 34.591,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "folha",
-   "ini": 34.091,
-   "fim": 34.454,
+   "ini": 34.591,
+   "fim": 34.927,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "de",
-   "ini": 34.454,
-   "fim": 34.521,
+   "ini": 34.927,
+   "fim": 35.008,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "papel.",
-   "ini": 34.521,
-   "fim": 34.924,
+   "ini": 35.008,
+   "fim": 35.398,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "Ele",
-   "ini": 35.462,
-   "fim": 35.811,
+   "ini": 35.95,
+   "fim": 36.233,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "parece",
-   "ini": 35.811,
-   "fim": 36.147,
+   "ini": 36.233,
+   "fim": 36.529,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "um",
-   "ini": 36.147,
-   "fim": 36.376,
+   "ini": 36.529,
+   "fim": 36.771,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "desvio,",
-   "ini": 36.376,
-   "fim": 36.833,
+   "ini": 36.771,
+   "fim": 37.202,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "mas",
-   "ini": 37.075,
-   "fim": 37.263,
+   "ini": 37.444,
+   "fim": 37.633,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "não",
-   "ini": 37.263,
-   "fim": 37.451,
+   "ini": 37.633,
+   "fim": 37.821,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "é.",
-   "ini": 37.451,
-   "fim": 37.639,
+   "ini": 37.821,
+   "fim": 38.023,
    "beat": 4,
    "enfase": false
   },
   {
    "w": "Quanto",
-   "ini": 37.789,
-   "fim": 38.037,
+   "ini": 38.173,
+   "fim": 38.42,
    "beat": 5,
    "enfase": false
   },
   {
    "w": "mais",
-   "ini": 38.037,
-   "fim": 38.284,
+   "ini": 38.42,
+   "fim": 38.667,
    "beat": 5,
    "enfase": false
   },
   {
    "w": "perto",
-   "ini": 38.284,
-   "fim": 38.697,
+   "ini": 38.667,
+   "fim": 39.038,
    "beat": 5,
    "enfase": false
   },
   {
    "w": "dos",
-   "ini": 38.697,
-   "fim": 38.903,
+   "ini": 39.038,
+   "fim": 39.285,
    "beat": 5,
    "enfase": false
   },
   {
    "w": "polos,",
-   "ini": 38.903,
-   "fim": 39.563,
+   "ini": 39.285,
+   "fim": 39.903,
    "beat": 5,
    "enfase": true
   },
   {
    "w": "maior",
-   "ini": 39.714,
-   "fim": 39.989,
+   "ini": 40.081,
+   "fim": 40.259,
    "beat": 5,
    "enfase": false
   },
   {
    "w": "é",
-   "ini": 39.989,
-   "fim": 40.167,
+   "ini": 40.259,
+   "fim": 40.424,
    "beat": 5,
    "enfase": false
   },
   {
    "w": "esse",
-   "ini": 40.167,
-   "fim": 40.319,
+   "ini": 40.424,
+   "fim": 40.575,
    "beat": 5,
    "enfase": false
   },
   {
    "w": "esticamento.",
-   "ini": 40.319,
-   "fim": 40.882,
+   "ini": 40.575,
+   "fim": 41.179,
    "beat": 5,
    "enfase": false
   },
   {
    "w": "Por",
-   "ini": 41.35,
-   "fim": 41.556,
+   "ini": 41.687,
+   "fim": 41.893,
    "beat": 5,
    "enfase": false
   },
   {
    "w": "isso,",
-   "ini": 41.556,
-   "fim": 41.886,
+   "ini": 41.893,
+   "fim": 42.222,
    "beat": 5,
    "enfase": false
   },
   {
    "w": "trajetos",
-   "ini": 42.257,
-   "fim": 42.82,
+   "ini": 42.565,
+   "fim": 43.128,
    "beat": 5,
    "enfase": false
   },
   {
    "w": "no",
-   "ini": 42.82,
-   "fim": 42.944,
+   "ini": 43.128,
+   "fim": 43.265,
    "beat": 5,
    "enfase": false
   },
   {
    "w": "norte",
-   "ini": 42.944,
-   "fim": 43.288,
+   "ini": 43.265,
+   "fim": 43.595,
    "beat": 5,
    "enfase": false
   },
   {
    "w": "parecem",
-   "ini": 43.288,
-   "fim": 43.783,
+   "ini": 43.595,
+   "fim": 44.13,
    "beat": 5,
    "enfase": false
   },
   {
    "w": "ainda",
-   "ini": 43.783,
-   "fim": 43.906,
+   "ini": 44.13,
+   "fim": 44.267,
    "beat": 5,
    "enfase": false
   },
   {
    "w": "mais",
-   "ini": 43.906,
-   "fim": 44.209,
+   "ini": 44.267,
+   "fim": 44.569,
    "beat": 5,
    "enfase": false
   },
   {
    "w": "curvos.",
-   "ini": 44.209,
-   "fim": 44.676,
+   "ini": 44.569,
+   "fim": 45.022,
    "beat": 5,
    "enfase": false
   },
   {
    "w": "Pela",
-   "ini": 44.826,
-   "fim": 44.988,
+   "ini": 45.172,
+   "fim": 45.32,
    "beat": 6,
    "enfase": false
   },
   {
    "w": "rota",
-   "ini": 44.988,
-   "fim": 45.352,
+   "ini": 45.32,
+   "fim": 45.657,
    "beat": 6,
    "enfase": false
   },
   {
    "w": "mais",
-   "ini": 45.352,
-   "fim": 45.487,
+   "ini": 45.657,
+   "fim": 45.791,
    "beat": 6,
    "enfase": false
   },
   {
    "w": "curta",
-   "ini": 45.487,
-   "fim": 45.865,
+   "ini": 45.791,
+   "fim": 46.195,
    "beat": 6,
    "enfase": false
   },
   {
    "w": "sobre",
-   "ini": 45.865,
-   "fim": 46.067,
+   "ini": 46.195,
+   "fim": 46.424,
    "beat": 6,
    "enfase": false
   },
   {
    "w": "o",
-   "ini": 46.067,
-   "fim": 46.162,
+   "ini": 46.424,
+   "fim": 46.518,
    "beat": 6,
    "enfase": false
   },
   {
    "w": "globo,",
-   "ini": 46.162,
-   "fim": 46.634,
+   "ini": 46.518,
+   "fim": 47.003,
    "beat": 6,
    "enfase": false
   },
   {
    "w": "o",
-   "ini": 46.782,
-   "fim": 46.863,
+   "ini": 47.205,
+   "fim": 47.286,
    "beat": 6,
    "enfase": false
   },
   {
    "w": "voo",
-   "ini": 46.863,
-   "fim": 47.106,
+   "ini": 47.286,
+   "fim": 47.542,
    "beat": 6,
    "enfase": false
   },
   {
    "w": "de",
-   "ini": 47.106,
-   "fim": 47.146,
+   "ini": 47.542,
+   "fim": 47.595,
    "beat": 6,
    "enfase": false
   },
   {
    "w": "Los",
-   "ini": 47.146,
-   "fim": 47.322,
+   "ini": 47.595,
+   "fim": 47.784,
    "beat": 6,
    "enfase": false
   },
   {
    "w": "Angeles",
-   "ini": 47.322,
-   "fim": 47.713,
+   "ini": 47.784,
+   "fim": 48.12,
    "beat": 6,
    "enfase": false
   },
   {
    "w": "para",
-   "ini": 47.713,
-   "fim": 47.996,
+   "ini": 48.12,
+   "fim": 48.39,
    "beat": 6,
    "enfase": false
   },
   {
    "w": "Tóquio",
-   "ini": 47.996,
-   "fim": 48.347,
+   "ini": 48.39,
+   "fim": 48.807,
    "beat": 6,
    "enfase": false
   },
   {
    "w": "passa",
-   "ini": 48.347,
-   "fim": 48.576,
+   "ini": 48.807,
+   "fim": 48.982,
    "beat": 6,
    "enfase": false
   },
   {
    "w": "perto",
-   "ini": 48.576,
-   "fim": 48.9,
+   "ini": 48.982,
+   "fim": 49.318,
    "beat": 6,
    "enfase": false
   },
   {
    "w": "do",
-   "ini": 48.9,
-   "fim": 49.102,
+   "ini": 49.318,
+   "fim": 49.534,
    "beat": 6,
    "enfase": false
   },
   {
    "w": "Alasca.",
-   "ini": 49.102,
-   "fim": 49.629,
+   "ini": 49.534,
+   "fim": 50.045,
    "beat": 6,
    "enfase": true
   },
   {
    "w": "Por",
-   "ini": 49.779,
-   "fim": 49.965,
+   "ini": 50.195,
+   "fim": 50.353,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "isso,",
-   "ini": 49.965,
-   "fim": 50.338,
+   "ini": 50.353,
+   "fim": 50.753,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "voos",
-   "ini": 50.625,
-   "fim": 50.926,
+   "ini": 51.01,
+   "fim": 51.41,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "entre",
-   "ini": 50.926,
-   "fim": 51.127,
+   "ini": 51.41,
+   "fim": 51.639,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "os",
-   "ini": 51.127,
-   "fim": 51.285,
+   "ini": 51.639,
+   "fim": 51.81,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "Estados",
-   "ini": 51.285,
-   "fim": 51.744,
+   "ini": 51.81,
+   "fim": 52.225,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "Unidos",
-   "ini": 51.744,
-   "fim": 52.275,
+   "ini": 52.225,
+   "fim": 52.711,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "e",
-   "ini": 52.275,
-   "fim": 52.648,
+   "ini": 52.711,
+   "fim": 53.14,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "a",
-   "ini": 52.648,
-   "fim": 52.777,
+   "ini": 53.14,
+   "fim": 53.297,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "Ásia",
-   "ini": 52.777,
-   "fim": 53.078,
+   "ini": 53.297,
+   "fim": 53.568,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "passam",
-   "ini": 53.078,
-   "fim": 53.494,
+   "ini": 53.568,
+   "fim": 54.04,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "com",
-   "ini": 53.494,
-   "fim": 53.595,
+   "ini": 54.04,
+   "fim": 54.126,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "frequência",
-   "ini": 53.595,
-   "fim": 54.212,
+   "ini": 54.126,
+   "fim": 54.698,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "por",
-   "ini": 54.212,
-   "fim": 54.427,
+   "ini": 54.698,
+   "fim": 54.941,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "essa",
-   "ini": 54.427,
-   "fim": 54.599,
+   "ini": 54.941,
+   "fim": 55.069,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "região",
-   "ini": 54.599,
-   "fim": 55.001,
+   "ini": 55.069,
+   "fim": 55.469,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "do",
-   "ini": 55.001,
-   "fim": 55.173,
+   "ini": 55.469,
+   "fim": 55.627,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "planeta.",
-   "ini": 55.173,
-   "fim": 55.402,
+   "ini": 55.627,
+   "fim": 55.841,
    "beat": 7,
    "enfase": false
   },
   {
    "w": "E",
-   "ini": 55.552,
-   "fim": 55.66,
+   "ini": 55.991,
+   "fim": 56.085,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "a",
-   "ini": 55.66,
-   "fim": 55.74,
+   "ini": 56.085,
+   "fim": 56.138,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "sua",
-   "ini": 55.74,
-   "fim": 55.901,
+   "ini": 56.138,
+   "fim": 56.286,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "intuição",
-   "ini": 55.901,
-   "fim": 56.331,
+   "ini": 56.286,
+   "fim": 56.674,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "erra",
-   "ini": 56.331,
-   "fim": 56.721,
+   "ini": 56.674,
+   "fim": 57.076,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "justamente",
-   "ini": 56.721,
-   "fim": 56.989,
+   "ini": 57.076,
+   "fim": 57.344,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "aqui:",
-   "ini": 56.989,
-   "fim": 57.473,
+   "ini": 57.344,
+   "fim": 57.893,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "a",
-   "ini": 57.809,
-   "fim": 57.889,
+   "ini": 58.294,
+   "fim": 58.361,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "linha",
-   "ini": 57.889,
-   "fim": 58.091,
+   "ini": 58.361,
+   "fim": 58.562,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "reta",
-   "ini": 58.091,
-   "fim": 58.467,
+   "ini": 58.562,
+   "fim": 58.924,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "no",
-   "ini": 58.467,
-   "fim": 58.587,
+   "ini": 58.924,
+   "fim": 59.044,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "mapa",
-   "ini": 58.587,
-   "fim": 58.869,
+   "ini": 59.044,
+   "fim": 59.325,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "engana.",
-   "ini": 58.869,
-   "fim": 59.366,
+   "ini": 59.325,
+   "fim": 59.834,
    "beat": 8,
    "enfase": true
   },
   {
    "w": "Sobre",
-   "ini": 59.783,
-   "fim": 60.186,
+   "ini": 60.29,
+   "fim": 60.705,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "o",
-   "ini": 60.186,
-   "fim": 60.28,
+   "ini": 60.705,
+   "fim": 60.798,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "globo,",
-   "ini": 60.28,
-   "fim": 60.763,
+   "ini": 60.798,
+   "fim": 61.227,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "ela",
-   "ini": 60.965,
-   "fim": 61.112,
+   "ini": 61.455,
+   "fim": 61.575,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "pode",
-   "ini": 61.112,
-   "fim": 61.327,
+   "ini": 61.575,
+   "fim": 61.803,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "ser",
-   "ini": 61.327,
-   "fim": 61.542,
+   "ini": 61.803,
+   "fim": 62.03,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "bem",
-   "ini": 61.542,
-   "fim": 61.784,
+   "ini": 62.03,
+   "fim": 62.258,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "mais",
-   "ini": 61.784,
-   "fim": 62.039,
+   "ini": 62.258,
+   "fim": 62.526,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "longa",
-   "ini": 62.039,
-   "fim": 62.415,
+   "ini": 62.526,
+   "fim": 62.847,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "do",
-   "ini": 62.415,
-   "fim": 62.496,
+   "ini": 62.847,
+   "fim": 62.941,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "que",
-   "ini": 62.496,
-   "fim": 62.657,
+   "ini": 62.941,
+   "fim": 63.102,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "o",
-   "ini": 62.657,
-   "fim": 62.764,
+   "ini": 63.102,
+   "fim": 63.222,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "arco.",
-   "ini": 62.764,
-   "fim": 63.1,
+   "ini": 63.222,
+   "fim": 63.557,
    "beat": 8,
    "enfase": false
   },
   {
    "w": "No",
-   "ini": 63.25,
-   "fim": 63.357,
+   "ini": 63.707,
+   "fim": 63.814,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "seu",
-   "ini": 63.357,
-   "fim": 63.571,
+   "ini": 63.814,
+   "fim": 64.054,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "mapa,",
-   "ini": 63.571,
-   "fim": 63.986,
+   "ini": 64.054,
+   "fim": 64.482,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "esse",
-   "ini": 64.227,
-   "fim": 64.348,
+   "ini": 64.669,
+   "fim": 64.776,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "trajeto",
-   "ini": 64.348,
-   "fim": 64.91,
+   "ini": 64.776,
+   "fim": 65.311,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "parece",
-   "ini": 64.91,
-   "fim": 65.151,
+   "ini": 65.311,
+   "fim": 65.538,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "um",
-   "ini": 65.151,
-   "fim": 65.379,
+   "ini": 65.538,
+   "fim": 65.778,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "arco",
-   "ini": 65.379,
-   "fim": 65.566,
+   "ini": 65.778,
+   "fim": 65.979,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "enorme",
-   "ini": 65.566,
-   "fim": 65.807,
+   "ini": 65.979,
+   "fim": 66.206,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "para",
-   "ini": 65.807,
-   "fim": 65.995,
+   "ini": 66.206,
+   "fim": 66.406,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "cima.",
-   "ini": 65.995,
-   "fim": 66.316,
+   "ini": 66.406,
+   "fim": 66.7,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "Mas",
-   "ini": 66.879,
-   "fim": 67.08,
+   "ini": 67.275,
+   "fim": 67.475,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "ele",
-   "ini": 67.08,
-   "fim": 67.294,
+   "ini": 67.475,
+   "fim": 67.716,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "é",
-   "ini": 67.294,
-   "fim": 67.388,
+   "ini": 67.716,
+   "fim": 67.809,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "o",
-   "ini": 67.388,
-   "fim": 67.441,
+   "ini": 67.809,
+   "fim": 67.863,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "caminho",
-   "ini": 67.441,
-   "fim": 67.682,
+   "ini": 67.863,
+   "fim": 68.077,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "de",
-   "ini": 67.682,
-   "fim": 67.883,
+   "ini": 68.077,
+   "fim": 68.277,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "menor",
-   "ini": 67.883,
-   "fim": 68.124,
+   "ini": 68.277,
+   "fim": 68.544,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "distância",
-   "ini": 68.124,
-   "fim": 68.673,
+   "ini": 68.544,
+   "fim": 69.146,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "para",
-   "ini": 68.673,
-   "fim": 68.847,
+   "ini": 69.146,
+   "fim": 69.333,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "cruzar",
-   "ini": 68.847,
-   "fim": 69.249,
+   "ini": 69.333,
+   "fim": 69.747,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "o",
-   "ini": 69.249,
-   "fim": 69.342,
+   "ini": 69.747,
+   "fim": 69.827,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "Pacífico.",
-   "ini": 69.342,
-   "fim": 69.972,
+   "ini": 69.827,
+   "fim": 70.428,
    "beat": 9,
    "enfase": false
   },
   {
    "w": "Na",
-   "ini": 70.122,
-   "fim": 70.242,
+   "ini": 70.578,
+   "fim": 70.699,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "prática,",
-   "ini": 70.242,
-   "fim": 70.846,
+   "ini": 70.699,
+   "fim": 71.329,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "as",
-   "ini": 71.087,
-   "fim": 71.167,
+   "ini": 71.57,
+   "fim": 71.691,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "companhias",
-   "ini": 71.167,
-   "fim": 71.65,
+   "ini": 71.691,
+   "fim": 72.16,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "de",
-   "ini": 71.65,
-   "fim": 71.744,
+   "ini": 72.16,
+   "fim": 72.254,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "aviação",
-   "ini": 71.744,
-   "fim": 72.106,
+   "ini": 72.254,
+   "fim": 72.602,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "começam",
-   "ini": 72.106,
-   "fim": 72.521,
+   "ini": 72.602,
+   "fim": 73.031,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "o",
-   "ini": 72.521,
-   "fim": 72.642,
+   "ini": 73.031,
+   "fim": 73.151,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "planejamento",
-   "ini": 72.642,
-   "fim": 73.218,
+   "ini": 73.151,
+   "fim": 73.714,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "por",
-   "ini": 73.218,
-   "fim": 73.459,
+   "ini": 73.714,
+   "fim": 73.955,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "esse",
-   "ini": 73.459,
-   "fim": 73.687,
+   "ini": 73.955,
+   "fim": 74.183,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "arco.",
-   "ini": 73.687,
-   "fim": 74.022,
+   "ini": 74.183,
+   "fim": 74.733,
    "beat": 10,
    "enfase": true
   },
   {
    "w": "Depois",
-   "ini": 74.384,
-   "fim": 74.746,
+   "ini": 74.907,
+   "fim": 75.215,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "ajustam",
-   "ini": 74.746,
-   "fim": 75.363,
+   "ini": 75.215,
+   "fim": 75.845,
    "beat": 10,
    "enfase": true
   },
   {
    "w": "a",
-   "ini": 75.363,
-   "fim": 75.456,
+   "ini": 75.845,
+   "fim": 75.966,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "rota",
-   "ini": 75.456,
-   "fim": 75.805,
+   "ini": 75.966,
+   "fim": 76.301,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "por",
-   "ini": 75.805,
-   "fim": 75.939,
+   "ini": 76.301,
+   "fim": 76.435,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "causa",
-   "ini": 75.939,
-   "fim": 76.194,
+   "ini": 76.435,
+   "fim": 76.676,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "de",
-   "ini": 76.194,
-   "fim": 76.462,
+   "ini": 76.676,
+   "fim": 76.944,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "vento,",
-   "ini": 76.462,
-   "fim": 76.985,
+   "ini": 76.944,
+   "fim": 77.373,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "clima",
-   "ini": 77.078,
-   "fim": 77.507,
+   "ini": 77.52,
+   "fim": 77.922,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "e",
-   "ini": 77.507,
-   "fim": 77.695,
-   "beat": 10,
-   "enfase": false
-  },
-  {
-   "w": "espaço",
-   "ini": 77.695,
+   "ini": 77.922,
    "fim": 78.11,
    "beat": 10,
    "enfase": false
   },
   {
-   "w": "aéreo.",
+   "w": "espaço",
    "ini": 78.11,
-   "fim": 78.593,
+   "fim": 78.405,
+   "beat": 10,
+   "enfase": false
+  },
+  {
+   "w": "aéreo.",
+   "ini": 78.405,
+   "fim": 78.981,
    "beat": 10,
    "enfase": false
   },
   {
    "w": "Então,",
-   "ini": 78.743,
-   "fim": 79.131,
+   "ini": 79.131,
+   "fim": 79.506,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "da",
-   "ini": 79.426,
-   "fim": 79.56,
-   "beat": 11,
-   "enfase": false
-  },
-  {
-   "w": "próxima",
-   "ini": 79.56,
+   "ini": 79.814,
    "fim": 79.908,
    "beat": 11,
    "enfase": false
   },
   {
-   "w": "vez",
+   "w": "próxima",
    "ini": 79.908,
-   "fim": 80.256,
+   "fim": 80.229,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "vez",
+   "ini": 80.229,
+   "fim": 80.604,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "que",
-   "ini": 80.256,
-   "fim": 80.403,
+   "ini": 80.604,
+   "fim": 80.765,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "o",
-   "ini": 80.403,
-   "fim": 80.47,
+   "ini": 80.765,
+   "fim": 80.832,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "avião",
-   "ini": 80.47,
-   "fim": 80.644,
+   "ini": 80.832,
+   "fim": 81.06,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "parecer",
-   "ini": 80.644,
-   "fim": 80.952,
+   "ini": 81.06,
+   "fim": 81.341,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "fazer",
-   "ini": 80.952,
-   "fim": 81.367,
+   "ini": 81.341,
+   "fim": 81.756,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "uma",
-   "ini": 81.367,
-   "fim": 81.541,
+   "ini": 81.756,
+   "fim": 81.93,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "curva",
-   "ini": 81.541,
-   "fim": 81.863,
+   "ini": 81.93,
+   "fim": 82.225,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "estranha",
-   "ini": 81.863,
-   "fim": 82.211,
+   "ini": 82.225,
+   "fim": 82.586,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "no",
-   "ini": 82.211,
-   "fim": 82.278,
+   "ini": 82.586,
+   "fim": 82.653,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "mapa,",
-   "ini": 82.278,
-   "fim": 82.639,
+   "ini": 82.653,
+   "fim": 83.002,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "lembre:",
-   "ini": 83.108,
-   "fim": 83.536,
+   "ini": 83.336,
+   "fim": 83.752,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "a",
-   "ini": 83.831,
-   "fim": 83.898,
+   "ini": 84.006,
+   "fim": 84.086,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "Terra",
-   "ini": 83.898,
-   "fim": 84.125,
+   "ini": 84.086,
+   "fim": 84.395,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "é",
-   "ini": 84.125,
-   "fim": 84.393,
+   "ini": 84.395,
+   "fim": 84.569,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "redonda,",
-   "ini": 84.393,
-   "fim": 84.835,
+   "ini": 84.569,
+   "fim": 85.037,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "e",
-   "ini": 85.049,
-   "fim": 85.076,
+   "ini": 85.278,
+   "fim": 85.319,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "o",
-   "ini": 85.076,
-   "fim": 85.156,
+   "ini": 85.319,
+   "fim": 85.386,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "mapa",
-   "ini": 85.156,
-   "fim": 85.437,
+   "ini": 85.386,
+   "fim": 85.654,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "é",
-   "ini": 85.437,
-   "fim": 85.571,
+   "ini": 85.654,
+   "fim": 85.787,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "que",
-   "ini": 85.571,
-   "fim": 85.652,
+   "ini": 85.787,
+   "fim": 85.895,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "esconde",
-   "ini": 85.652,
-   "fim": 85.973,
+   "ini": 85.895,
+   "fim": 86.203,
    "beat": 11,
    "enfase": true
   },
   {
    "w": "o",
-   "ini": 85.973,
-   "fim": 86.04,
+   "ini": 86.203,
+   "fim": 86.27,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "caminho",
-   "ini": 86.04,
-   "fim": 86.267,
+   "ini": 86.27,
+   "fim": 86.471,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "mais",
-   "ini": 86.267,
-   "fim": 86.495,
+   "ini": 86.471,
+   "fim": 86.725,
    "beat": 11,
    "enfase": false
   },
   {
    "w": "curto.",
-   "ini": 86.495,
-   "fim": 86.95,
+   "ini": 86.725,
+   "fim": 87.18,
    "beat": 11,
    "enfase": false
   }
