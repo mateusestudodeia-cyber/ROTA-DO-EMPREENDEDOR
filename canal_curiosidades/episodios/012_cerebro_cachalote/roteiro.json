@@ -1,0 +1,167 @@
+{
+  "slug": "012_cerebro_cachalote",
+  "titulo_youtube": "O cérebro do cachalote é quantas vezes o seu?",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "leve_lenta",
+  "fontes": [
+    "Cérebro de cachalote: cerca de 9 kg, \"seis vezes\" o humano (Guinness World Records, recorde de peso de cérebro; registro de 2002)",
+    "Cérebro humano adulto: cerca de 1,3 kg; homens ~1.370 g, mulheres ~1.200 g (Wikipédia, verbete Brain size; Britannica, dados de 1994)",
+    "Índice de encefalização: cachalote ~0,58, humano ~7,4 (Biology Insights; estimativa de fonte secundária, dito como estimativa)"
+  ],
+  "beats": [
+    {
+      "fala": "O maior cérebro de qualquer animal vivo não é o humano. Ele pertence ao cachalote. Quantas vezes ele é mais pesado que o seu?",
+      "enfase": [
+        "cachalote",
+        "maior"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "whale",
+        "texto": "CACHALOTE",
+        "fundo": "mapa_borrado",
+        "sub": "MAIOR CÉREBRO"
+      },
+      "titulo": "O MAIOR CÉREBRO"
+    },
+    {
+      "fala": "O recorde está no Guinness World Records. Um cérebro de cachalote pesa cerca de nove quilos.",
+      "enfase": [
+        "nove quilos"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "whale",
+        "texto": "9 KG",
+        "fundo": "mapa_borrado",
+        "sub": "DE CÉREBRO"
+      }
+    },
+    {
+      "fala": "E o seu? Segundo a Wikipédia, um adulto tem, em média, cerca de um quilo e trezentos gramas de cérebro.",
+      "enfase": [
+        "um quilo e trezentos"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "brain",
+        "texto": "1,3 KG",
+        "fundo": "mapa_borrado",
+        "sub": "EM MÉDIA"
+      }
+    },
+    {
+      "fala": "Então a resposta curta é esta: o cérebro do cachalote é cerca de seis vezes mais pesado que o seu. O próprio Guinness faz essa mesma comparação.",
+      "enfase": [
+        "seis vezes",
+        "mais pesado"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "6 X",
+        "fundo": "mapa_borrado",
+        "sub": "MAIS PESADO"
+      },
+      "titulo": "SEIS VEZES"
+    },
+    {
+      "fala": "Esse peso é de um animal de corpo enorme, muito maior que o seu.",
+      "enfase": [
+        "nove quilos",
+        "enorme"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "whale",
+        "texto": "CORPO",
+        "fundo": "mapa_borrado",
+        "sub": "ENORME"
+      }
+    },
+    {
+      "fala": "Só que peso absoluto não mede o quanto um animal é esperto. Para isso, cientistas comparam o cérebro com o tamanho do corpo.",
+      "enfase": [
+        "não mede",
+        "tamanho do corpo"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "PROPORÇÃO",
+        "fundo": "mapa_borrado",
+        "sub": "DO CORPO"
+      }
+    },
+    {
+      "fala": "Nessa conta, o cachalote fica perto de zero vírgula cinquenta e oito. O ser humano fica perto de sete. Essa é uma estimativa, não uma medida exata.",
+      "enfase": [
+        "zero vírgula cinquenta e oito",
+        "sete"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "abacus",
+        "texto": "0,58 X 7,4",
+        "fundo": "mapa_borrado",
+        "sub": "ESTIMATIVA"
+      },
+      "titulo": "A PROPORÇÃO"
+    },
+    {
+      "fala": "Por isso, o cérebro maior não garante o animal mais esperto. E não há teste de inteligência confiável com cachalotes, então ninguém pode ranquear os dois.",
+      "enfase": [
+        "não garante",
+        "ranquear"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "warning",
+        "texto": "MAIOR NÃO",
+        "fundo": "mapa_borrado",
+        "sub": "É MAIS ESPERTO"
+      },
+      "titulo": "MAIOR NÃO É MAIS ESPERTO"
+    },
+    {
+      "fala": "Então a resposta é: cerca de seis vezes mais pesado que o seu. Mas, medido pelo corpo, o cérebro dele é relativamente pequeno. Ou seja, a comparação depende da conta que você faz.",
+      "enfase": [
+        "seis vezes",
+        "relativamente pequeno"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "brain",
+        "texto": "6 X",
+        "fundo": "mapa_borrado",
+        "sub": "EM PESO"
+      }
+    },
+    {
+      "fala": "E agora a pergunta para você: antes de ouvir o número, achava que a diferença era de quantas vezes? Escreva seu chute nos comentários.",
+      "enfase": [
+        "quantas vezes",
+        "comentários"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "SEU CHUTE?",
+        "fundo": "mapa_borrado",
+        "sub": "NOS COMENTÁRIOS"
+      },
+      "titulo": "SEU CHUTE"
+    }
+  ]
+}

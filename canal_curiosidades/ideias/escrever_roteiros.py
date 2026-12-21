@@ -341,6 +341,36 @@ EPS['011_volta_terra_luz'] = {
     ],
 }
 
+EPS['012_cerebro_cachalote'] = {
+    'slug': '012_cerebro_cachalote', 'titulo_youtube': 'O cérebro do cachalote é quantas vezes o seu?',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'leve_lenta',
+    'fontes': ['Cérebro de cachalote: cerca de 9 kg, "seis vezes" o humano (Guinness World Records, recorde de peso de cérebro; registro de 2002)',
+               'Cérebro humano adulto: cerca de 1,3 kg; homens ~1.370 g, mulheres ~1.200 g (Wikipédia, verbete Brain size; Britannica, dados de 1994)',
+               'Índice de encefalização: cachalote ~0,58, humano ~7,4 (Biology Insights; estimativa de fonte secundária, dito como estimativa)'],
+    'beats': [
+        beat('O maior cérebro de qualquer animal vivo não é o humano. Ele pertence ao cachalote. Quantas vezes ele é mais pesado que o seu?',
+             emo('whale', 'CACHALOTE', 'MAIOR CÉREBRO'), enfase=['cachalote', 'maior'], sfx='impact', titulo='O MAIOR CÉREBRO'),
+        beat('O recorde está no Guinness World Records. Um cérebro de cachalote pesa cerca de nove quilos.',
+             emo('whale', '9 KG', 'DE CÉREBRO'), enfase=['nove quilos'], sfx='subida_tensao'),
+        beat('E o seu? Segundo a Wikipédia, um adulto tem, em média, cerca de um quilo e trezentos gramas de cérebro.',
+             emo('brain', '1,3 KG', 'EM MÉDIA'), enfase=['um quilo e trezentos'], sfx='tick'),
+        beat('Então a resposta curta é esta: o cérebro do cachalote é cerca de seis vezes mais pesado que o seu. O próprio Guinness faz essa mesma comparação.',
+             emo('exploding_head', '6 X', 'MAIS PESADO'), enfase=['seis vezes', 'mais pesado'], sfx='impact', titulo='SEIS VEZES'),
+        beat('Esse peso é de um animal de corpo enorme, muito maior que o seu.',
+             emo('whale', 'CORPO', 'ENORME'), enfase=['nove quilos', 'enorme'], sfx='whoosh'),
+        beat('Só que peso absoluto não mede o quanto um animal é esperto. Para isso, cientistas comparam o cérebro com o tamanho do corpo.',
+             emo('thinking_face', 'PROPORÇÃO', 'DO CORPO'), enfase=['não mede', 'tamanho do corpo'], sfx='pop'),
+        beat('Nessa conta, o cachalote fica perto de zero vírgula cinquenta e oito. O ser humano fica perto de sete. Essa é uma estimativa, não uma medida exata.',
+             emo('abacus', '0,58 X 7,4', 'ESTIMATIVA'), enfase=['zero vírgula cinquenta e oito', 'sete'], sfx='subida_tensao', titulo='A PROPORÇÃO'),
+        beat('Por isso, o cérebro maior não garante o animal mais esperto. E não há teste de inteligência confiável com cachalotes, então ninguém pode ranquear os dois.',
+             emo('warning', 'MAIOR NÃO', 'É MAIS ESPERTO'), enfase=['não garante', 'ranquear'], sfx='tick', titulo='MAIOR NÃO É MAIS ESPERTO'),
+        beat('Então a resposta é: cerca de seis vezes mais pesado que o seu. Mas, medido pelo corpo, o cérebro dele é relativamente pequeno. Ou seja, a comparação depende da conta que você faz.',
+             emo('brain', '6 X', 'EM PESO'), enfase=['seis vezes', 'relativamente pequeno'], sfx='impact'),
+        beat('E agora a pergunta para você: antes de ouvir o número, achava que a diferença era de quantas vezes? Escreva seu chute nos comentários.',
+             emo('thinking_face', 'SEU CHUTE?', 'NOS COMENTÁRIOS'), enfase=['quantas vezes', 'comentários'], sfx='pop', titulo='SEU CHUTE'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
