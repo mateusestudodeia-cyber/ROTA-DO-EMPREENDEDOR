@@ -14,6 +14,6 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 9. O que é a Lua de Japão nas costas? (ver fatos antes)
 10. Quanto tempo a luz do Sol leva até a Lua? (feito: ep 010, 20/12 18h10 (atraso); luz do Sol à Terra ~8 min 20 s, Lua ~1,28 s)
 11. A maior montanha do Sistema Solar (Olympus Mons vs Everest) (ep 006)
-12. Cérebro de cachalote: quantas vezes o seu? (em produção: ep 012, slot 12h; ~9 kg vs ~1,3 kg, Guinness)
+12. Cérebro de cachalote: quantas vezes o seu? (feito: ep 012, 21/12 12h; ~9 kg vs ~1,3 kg, Guinness: seis vezes)
 
 13. Quanto tempo a luz leva para dar a volta na Terra? (em produção: ep 011, slot 09h; 0,13 s no vácuo, equador ~40.075 km, c exata)
