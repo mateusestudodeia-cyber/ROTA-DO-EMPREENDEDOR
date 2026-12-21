@@ -1,0 +1,50 @@
+[
+ {
+  "parte": 1,
+  "ini": 0.0,
+  "fim": 125.44,
+  "dur": 125.4,
+  "abre": "Mil e oitocentos reais por mês.",
+  "fecha": "— Errou."
+ },
+ {
+  "parte": 2,
+  "ini": 125.44,
+  "fim": 251.75,
+  "dur": 126.3,
+  "abre": "Ele escreveu o salário no guardanapo.",
+  "fecha": "O Seu Jairo queria o site da ferragem antes do Natal."
+ },
+ {
+  "parte": 3,
+  "ini": 251.75,
+  "fim": 374.17,
+  "dur": 122.4,
+  "abre": "A padaria queria o de encomenda de panetone.",
+  "fecha": "E o patrimônio caiu pra menos quarenta e sete mil seiscentos e noventa"
+ },
+ {
+  "parte": 4,
+  "ini": 374.17,
+  "fim": 500.24,
+  "dur": 126.1,
+  "abre": "Mas o pior ainda estava por vir.",
+  "fecha": "A Bia leu por cima do ombro."
+ },
+ {
+  "parte": 5,
+  "ini": 500.24,
+  "fim": 623.99,
+  "dur": 123.8,
+  "abre": "— Agora uma pessoa consegue trabalhar.",
+  "fecha": "Poderia ter custado muito mais."
+ },
+ {
+  "parte": 6,
+  "ini": 623.99,
+  "fim": 750.28,
+  "dur": 126.3,
+  "abre": "Missão um: somar o custo todo, não só o salário.",
+  "fecha": "Você daria uma vaga a quem te humilhou?"
+ }
+]

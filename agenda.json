@@ -6,5 +6,254 @@
   "tiktok": "6b09b8078541f09ecbc456ff"
  },
  "organizacao": "69dbe35a215143c91dff6fb2",
- "posts": []
+ "posts": [
+  {
+   "id": "ep05-youtube",
+   "rede": "youtube",
+   "quando": "2026-12-21T18:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep05/ep05.mp4",
+   "titulo": "Fila na esquina… e só R$ 230 de LUCRO: quase PREJUÍZO",
+   "texto": "Duzentas e cinquenta marmitas numa semana e só duzentos e trinta reais de lucro (R$ 230). O Carlos vendeu mais barato, lotou a fila e descobriu que o preço não cobria o custo.\nPrecificação e margem de lucro na prática: como achar o preço mínimo (custo ÷ (1 − margem)) e por que o aumento da carne come o lucro.\n\nCapítulos\n0:00 250 marmitas\n0:41 O caixa que não era seu\n1:43 A placa do Bigode\n2:30 A conta do Tiago\n3:27 A fila\n4:23 A madrugada\n5:15 O fechamento da semana\n6:13 Trabalhar de graça\n7:03 O preço mínimo\n8:03 O preço volta\n9:02 A semana nova\n9:59 A lição\n10:49 A encomenda da Dona Rosa\n\nFontes\n- Precificação, margem de lucro e ponto de equilíbrio (Sebrae PR): https://sebraepr.com.br/comunidade/artigo/precificacao,-margem-de-lucro-e-ponto-de-equilibrio-voce-domina-esses-conceitos\n- Como definir o preço de venda de seu produto ou serviço (Sebrae AM): https://sebrae.com.br/sites/PortalSebrae/ufs/am/artigos/como-definir-o-preco-de-venda-de-seu-produto-ou-servico,955970dc707be710VgnVCM100000d701210aRCRD\n\nPersonagens, empresas e valores são fictícios e ilustrativos. O conteúdo é uma regra geral e não substitui um contador ou advogado.\n\nNovo episódio toda segunda, quarta e sexta."
+  },
+  {
+   "id": "ep05-p1-tiktok",
+   "rede": "tiktok",
+   "quando": "2026-12-21T17:30:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep05/partes/ep05_parte1.mp4",
+   "titulo": "250 marmitas numa semana… e só R$ 230 de lucro?",
+   "texto": "Parte 1/4 · Vendeu 250 marmitas e o lucro foi de R$ 230. Mas por quê? O Carlos descobre o preço que fecha só R$ 0,92 por marmita. #RotaDoEmpreendedor #empreendedorismo #precificacao #margemdelucro #marmita"
+  },
+  {
+   "id": "ep05-p1-facebook",
+   "rede": "facebook",
+   "quando": "2026-12-21T17:30:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep05/partes/ep05_parte1.mp4",
+   "texto": "Parte 1 de 4 · 250 marmitas numa semana. Lucro: R$ 230. O Carlos quer pagar a dívida do pai e salvar a casa, mas a carne subiu e o preço de R$ 13 que ele inventou deixa só R$ 0,92 por marmita. Você já vendeu um monte e ficou sem nada no bolso? Conta aqui nos comentários! A Parte 2 sai hoje às 18h, e o episódio completo está no YouTube.",
+   "facebook_tipo": "post"
+  },
+  {
+   "id": "ep05-p2-tiktok",
+   "rede": "tiktok",
+   "quando": "2026-12-21T18:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep05/partes/ep05_parte2.mp4",
+   "titulo": "Fila na esquina, mãe sem dormir… e o lucro?",
+   "texto": "Parte 2/4 · O Carlos cola o cartaz de R$ 13, a fila dobra a esquina e o Bigode avisa: 'eu aguento mais que você'. Mas o gás acaba às 2h da manhã. #RotaDoEmpreendedor #empreendedorismo #precificacao #margemdelucro #marmita"
+  },
+  {
+   "id": "ep05-p2-facebook",
+   "rede": "facebook",
+   "quando": "2026-12-21T18:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep05/partes/ep05_parte2.mp4",
+   "texto": "Parte 2 de 4 · A fila dobrou a esquina, o Bigode jurou aguentar mais que ele e a Dona Lúcia descascava alho de olho fechado às 2h da manhã. Na segunda, o Tiago abre o caderno e faz a conta: entrou R$ 3.250, saiu R$ 3.020. Vender muito é o mesmo que ganhar muito? Comenta o que você acha! A Parte 3 sai amanhã às 12h.",
+   "facebook_tipo": "post"
+  },
+  {
+   "id": "ep05-p3-tiktok",
+   "rede": "tiktok",
+   "quando": "2026-12-22T12:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep05/partes/ep05_parte3.mp4",
+   "titulo": "\"Eu te fiz trabalhar de graça, mãe\"",
+   "texto": "Parte 3/4 · O fundo do poço: a mãe dorme na cadeira da cozinha e o Carlos entende o erro. Aí o Tiago mostra o preço mínimo: custo ÷ (1 − margem). #RotaDoEmpreendedor #empreendedorismo #precificacao #margemdelucro #marmita"
+  },
+  {
+   "id": "ep05-p3-facebook",
+   "rede": "facebook",
+   "quando": "2026-12-22T12:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep05/partes/ep05_parte3.mp4",
+   "texto": "Parte 3 de 4 · Com a carne nova, 60 marmitas a R$ 19 davam R$ 415. A R$ 13, 250 marmitas deram R$ 230. O Carlos vê a mãe dormindo na cadeira e se culpa. Então o Tiago ensina o preço mínimo: custo ÷ (1 − margem). Você sabe qual é a margem do que você vende? Responde aqui! A Parte 4 sai amanhã às 18h.",
+   "facebook_tipo": "post"
+  },
+  {
+   "id": "ep05-p4-tiktok",
+   "rede": "tiktok",
+   "quando": "2026-12-22T18:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep05/partes/ep05_parte4.mp4",
+   "titulo": "Vendeu 100 marmitas e lucrou R$ 592",
+   "texto": "Parte 4/4 · Preço de volta a R$ 18, a fila encolheu… e o lucro mais que dobrou: 100 marmitas, R$ 592. Aí a Dona Rosa chega com um pedido de 500 marmitas. Aceitaria? #RotaDoEmpreendedor #empreendedorismo #precificacao #margemdelucro #marmita"
+  },
+  {
+   "id": "ep05-p4-facebook",
+   "rede": "facebook",
+   "quando": "2026-12-22T18:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep05/partes/ep05_parte4.mp4",
+   "texto": "Parte 4 de 4 · O Carlos subiu o preço para R$ 18, perdeu a fila e o aplauso, mas pagou a parcela do banco. Na semana seguinte: 100 marmitas, R$ 592 de lucro, mais do que o dobro de R$ 230, e a mãe dormindo na cama. Só que a Dona Rosa chega pedindo 500 marmitas para pagar em 30 dias. E você, aceitaria? Conta nos comentários! Este foi o último pedaço; o episódio inteiro está no YouTube e o próximo sai na quarta.",
+   "facebook_tipo": "post"
+  },
+  {
+   "id": "ep06-youtube",
+   "rede": "youtube",
+   "quando": "2026-12-23T18:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep06/ep06.mp4",
+   "titulo": "Vendeu R$ 9.000 sem papel… e quase QUEBROU",
+   "texto": "Nove mil reais (R$ 9.000) numa encomenda só e, cinco dias depois, só novecentos reais no caixa. O Carlos fechou a maior venda da vida no aperto de mão, sem papel e sem entrada.\nVender a prazo na prática: por que vendido não é recebido, o risco de depender de um cliente e como escrever valor, data e entrada antes de acender o fogão.\n\nCapítulos\n0:00 Quinhentas marmitas\n0:50 A planilha do tiago\n1:54 O aperto de mão\n2:50 O fogão aceso\n3:52 A fila na calçada\n4:47 Fiado no pátio\n5:24 Novecentos reais\n6:23 Cobrar dói\n7:24 A cozinha fria\n8:36 Uma folha, cinco linhas\n10:01 O pix\n11:02 A lição\n12:03 A nina no portão\n\nFontes\n- Fluxo de caixa: o que é e como implantar (Sebrae): https://sebrae.com.br/sites/PortalSebrae/artigos/artigosFinancas/fluxo-de-caixa-o-que-e-e-como-implantar,b29e438af1c92410VgnVCM100000b272010aRCRD\n- Saiba como fazer o fluxo de caixa da sua empresa, incluindo vendas a prazo e inadimplência (Sebrae): https://m.sebrae.com.br/sites/PortalSebrae/ufs/ap/artigos/fluxo-de-caixa,a8751947e93c9410VgnVCM2000003c74010aRCRD\n\nPersonagens, empresas e valores são fictícios e ilustrativos. O conteúdo é uma regra geral e não substitui um contador ou advogado.\n\nNovo episódio toda segunda, quarta e sexta."
+  },
+  {
+   "id": "ep06-p1-tiktok",
+   "rede": "tiktok",
+   "quando": "2026-12-23T12:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep06/partes/ep06_parte1.mp4",
+   "titulo": "Vendeu R$ 9.000… e ficou sem dinheiro no caixa?",
+   "texto": "Parte 1/4 · 500 marmitas numa encomenda só, R$ 9.000, mas a Dona Rosa só paga em 30 dias. O Carlos fecha no aperto de mão, sem papel e sem entrada. #RotaDoEmpreendedor #empreendedorismo #vendaaprazo #fluxodecaixa #fiado"
+  },
+  {
+   "id": "ep06-p1-facebook",
+   "rede": "facebook",
+   "quando": "2026-12-23T12:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep06/partes/ep06_parte1.mp4",
+   "texto": "Parte 1 de 4 · Quinhentas marmitas, nove mil reais num pedido só. O Carlos deve R$ 46.500 da dívida do pai e tem R$ 4.842 no caixa, mas R$ 3.000 já são do Henrique. A Dona Rosa quer comprar tudo e só paga em 30 dias. Ele fecha no aperto de mão, sem escrever nada. Você já vendeu algo e esperou semanas para receber? Conta aqui nos comentários! A Parte 2 sai hoje às 18h, e o episódio completo está no YouTube.",
+   "facebook_tipo": "post"
+  },
+  {
+   "id": "ep06-p2-tiktok",
+   "rede": "tiktok",
+   "quando": "2026-12-23T18:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep06/partes/ep06_parte2.mp4",
+   "titulo": "Fila na calçada… e só R$ 922 no caixa",
+   "texto": "Parte 2/4 · A fila lota o restaurante e o Carlos quase chora de orgulho. Só que as contas chegam e o caixa cai para R$ 922. Ele vai pedir para a Dona Rosa adiantar. #RotaDoEmpreendedor #empreendedorismo #vendaaprazo #fluxodecaixa #fiado"
+  },
+  {
+   "id": "ep06-p2-facebook",
+   "rede": "facebook",
+   "quando": "2026-12-23T18:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep06/partes/ep06_parte2.mp4",
+   "texto": "Parte 2 de 4 · A comida do Carlos lotou o restaurante e ele quase chorou de orgulho. Mas, depois de pagar aluguel, gás e luz, sobraram R$ 922 no caixa, e R$ 9.000 estão na mão da vizinha. Sem dinheiro, sem carne: o fornecedor só vende fiado para quem já pagou antes. Ele vai até o restaurante e pergunta se ela pode adiantar. Vender muito é o mesmo que receber? Comenta o que você acha! A Parte 3 sai amanhã às 12h.",
+   "facebook_tipo": "post"
+  },
+  {
+   "id": "ep06-p3-tiktok",
+   "rede": "tiktok",
+   "quando": "2026-12-24T12:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep06/partes/ep06_parte3.mp4",
+   "titulo": "\"Você está duvidando de mim?\"",
+   "texto": "Parte 3/4 · A Dona Rosa nega adiantar e o Carlos não tem um papel para mostrar. Na cozinha fria, a mãe diz: 'Vender é metade, filho. A outra metade é receber.' #RotaDoEmpreendedor #empreendedorismo #vendaaprazo #fluxodecaixa #fiado"
+  },
+  {
+   "id": "ep06-p3-facebook",
+   "rede": "facebook",
+   "quando": "2026-12-24T12:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep06/partes/ep06_parte3.mp4",
+   "texto": "Parte 3 de 4 · 'Combinamos trinta dias.' A Dona Rosa nega adiantar e pergunta se ele está duvidando dela, e o Carlos não tem um papel para mostrar. À noite, na cozinha fria, a Dona Lúcia abre o caderninho de costureira, com nome, valor e data de cada encomenda. Na quinta, ele volta com uma folha escrita à mão. Você anota o dia do pagamento de cada venda? Responde aqui! A Parte 4 sai hoje às 18h.",
+   "facebook_tipo": "post"
+  },
+  {
+   "id": "ep06-p4-tiktok",
+   "rede": "tiktok",
+   "quando": "2026-12-24T18:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep06/partes/ep06_parte4.mp4",
+   "titulo": "Sinal de R$ 2.416 antes de acender o fogão",
+   "texto": "Parte 4/4 · A Dona Rosa recebe a folha escrita e o Carlos pede sinal. Perde R$ 296 de lucro, mas salva o caixa. Aí chega a Nina com um pedido inesperado. #RotaDoEmpreendedor #empreendedorismo #vendaaprazo #fluxodecaixa #fiado"
+  },
+  {
+   "id": "ep06-p4-facebook",
+   "rede": "facebook",
+   "quando": "2026-12-24T18:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep06/partes/ep06_parte4.mp4",
+   "texto": "Parte 4 de 4 · A Dona Rosa leu a folha e o Carlos pediu um sinal de R$ 2.416, só para cobrir os ingredientes, antes de acender o fogão. Ele abriu mão de R$ 296 de lucro, mas protegeu o caixa. Ela assinou: 'Dívida boa é a que tem data.' No fim, a Nina bate no portão pedindo para trabalhar com ele, justo quando o caixa mal aguenta. E você, quanto tempo esperaria por um pagamento grande? Conta nos comentários! Este foi o último pedaço; o episódio inteiro está no YouTube e o próximo sai na sexta.",
+   "facebook_tipo": "post"
+  },
+  {
+   "id": "ep07-youtube",
+   "rede": "youtube",
+   "quando": "2026-12-25T18:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep07/ep07.mp4",
+   "titulo": "Prometeu R$ 1.800… e PERDEU dinheiro e a funcionária",
+   "texto": "Mil e oitocentos reais (R$ 1.800) de salário e R$ 2.474 de custo de verdade, todo mês. O Carlos prometeu o primeiro emprego da vida da Nina sem fazer a conta, e o erro custou dinheiro e a confiança dela.\nCusto de um funcionário na prática: décimo terceiro, férias com um terço, FGTS e transporte, por que escrever a tarefa antes do primeiro dia e como testar antes de contratar.\n\nCapítulos\n0:00 Mil e oitocentos\n0:41 A Nina na porta\n1:48 O guardanapo do Tiago\n2:45 O ponto de equilíbrio\n3:47 A promessa de Natal\n4:42 O dia sem tarefa\n5:28 A frase errada\n6:19 A ceia\n7:04 O cachecol\n7:53 A página\n9:00 Natal de manhã\n10:11 A lição\n11:26 O telefone\n\nFontes\n- Lei nº 8.036/1990, o FGTS, depósito de 8% do salário (Planalto): https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm\n- Lei nº 4.090/1962, o décimo terceiro salário (Planalto): https://www.planalto.gov.br/ccivil_03/leis/l4090.htm\n- CLT, Decreto-Lei nº 5.452/1943, férias com um terço e contrato de experiência de até 90 dias (Planalto): https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm\n\nPersonagens, empresas e valores são fictícios e ilustrativos. O conteúdo é uma regra geral e simplificada e não substitui um contador ou advogado.\n\nNovo episódio toda segunda, quarta e sexta."
+  },
+  {
+   "id": "ep07-p1-tiktok",
+   "rede": "tiktok",
+   "quando": "2026-12-25T12:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep07/partes/ep07_parte1.mp4",
+   "titulo": "Prometeu R$ 1.800… mas o custo era R$ 2.474?",
+   "texto": "Parte 1/6 · O Carlos prometeu R$ 1.800, carteira assinada, para a Nina trabalhar com ele. Só que a conta de verdade dava R$ 2.474 por mês. #RotaDoEmpreendedor #empreendedorismo #primeirofuncionario #custodefuncionario #contratar"
+  },
+  {
+   "id": "ep07-p1-facebook",
+   "rede": "facebook",
+   "quando": "2026-12-25T12:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep07/partes/ep07_parte1.mp4",
+   "texto": "Parte 1 de 6 · Cansado de fazer tudo sozinho, o Carlos diz sim para a Nina: R$ 1.800, carteira assinada. Ele só queria parecer um patrão de verdade e nem olhou o caixa. Aí o Tiago chega com um guardanapo e diz: 'Errou.' Você já fechou um combinado antes de fazer a conta? Conta aqui nos comentários! A Parte 2 sai hoje às 18h, e o episódio completo está no YouTube.",
+   "facebook_tipo": "post"
+  },
+  {
+   "id": "ep07-p2-tiktok",
+   "rede": "tiktok",
+   "quando": "2026-12-25T18:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep07/partes/ep07_parte2.mp4",
+   "titulo": "13º, férias, FGTS… e o total: R$ 2.474",
+   "texto": "Parte 2/6 · O Tiago soma tudo no guardanapo: 13º, férias, FGTS e transporte. O Carlos descobre R$ 674 a mais por mês, e a Nina começa sem tarefa. #RotaDoEmpreendedor #empreendedorismo #primeirofuncionario #custodefuncionario #contratar"
+  },
+  {
+   "id": "ep07-p2-facebook",
+   "rede": "facebook",
+   "quando": "2026-12-25T18:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep07/partes/ep07_parte2.mp4",
+   "texto": "Parte 2 de 6 · O Tiago somou no guardanapo: 13º R$ 150, férias R$ 200, FGTS R$ 144 e transporte R$ 180. O salário de R$ 1.800 virou R$ 2.474 por mês, e o caixa de R$ 2.106 nem pagava um mês. Mesmo assim o Carlos deu a palavra e a Nina começou na quarta, sem papel. Você sabia que o custo de um funcionário passa tanto do salário? Comenta aí! A Parte 3 sai amanhã às 12h, e o episódio completo está no YouTube.",
+   "facebook_tipo": "post"
+  },
+  {
+   "id": "ep07-p3-tiktok",
+   "rede": "tiktok",
+   "quando": "2026-12-26T12:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep07/partes/ep07_parte3.mp4",
+   "titulo": "Preço errado no site… e a Nina vai embora",
+   "texto": "Parte 3/6 · Sem tarefa, a Nina monta o site no escuro: panetone a R$ 20, que custa R$ 40. O Carlos explode, e ela vai embora. #RotaDoEmpreendedor #empreendedorismo #primeirofuncionario #custodefuncionario #contratar"
+  },
+  {
+   "id": "ep07-p3-facebook",
+   "rede": "facebook",
+   "quando": "2026-12-26T12:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep07/partes/ep07_parte3.mp4",
+   "texto": "Parte 3 de 6 · O Carlos fechou dois sites para quinta ao meio-dia e só disse 'ajuda aí' para a Nina. Sem lista de preços, o panetone foi a R$ 20 e custava R$ 40. Na hora do aperto, ele disse: 'Te contratei para resolver, não para perguntar.' Ela pegou a mochila e saiu sem gritar. Já deu uma ordem sem explicar o que queria? Conta nos comentários! A Parte 4 sai hoje às 18h, e o episódio completo está no YouTube.",
+   "facebook_tipo": "post"
+  },
+  {
+   "id": "ep07-p4-tiktok",
+   "rede": "tiktok",
+   "quando": "2026-12-26T18:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep07/partes/ep07_parte4.mp4",
+   "titulo": "R$ 300 por um site que nunca existiu",
+   "texto": "Parte 4/6 · O Carlos devolve o sinal, paga R$ 300 de diárias e vê o caixa cair. Na véspera de Natal, diz à mãe: 'Eu não sei contratar.' #RotaDoEmpreendedor #empreendedorismo #primeirofuncionario #custodefuncionario #contratar"
+  },
+  {
+   "id": "ep07-p4-facebook",
+   "rede": "facebook",
+   "quando": "2026-12-26T18:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep07/partes/ep07_parte4.mp4",
+   "texto": "Parte 4 de 6 · A padaria cancelou, o Carlos devolveu R$ 250 e pagou R$ 300 de diárias por um trabalho que nunca virou site. O caixa caiu para R$ 2.056. Na ceia de Natal, ele não toca no prato e diz: 'Eu não sei contratar, mãe.' A Dona Lúcia só estende a mão, e depois chega com um cachecol novo. Quem ficou do seu lado quando tudo deu errado? Conta aqui! A Parte 5 sai amanhã às 12h, e o episódio completo está no YouTube.",
+   "facebook_tipo": "post"
+  },
+  {
+   "id": "ep07-p5-tiktok",
+   "rede": "tiktok",
+   "quando": "2026-12-27T12:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep07/partes/ep07_parte5.mp4",
+   "titulo": "A página que mudou tudo: o que é um site pronto",
+   "texto": "Parte 5/6 · À meia-noite, o Carlos escreve uma página só com seis linhas. O Tiago propõe teste pago de R$ 200 por site e a Nina responde. #RotaDoEmpreendedor #empreendedorismo #primeirofuncionario #custodefuncionario #contratar"
+  },
+  {
+   "id": "ep07-p5-facebook",
+   "rede": "facebook",
+   "quando": "2026-12-27T12:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep07/partes/ep07_parte5.mp4",
+   "texto": "Parte 5 de 6 · Depois do cachecol, o Carlos escreveu uma página só: o que é um site pronto, em seis linhas. O Tiago sugeriu um teste pago de R$ 200 por site, no máximo R$ 400, antes do contrato. Contratar devagar custa R$ 400; contratar errado custa R$ 2.474 por mês. Ele pediu desculpa à Nina, sem nenhum 'mas'. E se ela aceitar? Dá o seu palpite nos comentários! A Parte 6 sai hoje às 18h, e o episódio completo está no YouTube.",
+   "facebook_tipo": "post"
+  },
+  {
+   "id": "ep07-p6-tiktok",
+   "rede": "tiktok",
+   "quando": "2026-12-27T18:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep07/partes/ep07_parte6.mp4",
+   "titulo": "Você daria uma vaga a quem te humilhou?",
+   "texto": "Parte 6/6 · Três missões para contratar sem quebrar o caixa. Mas, na noite de Natal, o Rafa liga: 'Soube que você tá contratando.' #RotaDoEmpreendedor #empreendedorismo #primeirofuncionario #custodefuncionario #contratar"
+  },
+  {
+   "id": "ep07-p6-facebook",
+   "rede": "facebook",
+   "quando": "2026-12-27T18:00:00-03:00",
+   "video": "https://raw.githubusercontent.com/mateusestudodeia-cyber/rota-do-empreendedor/claude/serene-bohr-kcoari/episodios/ep07/partes/ep07_parte6.mp4",
+   "texto": "Parte 6 de 6 · A lição do Carlos: some o custo todo, escreva a tarefa antes do primeiro dia e teste antes de contratar. Só com dois meses de custo no caixa vem o contrato de experiência. Aí, na noite de Natal, o telefone toca: é o Rafa das figurinhas, o mesmo que chamava o Carlos de filho do falido. Você daria uma vaga a quem te humilhou? Responde nos comentários! Este foi o último pedaço; o episódio inteiro está no YouTube e o próximo sai na segunda.",
+   "facebook_tipo": "post"
+  }
+ ]
 }
