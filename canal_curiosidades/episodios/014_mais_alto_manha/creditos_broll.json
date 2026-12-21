@@ -1,0 +1,68 @@
+[
+  {
+    "beat": 2,
+    "id": "b02",
+    "arquivo": "b02.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-21T19:31:44",
+    "role": "photo",
+    "title": "View inside the crew quarters",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/iss054e022260",
+    "file_url": "https://images-assets.nasa.gov/image/iss054e022260/iss054e022260~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2018-01-16T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 4,
+    "id": "b04",
+    "arquivo": "b04.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-21T19:31:45",
+    "role": "photo",
+    "title": "Astronaut Suni Williams during a spacewalk outside the International Space Station",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/iss072e487421",
+    "file_url": "https://images-assets.nasa.gov/image/iss072e487421/iss072e487421~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2025-01-16T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 6,
+    "id": "b06",
+    "arquivo": "b06.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-21T19:31:47",
+    "role": "photo",
+    "title": "iss031e144502",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/iss031e144502",
+    "file_url": "https://images-assets.nasa.gov/image/iss031e144502/iss031e144502~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2012-06-19T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  }
+]

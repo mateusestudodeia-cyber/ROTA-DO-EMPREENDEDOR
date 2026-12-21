@@ -397,6 +397,34 @@ EPS['013_jupiter_terras'] = {
     ],
 }
 
+EPS['014_mais_alto_manha'] = {
+    'slug': '014_mais_alto_manha', 'titulo_youtube': 'Por que você é mais alto de manhã? E no espaço?',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'calma',
+    'fontes': ['Diferença manhã/noite de altura: cerca de 1,1% (ordem de 1 a 2 cm), citado em npj Microgravity (Nature), artigo de 2023 sobre carga na coluna (verificado em 21/12/2026)',
+               'Altura em 7 mulheres jovens: aumento médio de 19,3 mm durante a noite (faixa 8 a 26 mm), medido por ressonância magnética; discos com volume e água maiores (PubMed 9445091, Quantitative analysis of diurnal variation; verificado em 21/12/2026)',
+               'Espaço: elongação da coluna de até 3% da estatura, base em programas anteriores e em voos do ônibus espacial (NASA Technical Reports Server, Young e Rajulu, 2011; verificado em 21/12/2026)',
+               'Relatório da NASA de 2025 (NTRS 20250007208): sem evidência consistente de inchaço dos discos após voos; mudanças atribuídas a realinhamento postural e atrofia muscular (verificado em 21/12/2026)',
+               'Cinco centímetros para 1,80 m = 3% de 180 cm (cálculo próprio, dito como "perto de")'],
+    'beats': [
+        beat('Você é mais alto de manhã do que à noite. Por quê? A diferença costuma ficar entre um e dois centímetros.',
+             emo('thinking_face', 'MAIS ALTO', 'DE MANHÃ?'), enfase=['mais alto de manhã', 'um e dois centímetros'], sfx='impact', titulo='MAIS ALTO DE MANHÃ'),
+        beat('A culpa é dos discos entre as vértebras da sua coluna. Eles são almofadas com água dentro. O peso do corpo espreme essas almofadas, e parte da água sai.',
+             emo('straight_ruler', 'ÁGUA', 'NO DISCO'), enfase=['discos', 'parte da água sai'], sfx='whoosh', titulo='ALMOFADAS COM ÁGUA'),
+        beat('Quando você deita, o peso sai dos discos. Eles reabsorvem água, ficam mais grossos, e a coluna volta a ficar mais alta.',
+             emo('sparkles', 'DEITADO', 'O PESO SOME'), enfase=['deita', 'mais alta'], sfx='pop', broll={'fonte': 'nasa', 'q': 'astronaut sleep station', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA'}),
+        beat('Um estudo com ressonância magnética mediu isso em sete mulheres jovens. A altura subiu, em média, quase dois centímetros durante a noite. É amostra pequena: é um indício, não uma regra para todo mundo.',
+             emo('straight_ruler', '7 MULHERES', 'QUASE 2 CM'), enfase=['sete mulheres', 'indício'], sfx='tick', titulo='SETE MULHERES'),
+        beat('E no espaço? Lá, a gravidade quase desaparece. Documentos da NASA falam em até três por cento de aumento da estatura em missões longas.',
+             emo('globe_showing_americas', 'ESPAÇO', 'SEM PESO'), enfase=['quase desaparece', 'três por cento'], sfx='whoosh', titulo='SEM GRAVIDADE', broll={'fonte': 'nasa', 'q': 'astronaut International Space Station', 'tipo': 'photo', 'pick': 1, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA'}),
+        beat('Para uma pessoa de um metro e oitenta, isso dá perto de cinco centímetros. O número varia de uma pessoa para outra.',
+             emo('exploding_head', '~5 CM', 'NO ESPAÇO'), enfase=['cinco centímetros', 'varia'], sfx='impact', titulo='5 CM NO ESPAÇO'),
+        beat('E por que isso acontece? Não é só o disco. Um relatório da própria NASA, de 2025, não achou um padrão claro de inchaço nos discos depois dos voos. As mudanças parecem vir da coluna que se endireita e dos músculos das costas, que perdem massa.',
+             emo('thinking_face', 'A CAUSA', 'ESTÁ EM ESTUDO'), enfase=['não é só o disco', 'parecem'], sfx='subida_tensao', titulo='NEM TUDO É DISCO', broll={'fonte': 'nasa', 'q': 'astronaut exercise treadmill space station', 'tipo': 'photo', 'pick': 6, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA'}),
+        beat('Então a resposta é esta: você encolhe um pouco todo dia por causa do peso. No espaço, a coluna se estica, mas a causa exata ainda está em estudo. Meça sua altura ao acordar e à noite, e conte a diferença nos comentários.',
+             emo('sparkles', 'MEÇA AO ACORDAR', 'CONTE NOS COMENTÁRIOS'), enfase=['encolhe um pouco', 'comentários'], sfx='pop', titulo='MEÇA E CONTE'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

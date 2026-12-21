@@ -1,0 +1,173 @@
+{
+  "slug": "014_mais_alto_manha",
+  "titulo_youtube": "Por que você é mais alto de manhã? E no espaço?",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "calma",
+  "fontes": [
+    "Diferença manhã/noite de altura: cerca de 1,1% (ordem de 1 a 2 cm), citado em npj Microgravity (Nature), artigo de 2023 sobre carga na coluna (verificado em 21/12/2026)",
+    "Altura em 7 mulheres jovens: aumento médio de 19,3 mm durante a noite (faixa 8 a 26 mm), medido por ressonância magnética; discos com volume e água maiores (PubMed 9445091, Quantitative analysis of diurnal variation; verificado em 21/12/2026)",
+    "Espaço: elongação da coluna de até 3% da estatura, base em programas anteriores e em voos do ônibus espacial (NASA Technical Reports Server, Young e Rajulu, 2011; verificado em 21/12/2026)",
+    "Relatório da NASA de 2025 (NTRS 20250007208): sem evidência consistente de inchaço dos discos após voos; mudanças atribuídas a realinhamento postural e atrofia muscular (verificado em 21/12/2026)",
+    "Cinco centímetros para 1,80 m = 3% de 180 cm (cálculo próprio, dito como \"perto de\")"
+  ],
+  "beats": [
+    {
+      "fala": "Você é mais alto de manhã do que à noite. Por quê? A diferença costuma ficar entre um e dois centímetros.",
+      "enfase": [
+        "mais alto de manhã",
+        "um e dois centímetros"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "MAIS ALTO",
+        "fundo": "mapa_borrado",
+        "sub": "DE MANHÃ?"
+      },
+      "titulo": "MAIS ALTO DE MANHÃ"
+    },
+    {
+      "fala": "A culpa é dos discos entre as vértebras da sua coluna. Eles são almofadas com água dentro. O peso do corpo espreme essas almofadas, e parte da água sai.",
+      "enfase": [
+        "discos",
+        "parte da água sai"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "ÁGUA",
+        "fundo": "mapa_borrado",
+        "sub": "NO DISCO"
+      },
+      "titulo": "ALMOFADAS COM ÁGUA"
+    },
+    {
+      "fala": "Quando você deita, o peso sai dos discos. Eles reabsorvem água, ficam mais grossos, e a coluna volta a ficar mais alta.",
+      "enfase": [
+        "deita",
+        "mais alta"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "DEITADO",
+        "fundo": "mapa_borrado",
+        "sub": "O PESO SOME"
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "astronaut sleep station",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA",
+        "arquivo": "broll/014_mais_alto_manha/b02.jpg"
+      }
+    },
+    {
+      "fala": "Um estudo com ressonância magnética mediu isso em sete mulheres jovens. A altura subiu, em média, quase dois centímetros durante a noite. É amostra pequena: é um indício, não uma regra para todo mundo.",
+      "enfase": [
+        "sete mulheres",
+        "indício"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "7 MULHERES",
+        "fundo": "mapa_borrado",
+        "sub": "QUASE 2 CM"
+      },
+      "titulo": "SETE MULHERES"
+    },
+    {
+      "fala": "E no espaço? Lá, a gravidade quase desaparece. Documentos da NASA falam em até três por cento de aumento da estatura em missões longas.",
+      "enfase": [
+        "quase desaparece",
+        "três por cento"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "ESPAÇO",
+        "fundo": "mapa_borrado",
+        "sub": "SEM PESO"
+      },
+      "titulo": "SEM GRAVIDADE",
+      "broll": {
+        "fonte": "nasa",
+        "q": "astronaut International Space Station",
+        "tipo": "photo",
+        "pick": 1,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA",
+        "arquivo": "broll/014_mais_alto_manha/b04.jpg"
+      }
+    },
+    {
+      "fala": "Para uma pessoa de um metro e oitenta, isso dá perto de cinco centímetros. O número varia de uma pessoa para outra.",
+      "enfase": [
+        "cinco centímetros",
+        "varia"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "~5 CM",
+        "fundo": "mapa_borrado",
+        "sub": "NO ESPAÇO"
+      },
+      "titulo": "5 CM NO ESPAÇO"
+    },
+    {
+      "fala": "E por que isso acontece? Não é só o disco. Um relatório da própria NASA, de 2025, não achou um padrão claro de inchaço nos discos depois dos voos. As mudanças parecem vir da coluna que se endireita e dos músculos das costas, que perdem massa.",
+      "enfase": [
+        "não é só o disco",
+        "parecem"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "A CAUSA",
+        "fundo": "mapa_borrado",
+        "sub": "ESTÁ EM ESTUDO"
+      },
+      "titulo": "NEM TUDO É DISCO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "astronaut exercise treadmill space station",
+        "tipo": "photo",
+        "pick": 6,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA",
+        "arquivo": "broll/014_mais_alto_manha/b06.jpg"
+      }
+    },
+    {
+      "fala": "Então a resposta é esta: você encolhe um pouco todo dia por causa do peso. No espaço, a coluna se estica, mas a causa exata ainda está em estudo. Meça sua altura ao acordar e à noite, e conte a diferença nos comentários.",
+      "enfase": [
+        "encolhe um pouco",
+        "comentários"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "MEÇA AO ACORDAR",
+        "fundo": "mapa_borrado",
+        "sub": "CONTE NOS COMENTÁRIOS"
+      },
+      "titulo": "MEÇA E CONTE"
+    }
+  ]
+}
