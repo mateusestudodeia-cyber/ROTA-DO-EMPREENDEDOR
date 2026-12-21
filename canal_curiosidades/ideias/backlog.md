@@ -19,4 +19,4 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 13. Quanto tempo a luz leva para dar a volta na Terra? (em produção: ep 011, slot 09h; 0,13 s no vácuo, equador ~40.075 km, c exata)
 14. Quantas Terras cabem em Júpiter, e quanto ele pesa? (feito: ep 013, 21/12 15h; 1.321 Terras por volume, 318 por massa, densidade 1,33 contra 5,51 g/cm³; NASA Jupiter Fact Sheet)
 
-15. Por que você é mais alto de manhã? E quanto um astronauta cresce no espaço? (em produção: ep 014, slot 18h; disco intervertebral perde água de dia; NASA: até 3 0a estatura em microgravidade, causa ainda debatida)
+15. Por que você é mais alto de manhã? E quanto um astronauta cresce no espaço? (feito: ep 014, 21/12 18h; disco intervertebral perde água de dia; NASA: até 3 0a estatura em microgravidade, causa ainda debatida)
