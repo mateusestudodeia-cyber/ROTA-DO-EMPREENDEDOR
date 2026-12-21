@@ -1,0 +1,34 @@
+[
+ {
+  "parte": 1,
+  "ini": 0.0,
+  "fim": 196.65,
+  "dur": 196.6,
+  "abre": "Quinhentas marmitas, numa encomenda só.",
+  "fecha": "Pelo menos, era o que ele achava."
+ },
+ {
+  "parte": 2,
+  "ini": 196.65,
+  "fim": 395.16,
+  "dur": 198.5,
+  "abre": "O Marcão perguntou quando a Dona Rosa pagava.",
+  "fecha": "\"Dona Rosa, será que dá pra adiantar um pouco?\""
+ },
+ {
+  "parte": 3,
+  "ini": 395.16,
+  "fim": 590.39,
+  "dur": 195.2,
+  "abre": "Ela parou de limpar o balcão.",
+  "fecha": "Dobrou a folha ao meio, devagar."
+ },
+ {
+  "parte": 4,
+  "ini": 590.39,
+  "fim": 787.81,
+  "dur": 197.4,
+  "abre": "Por um segundo, o Carlos achou que ela ia rasgar.",
+  "fecha": "E você, quanto tempo esperaria por um pagamento grande?"
+ }
+]

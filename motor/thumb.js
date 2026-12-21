@@ -24,6 +24,12 @@ const THUMBS={
   ${TX(1390,300,'250 VENDAS',140,'#FFFFFF','#0A1F42',-3)}
   <g transform="translate(1390,660) rotate(5)"><rect x="-340" y="-130" width="680" height="220" rx="22" fill="#F84038" stroke="#0A1F42" stroke-width="12"/><text x="0" y="50" font-family="DejaVu Sans" font-weight="900" font-size="150" fill="#FFFFFF" text-anchor="middle">R$ 230</text></g>
   `,
+ ep06:()=>`<rect width="1920" height="1080" fill="#F84038"/><circle cx="540" cy="640" r="470" fill="#0A1F42"/>
+  ${figura({tipo:'carlos',x:540,y:1180,s:2.6,pose:'desespero',expr:'desesperado'})}
+  ${TX(1390,300,'VENDEU 9.000',130,'#FFFFFF','#0A1F42',-3)}
+  <g transform="translate(1390,660) rotate(5)"><rect x="-340" y="-130" width="680" height="220" rx="22" fill="#F8D008" stroke="#0A1F42" stroke-width="12"/><text x="0" y="50" font-family="DejaVu Sans" font-weight="900" font-size="150" fill="#0A1F42" text-anchor="middle">R$ 900</text></g>
+  ${TX(1390,900,'NO CAIXA',100,'#FFFFFF','#0A1F42')}
+  `,
  ep02:()=>`<rect width="1920" height="1080" fill="#22293D"/><circle cx="520" cy="660" r="500" fill="#FAF7F0"/>
   ${figura({tipo:'carlos',x:520,y:1180,s:2.6,pose:'desespero',expr:'desesperado'})}
   <g transform="translate(820,200) rotate(8)"><rect x="-150" y="-55" width="300" height="100" rx="18" fill="#FFFFFF" stroke="#E4572E" stroke-width="8"/><text x="0" y="18" font-family="DejaVu Sans" font-weight="900" font-size="54" fill="#E4572E" text-anchor="middle">"golpe?"</text></g>
