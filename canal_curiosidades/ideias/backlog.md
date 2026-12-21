@@ -17,3 +17,4 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 12. Cérebro de cachalote: quantas vezes o seu? (feito: ep 012, 21/12 12h; ~9 kg vs ~1,3 kg, Guinness: seis vezes)
 
 13. Quanto tempo a luz leva para dar a volta na Terra? (em produção: ep 011, slot 09h; 0,13 s no vácuo, equador ~40.075 km, c exata)
+14. Quantas Terras cabem em Júpiter, e quanto ele pesa? (feito: ep 013, 21/12 15h; 1.321 Terras por volume, 318 por massa, densidade 1,33 contra 5,51 g/cm³; NASA Jupiter Fact Sheet)

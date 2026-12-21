@@ -371,6 +371,32 @@ EPS['012_cerebro_cachalote'] = {
     ],
 }
 
+EPS['013_jupiter_terras'] = {
+    'slug': '013_jupiter_terras', 'titulo_youtube': 'Quantas Terras cabem em Júpiter? E quantas ele pesa?',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'leve',
+    'fontes': ['Júpiter: volume de 1.321 Terras (razão 1.321,33) e massa de 318 Terras (razão 317,83); densidade 1.326 kg/m³ contra 5.515 kg/m³ da Terra (NASA, Jupiter Fact Sheet, cópia educativa em radiojove.gsfc.nasa.gov; consultada em 21/12/2026)',
+               'Razão de volume calculada pelo raio médio volumétrico (69.911 km contra 6.371 km); a forma achatada faz a conta ser aproximada (mesma fonte)',
+               'Júpiter feito sobretudo de hidrogênio e hélio (compilações de astronomia que citam dados de composição; dito sem número exato)'],
+    'beats': [
+        beat('Quantas Terras cabem dentro de Júpiter? A resposta passa de mil. E quantas Terras ele pesa? Dá para achar que também seria mais de mil. Não é.',
+             emo('globe_showing_americas', 'JÚPITER', 'QUANTAS TERRAS?'), enfase=['mil', 'Não é'], sfx='impact', titulo='MIL TERRAS?'),
+        beat('Pelo volume, a conta é esta: cabem cerca de mil trezentas e vinte e uma Terras. É um número aproximado, calculado com o raio médio do planeta.',
+             emo('globe_showing_americas', '1.321 TERRAS', 'PELO VOLUME'), enfase=['mil trezentas e vinte e uma', 'aproximado'], sfx='subida_tensao', broll={'fonte': 'nasa', 'q': 'Jupiter planet', 'tipo': 'photo', 'pick': 5, 'de': 0.0, 'ate': 0.7, 'credito': 'NASA · Júpiter'}),
+        beat('Agora o peso. Júpiter tem cerca de trezentas e dezoito vezes a massa da Terra. Ou seja, trezentas e dezoito Terras numa balança marcariam o mesmo que ele.',
+             emo('abacus', '318 TERRAS', 'DE MASSA'), enfase=['trezentas e dezoito', 'mesmo'], sfx='tick', titulo='O PESO', broll={'fonte': 'nasa', 'q': 'Jupiter planet', 'tipo': 'photo', 'pick': 6, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · Júpiter'}),
+        beat('São duas contas diferentes. Volume é quanto espaço cabe. Massa é quanto matéria existe. A ponte entre as duas é a densidade: a massa dividida pelo espaço. Imagine duas caixas do mesmo tamanho: uma de algodão, outra de pedra. A de pedra pesa muito mais.',
+             emo('thinking_face', 'VOLUME NÃO', 'É PESO'), enfase=['duas contas', 'densidade'], sfx='pop', titulo='VOLUME NÃO É PESO'),
+        beat('A densidade média de Júpiter é de um vírgula trinta e três grama por centímetro cúbico. A da Terra é de cinco vírgula cinquenta e um. Ou seja, Júpiter é cerca de quatro vezes menos denso que o nosso planeta.',
+             emo('straight_ruler', '1,33 X 5,51', 'G/CM³'), enfase=['um vírgula trinta e três', 'quatro vezes'], sfx='subida_tensao', titulo='QUATRO VEZES'),
+        beat('E por que ele é tão pouco denso? Júpiter é feito sobretudo de hidrogênio e hélio, gases muito leves. A Terra tem muito mais rocha e metal, que são bem mais pesados.',
+             emo('fire', 'GÁS', 'HIDROGÊNIO E HÉLIO'), enfase=['gases muito leves', 'rocha e metal'], sfx='whoosh', broll={'fonte': 'nasa', 'q': 'Jupiter atmosphere', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · Júpiter'}),
+        beat('Então a resposta tem duas partes: cabem mais de mil Terras dentro de Júpiter, mas ele pesa cerca de trezentas e dezoito.',
+             emo('exploding_head', '1.321 E 318', 'DOIS NÚMEROS'), enfase=['duas partes', 'pouca matéria'], sfx='impact', titulo='DOIS NÚMEROS'),
+        beat('Da próxima vez que alguém chamar Júpiter de pesado, pergunte: pesado em quê? Conta nos comentários: você chutou quantas Terras ele pesaria?',
+             emo('thinking_face', 'SEU CHUTE?', 'NOS COMENTÁRIOS'), enfase=['pesado em quê', 'comentários'], sfx='pop', titulo='SEU CHUTE'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

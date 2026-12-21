@@ -1,0 +1,170 @@
+{
+  "slug": "013_jupiter_terras",
+  "titulo_youtube": "Quantas Terras cabem em Júpiter? E quantas ele pesa?",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "leve",
+  "fontes": [
+    "Júpiter: volume de 1.321 Terras (razão 1.321,33) e massa de 318 Terras (razão 317,83); densidade 1.326 kg/m³ contra 5.515 kg/m³ da Terra (NASA, Jupiter Fact Sheet, cópia educativa em radiojove.gsfc.nasa.gov; consultada em 21/12/2026)",
+    "Razão de volume calculada pelo raio médio volumétrico (69.911 km contra 6.371 km); a forma achatada faz a conta ser aproximada (mesma fonte)",
+    "Júpiter feito sobretudo de hidrogênio e hélio (compilações de astronomia que citam dados de composição; dito sem número exato)"
+  ],
+  "beats": [
+    {
+      "fala": "Quantas Terras cabem dentro de Júpiter? A resposta passa de mil. E quantas Terras ele pesa? Dá para achar que também seria mais de mil. Não é.",
+      "enfase": [
+        "mil",
+        "Não é"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "JÚPITER",
+        "fundo": "mapa_borrado",
+        "sub": "QUANTAS TERRAS?"
+      },
+      "titulo": "MIL TERRAS?"
+    },
+    {
+      "fala": "Pelo volume, a conta é esta: cabem cerca de mil trezentas e vinte e uma Terras. É um número aproximado, calculado com o raio médio do planeta.",
+      "enfase": [
+        "mil trezentas e vinte e uma",
+        "aproximado"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "1.321 TERRAS",
+        "fundo": "mapa_borrado",
+        "sub": "PELO VOLUME"
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "Jupiter planet",
+        "tipo": "photo",
+        "pick": 5,
+        "de": 0.0,
+        "ate": 0.7,
+        "credito": "NASA · Júpiter",
+        "arquivo": "broll/013_jupiter_terras/b01.jpg"
+      }
+    },
+    {
+      "fala": "Agora o peso. Júpiter tem cerca de trezentas e dezoito vezes a massa da Terra. Ou seja, trezentas e dezoito Terras numa balança marcariam o mesmo que ele.",
+      "enfase": [
+        "trezentas e dezoito",
+        "mesmo"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "abacus",
+        "texto": "318 TERRAS",
+        "fundo": "mapa_borrado",
+        "sub": "DE MASSA"
+      },
+      "titulo": "O PESO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Jupiter planet",
+        "tipo": "photo",
+        "pick": 6,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA · Júpiter",
+        "arquivo": "broll/013_jupiter_terras/b02.jpg"
+      }
+    },
+    {
+      "fala": "São duas contas diferentes. Volume é quanto espaço cabe. Massa é quanto matéria existe. A ponte entre as duas é a densidade: a massa dividida pelo espaço. Imagine duas caixas do mesmo tamanho: uma de algodão, outra de pedra. A de pedra pesa muito mais.",
+      "enfase": [
+        "duas contas",
+        "densidade"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "VOLUME NÃO",
+        "fundo": "mapa_borrado",
+        "sub": "É PESO"
+      },
+      "titulo": "VOLUME NÃO É PESO"
+    },
+    {
+      "fala": "A densidade média de Júpiter é de um vírgula trinta e três grama por centímetro cúbico. A da Terra é de cinco vírgula cinquenta e um. Ou seja, Júpiter é cerca de quatro vezes menos denso que o nosso planeta.",
+      "enfase": [
+        "um vírgula trinta e três",
+        "quatro vezes"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "1,33 X 5,51",
+        "fundo": "mapa_borrado",
+        "sub": "G/CM³"
+      },
+      "titulo": "QUATRO VEZES"
+    },
+    {
+      "fala": "E por que ele é tão pouco denso? Júpiter é feito sobretudo de hidrogênio e hélio, gases muito leves. A Terra tem muito mais rocha e metal, que são bem mais pesados.",
+      "enfase": [
+        "gases muito leves",
+        "rocha e metal"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "fire",
+        "texto": "GÁS",
+        "fundo": "mapa_borrado",
+        "sub": "HIDROGÊNIO E HÉLIO"
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "Jupiter atmosphere",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA · Júpiter",
+        "arquivo": "broll/013_jupiter_terras/b05.jpg"
+      }
+    },
+    {
+      "fala": "Então a resposta tem duas partes: cabem mais de mil Terras dentro de Júpiter, mas ele pesa cerca de trezentas e dezoito.",
+      "enfase": [
+        "duas partes",
+        "pouca matéria"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "1.321 E 318",
+        "fundo": "mapa_borrado",
+        "sub": "DOIS NÚMEROS"
+      },
+      "titulo": "DOIS NÚMEROS"
+    },
+    {
+      "fala": "Da próxima vez que alguém chamar Júpiter de pesado, pergunte: pesado em quê? Conta nos comentários: você chutou quantas Terras ele pesaria?",
+      "enfase": [
+        "pesado em quê",
+        "comentários"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "SEU CHUTE?",
+        "fundo": "mapa_borrado",
+        "sub": "NOS COMENTÁRIOS"
+      },
+      "titulo": "SEU CHUTE"
+    }
+  ]
+}
