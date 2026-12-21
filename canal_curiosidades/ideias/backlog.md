@@ -15,3 +15,5 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 10. Quanto tempo a luz do Sol leva até a Lua? (feito: ep 010, 20/12 18h10 (atraso); luz do Sol à Terra ~8 min 20 s, Lua ~1,28 s)
 11. A maior montanha do Sistema Solar (Olympus Mons vs Everest) (ep 006)
 12. Quantos cérebros de baleia caberiam no seu crânio? (verificar)
+
+13. Quanto tempo a luz leva para dar a volta na Terra? (em produção: ep 011, slot 09h; 0,13 s no vácuo, equador ~40.075 km, c exata)

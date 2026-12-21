@@ -310,6 +310,37 @@ EPS['010_luz_sol_lua'] = {
     ],
 }
 
+EPS['011_volta_terra_luz'] = {
+    'slug': '011_volta_terra_luz', 'titulo_youtube': 'Quanto tempo a luz leva para dar a volta na Terra?',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'misterio',
+    'fontes': ['Circunferência do equador: cerca de 40.075 km (NASA, Earth Fact Sheet: raio equatorial 6.378,137 km; Space.com citando NASA)',
+               'Velocidade da luz no vácuo: exatamente 299.792.458 m/s, por definição do metro desde 1983 (BIPM, SI Brochure, 9ª ed., 2019; NIST)',
+               'Conta: 40.075 km / 299.792 km/s = 0,134 s (cálculo a partir das duas fontes acima; no vácuo, caminho ideal pelo equador)',
+               'Lua: luz leva cerca de 1,28 s até a Terra (NASA, Moon Fact Sheet; mesma fonte do episódio 010)'],
+    'beats': [
+        beat('Se a luz pudesse dar a volta na Terra sem parar, quanto tempo levaria? Não é um minuto. Nem um segundo.',
+             emo('globe_showing_americas', 'UMA VOLTA', 'QUANTO TEMPO?'), enfase=['sem parar', 'Nem um segundo'], sfx='impact', titulo='QUANTO TEMPO?'),
+        beat('O equador da Terra mede cerca de quarenta mil quilômetros. É o caminho mais longo em volta do planeta, e a conta começa aqui.',
+             emo('straight_ruler', '40 MIL KM', 'EM VOLTA DO EQUADOR'), enfase=['quarenta mil quilômetros'], sfx='tick'),
+        beat('A velocidade da luz no vácuo é fixada por definição: trezentos mil quilômetros por segundo, arredondando. Isso vem de 1983.',
+             emo('high_voltage', '300 MIL', 'KM POR SEGUNDO'), enfase=['trezentos mil quilômetros', '1983'], sfx='whoosh', titulo='O LIMITE DA LUZ'),
+        beat('A regra é a mesma de um carro na estrada: distância dividida pela velocidade dá o tempo. Só que aqui a velocidade é a da luz.',
+             emo('thinking_face', 'DISTÂNCIA', 'DIVIDIDA POR VELOCIDADE'), enfase=['distância dividida pela velocidade'], sfx='tick'),
+        beat('Agora a conta é simples: quarenta mil quilômetros divididos por trezentos mil quilômetros por segundo.',
+             emo('abacus', '40 MIL ÷ 300 MIL', 'A CONTA'), enfase=['divididos por'], sfx='tick'),
+        beat('Para comparar, a luz da Lua chega até nós em um segundo e pouco: um vírgula vinte e oito segundo. Uma volta inteira na Terra leva cerca de um décimo desse tempo.',
+             emo('crescent_moon', '1,28 S', 'LUA ATÉ NÓS'), enfase=['um décimo desse tempo'], sfx='whoosh'),
+        beat('O resultado é zero vírgula treze segundo. Um pouco mais de um oitavo de segundo.',
+             emo('stopwatch', '0,13 S', 'UMA VOLTA'), enfase=['zero vírgula treze', 'um oitavo de segundo'], sfx='impact', titulo='0,13 SEGUNDO'),
+        beat('Esse tempo vale no vácuo, em linha reta e pelo equador. Em cabos de fibra óptica a luz é mais lenta, e nenhum sinal real segue um círculo perfeito. Então o número é o melhor caso possível, nunca o tempo de um sinal de verdade.',
+             emo('warning', 'VÁCUO', 'CAMINHO IDEAL'), enfase=['no vácuo', 'mais lenta'], sfx='subida_tensao', titulo='A CONDIÇÃO'),
+        beat('Ou seja, a Terra mede em tempo de luz: o que parece instantâneo tem um tempo. Ele só é curto demais para os nossos olhos perceberem. Mesmo assim, é um tempo medido, não um palpite.',
+             emo('eyes', 'INSTANTÂNEO?', 'NÃO É'), enfase=['tem um tempo', 'curto demais'], sfx='pop'),
+        beat('Então a resposta da pergunta do começo é esta: a luz daria uma volta na Terra em zero vírgula treze segundo, no caminho ideal. Você teria chutado mais ou menos que isso? Escreva seu chute nos comentários.',
+             emo('exploding_head', '0,13 S', 'A RESPOSTA'), enfase=['zero vírgula treze segundo', 'mais ou menos'], sfx='impact', titulo='A RESPOSTA'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

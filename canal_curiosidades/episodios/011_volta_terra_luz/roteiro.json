@@ -1,0 +1,166 @@
+{
+  "slug": "011_volta_terra_luz",
+  "titulo_youtube": "Quanto tempo a luz leva para dar a volta na Terra?",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "misterio",
+  "fontes": [
+    "Circunferência do equador: cerca de 40.075 km (NASA, Earth Fact Sheet: raio equatorial 6.378,137 km; Space.com citando NASA)",
+    "Velocidade da luz no vácuo: exatamente 299.792.458 m/s, por definição do metro desde 1983 (BIPM, SI Brochure, 9ª ed., 2019; NIST)",
+    "Conta: 40.075 km / 299.792 km/s = 0,134 s (cálculo a partir das duas fontes acima; no vácuo, caminho ideal pelo equador)",
+    "Lua: luz leva cerca de 1,28 s até a Terra (NASA, Moon Fact Sheet; mesma fonte do episódio 010)"
+  ],
+  "beats": [
+    {
+      "fala": "Se a luz pudesse dar a volta na Terra sem parar, quanto tempo levaria? Não é um minuto. Nem um segundo.",
+      "enfase": [
+        "sem parar",
+        "Nem um segundo"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "UMA VOLTA",
+        "fundo": "mapa_borrado",
+        "sub": "QUANTO TEMPO?"
+      },
+      "titulo": "QUANTO TEMPO?"
+    },
+    {
+      "fala": "O equador da Terra mede cerca de quarenta mil quilômetros. É o caminho mais longo em volta do planeta, e a conta começa aqui.",
+      "enfase": [
+        "quarenta mil quilômetros"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "40 MIL KM",
+        "fundo": "mapa_borrado",
+        "sub": "EM VOLTA DO EQUADOR"
+      }
+    },
+    {
+      "fala": "A velocidade da luz no vácuo é fixada por definição: trezentos mil quilômetros por segundo, arredondando. Isso vem de 1983.",
+      "enfase": [
+        "trezentos mil quilômetros",
+        "1983"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "high_voltage",
+        "texto": "300 MIL",
+        "fundo": "mapa_borrado",
+        "sub": "KM POR SEGUNDO"
+      },
+      "titulo": "O LIMITE DA LUZ"
+    },
+    {
+      "fala": "A regra é a mesma de um carro na estrada: distância dividida pela velocidade dá o tempo. Só que aqui a velocidade é a da luz.",
+      "enfase": [
+        "distância dividida pela velocidade"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "DISTÂNCIA",
+        "fundo": "mapa_borrado",
+        "sub": "DIVIDIDA POR VELOCIDADE"
+      }
+    },
+    {
+      "fala": "Agora a conta é simples: quarenta mil quilômetros divididos por trezentos mil quilômetros por segundo.",
+      "enfase": [
+        "divididos por"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "abacus",
+        "texto": "40 MIL ÷ 300 MIL",
+        "fundo": "mapa_borrado",
+        "sub": "A CONTA"
+      }
+    },
+    {
+      "fala": "Para comparar, a luz da Lua chega até nós em um segundo e pouco: um vírgula vinte e oito segundo. Uma volta inteira na Terra leva cerca de um décimo desse tempo.",
+      "enfase": [
+        "um décimo desse tempo"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "crescent_moon",
+        "texto": "1,28 S",
+        "fundo": "mapa_borrado",
+        "sub": "LUA ATÉ NÓS"
+      }
+    },
+    {
+      "fala": "O resultado é zero vírgula treze segundo. Um pouco mais de um oitavo de segundo.",
+      "enfase": [
+        "zero vírgula treze",
+        "um oitavo de segundo"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "stopwatch",
+        "texto": "0,13 S",
+        "fundo": "mapa_borrado",
+        "sub": "UMA VOLTA"
+      },
+      "titulo": "0,13 SEGUNDO"
+    },
+    {
+      "fala": "Esse tempo vale no vácuo, em linha reta e pelo equador. Em cabos de fibra óptica a luz é mais lenta, e nenhum sinal real segue um círculo perfeito. Então o número é o melhor caso possível, nunca o tempo de um sinal de verdade.",
+      "enfase": [
+        "no vácuo",
+        "mais lenta"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "warning",
+        "texto": "VÁCUO",
+        "fundo": "mapa_borrado",
+        "sub": "CAMINHO IDEAL"
+      },
+      "titulo": "A CONDIÇÃO"
+    },
+    {
+      "fala": "Ou seja, a Terra mede em tempo de luz: o que parece instantâneo tem um tempo. Ele só é curto demais para os nossos olhos perceberem. Mesmo assim, é um tempo medido, não um palpite.",
+      "enfase": [
+        "tem um tempo",
+        "curto demais"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "eyes",
+        "texto": "INSTANTÂNEO?",
+        "fundo": "mapa_borrado",
+        "sub": "NÃO É"
+      }
+    },
+    {
+      "fala": "Então a resposta da pergunta do começo é esta: a luz daria uma volta na Terra em zero vírgula treze segundo, no caminho ideal. Você teria chutado mais ou menos que isso? Escreva seu chute nos comentários.",
+      "enfase": [
+        "zero vírgula treze segundo",
+        "mais ou menos"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "0,13 S",
+        "fundo": "mapa_borrado",
+        "sub": "A RESPOSTA"
+      },
+      "titulo": "A RESPOSTA"
+    }
+  ]
+}
