@@ -1,0 +1,112 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-22T13:25:20",
+    "role": "photo",
+    "title": "Mosaic of Antarctica",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001267",
+    "file_url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001267/GSFC_20171208_Archive_e001267~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "GSFC",
+      "date_created": "2017-12-08T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 1,
+    "id": "b01",
+    "arquivo": "b01.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-22T13:25:21",
+    "role": "photo",
+    "title": "Murzuk Sand Sea, Sahara Desert, Libya, Africa",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/sts054-152-189",
+    "file_url": "https://images-assets.nasa.gov/image/sts054-152-189/sts054-152-189~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "1993-01-19T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 6,
+    "id": "b06",
+    "arquivo": "b06.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-22T13:25:23",
+    "role": "photo",
+    "title": "Dry Valleys, Antarctica",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA12461",
+    "file_url": "https://images-assets.nasa.gov/image/PIA12461/PIA12461~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2009-11-02T18:42:53Z",
+      "secondary_creator": "NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 7,
+    "id": "b07",
+    "arquivo": "b07.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-22T13:25:25",
+    "role": "photo",
+    "title": "Windblown Snow",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001910",
+    "file_url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001910/GSFC_20171208_Archive_e001910~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "GSFC",
+      "date_created": "2017-12-08T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 8,
+    "id": "b08",
+    "arquivo": "b08.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-22T13:25:33",
+    "role": "photo",
+    "title": "Dry Valleys, Antarctica",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA12461",
+    "file_url": "https://images-assets.nasa.gov/image/PIA12461/PIA12461~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2009-11-02T18:42:53Z",
+      "secondary_creator": "NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team"
+    },
+    "modifications": "sem alteração"
+  }
+]

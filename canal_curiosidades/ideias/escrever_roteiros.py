@@ -451,6 +451,37 @@ EPS['015_dia_venus_ano'] = {
     ],
 }
 
+EPS['016_antartida_deserto'] = {
+    'slug': '016_antartida_deserto', 'titulo_youtube': 'O maior deserto do mundo não é o Saara',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'misterio',
+    'fontes': ['Deserto definido por pouca precipitação; limite usual de 250 mm por ano, sem definição única (Encyclopaedia Britannica, "Why Is Antarctica a Desert?", consultada em 22/12/2026 via Tavily)',
+               'Interior da Antártida: cerca de 50 mm de água por ano; faixa costeira bem mais úmida, talvez 500 mm (mesma fonte, Britannica)',
+               'Área: Antártida cerca de 14 milhões de km²; Saara cerca de 9 milhões (British Antarctic Survey e compilações, via resumos Tavily; página do BAS não aberta)',
+               'Manto de gelo: espessura média cerca de 2 km, cerca de 70% da água doce do planeta (NSIDC, citado em compilações; página do NSIDC não aberta)'],
+    'beats': [
+        beat('Qual é o maior deserto do mundo? Se você pensou no Saara, errou por um continente inteiro. O maior deserto da Terra é feito de gelo.',
+             emo('thinking_face', 'É O SAARA?', 'PENSE BEM'), enfase=['maior deserto', 'feito de gelo'], sfx='impact', titulo='NÃO É O SAARA', broll={'fonte': 'nasa', 'q': 'Antarctica satellite mosaic', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.75, 'credito': 'NASA · Antártida vista do espaço'}),
+        beat('É a Antártida. Ela tem cerca de quatorze milhões de quilômetros quadrados. O Saara, o maior deserto quente, tem perto de nove milhões.',
+             emo('straight_ruler', '14 X 9', 'MILHÕES DE KM²'), enfase=['Antártida', 'nove milhões'], sfx='subida_tensao', titulo='ANTÁRTIDA', broll={'fonte': 'nasa', 'q': 'Sahara desert', 'tipo': 'photo', 'pick': 5, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · deserto do Saara'}),
+        beat('Mas como um lugar coberto de gelo pode ser deserto? Porque deserto não se mede pelo calor nem pela areia. Se mede pela pouca chuva e neve que caem.',
+             emo('cold_face', 'E O CALOR?', 'NÃO CONTA'), enfase=['pouca chuva e neve'], sfx='pop', titulo='NEM CALOR, NEM AREIA'),
+        beat('Uma régua muito usada é esta: menos de vinte e cinco centímetros de água por ano. Neve também conta, medida como se estivesse derretida.',
+             emo('straight_ruler', '25 CM', 'DE ÁGUA/ANO'), enfase=['vinte e cinco centímetros', 'derretida'], sfx='tick', titulo='A RÉGUA'),
+        beat('No interior da Antártida, caem só uns cinco centímetros por ano. No litoral neva bem mais. O número vale para o interior.',
+             emo('snowflake', '5 CM', 'NO INTERIOR'), enfase=['cinco centímetros', 'litoral'], sfx='whoosh', titulo='QUASE NADA'),
+        beat('Por que neva tão pouco? O ar muito frio carrega pouquíssima umidade.',
+             emo('cold_face', 'AR GELADO', 'AR SECO'), enfase=['pouquíssima umidade'], sfx='subida_tensao', titulo='AR SECO'),
+        beat('E de onde veio tanto gelo, se quase não neva? A resposta está no tempo. O frio quase não deixa a neve derreter. Camada sobre camada, ela se acumula por centenas de milhares de anos e vira gelo.',
+             emo('stopwatch', 'MUITO TEMPO', 'SEM DERRETER'), enfase=['no tempo', 'vira gelo'], sfx='tick', titulo='E TANTO GELO?'),
+        beat('Hoje essa capa de gelo tem, em média, cerca de dois quilômetros de espessura. Nela está guardada perto de setenta por cento da água doce do planeta.',
+             emo('water_wave', '2 KM', 'DE GELO'), enfase=['dois quilômetros', 'setenta por cento'], sfx='impact', titulo='ÁGUA GUARDADA', broll={'fonte': 'nasa', 'q': 'Antarctic glacier IceBridge', 'tipo': 'photo', 'pick': 3, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · imagem ilustrativa'}),
+        beat('Ou seja: o lugar com tanta água congelada é também um deserto. Guardar água é uma coisa. Receber água do céu é outra.',
+             emo('exploding_head', 'SECO E CHEIO', 'DE GELO'), enfase=['deserto', 'outra'], sfx='pop', titulo='SECO E CHEIO', broll={'fonte': 'nasa', 'q': 'Antarctica Dry Valleys', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · vales secos da Antártida'}),
+        beat('Então o maior deserto do mundo é a Antártida, e o Saara é o maior deserto quente. Qual deles você teria respondido? Conta nos comentários.',
+             emo('sparkles', 'QUAL VOCÊ?', 'COMENTE'), enfase=['Antártida', 'comentários'], sfx='pop', titulo='QUAL VOCÊ DIRIA?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
