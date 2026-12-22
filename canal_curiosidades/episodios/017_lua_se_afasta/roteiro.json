@@ -1,0 +1,220 @@
+{
+  "slug": "017_lua_se_afasta",
+  "titulo_youtube": "A Lua está se afastando da Terra, e dá para medir",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "suspense",
+  "fontes": [
+    "Distância Terra-Lua aumenta cerca de 3,8 cm por ano, medida por laser em refletores deixados por astronautas (NASA JPL, \"Apollo 11 Experiment Continues to Return Valuable Data\" e \"The Apollo Experiment That Keeps on Giving\"; NASA Science, LRO; consultadas em 22/12/2026 via Tavily); distância média cerca de 385 mil km (mesma fonte JPL)",
+    "Mecanismo: atrito das marés freia a rotação da Terra e empurra a Lua para uma órbita mais alta (NASA JPL, \"The Apollo Experiment That Keeps on Giving\"; NASA eclipse.gsfc, ApolloLaser; consultadas em 22/12/2026)",
+    "Dia alonga cerca de 2 milésimos de segundo por século (estimativa; fontes secundárias, arXiv 0708.0666 e compilações com valores de 1,8 a 2,3 ms; dito como estimativa)",
+    "Fim dos eclipses solares totais em cerca de 600 milhões de anos: estimativa atribuída à NASA Goddard por fontes secundárias (SpaceDaily), página original não aberta; o ritmo não foi constante no passado e depende dos oceanos. Dito como estimativa",
+    "Três metros em oitenta anos: cálculo próprio (80 x 3,8 cm = 3,04 m)"
+  ],
+  "beats": [
+    {
+      "fala": "A Lua está indo embora. Agora mesmo, ela se afasta da Terra quase quatro centímetros por ano, mais ou menos o ritmo em que a sua unha cresce.",
+      "enfase": [
+        "indo embora",
+        "quatro centímetros"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "crescent_moon",
+        "texto": "ELA SE VAI",
+        "fundo": "mapa_borrado",
+        "sub": "4 CM/ANO"
+      },
+      "titulo": "A LUA ESTÁ INDO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Earth and Moon from space",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.75,
+        "credito": "NASA",
+        "arquivo": "broll/017_lua_se_afasta/b00.jpg"
+      }
+    },
+    {
+      "fala": "Como alguém mede tão pouco, numa distância de uns trezentos e oitenta e cinco mil quilômetros? Com um espelho.",
+      "enfase": [
+        "tão pouco",
+        "um espelho"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "COMO MEDIR?",
+        "fundo": "mapa_borrado",
+        "sub": "UM ESPELHO"
+      },
+      "titulo": "COM UM ESPELHO"
+    },
+    {
+      "fala": "Em mil novecentos e sessenta e nove, os astronautas da missão Apollo onze deixaram na Lua um painel de pequenos refletores.",
+      "enfase": [
+        "Apollo onze",
+        "refletores"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "rocket",
+        "texto": "APOLLO 11",
+        "fundo": "mapa_borrado",
+        "sub": "1969"
+      },
+      "titulo": "APOLLO 11",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Apollo 11 laser ranging retroreflector",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA · arquivo",
+        "arquivo": "broll/017_lua_se_afasta/b02.jpg"
+      }
+    },
+    {
+      "fala": "Observatórios na Terra disparam um laser nesses espelhos e cronometram a volta da luz. O tempo de ida e volta entrega a distância. Na média, ela cresce.",
+      "enfase": [
+        "laser",
+        "ela cresce"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "stopwatch",
+        "texto": "LASER",
+        "fundo": "mapa_borrado",
+        "sub": "IDA E VOLTA"
+      },
+      "titulo": "IDA E VOLTA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Goddard laser ranging",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA · imagem ilustrativa",
+        "arquivo": "broll/017_lua_se_afasta/b03.jpg"
+      }
+    },
+    {
+      "fala": "Mas quem está empurrando a Lua? As marés. A gravidade da Lua puxa os oceanos e forma uma saliência de água. Como a Terra gira depressa, essa saliência fica um pouco à frente da Lua.",
+      "enfase": [
+        "As marés",
+        "à frente"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "water_wave",
+        "texto": "AS MARÉS",
+        "fundo": "mapa_borrado",
+        "sub": "À FRENTE"
+      },
+      "titulo": "AS MARÉS",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Earth and Moon from space",
+        "tipo": "photo",
+        "pick": 4,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA · oceano visto do espaço",
+        "arquivo": "broll/017_lua_se_afasta/b04.jpg"
+      }
+    },
+    {
+      "fala": "A água adiantada puxa a Lua para frente. Com esse empurrãozinho, ela sobe para uma órbita um pouco mais alta.",
+      "enfase": [
+        "para frente",
+        "mais alta"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "EMPURRÃO",
+        "fundo": "mapa_borrado",
+        "sub": "ÓRBITA MAIOR"
+      },
+      "titulo": "UM EMPURRÃO"
+    },
+    {
+      "fala": "A conta é paga pela Terra, que gira cada vez mais devagar. Estimativas indicam que o dia fica cerca de dois milésimos de segundo mais longo a cada século.",
+      "enfase": [
+        "mais devagar",
+        "dois milésimos"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "DIA MAIOR",
+        "fundo": "mapa_borrado",
+        "sub": "A CADA SÉCULO"
+      },
+      "titulo": "O DIA CRESCE",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Earth Blue Marble",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA · Terra",
+        "arquivo": "broll/017_lua_se_afasta/b06.jpg"
+      }
+    },
+    {
+      "fala": "Numa vida de oitenta anos, a Lua se afasta uns três metros. Em centenas de milhões de anos, ela pode parecer pequena demais para cobrir o Sol, e os eclipses totais acabariam. Essa data é só uma estimativa, porque o ritmo muda.",
+      "enfase": [
+        "três metros",
+        "estimativa"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "new_moon",
+        "texto": "ECLIPSES",
+        "fundo": "mapa_borrado",
+        "sub": "VÃO ACABAR?"
+      },
+      "titulo": "E OS ECLIPSES?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "total solar eclipse corona",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA · eclipse total",
+        "arquivo": "broll/017_lua_se_afasta/b07.jpg"
+      }
+    },
+    {
+      "fala": "Então, sim: a Lua está se afastando, e quem prova é um laser que bate num espelho e volta. Você sabia que havia espelhos na Lua? Conta nos comentários.",
+      "enfase": [
+        "um laser",
+        "comentários"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "VOCÊ SABIA?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTE"
+      },
+      "titulo": "HÁ ESPELHOS LÁ"
+    }
+  ]
+}

@@ -482,6 +482,36 @@ EPS['016_antartida_deserto'] = {
     ],
 }
 
+EPS['017_lua_se_afasta'] = {
+    'slug': '017_lua_se_afasta', 'titulo_youtube': 'A Lua está se afastando da Terra, e dá para medir',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'suspense',
+    'fontes': ['Distância Terra-Lua aumenta cerca de 3,8 cm por ano, medida por laser em refletores deixados por astronautas (NASA JPL, "Apollo 11 Experiment Continues to Return Valuable Data" e "The Apollo Experiment That Keeps on Giving"; NASA Science, LRO; consultadas em 22/12/2026 via Tavily); distância média cerca de 385 mil km (mesma fonte JPL)',
+               'Mecanismo: atrito das marés freia a rotação da Terra e empurra a Lua para uma órbita mais alta (NASA JPL, "The Apollo Experiment That Keeps on Giving"; NASA eclipse.gsfc, ApolloLaser; consultadas em 22/12/2026)',
+               'Dia alonga cerca de 2 milésimos de segundo por século (estimativa; fontes secundárias, arXiv 0708.0666 e compilações com valores de 1,8 a 2,3 ms; dito como estimativa)',
+               'Fim dos eclipses solares totais em cerca de 600 milhões de anos: estimativa atribuída à NASA Goddard por fontes secundárias (SpaceDaily), página original não aberta; o ritmo não foi constante no passado e depende dos oceanos. Dito como estimativa',
+               'Três metros em oitenta anos: cálculo próprio (80 x 3,8 cm = 3,04 m)'],
+    'beats': [
+        beat('A Lua está indo embora. Agora mesmo, ela se afasta da Terra quase quatro centímetros por ano, mais ou menos o ritmo em que a sua unha cresce.',
+             emo('crescent_moon', 'ELA SE VAI', '4 CM/ANO'), enfase=['indo embora', 'quatro centímetros'], sfx='impact', titulo='A LUA ESTÁ INDO', broll={'fonte': 'nasa', 'q': 'Earth and Moon from space', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.75, 'credito': 'NASA'}),
+        beat('Como alguém mede tão pouco, numa distância de uns trezentos e oitenta e cinco mil quilômetros? Com um espelho.',
+             emo('thinking_face', 'COMO MEDIR?', 'UM ESPELHO'), enfase=['tão pouco', 'um espelho'], sfx='subida_tensao', titulo='COM UM ESPELHO'),
+        beat('Em mil novecentos e sessenta e nove, os astronautas da missão Apollo onze deixaram na Lua um painel de pequenos refletores.',
+             emo('rocket', 'APOLLO 11', '1969'), enfase=['Apollo onze', 'refletores'], sfx='whoosh', titulo='APOLLO 11', broll={'fonte': 'nasa', 'q': 'Apollo 11 laser ranging retroreflector', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · arquivo'}),
+        beat('Observatórios na Terra disparam um laser nesses espelhos e cronometram a volta da luz. O tempo de ida e volta entrega a distância. Na média, ela cresce.',
+             emo('stopwatch', 'LASER', 'IDA E VOLTA'), enfase=['laser', 'ela cresce'], sfx='tick', titulo='IDA E VOLTA', broll={'fonte': 'nasa', 'q': 'Goddard laser ranging', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · imagem ilustrativa'}),
+        beat('Mas quem está empurrando a Lua? As marés. A gravidade da Lua puxa os oceanos e forma uma saliência de água. Como a Terra gira depressa, essa saliência fica um pouco à frente da Lua.',
+             emo('water_wave', 'AS MARÉS', 'À FRENTE'), enfase=['As marés', 'à frente'], sfx='subida_tensao', titulo='AS MARÉS', broll={'fonte': 'nasa', 'q': 'Earth and Moon from space', 'tipo': 'photo', 'pick': 4, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · oceano visto do espaço'}),
+        beat('A água adiantada puxa a Lua para frente. Com esse empurrãozinho, ela sobe para uma órbita um pouco mais alta.',
+             emo('straight_ruler', 'EMPURRÃO', 'ÓRBITA MAIOR'), enfase=['para frente', 'mais alta'], sfx='pop', titulo='UM EMPURRÃO'),
+        beat('A conta é paga pela Terra, que gira cada vez mais devagar. Estimativas indicam que o dia fica cerca de dois milésimos de segundo mais longo a cada século.',
+             emo('globe_showing_americas', 'DIA MAIOR', 'A CADA SÉCULO'), enfase=['mais devagar', 'dois milésimos'], sfx='tick', titulo='O DIA CRESCE', broll={'fonte': 'nasa', 'q': 'Earth Blue Marble', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · Terra'}),
+        beat('Numa vida de oitenta anos, a Lua se afasta uns três metros. Em centenas de milhões de anos, ela pode parecer pequena demais para cobrir o Sol, e os eclipses totais acabariam. Essa data é só uma estimativa, porque o ritmo muda.',
+             emo('new_moon', 'ECLIPSES', 'VÃO ACABAR?'), enfase=['três metros', 'estimativa'], sfx='impact', titulo='E OS ECLIPSES?', broll={'fonte': 'nasa', 'q': 'total solar eclipse corona', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · eclipse total'}),
+        beat('Então, sim: a Lua está se afastando, e quem prova é um laser que bate num espelho e volta. Você sabia que havia espelhos na Lua? Conta nos comentários.',
+             emo('sparkles', 'VOCÊ SABIA?', 'COMENTE'), enfase=['um laser', 'comentários'], sfx='pop', titulo='HÁ ESPELHOS LÁ'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
