@@ -20,3 +20,10 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 14. Quantas Terras cabem em Júpiter, e quanto ele pesa? (feito: ep 013, 21/12 15h; 1.321 Terras por volume, 318 por massa, densidade 1,33 contra 5,51 g/cm³; NASA Jupiter Fact Sheet)
 
 15. Por que você é mais alto de manhã? E quanto um astronauta cresce no espaço? (feito: ep 014, 21/12 18h; disco intervertebral perde água de dia; NASA: até 3 0a estatura em microgravidade, causa ainda debatida)
+
+16. Um dia em Vênus é mais longo que o ano de Vênus? (em produção: ep 015, slot 09h; rotação 243 dias, órbita 224,7; dia solar 116,75; o Sol nasce a oeste)
+17. A Antártida é um deserto? (a seguir; fatos a verificar: área, precipitação, gelo)
+18. A Terra é achatada: o diâmetro do equador é maior que o dos polos (a seguir; NASA fact sheet, verificar valores)
+19. A Lua se afasta da Terra alguns centímetros por ano (a seguir; medição a laser, verificar)
+20. Mercúrio tem gelo em crateras que nunca veem o Sol (a seguir; MESSENGER, verificar)
+21. Um bebê tem mais ossos do que um adulto (a seguir; verificar número e fusão)
