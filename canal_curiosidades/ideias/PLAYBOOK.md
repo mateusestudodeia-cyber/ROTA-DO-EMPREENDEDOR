@@ -3,6 +3,14 @@
 Fluxo: pergunta interessante → apuração → promessa precisa → narração natural → prova visual → edição que progride → resposta satisfatória → revisão.
 Prioridade em conflito: segurança/direitos e ordens explícitas do dono > evidência verificável > identidade do canal > clareza > retenção > estética.
 
+## 0. APRENDIZADO A CADA EPISÓDIO (obrigatório, objetivo do dono: viralizar e monetizar)
+Formato mantido por ordem do dono: vídeos de 80 a 89 s. Dados de 21/12: ~50% saem em 2 s, 5 a 19% chegam a 10 s, ~3% chegam a 50 s. O gargalo é o início.
+- Antes do roteiro: mcp__Zernio__get_post_metrics (profileId 6b1d7bfa230bf6b8d369a5ec, include=retentionCurve, últimos 5 episódios publicados há mais de 6 h). Anote no diario.md 1 linha: qual gancho reteve mais aos 2 s e aos 10 s.
+- Repita o padrão do gancho que mais reteve; troque o que reteve menos. Mude UMA variável por episódio (gancho, primeira imagem, música, ritmo) e anote qual.
+- Primeiros 3 s: sem introdução, sem logo, sem "olá"; a primeira fala já é o contraste ou a pergunta concreta, com a primeira legenda e a imagem forte no quadro 1.
+- A cada ~15 s uma virada visual ou uma micropergunta nova (os dados mostram queda contínua até 40 s).
+- Se não houver métricas ainda, siga sem travar. Nunca atrase o post por isso.
+
 ## 1. Antes de escrever (3 linhas + ledger)
 - PROMESSA (o que o espectador entende no fim), PERGUNTA MOTRIZ (lacuna concreta), PAGAMENTO (a resposta). Pergunta específica, nunca "o que está acontecendo?".
 - Escolha por: interesse, evidência, explicabilidade, visualidade.
