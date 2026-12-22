@@ -1,0 +1,182 @@
+{
+  "slug": "015_dia_venus_ano",
+  "titulo_youtube": "Um dia em Vênus é mais longo que o ano dele?",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "leve_lenta",
+  "fontes": [
+    "Órbita de Vênus: cerca de 224,7 dias terrestres; rotação sideral (em relação às estrelas): cerca de 243 dias, retrógrada (NASA, Venus Fact Sheet, valores 224,701 e 243,02; NASA Science arredonda para 225 e 243). Ressalva: não abri a página original da NASA nesta sessão; os valores foram conferidos em três resumos que citam o fact sheet",
+    "Dia solar (nascer a nascer) de Vênus: 116,75 dias terrestres; o Sol nasceria no oeste para quem estivesse na superfície (mesma fonte: NASA Venus Fact Sheet, length of day 116,75; citado em resumos da NASA Science e em sites secundários). Ressalva: as nuvens impedem a observação do Sol na superfície",
+    "Causa da rotação lenta e retrógrada: não está resolvida; hipóteses citadas em fontes de divulgação (impacto gigante antigo, marés solares sobre a atmosfera densa). Dito como hipótese, sem nome de autor"
+  ],
+  "beats": [
+    {
+      "fala": "Em Vênus, um dia dura mais que um ano. Parece erro. Não é: depende de qual dia você está contando.",
+      "enfase": [
+        "mais que um ano",
+        "depende"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "DIA > ANO",
+        "fundo": "mapa_borrado",
+        "sub": "EM VÊNUS?"
+      },
+      "titulo": "DIA MAIOR QUE ANO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Venus planet",
+        "tipo": "photo",
+        "pick": 14,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA · Vênus",
+        "arquivo": "broll/015_dia_venus_ano/b00.jpg"
+      }
+    },
+    {
+      "fala": "Vamos por partes. A Terra gira em vinte e quatro horas e dá a volta no Sol em trezentos e sessenta e cinco dias. Vênus é diferente em tudo isso.",
+      "enfase": [
+        "vinte e quatro horas",
+        "diferente"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "TERRA",
+        "fundo": "mapa_borrado",
+        "sub": "VINTE E QUATRO HORAS"
+      },
+      "titulo": "DUAS MEDIDAS"
+    },
+    {
+      "fala": "Medido pelas estrelas, o giro de Vênus leva cerca de duzentos e quarenta e três dias terrestres. A volta de Vênus em torno do Sol leva cerca de duzentos e vinte e cinco. Então, por essa conta, a rotação é mais longa que o ano.",
+      "enfase": [
+        "duzentos e quarenta e três",
+        "mais longa que o ano"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "243 DIAS",
+        "fundo": "mapa_borrado",
+        "sub": "DE GIRO"
+      },
+      "titulo": "243 DIAS",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Venus Magellan radar surface",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA · Vênus",
+        "arquivo": "broll/015_dia_venus_ano/b02.jpg"
+      }
+    },
+    {
+      "fala": "Vênus também gira ao contrário da maioria dos planetas. Se as nuvens deixassem, quem estivesse na superfície veria o Sol nascer no oeste e se pôr no leste.",
+      "enfase": [
+        "contrário",
+        "oeste"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "fire",
+        "texto": "GIRO AO CONTRÁRIO",
+        "fundo": "mapa_borrado",
+        "sub": "OESTE PARA LESTE"
+      },
+      "titulo": "SOL A OESTE",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Venus planet",
+        "tipo": "photo",
+        "pick": 15,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA · Vênus",
+        "arquivo": "broll/015_dia_venus_ano/b03.jpg"
+      }
+    },
+    {
+      "fala": "Mas a luz do Sol segue outro relógio: o intervalo entre um nascer do Sol e o seguinte. Em Vênus, ele dura cerca de cento e dezessete dias terrestres.",
+      "enfase": [
+        "outro relógio",
+        "cento e dezessete"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "abacus",
+        "texto": "117 DIAS",
+        "fundo": "mapa_borrado",
+        "sub": "ENTRE NASCERES"
+      },
+      "titulo": "OUTRO RELÓGIO"
+    },
+    {
+      "fala": "Por que a conta muda tanto? Vênus gira no sentido contrário ao da órbita, e os dois movimentos se somam na passagem do Sol. Resultado: um ano de Vênus tem quase dois nascimentos do Sol.",
+      "enfase": [
+        "se somam",
+        "quase dois"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "QUASE 2",
+        "fundo": "mapa_borrado",
+        "sub": "NASCERES POR ANO"
+      },
+      "titulo": "SE SOMAM",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Venus orbit Sun",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA · Vênus",
+        "arquivo": "broll/015_dia_venus_ano/b05.jpg"
+      }
+    },
+    {
+      "fala": "Por que Vênus gira tão devagar e ao contrário, os cientistas ainda não sabem com certeza. Uma hipótese é um impacto antigo. Outra são as marés do Sol sobre a atmosfera densa.",
+      "enfase": [
+        "não sabem com certeza",
+        "hipótese"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "A CAUSA",
+        "fundo": "mapa_borrado",
+        "sub": "EM ESTUDO"
+      },
+      "titulo": "AINDA EM ESTUDO"
+    },
+    {
+      "fala": "Então, um dia em Vênus é mais longo que o ano? Para as estrelas, sim, por pouco. Para o Sol, não. Qual dos dois você acha mais estranho? Conta nos comentários.",
+      "enfase": [
+        "por pouco",
+        "mais estranho"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "QUAL DOS DOIS?",
+        "fundo": "mapa_borrado",
+        "sub": "NOS COMENTÁRIOS"
+      },
+      "titulo": "QUAL DOS DOIS?"
+    }
+  ]
+}

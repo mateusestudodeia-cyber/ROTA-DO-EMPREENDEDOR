@@ -425,6 +425,32 @@ EPS['014_mais_alto_manha'] = {
     ],
 }
 
+EPS['015_dia_venus_ano'] = {
+    'slug': '015_dia_venus_ano', 'titulo_youtube': 'Um dia em Vênus é mais longo que o ano dele?',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'leve_lenta',
+    'fontes': ['Órbita de Vênus: cerca de 224,7 dias terrestres; rotação sideral (em relação às estrelas): cerca de 243 dias, retrógrada (NASA, Venus Fact Sheet, valores 224,701 e 243,02; NASA Science arredonda para 225 e 243). Ressalva: não abri a página original da NASA nesta sessão; os valores foram conferidos em três resumos que citam o fact sheet',
+               'Dia solar (nascer a nascer) de Vênus: 116,75 dias terrestres; o Sol nasceria no oeste para quem estivesse na superfície (mesma fonte: NASA Venus Fact Sheet, length of day 116,75; citado em resumos da NASA Science e em sites secundários). Ressalva: as nuvens impedem a observação do Sol na superfície',
+               'Causa da rotação lenta e retrógrada: não está resolvida; hipóteses citadas em fontes de divulgação (impacto gigante antigo, marés solares sobre a atmosfera densa). Dito como hipótese, sem nome de autor'],
+    'beats': [
+        beat('Em Vênus, um dia dura mais que um ano. Parece erro. Não é: depende de qual dia você está contando.',
+             emo('thinking_face', 'DIA > ANO', 'EM VÊNUS?'), enfase=['mais que um ano', 'depende'], sfx='impact', titulo='DIA MAIOR QUE ANO', broll={'fonte': 'nasa', 'q': 'Venus planet', 'tipo': 'photo', 'pick': 14, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · Vênus'}),
+        beat('Vamos por partes. A Terra gira em vinte e quatro horas e dá a volta no Sol em trezentos e sessenta e cinco dias. Vênus é diferente em tudo isso.',
+             emo('globe_showing_americas', 'TERRA', 'VINTE E QUATRO HORAS'), enfase=['vinte e quatro horas', 'diferente'], sfx='whoosh', titulo='DUAS MEDIDAS'),
+        beat('Medido pelas estrelas, o giro de Vênus leva cerca de duzentos e quarenta e três dias terrestres. A volta de Vênus em torno do Sol leva cerca de duzentos e vinte e cinco. Então, por essa conta, a rotação é mais longa que o ano.',
+             emo('straight_ruler', '243 DIAS', 'DE GIRO'), enfase=['duzentos e quarenta e três', 'mais longa que o ano'], sfx='tick', titulo='243 DIAS', broll={'fonte': 'nasa', 'q': 'Venus Magellan radar surface', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · Vênus'}),
+        beat('Vênus também gira ao contrário da maioria dos planetas. Se as nuvens deixassem, quem estivesse na superfície veria o Sol nascer no oeste e se pôr no leste.',
+             emo('fire', 'GIRO AO CONTRÁRIO', 'OESTE PARA LESTE'), enfase=['contrário', 'oeste'], sfx='subida_tensao', titulo='SOL A OESTE', broll={'fonte': 'nasa', 'q': 'Venus planet', 'tipo': 'photo', 'pick': 15, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · Vênus'}),
+        beat('Mas a luz do Sol segue outro relógio: o intervalo entre um nascer do Sol e o seguinte. Em Vênus, ele dura cerca de cento e dezessete dias terrestres.',
+             emo('abacus', '117 DIAS', 'ENTRE NASCERES'), enfase=['outro relógio', 'cento e dezessete'], sfx='tick', titulo='OUTRO RELÓGIO'),
+        beat('Por que a conta muda tanto? Vênus gira no sentido contrário ao da órbita, e os dois movimentos se somam na passagem do Sol. Resultado: um ano de Vênus tem quase dois nascimentos do Sol.',
+             emo('exploding_head', 'QUASE 2', 'NASCERES POR ANO'), enfase=['se somam', 'quase dois'], sfx='pop', titulo='SE SOMAM', broll={'fonte': 'nasa', 'q': 'Venus orbit Sun', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · Vênus'}),
+        beat('Por que Vênus gira tão devagar e ao contrário, os cientistas ainda não sabem com certeza. Uma hipótese é um impacto antigo. Outra são as marés do Sol sobre a atmosfera densa.',
+             emo('thinking_face', 'A CAUSA', 'EM ESTUDO'), enfase=['não sabem com certeza', 'hipótese'], sfx='subida_tensao', titulo='AINDA EM ESTUDO'),
+        beat('Então, um dia em Vênus é mais longo que o ano? Para as estrelas, sim, por pouco. Para o Sol, não. Qual dos dois você acha mais estranho? Conta nos comentários.',
+             emo('sparkles', 'QUAL DOS DOIS?', 'NOS COMENTÁRIOS'), enfase=['por pouco', 'mais estranho'], sfx='pop', titulo='QUAL DOS DOIS?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

@@ -21,7 +21,7 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 
 15. Por que você é mais alto de manhã? E quanto um astronauta cresce no espaço? (feito: ep 014, 21/12 18h; disco intervertebral perde água de dia; NASA: até 3 0a estatura em microgravidade, causa ainda debatida)
 
-16. Um dia em Vênus é mais longo que o ano de Vênus? (em produção: ep 015, slot 09h; rotação 243 dias, órbita 224,7; dia solar 116,75; o Sol nasce a oeste)
+16. Um dia em Vênus é mais longo que o ano de Vênus? (feito: ep 015, 22/12 09h; rotação 243 dias, órbita 224,7; dia solar 116,75; o Sol nasce a oeste)
 17. A Antártida é um deserto? (a seguir; fatos a verificar: área, precipitação, gelo)
 18. A Terra é achatada: o diâmetro do equador é maior que o dos polos (a seguir; NASA fact sheet, verificar valores)
 19. A Lua se afasta da Terra alguns centímetros por ano (a seguir; medição a laser, verificar)
