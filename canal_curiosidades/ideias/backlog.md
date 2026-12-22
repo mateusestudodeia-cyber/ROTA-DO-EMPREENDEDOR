@@ -25,5 +25,5 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 17. A Antártida é um deserto? (feito: ep 016, 22/12 12h; fatos a verificar: área, precipitação, gelo)
 18. A Terra é achatada: o diâmetro do equador é maior que o dos polos (a seguir; NASA fact sheet, verificar valores)
 19. A Lua se afasta da Terra alguns centímetros por ano (feito: ep 017, 22/12 15h; NASA/JPL 3,8 cm/ano por laser)
-20. Mercúrio tem gelo em crateras que nunca veem o Sol (a seguir; MESSENGER, verificar)
+20. Mercúrio tem gelo em crateras que nunca veem o Sol (em produção: ep 018, 22/12 18h; MESSENGER)
 21. Um bebê tem mais ossos do que um adulto (a seguir; verificar número e fusão)
