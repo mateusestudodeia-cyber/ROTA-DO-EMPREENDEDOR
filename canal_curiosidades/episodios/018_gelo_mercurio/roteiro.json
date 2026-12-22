@@ -1,0 +1,225 @@
+{
+  "slug": "018_gelo_mercurio",
+  "titulo_youtube": "O planeta mais perto do Sol tem gelo",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "tensa",
+  "fontes": [
+    "Mercúrio: dia até 430 °C, noite até -180 °C, sem atmosfera para reter calor (NASA Science, \"Mercury: Facts\", consultada em 22/12/2026 via Tavily)",
+    "Eixo quase em pé (cerca de 2 graus) e gelo possível só em sombra permanente nos polos (NASA Science, \"Mercury: Facts\", 22/12/2026)",
+    "Radar em 1991 viu manchas brilhantes nos polos; a MESSENGER mostrou que ficam em sombra permanente (NASA, litografia de Mercúrio; comunicado MESSENGER de 29/11/2012, NSSDC)",
+    "Evidência de gelo de água; na maior parte dos depósitos fica sob camada escura de 10 a 20 cm; cientistas sugerem origem em cometas e asteroides (comunicado MESSENGER, NSSDC, 29/11/2012; uma só cadeia de fonte: equipe MESSENGER/NASA)"
+  ],
+  "beats": [
+    {
+      "fala": "Mercúrio é o planeta mais perto do Sol. E tem gelo. Parece erro, mas não é.",
+      "enfase": [
+        "mais perto do Sol",
+        "tem gelo"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "cold_face",
+        "texto": "GELO?",
+        "fundo": "mapa_borrado",
+        "sub": "AO LADO DO SOL"
+      },
+      "titulo": "GELO AQUI?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Mercury globe",
+        "tipo": "photo",
+        "pick": 3,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA · Mercúrio",
+        "arquivo": "broll/018_gelo_mercurio/b00.jpg"
+      }
+    },
+    {
+      "fala": "De dia, o chão de Mercúrio pode chegar a quatrocentos e trinta graus. Como o gelo sobrevive ali?",
+      "enfase": [
+        "quatrocentos e trinta graus",
+        "sobrevive"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "430 GRAUS",
+        "fundo": "mapa_borrado",
+        "sub": "E GELO?"
+      },
+      "titulo": "430 GRAUS"
+    },
+    {
+      "fala": "A primeira pista é a falta de ar. Mercúrio quase não tem atmosfera para guardar ou espalhar o calor. Por isso, à noite, o chão pode cair para cento e oitenta graus negativos.",
+      "enfase": [
+        "falta de ar",
+        "negativos"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "new_moon",
+        "texto": "-180 GRAUS",
+        "fundo": "mapa_borrado",
+        "sub": "DE NOITE"
+      },
+      "titulo": "SEM AR"
+    },
+    {
+      "fala": "Mas a noite acaba, e o Sol volta. A segunda pista é o eixo. Mercúrio gira quase em pé, inclinado só uns dois graus.",
+      "enfase": [
+        "o eixo",
+        "dois graus"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "2 GRAUS",
+        "fundo": "mapa_borrado",
+        "sub": "QUASE EM PÉ"
+      },
+      "titulo": "QUASE EM PÉ"
+    },
+    {
+      "fala": "Então, perto dos polos, o Sol fica sempre rasteiro, na altura do horizonte. No fundo de algumas crateras, a luz do Sol nunca bate direto.",
+      "enfase": [
+        "rasteiro",
+        "nunca bate"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "crescent_moon",
+        "texto": "NUNCA BATE",
+        "fundo": "mapa_borrado",
+        "sub": "O SOL"
+      },
+      "titulo": "SOMBRA ETERNA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Mercury permanently shadowed polar craters",
+        "tipo": "photo",
+        "pick": 1,
+        "de": 0.0,
+        "ate": 0.7,
+        "credito": "NASA · polo de Mercúrio",
+        "arquivo": "broll/018_gelo_mercurio/b04.jpg"
+      }
+    },
+    {
+      "fala": "Em mil novecentos e noventa e um, radares na Terra viram manchas muito brilhantes nos polos de Mercúrio. Elas refletiam como gelo.",
+      "enfase": [
+        "manchas muito brilhantes",
+        "como gelo"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "satellite",
+        "texto": "RADAR",
+        "fundo": "mapa_borrado",
+        "sub": "1991"
+      },
+      "titulo": "O RADAR VIU",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Mercury north pole radar ice",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.7,
+        "credito": "NASA · radar e MESSENGER",
+        "arquivo": "broll/018_gelo_mercurio/b05.jpg"
+      }
+    },
+    {
+      "fala": "Parecer gelo não basta. Então veio a sonda Messenger, da NASA, que entrou em órbita de Mercúrio. Ela mostrou que as manchas do norte ficam justamente na sombra.",
+      "enfase": [
+        "não basta",
+        "na sombra"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "rocket",
+        "texto": "MESSENGER",
+        "fundo": "mapa_borrado",
+        "sub": "EM ÓRBITA"
+      },
+      "titulo": "A SONDA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "MESSENGER spacecraft Mercury",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA · ilustração da sonda",
+        "arquivo": "broll/018_gelo_mercurio/b06.jpg"
+      }
+    },
+    {
+      "fala": "Outras medições apontaram para água congelada. E veio uma surpresa: na maior parte desses lugares, o gelo está escondido embaixo de uma camada escura.",
+      "enfase": [
+        "água congelada",
+        "camada escura"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "ESCONDIDO",
+        "fundo": "mapa_borrado",
+        "sub": "SOB O ESCURO"
+      },
+      "titulo": "ESCONDIDO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Mercury crater",
+        "tipo": "photo",
+        "pick": 10,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA · cratera de Mercúrio",
+        "arquivo": "broll/018_gelo_mercurio/b07.jpg"
+      }
+    },
+    {
+      "fala": "De onde veio essa água? Os cientistas sugerem que cometas e asteroides podem ter trazido. Isso ainda é uma explicação provável, não uma certeza.",
+      "enfase": [
+        "cometas e asteroides",
+        "não uma certeza"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "comet",
+        "texto": "DE ONDE?",
+        "fundo": "mapa_borrado",
+        "sub": "COMETAS?"
+      },
+      "titulo": "DE ONDE VEIO?"
+    },
+    {
+      "fala": "Então o planeta vizinho do Sol guarda gelo porque não tem ar para levar calor até o fundo de crateras que o Sol nunca ilumina. Você esperava gelo em Mercúrio? Conta nos comentários.",
+      "enfase": [
+        "guarda gelo",
+        "comentários"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "ESPERAVA?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTE"
+      },
+      "titulo": "QUEM DIRIA?"
+    }
+  ]
+}

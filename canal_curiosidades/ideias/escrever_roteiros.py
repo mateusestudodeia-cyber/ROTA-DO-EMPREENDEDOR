@@ -512,6 +512,37 @@ EPS['017_lua_se_afasta'] = {
     ],
 }
 
+EPS['018_gelo_mercurio'] = {
+    'slug': '018_gelo_mercurio', 'titulo_youtube': 'O planeta mais perto do Sol tem gelo',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'tensa',
+    'fontes': ['Mercúrio: dia até 430 °C, noite até -180 °C, sem atmosfera para reter calor (NASA Science, "Mercury: Facts", consultada em 22/12/2026 via Tavily)',
+               'Eixo quase em pé (cerca de 2 graus) e gelo possível só em sombra permanente nos polos (NASA Science, "Mercury: Facts", 22/12/2026)',
+               'Radar em 1991 viu manchas brilhantes nos polos; a MESSENGER mostrou que ficam em sombra permanente (NASA, litografia de Mercúrio; comunicado MESSENGER de 29/11/2012, NSSDC)',
+               'Evidência de gelo de água; na maior parte dos depósitos fica sob camada escura de 10 a 20 cm; cientistas sugerem origem em cometas e asteroides (comunicado MESSENGER, NSSDC, 29/11/2012; uma só cadeia de fonte: equipe MESSENGER/NASA)'],
+    'beats': [
+        beat('Mercúrio é o planeta mais perto do Sol. E tem gelo. Parece erro, mas não é.',
+             emo('cold_face', 'GELO?', 'AO LADO DO SOL'), enfase=['mais perto do Sol', 'tem gelo'], sfx='impact', titulo='GELO AQUI?', broll={'fonte': 'nasa', 'q': 'Mercury globe', 'tipo': 'photo', 'pick': 3, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA · Mercúrio'}),
+        beat('De dia, o chão de Mercúrio pode chegar a quatrocentos e trinta graus. Como o gelo sobrevive ali?',
+             emo('thinking_face', '430 GRAUS', 'E GELO?'), enfase=['quatrocentos e trinta graus', 'sobrevive'], sfx='subida_tensao', titulo='430 GRAUS'),
+        beat('A primeira pista é a falta de ar. Mercúrio quase não tem atmosfera para guardar ou espalhar o calor. Por isso, à noite, o chão pode cair para cento e oitenta graus negativos.',
+             emo('new_moon', '-180 GRAUS', 'DE NOITE'), enfase=['falta de ar', 'negativos'], sfx='whoosh', titulo='SEM AR'),
+        beat('Mas a noite acaba, e o Sol volta. A segunda pista é o eixo. Mercúrio gira quase em pé, inclinado só uns dois graus.',
+             emo('straight_ruler', '2 GRAUS', 'QUASE EM PÉ'), enfase=['o eixo', 'dois graus'], sfx='tick', titulo='QUASE EM PÉ'),
+        beat('Então, perto dos polos, o Sol fica sempre rasteiro, na altura do horizonte. No fundo de algumas crateras, a luz do Sol nunca bate direto.',
+             emo('crescent_moon', 'NUNCA BATE', 'O SOL'), enfase=['rasteiro', 'nunca bate'], sfx='subida_tensao', titulo='SOMBRA ETERNA', broll={'fonte': 'nasa', 'q': 'Mercury permanently shadowed polar craters', 'tipo': 'photo', 'pick': 1, 'de': 0.0, 'ate': 0.7, 'credito': 'NASA · polo de Mercúrio'}),
+        beat('Em mil novecentos e noventa e um, radares na Terra viram manchas muito brilhantes nos polos de Mercúrio. Elas refletiam como gelo.',
+             emo('satellite', 'RADAR', '1991'), enfase=['manchas muito brilhantes', 'como gelo'], sfx='tick', titulo='O RADAR VIU', broll={'fonte': 'nasa', 'q': 'Mercury north pole radar ice', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.7, 'credito': 'NASA · radar e MESSENGER'}),
+        beat('Parecer gelo não basta. Então veio a sonda Messenger, da NASA, que entrou em órbita de Mercúrio. Ela mostrou que as manchas do norte ficam justamente na sombra.',
+             emo('rocket', 'MESSENGER', 'EM ÓRBITA'), enfase=['não basta', 'na sombra'], sfx='whoosh', titulo='A SONDA', broll={'fonte': 'nasa', 'q': 'MESSENGER spacecraft Mercury', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · ilustração da sonda'}),
+        beat('Outras medições apontaram para água congelada. E veio uma surpresa: na maior parte desses lugares, o gelo está escondido embaixo de uma camada escura.',
+             emo('exploding_head', 'ESCONDIDO', 'SOB O ESCURO'), enfase=['água congelada', 'camada escura'], sfx='impact', titulo='ESCONDIDO', broll={'fonte': 'nasa', 'q': 'Mercury crater', 'tipo': 'photo', 'pick': 10, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · cratera de Mercúrio'}),
+        beat('De onde veio essa água? Os cientistas sugerem que cometas e asteroides podem ter trazido. Isso ainda é uma explicação provável, não uma certeza.',
+             emo('comet', 'DE ONDE?', 'COMETAS?'), enfase=['cometas e asteroides', 'não uma certeza'], sfx='pop', titulo='DE ONDE VEIO?'),
+        beat('Então o planeta vizinho do Sol guarda gelo porque não tem ar para levar calor até o fundo de crateras que o Sol nunca ilumina. Você esperava gelo em Mercúrio? Conta nos comentários.',
+             emo('sparkles', 'ESPERAVA?', 'COMENTE'), enfase=['guarda gelo', 'comentários'], sfx='pop', titulo='QUEM DIRIA?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
