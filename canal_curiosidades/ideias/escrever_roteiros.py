@@ -543,6 +543,38 @@ EPS['018_gelo_mercurio'] = {
     ],
 }
 
+EPS['019_chimborazo'] = {
+    'slug': '019_chimborazo', 'titulo_youtube': 'O Everest não é o ponto mais longe do centro da Terra',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'misterio',
+    'fontes': ['Cume do Chimborazo mais de 2.072 m além do cume do Everest em relação ao centro da Terra; Everest 8.848 m e Chimborazo 6.268 m acima do mar; 1 grau ao sul do equador (NOAA National Ocean Service, "What is the highest point on Earth as measured from Earth\'s center?", consultada em 23/12/2026 via Tavily)',
+               'Raio equatorial 6.378,137 km e raio polar 6.356,752 km: cerca de 21 km de diferença (NASA/JPL, valores vistos em JPL Horizons e em compilação que cita o NASA Earth Fact Sheet, 23/12/2026)',
+               'Causa do achatamento: rotação da Terra (NOAA, mesma página)',
+               'Limite: distâncias ao centro dependem de medição geodésica; a diferença é dita como "cerca de dois quilômetros"'],
+    'beats': [
+        beat('O topo do Everest não é o ponto mais distante do centro da Terra. Um vulcão bem mais baixo ganha dele.',
+             emo('snow-capped_mountain', 'NÃO É ELE', 'O EVEREST?'), enfase=['não é o ponto', 'ganha dele'], sfx='impact', titulo='NÃO É O EVEREST', broll={'fonte': 'nasa', 'q': 'Himalayas Everest', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA · Himalaia'}),
+        beat('O nome dele é Chimborazo, e fica no Equador. O cume está cerca de dois quilômetros mais longe do centro do planeta que o do Everest. Como pode?',
+             mapa('Ecuador', '#ff9f1c', [{'lon': -78.8, 'lat': -4, 'zoom': 2.0}, {'lon': -78.8, 'lat': -1.5, 'zoom': 3.6}],
+                  rotulos=[{'txt': 'CHIMBORAZO', 'lon': -78.8, 'lat': -1.47, 'cor': '#ff9f1c', 'de': 0.2}]), enfase=['Chimborazo', 'dois quilômetros', 'Como pode'], sfx='whoosh', titulo='O VULCÃO'),
+        beat('Primeiro, a régua comum. A altura de uma montanha é medida a partir do nível do mar. Assim, o Everest tem quase nove mil metros, e o Chimborazo, pouco mais de seis mil.',
+             emo('straight_ruler', '9 MIL X 6', 'DO MAR'), enfase=['nível do mar', 'nove mil', 'seis mil'], sfx='tick', titulo='RÉGUA DO MAR'),
+        beat('Nessa régua, o Everest vence de longe. Mas existe outra: medir a distância do cume até o centro da Terra.',
+             emo('compass', 'OUTRA RÉGUA', 'DO CENTRO'), enfase=['vence de longe', 'centro da Terra'], sfx='subida_tensao', titulo='OUTRA RÉGUA'),
+        beat('E aqui entra a pista principal. A Terra não é uma esfera perfeita. Ela é um pouco achatada nos polos e mais larga na linha do equador.',
+             emo('globe_showing_americas', 'ACHATADA', 'NOS POLOS'), enfase=['não é uma esfera perfeita', 'mais larga'], sfx='impact', titulo='NÃO É ESFERA', broll={'fonte': 'nasa', 'q': 'Blue Marble Earth', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.55, 'credito': 'NASA · Terra'}),
+        beat('Do centro até o equador são uns vinte e um quilômetros a mais do que do centro até os polos.',
+             emo('straight_ruler', '21 KM', 'A MAIS'), enfase=['vinte e um quilômetros'], sfx='tick', titulo='21 KM A MAIS'),
+        beat('Por quê? Porque a Terra gira. O giro empurra um pouco o planeta para fora, principalmente no equador. Os cientistas chamam isso de abaulamento equatorial.',
+             emo('cyclone', 'O GIRO', 'EMPURRA'), enfase=['a Terra gira', 'para fora'], sfx='whoosh', titulo='A TERRA GIRA'),
+        beat('O Chimborazo fica a só um grau do equador, bem na parte mais larga. O Everest fica muito mais ao norte, onde o planeta já é mais estreito.',
+             emo('world_map', '1 GRAU', 'DO EQUADOR'), enfase=['um grau', 'parte mais larga', 'mais estreito'], sfx='tick', titulo='NO LUGAR CERTO'),
+        beat('É como subir num banquinho. A pessoa mais baixa pode terminar com a cabeça mais alta, porque começou mais em cima.',
+             emo('thinking_face', 'BANQUINHO', 'COMEÇA ACIMA'), enfase=['banquinho', 'começou mais em cima'], sfx='pop', titulo='O BANQUINHO'),
+        beat('Então os dois recordes valem. O Everest é o mais alto acima do mar. O Chimborazo tem o cume mais longe do centro da Terra. Qual dos dois você chamaria de o mais alto? Responde nos comentários.',
+             emo('trophy', 'QUAL VENCE?', 'COMENTE'), enfase=['dois recordes', 'comentários'], sfx='pop', titulo='E AGORA?', broll={'fonte': 'nasa', 'q': 'Earth limb from space station', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · Terra'}),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

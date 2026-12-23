@@ -23,7 +23,7 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 
 16. Um dia em Vênus é mais longo que o ano de Vênus? (feito: ep 015, 22/12 09h; rotação 243 dias, órbita 224,7; dia solar 116,75; o Sol nasce a oeste)
 17. A Antártida é um deserto? (feito: ep 016, 22/12 12h; fatos a verificar: área, precipitação, gelo)
-18. A Terra é achatada: o cume mais longe do centro não é o Everest, é o Chimborazo (em produção: ep 019, 23/12 09h)
+18. A Terra é achatada: o cume mais longe do centro não é o Everest, é o Chimborazo (feito: ep 019, 23/12 09h; NOAA: mais de 2.072 m além do Everest)
 19. A Lua se afasta da Terra alguns centímetros por ano (feito: ep 017, 22/12 15h; NASA/JPL 3,8 cm/ano por laser)
 20. Mercúrio tem gelo em crateras que nunca veem o Sol (feito: ep 018, 22/12 18h; NASA/MESSENGER)
 21. Um bebê tem mais ossos do que um adulto (a seguir; verificar número e fusão)
