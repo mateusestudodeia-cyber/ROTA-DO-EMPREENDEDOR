@@ -1,0 +1,112 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-23T19:56:32",
+    "role": "photo",
+    "title": "The Greatest Saturn Portrait ...Yet",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA06193",
+    "file_url": "https://images-assets.nasa.gov/image/PIA06193/PIA06193~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2005-02-24T18:22:03Z",
+      "secondary_creator": "NASA/JPL/Space Science Institute"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 4,
+    "id": "b04",
+    "arquivo": "b04.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-23T19:56:33",
+    "role": "photo",
+    "title": "A Farewell to Saturn",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA17218",
+    "file_url": "https://images-assets.nasa.gov/image/PIA17218/PIA17218~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2017-11-21T00:00:00Z",
+      "secondary_creator": "NASA/JPL-Caltech/Space Science Institute"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 5,
+    "id": "b05",
+    "arquivo": "b05.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-23T19:56:35",
+    "role": "photo",
+    "title": "Saturn in Color",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA05389",
+    "file_url": "https://images-assets.nasa.gov/image/PIA05389/PIA05389~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2004-04-29T12:58:00Z",
+      "secondary_creator": "NASA/JPL/Space Science Institute"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 6,
+    "id": "b06",
+    "arquivo": "b06.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-23T19:56:37",
+    "role": "photo",
+    "title": "Cassini Jupiter Portrait",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA04866",
+    "file_url": "https://images-assets.nasa.gov/image/PIA04866/PIA04866~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2003-11-13T18:43:42Z",
+      "secondary_creator": "NASA/JPL/Space Science Institute"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 8,
+    "id": "b08",
+    "arquivo": "b08.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-23T19:56:38",
+    "role": "photo",
+    "title": "Fluid Fantasy",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA20503",
+    "file_url": "https://images-assets.nasa.gov/image/PIA20503/PIA20503~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2016-10-24T14:19:23Z",
+      "secondary_creator": "NASA/JPL-Caltech/Space Science Institute"
+    },
+    "modifications": "sem alteração"
+  }
+]

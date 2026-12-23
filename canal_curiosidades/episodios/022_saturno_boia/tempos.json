@@ -1,0 +1,1667 @@
+{
+ "duracao": 86.702,
+ "beats": [
+  {
+   "ini": 0.0,
+   "fim": 6.353,
+   "casadas": 20
+  },
+  {
+   "ini": 6.453,
+   "fim": 16.704,
+   "casadas": 28
+  },
+  {
+   "ini": 16.804,
+   "fim": 25.904,
+   "casadas": 23
+  },
+  {
+   "ini": 26.004,
+   "fim": 35.366,
+   "casadas": 26
+  },
+  {
+   "ini": 35.466,
+   "fim": 41.745,
+   "casadas": 21
+  },
+  {
+   "ini": 41.845,
+   "fim": 49.46,
+   "casadas": 20
+  },
+  {
+   "ini": 49.56,
+   "fim": 58.324,
+   "casadas": 20
+  },
+  {
+   "ini": 58.424,
+   "fim": 65.819,
+   "casadas": 23
+  },
+  {
+   "ini": 65.919,
+   "fim": 76.518,
+   "casadas": 29
+  },
+  {
+   "ini": 76.618,
+   "fim": 86.602,
+   "casadas": 20
+  }
+ ],
+ "palavras": [
+  {
+   "w": "Saturno",
+   "ini": 0.0,
+   "fim": 0.667,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "pesa",
+   "ini": 0.667,
+   "fim": 1.062,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "quase",
+   "ini": 1.062,
+   "fim": 1.32,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "cem",
+   "ini": 1.32,
+   "fim": 1.702,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "vezes",
+   "ini": 1.702,
+   "fim": 2.028,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "mais",
+   "ini": 2.028,
+   "fim": 2.369,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "que",
+   "ini": 2.369,
+   "fim": 2.614,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "a",
+   "ini": 2.614,
+   "fim": 2.668,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "Terra.",
+   "ini": 2.668,
+   "fim": 2.995,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "Mesmo",
+   "ini": 3.526,
+   "fim": 3.961,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "assim,",
+   "ini": 3.961,
+   "fim": 4.247,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "há",
+   "ini": 4.601,
+   "fim": 4.669,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "uma",
+   "ini": 4.669,
+   "fim": 4.792,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "conta",
+   "ini": 4.792,
+   "fim": 5.214,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "em",
+   "ini": 5.214,
+   "fim": 5.322,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "que",
+   "ini": 5.322,
+   "fim": 5.472,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "ele",
+   "ini": 5.472,
+   "fim": 5.568,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "boia",
+   "ini": 5.568,
+   "fim": 5.867,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "na",
+   "ini": 5.867,
+   "fim": 5.962,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "água.",
+   "ini": 5.962,
+   "fim": 6.303,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "A",
+   "ini": 6.453,
+   "fim": 6.627,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "agência",
+   "ini": 6.627,
+   "fim": 6.989,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "espacial",
+   "ini": 6.989,
+   "fim": 7.498,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "americana",
+   "ini": 7.498,
+   "fim": 8.088,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "diz",
+   "ini": 8.088,
+   "fim": 8.356,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "que",
+   "ini": 8.356,
+   "fim": 8.49,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "Saturno,",
+   "ini": 8.49,
+   "fim": 9.415,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "o",
+   "ini": 9.482,
+   "fim": 9.589,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "único",
+   "ini": 9.589,
+   "fim": 9.817,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "planeta",
+   "ini": 9.817,
+   "fim": 10.193,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "com",
+   "ini": 10.193,
+   "fim": 10.474,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "densidade",
+   "ini": 10.474,
+   "fim": 11.171,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "média",
+   "ini": 11.171,
+   "fim": 11.439,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "menor",
+   "ini": 11.439,
+   "fim": 11.815,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "que",
+   "ini": 11.815,
+   "fim": 12.043,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "a",
+   "ini": 12.043,
+   "fim": 12.11,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "da",
+   "ini": 12.11,
+   "fim": 12.204,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "água,",
+   "ini": 12.204,
+   "fim": 12.525,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "poderia",
+   "ini": 12.874,
+   "fim": 13.196,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "flutuar",
+   "ini": 13.196,
+   "fim": 13.772,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "numa",
+   "ini": 13.772,
+   "fim": 13.946,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "banheira,",
+   "ini": 13.946,
+   "fim": 14.603,
+   "beat": 1,
+   "enfase": true
+  },
+  {
+   "w": "se",
+   "ini": 14.844,
+   "fim": 14.925,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "existisse",
+   "ini": 14.925,
+   "fim": 15.327,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "uma",
+   "ini": 15.327,
+   "fim": 15.474,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "banheira",
+   "ini": 15.474,
+   "fim": 15.783,
+   "beat": 1,
+   "enfase": true
+  },
+  {
+   "w": "desse",
+   "ini": 15.783,
+   "fim": 16.064,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "tamanho.",
+   "ini": 16.064,
+   "fim": 16.654,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "Como",
+   "ini": 16.804,
+   "fim": 17.01,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "algo",
+   "ini": 17.01,
+   "fim": 17.27,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "tão",
+   "ini": 17.27,
+   "fim": 17.53,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "pesado",
+   "ini": 17.53,
+   "fim": 17.927,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "poderia",
+   "ini": 17.927,
+   "fim": 18.255,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "boiar?",
+   "ini": 18.255,
+   "fim": 18.652,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "Porque",
+   "ini": 19.228,
+   "fim": 19.474,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "boiar",
+   "ini": 19.474,
+   "fim": 19.816,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "não",
+   "ini": 19.816,
+   "fim": 19.981,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "depende",
+   "ini": 19.981,
+   "fim": 20.309,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "só",
+   "ini": 20.309,
+   "fim": 20.569,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "do",
+   "ini": 20.569,
+   "fim": 20.72,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "peso.",
+   "ini": 20.72,
+   "fim": 21.09,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "Depende",
+   "ini": 21.651,
+   "fim": 22.116,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "do",
+   "ini": 22.116,
+   "fim": 22.308,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "peso",
+   "ini": 22.308,
+   "fim": 22.637,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "dividido",
+   "ini": 22.637,
+   "fim": 23.184,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "pelo",
+   "ini": 23.184,
+   "fim": 23.39,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "tamanho.",
+   "ini": 23.39,
+   "fim": 23.965,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "Isso",
+   "ini": 24.485,
+   "fim": 24.731,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "se",
+   "ini": 24.731,
+   "fim": 24.964,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "chama",
+   "ini": 24.964,
+   "fim": 25.211,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "densidade.",
+   "ini": 25.211,
+   "fim": 25.854,
+   "beat": 2,
+   "enfase": true
+  },
+  {
+   "w": "A",
+   "ini": 26.004,
+   "fim": 26.139,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "água",
+   "ini": 26.139,
+   "fim": 26.287,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "tem",
+   "ini": 26.287,
+   "fim": 26.503,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "densidade",
+   "ini": 26.503,
+   "fim": 27.03,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "um.",
+   "ini": 27.03,
+   "fim": 27.327,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "Saturno,",
+   "ini": 28.109,
+   "fim": 28.676,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "na",
+   "ini": 28.798,
+   "fim": 28.906,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "média,",
+   "ini": 28.906,
+   "fim": 29.284,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "tem",
+   "ini": 29.581,
+   "fim": 29.688,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "menos",
+   "ini": 29.688,
+   "fim": 29.931,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 29.931,
+   "fim": 30.107,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "sete",
+   "ini": 30.107,
+   "fim": 30.485,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "décimos.",
+   "ini": 30.485,
+   "fim": 30.971,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "Um",
+   "ini": 31.645,
+   "fim": 31.794,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "pedaço",
+   "ini": 31.794,
+   "fim": 32.212,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "médio",
+   "ini": 32.212,
+   "fim": 32.55,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 32.55,
+   "fim": 32.617,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "Saturno",
+   "ini": 32.617,
+   "fim": 33.211,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "pesa",
+   "ini": 33.211,
+   "fim": 33.494,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "menos",
+   "ini": 33.494,
+   "fim": 33.764,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "que",
+   "ini": 33.764,
+   "fim": 33.98,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "a",
+   "ini": 33.98,
+   "fim": 34.048,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "mesma",
+   "ini": 34.048,
+   "fim": 34.291,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "quantidade",
+   "ini": 34.291,
+   "fim": 34.696,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 34.696,
+   "fim": 35.033,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "água.",
+   "ini": 35.033,
+   "fim": 35.316,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "E",
+   "ini": 35.466,
+   "fim": 35.563,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "cabem",
+   "ini": 35.563,
+   "fim": 35.962,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "cerca",
+   "ini": 35.962,
+   "fim": 36.183,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 36.183,
+   "fim": 36.431,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "setecentas",
+   "ini": 36.431,
+   "fim": 37.285,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "e",
+   "ini": 37.285,
+   "fim": 37.396,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "sessenta",
+   "ini": 37.396,
+   "fim": 37.906,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "Terras",
+   "ini": 37.906,
+   "fim": 38.347,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "dentro",
+   "ini": 38.347,
+   "fim": 38.54,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 38.54,
+   "fim": 38.76,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "Saturno,",
+   "ini": 38.76,
+   "fim": 39.504,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "mas",
+   "ini": 39.601,
+   "fim": 39.752,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "ele",
+   "ini": 39.752,
+   "fim": 39.959,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "tem",
+   "ini": 39.959,
+   "fim": 40.207,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "a",
+   "ini": 40.207,
+   "fim": 40.276,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "massa",
+   "ini": 40.276,
+   "fim": 40.524,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 40.524,
+   "fim": 40.703,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "só",
+   "ini": 40.703,
+   "fim": 40.882,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "noventa",
+   "ini": 40.882,
+   "fim": 41.392,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "e",
+   "ini": 41.392,
+   "fim": 41.461,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "cinco.",
+   "ini": 41.461,
+   "fim": 41.695,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "O",
+   "ini": 41.845,
+   "fim": 41.969,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "motivo",
+   "ini": 41.969,
+   "fim": 42.201,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "está",
+   "ini": 42.201,
+   "fim": 42.584,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "nos",
+   "ini": 42.584,
+   "fim": 42.762,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "ingredientes.",
+   "ini": 42.762,
+   "fim": 43.72,
+   "beat": 5,
+   "enfase": true
+  },
+  {
+   "w": "Saturno",
+   "ini": 44.39,
+   "fim": 44.91,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "é",
+   "ini": 44.91,
+   "fim": 45.019,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "feito",
+   "ini": 45.019,
+   "fim": 45.238,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "sobretudo",
+   "ini": 45.238,
+   "fim": 45.854,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 45.854,
+   "fim": 46.018,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "hidrogênio",
+   "ini": 46.018,
+   "fim": 46.565,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "e",
+   "ini": 46.565,
+   "fim": 46.825,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "hélio,",
+   "ini": 46.825,
+   "fim": 47.194,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "os",
+   "ini": 47.372,
+   "fim": 47.481,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "dois",
+   "ini": 47.481,
+   "fim": 47.646,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "elementos",
+   "ini": 47.646,
+   "fim": 48.056,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "mais",
+   "ini": 48.056,
+   "fim": 48.453,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "leves",
+   "ini": 48.453,
+   "fim": 48.89,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "que",
+   "ini": 48.89,
+   "fim": 49.068,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "existem.",
+   "ini": 49.068,
+   "fim": 49.41,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "E",
+   "ini": 49.56,
+   "fim": 49.683,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "Júpiter,",
+   "ini": 49.683,
+   "fim": 50.172,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "o",
+   "ini": 50.376,
+   "fim": 50.471,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "maior",
+   "ini": 50.471,
+   "fim": 50.634,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "planeta,",
+   "ini": 50.634,
+   "fim": 51.192,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "também",
+   "ini": 51.436,
+   "fim": 51.708,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "feito",
+   "ini": 51.708,
+   "fim": 52.075,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 52.075,
+   "fim": 52.266,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "gás?",
+   "ini": 52.266,
+   "fim": 52.66,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "Tem",
+   "ini": 53.176,
+   "fim": 53.394,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "densidade",
+   "ini": 53.394,
+   "fim": 54.033,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 54.033,
+   "fim": 54.196,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "um",
+   "ini": 54.196,
+   "fim": 54.305,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "vírgula",
+   "ini": 54.305,
+   "fim": 54.631,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "três.",
+   "ini": 54.631,
+   "fim": 55.12,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "Nessa",
+   "ini": 55.732,
+   "fim": 56.086,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "mesma",
+   "ini": 56.086,
+   "fim": 56.385,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "conta,",
+   "ini": 56.385,
+   "fim": 56.956,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "Júpiter",
+   "ini": 57.187,
+   "fim": 57.663,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "afundaria.",
+   "ini": 57.663,
+   "fim": 58.274,
+   "beat": 6,
+   "enfase": true
+  },
+  {
+   "w": "Mas",
+   "ini": 58.424,
+   "fim": 58.574,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "atenção",
+   "ini": 58.574,
+   "fim": 59.061,
+   "beat": 7,
+   "enfase": true
+  },
+  {
+   "w": "à",
+   "ini": 59.061,
+   "fim": 59.292,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "palavra",
+   "ini": 59.292,
+   "fim": 59.563,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "média.",
+   "ini": 59.563,
+   "fim": 59.996,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "No",
+   "ini": 60.674,
+   "fim": 60.742,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "centro",
+   "ini": 60.742,
+   "fim": 61.148,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 61.148,
+   "fim": 61.338,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "Saturno",
+   "ini": 61.338,
+   "fim": 61.853,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "há",
+   "ini": 61.853,
+   "fim": 61.88,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "um",
+   "ini": 61.88,
+   "fim": 61.961,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "núcleo",
+   "ini": 61.961,
+   "fim": 62.327,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "denso,",
+   "ini": 62.327,
+   "fim": 62.774,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "com",
+   "ini": 62.855,
+   "fim": 63.018,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "metais",
+   "ini": 63.018,
+   "fim": 63.452,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "e",
+   "ini": 63.452,
+   "fim": 63.574,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "rocha,",
+   "ini": 63.574,
+   "fim": 63.994,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "muito",
+   "ini": 64.224,
+   "fim": 64.454,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "mais",
+   "ini": 64.454,
+   "fim": 64.658,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "pesado",
+   "ini": 64.658,
+   "fim": 65.2,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "que",
+   "ini": 65.2,
+   "fim": 65.389,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "a",
+   "ini": 65.389,
+   "fim": 65.511,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "água.",
+   "ini": 65.511,
+   "fim": 65.769,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "E",
+   "ini": 65.919,
+   "fim": 66.04,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "Saturno",
+   "ini": 66.04,
+   "fim": 66.606,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "não",
+   "ini": 66.606,
+   "fim": 66.741,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "tem",
+   "ini": 66.741,
+   "fim": 66.997,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "chão",
+   "ini": 66.997,
+   "fim": 67.307,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "nem",
+   "ini": 67.307,
+   "fim": 67.441,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "casca.",
+   "ini": 67.441,
+   "fim": 67.953,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "O",
+   "ini": 68.492,
+   "fim": 68.573,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "gás",
+   "ini": 68.573,
+   "fim": 68.802,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "vai",
+   "ini": 68.802,
+   "fim": 68.923,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "ficando",
+   "ini": 68.923,
+   "fim": 69.314,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "cada",
+   "ini": 69.314,
+   "fim": 69.503,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "vez",
+   "ini": 69.503,
+   "fim": 69.812,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "mais",
+   "ini": 69.812,
+   "fim": 70.068,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "espesso,",
+   "ini": 70.068,
+   "fim": 70.769,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "até",
+   "ini": 70.958,
+   "fim": 71.281,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "virar",
+   "ini": 71.281,
+   "fim": 71.577,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "líquido.",
+   "ini": 71.577,
+   "fim": 72.009,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "Numa",
+   "ini": 72.574,
+   "fim": 72.817,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "banheira",
+   "ini": 72.817,
+   "fim": 73.194,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 73.194,
+   "fim": 73.302,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "verdade,",
+   "ini": 73.302,
+   "fim": 73.706,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "ele",
+   "ini": 74.178,
+   "fim": 74.326,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "não",
+   "ini": 74.326,
+   "fim": 74.501,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "boiaria",
+   "ini": 74.501,
+   "fim": 74.919,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "inteiro,",
+   "ini": 74.919,
+   "fim": 75.377,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "como",
+   "ini": 75.781,
+   "fim": 75.97,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "uma",
+   "ini": 75.97,
+   "fim": 76.145,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "bola.",
+   "ini": 76.145,
+   "fim": 76.468,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "Então,",
+   "ini": 76.618,
+   "fim": 77.077,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "Saturno",
+   "ini": 77.361,
+   "fim": 77.954,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "boiaria?",
+   "ini": 77.954,
+   "fim": 78.494,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "Na",
+   "ini": 79.102,
+   "fim": 79.169,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "conta",
+   "ini": 79.169,
+   "fim": 79.412,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "da",
+   "ini": 79.412,
+   "fim": 79.574,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "densidade,",
+   "ini": 79.574,
+   "fim": 80.087,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "sim.",
+   "ini": 80.519,
+   "fim": 80.789,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "Na",
+   "ini": 81.383,
+   "fim": 81.545,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "vida",
+   "ini": 81.545,
+   "fim": 81.788,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "real,",
+   "ini": 81.788,
+   "fim": 82.206,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "a",
+   "ini": 82.557,
+   "fim": 82.624,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "banheira",
+   "ini": 82.624,
+   "fim": 82.948,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "é",
+   "ini": 82.948,
+   "fim": 83.056,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "só",
+   "ini": 83.056,
+   "fim": 83.191,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "imaginação.",
+   "ini": 83.191,
+   "fim": 83.812,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "Você",
+   "ini": 84.406,
+   "fim": 84.663,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "já",
+   "ini": 84.663,
+   "fim": 84.879,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "sabia?",
+   "ini": 84.879,
+   "fim": 85.229,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "Comente.",
+   "ini": 85.972,
+   "fim": 86.552,
+   "beat": 9,
+   "enfase": true
+  }
+ ]
+}

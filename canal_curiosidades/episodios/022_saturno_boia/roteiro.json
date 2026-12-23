@@ -1,0 +1,225 @@
+{
+  "slug": "022_saturno_boia",
+  "titulo_youtube": "Saturno boiaria na água? A conta diz uma coisa, o planeta diz outra",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "misterio",
+  "fontes": [
+    "Saturno é o único planeta com densidade média menor que a da água e poderia boiar numa banheira se ela existisse; hidrogênio e hélio; núcleo denso de ferro, níquel e rocha (NASA Science, \"Saturn: Facts\", via busca Tavily em 23/12/2026)",
+    "Densidade média 0,687 g/cm³ contra cerca de 1 da água; massa cerca de 95 Terras; volume cerca de 764 Terras (NASA Saturn Fact Sheet, citada por compilações vistas via Tavily em 23/12/2026)",
+    "Hidrogênio de Saturno engrossa até virar fluido, sem superfície distinta (NASA Science, \"Gas Giant Interiors\", via Tavily em 23/12/2026)"
+  ],
+  "beats": [
+    {
+      "fala": "Saturno pesa quase cem vezes mais que a Terra. Mesmo assim, há uma conta em que ele boia na água.",
+      "enfase": [
+        "cem vezes",
+        "boia na água"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "ringed_planet",
+        "texto": "ELE BOIA?",
+        "fundo": "mapa_borrado",
+        "sub": "SATURNO"
+      },
+      "titulo": "SATURNO BOIA?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Saturn Cassini full planet rings",
+        "tipo": "photo",
+        "pick": 1,
+        "de": 0.0,
+        "ate": 0.85,
+        "credito": "NASA · Saturno pela sonda Cassini",
+        "arquivo": "broll/022_saturno_boia/b00.jpg"
+      }
+    },
+    {
+      "fala": "A agência espacial americana diz que Saturno, o único planeta com densidade média menor que a da água, poderia flutuar numa banheira, se existisse uma banheira desse tamanho.",
+      "enfase": [
+        "banheira",
+        "desse tamanho"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "bathtub",
+        "texto": "NA BANHEIRA",
+        "fundo": "mapa_borrado",
+        "sub": "IMAGINÁRIA"
+      },
+      "titulo": "UMA BANHEIRA"
+    },
+    {
+      "fala": "Como algo tão pesado poderia boiar? Porque boiar não depende só do peso. Depende do peso dividido pelo tamanho. Isso se chama densidade.",
+      "enfase": [
+        "tão pesado",
+        "densidade"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "balance_scale",
+        "texto": "PESO",
+        "fundo": "mapa_borrado",
+        "sub": "E TAMANHO"
+      },
+      "titulo": "PESO E TAMANHO"
+    },
+    {
+      "fala": "A água tem densidade um. Saturno, na média, tem menos de sete décimos. Um pedaço médio de Saturno pesa menos que a mesma quantidade de água.",
+      "enfase": [
+        "sete décimos",
+        "mais leve"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "droplet",
+        "texto": "0,69 X 1",
+        "fundo": "mapa_borrado",
+        "sub": "SATURNO x ÁGUA"
+      },
+      "titulo": "MAIS LEVE"
+    },
+    {
+      "fala": "E cabem cerca de setecentas e sessenta Terras dentro de Saturno, mas ele tem a massa de só noventa e cinco.",
+      "enfase": [
+        "setecentas e sessenta",
+        "noventa e cinco"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "764 TERRAS",
+        "fundo": "mapa_borrado",
+        "sub": "DE VOLUME"
+      },
+      "titulo": "MUITO ESPAÇO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Saturn Cassini full planet rings",
+        "tipo": "photo",
+        "pick": 2,
+        "de": 0.0,
+        "ate": 0.75,
+        "credito": "NASA · Saturno",
+        "arquivo": "broll/022_saturno_boia/b04.jpg"
+      }
+    },
+    {
+      "fala": "O motivo está nos ingredientes. Saturno é feito sobretudo de hidrogênio e hélio, os dois elementos mais leves que existem.",
+      "enfase": [
+        "ingredientes",
+        "mais leves"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "balloon",
+        "texto": "GÁS LEVE",
+        "fundo": "mapa_borrado",
+        "sub": "H E HÉLIO"
+      },
+      "titulo": "DO QUE É FEITO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Saturn atmosphere clouds storm Cassini",
+        "tipo": "photo",
+        "pick": 3,
+        "de": 0.0,
+        "ate": 0.75,
+        "credito": "NASA · nuvens de Saturno",
+        "arquivo": "broll/022_saturno_boia/b05.jpg"
+      }
+    },
+    {
+      "fala": "E Júpiter, o maior planeta, também feito de gás? Tem densidade de um vírgula três. Nessa mesma conta, Júpiter afundaria.",
+      "enfase": [
+        "E Júpiter",
+        "afundaria"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "ringed_planet",
+        "texto": "AFUNDARIA",
+        "fundo": "mapa_borrado",
+        "sub": "JÚPITER 1,33"
+      },
+      "titulo": "E JÚPITER?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Jupiter Cassini portrait",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.75,
+        "credito": "NASA · Júpiter",
+        "arquivo": "broll/022_saturno_boia/b06.jpg"
+      }
+    },
+    {
+      "fala": "Mas atenção à palavra média. No centro de Saturno há um núcleo denso, com metais e rocha, muito mais pesado que a água.",
+      "enfase": [
+        "atenção",
+        "núcleo denso"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "rock",
+        "texto": "NÚCLEO",
+        "fundo": "mapa_borrado",
+        "sub": "PESADO"
+      },
+      "titulo": "E O CENTRO?"
+    },
+    {
+      "fala": "E Saturno não tem chão nem casca. O gás vai ficando cada vez mais espesso, até virar líquido. Numa banheira de verdade, ele não boiaria inteiro, como uma bola.",
+      "enfase": [
+        "não tem chão",
+        "não boiaria inteiro"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "cloud",
+        "texto": "SEM CASCA",
+        "fundo": "mapa_borrado",
+        "sub": "SEM CHÃO"
+      },
+      "titulo": "SEM SUPERFÍCIE",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Saturn atmosphere clouds storm Cassini",
+        "tipo": "photo",
+        "pick": 5,
+        "de": 0.0,
+        "ate": 0.75,
+        "credito": "NASA · nuvens de Saturno",
+        "arquivo": "broll/022_saturno_boia/b08.jpg"
+      }
+    },
+    {
+      "fala": "Então, Saturno boiaria? Na conta da densidade, sim. Na vida real, a banheira é só imaginação. Você já sabia? Comente.",
+      "enfase": [
+        "Saturno boiaria",
+        "só imaginação",
+        "Comente"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "BOIARIA?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTE"
+      },
+      "titulo": "VOCÊ SABIA?"
+    }
+  ]
+}

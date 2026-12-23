@@ -642,6 +642,41 @@ EPS['021_ponto_nemo'] = {
     ],
 }
 
+EPS['022_saturno_boia'] = {
+    'slug': '022_saturno_boia', 'titulo_youtube': 'Saturno boiaria na água? A conta diz uma coisa, o planeta diz outra',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'misterio',
+    'fontes': ['Saturno é o único planeta com densidade média menor que a da água e poderia boiar numa banheira se ela existisse; hidrogênio e hélio; núcleo denso de ferro, níquel e rocha (NASA Science, "Saturn: Facts", via busca Tavily em 23/12/2026)',
+               'Densidade média 0,687 g/cm³ contra cerca de 1 da água; massa cerca de 95 Terras; volume cerca de 764 Terras (NASA Saturn Fact Sheet, citada por compilações vistas via Tavily em 23/12/2026)',
+               'Hidrogênio de Saturno engrossa até virar fluido, sem superfície distinta (NASA Science, "Gas Giant Interiors", via Tavily em 23/12/2026)'],
+    'beats': [
+        beat('Saturno pesa quase cem vezes mais que a Terra. Mesmo assim, há uma conta em que ele boia na água.',
+             emo('ringed_planet', 'ELE BOIA?', 'SATURNO'), enfase=['cem vezes', 'boia na água'], sfx='impact', titulo='SATURNO BOIA?',
+             broll={'fonte': 'nasa', 'q': 'Saturn Cassini full planet rings', 'tipo': 'photo', 'pick': 1, 'de': 0.0, 'ate': 0.85, 'credito': 'NASA · Saturno pela sonda Cassini'}),
+        beat('A agência espacial americana diz que Saturno, o único planeta com densidade média menor que a da água, poderia flutuar numa banheira, se existisse uma banheira desse tamanho.',
+             emo('bathtub', 'NA BANHEIRA', 'IMAGINÁRIA'), enfase=['banheira', 'desse tamanho'], sfx='whoosh', titulo='UMA BANHEIRA'),
+        beat('Como algo tão pesado poderia boiar? Porque boiar não depende só do peso. Depende do peso dividido pelo tamanho. Isso se chama densidade.',
+             emo('balance_scale', 'PESO', 'E TAMANHO'), enfase=['tão pesado', 'densidade'], sfx='subida_tensao', titulo='PESO E TAMANHO'),
+        beat('A água tem densidade um. Saturno, na média, tem menos de sete décimos. Um pedaço médio de Saturno pesa menos que a mesma quantidade de água.',
+             emo('droplet', '0,69 X 1', 'SATURNO x ÁGUA'), enfase=['sete décimos', 'mais leve'], sfx='tick', titulo='MAIS LEVE'),
+        beat('E cabem cerca de setecentas e sessenta Terras dentro de Saturno, mas ele tem a massa de só noventa e cinco.',
+             emo('globe_showing_americas', '764 TERRAS', 'DE VOLUME'), enfase=['setecentas e sessenta', 'noventa e cinco'], sfx='pop', titulo='MUITO ESPAÇO',
+             broll={'fonte': 'nasa', 'q': 'Saturn Cassini full planet rings', 'tipo': 'photo', 'pick': 2, 'de': 0.0, 'ate': 0.75, 'credito': 'NASA · Saturno'}),
+        beat('O motivo está nos ingredientes. Saturno é feito sobretudo de hidrogênio e hélio, os dois elementos mais leves que existem.',
+             emo('balloon', 'GÁS LEVE', 'H E HÉLIO'), enfase=['ingredientes', 'mais leves'], sfx='whoosh', titulo='DO QUE É FEITO',
+             broll={'fonte': 'nasa', 'q': 'Saturn atmosphere clouds storm Cassini', 'tipo': 'photo', 'pick': 3, 'de': 0.0, 'ate': 0.75, 'credito': 'NASA · nuvens de Saturno'}),
+        beat('E Júpiter, o maior planeta, também feito de gás? Tem densidade de um vírgula três. Nessa mesma conta, Júpiter afundaria.',
+             emo('ringed_planet', 'AFUNDARIA', 'JÚPITER 1,33'), enfase=['E Júpiter', 'afundaria'], sfx='whoosh', titulo='E JÚPITER?',
+             broll={'fonte': 'nasa', 'q': 'Jupiter Cassini portrait', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.75, 'credito': 'NASA · Júpiter'}),
+        beat('Mas atenção à palavra média. No centro de Saturno há um núcleo denso, com metais e rocha, muito mais pesado que a água.',
+             emo('rock', 'NÚCLEO', 'PESADO'), enfase=['atenção', 'núcleo denso'], sfx='subida_tensao', titulo='E O CENTRO?'),
+        beat('E Saturno não tem chão nem casca. O gás vai ficando cada vez mais espesso, até virar líquido. Numa banheira de verdade, ele não boiaria inteiro, como uma bola.',
+             emo('cloud', 'SEM CASCA', 'SEM CHÃO'), enfase=['não tem chão', 'não boiaria inteiro'], sfx='tick', titulo='SEM SUPERFÍCIE',
+             broll={'fonte': 'nasa', 'q': 'Saturn atmosphere clouds storm Cassini', 'tipo': 'photo', 'pick': 5, 'de': 0.0, 'ate': 0.75, 'credito': 'NASA · nuvens de Saturno'}),
+        beat('Então, Saturno boiaria? Na conta da densidade, sim. Na vida real, a banheira é só imaginação. Você já sabia? Comente.',
+             emo('thinking_face', 'BOIARIA?', 'COMENTE'), enfase=['Saturno boiaria', 'só imaginação', 'Comente'], sfx='pop', titulo='VOCÊ SABIA?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
