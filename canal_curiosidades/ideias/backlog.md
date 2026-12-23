@@ -28,7 +28,7 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 20. Mercúrio tem gelo em crateras que nunca veem o Sol (feito: ep 018, 22/12 18h; NASA/MESSENGER)
 21. Um bebê tem mais ossos do que um adulto (feito: ep 020, 23/12 12h; ~270–300 contra 206; KidsHealth, StatPearls, MedlinePlus)
 
-22. Ponto Nemo: o lugar do oceano onde os humanos mais próximos podem ser os astronautas (em produção: ep 021, 23/12 15h)
+22. Ponto Nemo: o lugar do oceano onde os humanos mais próximos podem ser os astronautas (feito: ep 021, 23/12 15h; NOAA 2.688 km; ISS ~400 km)
 23. Saturno boiaria na água? (densidade média menor que a da água)
 24. O Alasca é o estado mais a oeste e também o mais a leste dos EUA (mapa, meridiano 180)
 25. De onde vem o oxigênio que você respira? Cerca de metade vem do oceano (NOAA)

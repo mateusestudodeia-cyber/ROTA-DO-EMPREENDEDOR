@@ -609,6 +609,39 @@ EPS['020_ossos_bebe'] = {
     ],
 }
 
+EPS['021_ponto_nemo'] = {
+    'slug': '021_ponto_nemo', 'titulo_youtube': 'No Ponto Nemo, os vizinhos mais próximos podem estar no espaço',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'suspense',
+    'fontes': ['Ponto Nemo a 48°52,6\'S 123°23,6\'O, cerca de 2.688 km da terra mais próxima: ilhas Ducie, Motu Nui e Maher (NOAA Ocean Service, "Where is Point Nemo?", via busca Tavily em 23/12/2026)',
+               'Estação Espacial Internacional a cerca de 400 km de altitude; astronautas como humanos mais próximos quando ela passa (BBC Sky at Night Magazine; 23/12/2026)',
+               'Calculado em 1992 por Hrvoje Lukatela; região usada para derrubar naves, incluindo a estação Mir em março de 2001 (compilações vistas via Tavily; fonte secundária)'],
+    'beats': [
+        beat('Existe um lugar no oceano onde as pessoas mais próximas de você podem não estar na Terra. Elas podem estar no espaço.',
+             emo('rocket', 'NO ESPAÇO', 'OS VIZINHOS'), enfase=['não estar na Terra', 'no espaço'], sfx='impact', titulo='VIZINHOS NO CÉU',
+             broll={'fonte': 'nasa', 'q': 'Pacific Ocean from International Space Station', 'tipo': 'photo', 'pick': 5, 'de': 0.0, 'ate': 0.85, 'credito': 'NASA · Pacífico visto do espaço'}),
+        beat('É o Ponto Nemo, no sul do Pacífico: o ponto do mar mais distante de qualquer terra.',
+             emo('water_wave', 'PONTO NEMO', 'NO PACÍFICO'), enfase=['Ponto Nemo', 'mais distante'], sfx='whoosh', titulo='PONTO NEMO'),
+        beat('Quão distante? Segundo a agência americana dos oceanos, são cerca de dois mil, seiscentos e oitenta e oito quilômetros até a terra mais próxima.',
+             emo('straight_ruler', '2.688 KM', 'ATÉ A TERRA'), enfase=['Quão distante', 'quilômetros'], sfx='subida_tensao', titulo='QUÃO LONGE?'),
+        beat('É mais do que São Paulo até Fortaleza, em linha reta. E só com água no caminho.',
+             emo('compass', 'SÓ ÁGUA', 'EM VOLTA'), enfase=['São Paulo e Fortaleza', 'só água'], sfx='tick', titulo='SÓ ÁGUA'),
+        beat('Três pedaços de terra empatam como os mais próximos: a ilha Ducie, ao norte, a ilhota Motu Nui, a nordeste, e a ilha Maher, ao sul, na Antártida.',
+             emo('desert_island', '3 ILHAS', 'EMPATADAS'), enfase=['Três', 'empatam'], sfx='pop', titulo='TRÊS ILHAS'),
+        beat('E gente? Motu Nui fica colada na Ilha de Páscoa, onde há moradores. Mesmo assim, eles vivem a mais de dois mil e quinhentos quilômetros do Ponto Nemo.',
+             emo('thinking_face', 'E GENTE?', 'BEM LONGE'), enfase=['E gente', 'Ilha de Páscoa'], sfx='whoosh', titulo='E AS PESSOAS?'),
+        beat('Agora olhe para cima. A Estação Espacial Internacional gira a cerca de quatrocentos quilômetros de altura. É mais de seis vezes menos que a distância até a terra.',
+             emo('satellite', '400 KM', 'ACIMA'), enfase=['para cima', 'quatrocentos', 'seis vezes'], sfx='subida_tensao', titulo='400 KM ACIMA',
+             broll={'fonte': 'nasa', 'q': 'International Space Station orbit above Earth', 'tipo': 'photo', 'pick': 7, 'de': 0.0, 'ate': 0.75, 'credito': 'NASA · nave na estação'}),
+        beat('Há uma condição: a estação não fica parada ali. Só quando ela passa, e sem navio por perto, os astronautas são os humanos mais próximos.',
+             emo('ship', 'SÓ QUANDO', 'ELA PASSA'), enfase=['uma condição', 'passa por cima'], sfx='tick', titulo='MAS ATENÇÃO'),
+        beat('Esse isolamento ganhou um uso. Agências espaciais guiam naves desativadas para cair nessa região. A estação russa Mir desceu no sul do Pacífico em dois mil e um.',
+             emo('fire', 'NAVES', 'CAEM ALI'), enfase=['uso curioso', 'Mir'], sfx='boom_grave', titulo='CEMITÉRIO NO MAR',
+             broll={'fonte': 'nasa', 'q': 'Mir space station', 'tipo': 'photo', 'pick': 17, 'de': 0.0, 'ate': 0.75, 'credito': 'NASA · estação Mir'}),
+        beat('Então, no Ponto Nemo, a terra fica a milhares de quilômetros para os lados, e os astronautas, às vezes, a centenas de quilômetros para cima. Você passaria um dia lá? Comente.',
+             emo('sparkles', 'VOCÊ IRIA?', 'COMENTE'), enfase=['para os lados', 'para cima', 'Comente'], sfx='pop', titulo='VOCÊ IRIA?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

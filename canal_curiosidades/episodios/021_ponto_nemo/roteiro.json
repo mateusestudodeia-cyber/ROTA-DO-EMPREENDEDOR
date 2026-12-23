@@ -1,0 +1,206 @@
+{
+  "slug": "021_ponto_nemo",
+  "titulo_youtube": "No Ponto Nemo, os vizinhos mais próximos podem estar no espaço",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "suspense",
+  "fontes": [
+    "Ponto Nemo a 48°52,6'S 123°23,6'O, cerca de 2.688 km da terra mais próxima: ilhas Ducie, Motu Nui e Maher (NOAA Ocean Service, \"Where is Point Nemo?\", via busca Tavily em 23/12/2026)",
+    "Estação Espacial Internacional a cerca de 400 km de altitude; astronautas como humanos mais próximos quando ela passa (BBC Sky at Night Magazine; 23/12/2026)",
+    "Calculado em 1992 por Hrvoje Lukatela; região usada para derrubar naves, incluindo a estação Mir em março de 2001 (compilações vistas via Tavily; fonte secundária)"
+  ],
+  "beats": [
+    {
+      "fala": "Existe um lugar no oceano onde as pessoas mais próximas de você podem não estar na Terra. Elas podem estar no espaço.",
+      "enfase": [
+        "não estar na Terra",
+        "no espaço"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "rocket",
+        "texto": "NO ESPAÇO",
+        "fundo": "mapa_borrado",
+        "sub": "OS VIZINHOS"
+      },
+      "titulo": "VIZINHOS NO CÉU",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Pacific Ocean from International Space Station",
+        "tipo": "photo",
+        "pick": 5,
+        "de": 0.0,
+        "ate": 0.85,
+        "credito": "NASA · Pacífico visto do espaço",
+        "arquivo": "broll/021_ponto_nemo/b00.jpg"
+      }
+    },
+    {
+      "fala": "É o Ponto Nemo, no sul do Pacífico: o ponto do mar mais distante de qualquer terra.",
+      "enfase": [
+        "Ponto Nemo",
+        "mais distante"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "water_wave",
+        "texto": "PONTO NEMO",
+        "fundo": "mapa_borrado",
+        "sub": "NO PACÍFICO"
+      },
+      "titulo": "PONTO NEMO"
+    },
+    {
+      "fala": "Quão distante? Segundo a agência americana dos oceanos, são cerca de dois mil, seiscentos e oitenta e oito quilômetros até a terra mais próxima.",
+      "enfase": [
+        "Quão distante",
+        "quilômetros"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "2.688 KM",
+        "fundo": "mapa_borrado",
+        "sub": "ATÉ A TERRA"
+      },
+      "titulo": "QUÃO LONGE?"
+    },
+    {
+      "fala": "É mais do que São Paulo até Fortaleza, em linha reta. E só com água no caminho.",
+      "enfase": [
+        "São Paulo e Fortaleza",
+        "só água"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "compass",
+        "texto": "SÓ ÁGUA",
+        "fundo": "mapa_borrado",
+        "sub": "EM VOLTA"
+      },
+      "titulo": "SÓ ÁGUA"
+    },
+    {
+      "fala": "Três pedaços de terra empatam como os mais próximos: a ilha Ducie, ao norte, a ilhota Motu Nui, a nordeste, e a ilha Maher, ao sul, na Antártida.",
+      "enfase": [
+        "Três",
+        "empatam"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "desert_island",
+        "texto": "3 ILHAS",
+        "fundo": "mapa_borrado",
+        "sub": "EMPATADAS"
+      },
+      "titulo": "TRÊS ILHAS"
+    },
+    {
+      "fala": "E gente? Motu Nui fica colada na Ilha de Páscoa, onde há moradores. Mesmo assim, eles vivem a mais de dois mil e quinhentos quilômetros do Ponto Nemo.",
+      "enfase": [
+        "E gente",
+        "Ilha de Páscoa"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "E GENTE?",
+        "fundo": "mapa_borrado",
+        "sub": "BEM LONGE"
+      },
+      "titulo": "E AS PESSOAS?"
+    },
+    {
+      "fala": "Agora olhe para cima. A Estação Espacial Internacional gira a cerca de quatrocentos quilômetros de altura. É mais de seis vezes menos que a distância até a terra.",
+      "enfase": [
+        "para cima",
+        "quatrocentos",
+        "seis vezes"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "satellite",
+        "texto": "400 KM",
+        "fundo": "mapa_borrado",
+        "sub": "ACIMA"
+      },
+      "titulo": "400 KM ACIMA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "International Space Station orbit above Earth",
+        "tipo": "photo",
+        "pick": 7,
+        "de": 0.0,
+        "ate": 0.75,
+        "credito": "NASA · nave na estação",
+        "arquivo": "broll/021_ponto_nemo/b06.jpg"
+      }
+    },
+    {
+      "fala": "Há uma condição: a estação não fica parada ali. Só quando ela passa, e sem navio por perto, os astronautas são os humanos mais próximos.",
+      "enfase": [
+        "uma condição",
+        "passa por cima"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "ship",
+        "texto": "SÓ QUANDO",
+        "fundo": "mapa_borrado",
+        "sub": "ELA PASSA"
+      },
+      "titulo": "MAS ATENÇÃO"
+    },
+    {
+      "fala": "Esse isolamento ganhou um uso. Agências espaciais guiam naves desativadas para cair nessa região. A estação russa Mir desceu no sul do Pacífico em dois mil e um.",
+      "enfase": [
+        "uso curioso",
+        "Mir"
+      ],
+      "sfx": "boom_grave",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "fire",
+        "texto": "NAVES",
+        "fundo": "mapa_borrado",
+        "sub": "CAEM ALI"
+      },
+      "titulo": "CEMITÉRIO NO MAR",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Mir space station",
+        "tipo": "photo",
+        "pick": 17,
+        "de": 0.0,
+        "ate": 0.75,
+        "credito": "NASA · estação Mir",
+        "arquivo": "broll/021_ponto_nemo/b08.jpg"
+      }
+    },
+    {
+      "fala": "Então, no Ponto Nemo, a terra fica a milhares de quilômetros para os lados, e os astronautas, às vezes, a centenas de quilômetros para cima. Você passaria um dia lá? Comente.",
+      "enfase": [
+        "para os lados",
+        "para cima",
+        "Comente"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "VOCÊ IRIA?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTE"
+      },
+      "titulo": "VOCÊ IRIA?"
+    }
+  ]
+}
