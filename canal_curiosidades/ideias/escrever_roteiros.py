@@ -575,6 +575,40 @@ EPS['019_chimborazo'] = {
     ],
 }
 
+EPS['020_ossos_bebe'] = {
+    'slug': '020_ossos_bebe', 'titulo_youtube': 'Um bebê tem mais ossos do que você',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'leve',
+    'fontes': ['Cerca de 300 ossos ao nascer e 206 no adulto; cartilagem vira osso e peças se fundem (Nemours KidsHealth, "Your Bones", consultada em 23/12/2026 via Tavily)',
+               'Cerca de 270 ossos na infância, cerca de 206 no adulto, com variação anatômica (StatPearls, "Anatomy, Bones", PubMed; Cleveland Clinic, "Bones"; 23/12/2026)',
+               'Moleira de trás fecha em geral com 1 a 2 meses; a de cima, entre 7 e 19 meses (MedlinePlus, "Fontanelles - bulging", 23/12/2026)',
+               "Patela é cartilagem ao nascer e começa a virar osso em geral entre 2 e 6 anos (Healthline citando Rady Children's Hospital, 23/12/2026; fonte secundária)"],
+    'beats': [
+        beat('Um bebê recém-nascido tem mais ossos do que você. São dezenas a mais. Então, para onde eles vão?',
+             emo('teddy_bear', 'MAIS OSSOS', 'QUE VOCÊ?'), enfase=['mais ossos', 'para onde'], sfx='impact', titulo='MAIS QUE VOCÊ'),
+        beat('Os números variam conforme a contagem. Mas um bebê nasce com algo entre duzentos e setenta e trezentos ossos. Um adulto costuma ter duzentos e seis.',
+             emo('bone', '300 X 206', 'BEBÊ X ADULTO'), enfase=['contagem', 'trezentos', 'duzentos e seis'], sfx='tick', titulo='300 CONTRA 206'),
+        beat('Nenhum osso é arrancado. A resposta é união: várias peças separadas se juntam e viram uma só.',
+             emo('puzzle_piece', 'UNIÃO', 'VIRAM UMA'), enfase=['união', 'viram uma só'], sfx='whoosh', titulo='ELES SE UNEM'),
+        beat('A primeira pista está na cabeça. O crânio do bebê é formado por placas separadas. Entre elas ficam as moleiras, aqueles pontos macios.',
+             emo('thinking_face', 'MOLEIRA', 'NO CRÂNIO'), enfase=['na cabeça', 'moleiras'], sfx='subida_tensao', titulo='A MOLEIRA',
+             broll={'fonte': 'propria', 'arquivo': 'broll/020_ossos_bebe/cranio.jpg', 'tipo': 'photo', 'de': 0.0, 'ate': 0.8, 'credito': 'Ilustração própria'}),
+        beat('Essa folga ajuda a cabeça a se moldar no parto e deixa o cérebro crescer. A moleira de trás costuma fechar com um ou dois meses. A de cima, entre sete e dezenove meses.',
+             emo('brain', '7 A 19', 'MESES'), enfase=['no parto', 'um ou dois meses', 'dezenove meses'], sfx='tick', titulo='ELA FECHA'),
+        beat('A segunda pista é a cartilagem. É um material firme, mas flexível, como o da ponta do seu nariz. Muitas partes do bebê ainda são assim.',
+             emo('magnifying_glass_tilted_left', 'CARTILAGEM', 'FLEXÍVEL'), enfase=['cartilagem', 'ponta do seu nariz'], sfx='whoosh', titulo='AINDA MOLE'),
+        beat('O joelho é um bom exemplo. A rótula do bebê existe, mas é de cartilagem. Em geral, ela começa a virar osso só entre os dois e os seis anos.',
+             emo('bone', 'RÓTULA', '2 A 6 ANOS'), enfase=['joelho', 'começa a virar osso'], sfx='pop', titulo='E O JOELHO?',
+             broll={'fonte': 'propria', 'arquivo': 'broll/020_ossos_bebe/joelho.jpg', 'tipo': 'photo', 'de': 0.0, 'ate': 0.8, 'credito': 'Ilustração própria'}),
+        beat('Nos braços e nas pernas, faixas de cartilagem perto das pontas permitem que os ossos cresçam. Quando o crescimento termina, essas faixas também viram osso.',
+             emo('straight_ruler', 'CRESCER', 'NAS PONTAS'), enfase=['pontas', 'também viram osso'], sfx='tick', titulo='COMO CRESCE',
+             broll={'fonte': 'propria', 'arquivo': 'broll/020_ossos_bebe/pontas.jpg', 'tipo': 'photo', 'de': 0.0, 'ate': 0.8, 'credito': 'Ilustração própria'}),
+        beat('E duzentos e seis não é regra rígida. Algumas pessoas têm uma costela ou um ossinho a mais, ou a menos.',
+             emo('balance_scale', 'NEM TODOS', 'SÃO IGUAIS'), enfase=['não é uma regra rígida', 'a mais'], sfx='whoosh', titulo='PODE VARIAR'),
+        beat('Então o bebê não perde esqueleto pelo caminho. Ele começa com mais peças, e elas se unem enquanto ele cresce. Qual dessas você não conhecia? Conta nos comentários.',
+             emo('sparkles', 'SE UNEM', 'COMENTE'), enfase=['se unem', 'comentários'], sfx='pop', titulo='SÓ SE UNEM'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

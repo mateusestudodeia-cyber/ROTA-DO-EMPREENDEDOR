@@ -26,4 +26,4 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 18. A Terra é achatada: o cume mais longe do centro não é o Everest, é o Chimborazo (feito: ep 019, 23/12 09h; NOAA: mais de 2.072 m além do Everest)
 19. A Lua se afasta da Terra alguns centímetros por ano (feito: ep 017, 22/12 15h; NASA/JPL 3,8 cm/ano por laser)
 20. Mercúrio tem gelo em crateras que nunca veem o Sol (feito: ep 018, 22/12 18h; NASA/MESSENGER)
-21. Um bebê tem mais ossos do que um adulto (em produção: ep 020, 23/12 12h)
+21. Um bebê tem mais ossos do que um adulto (feito: ep 020, 23/12 12h; ~270–300 contra 206; KidsHealth, StatPearls, MedlinePlus)

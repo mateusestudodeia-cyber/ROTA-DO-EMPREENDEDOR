@@ -1,0 +1,201 @@
+{
+  "slug": "020_ossos_bebe",
+  "titulo_youtube": "Um bebê tem mais ossos do que você",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "leve",
+  "fontes": [
+    "Cerca de 300 ossos ao nascer e 206 no adulto; cartilagem vira osso e peças se fundem (Nemours KidsHealth, \"Your Bones\", consultada em 23/12/2026 via Tavily)",
+    "Cerca de 270 ossos na infância, cerca de 206 no adulto, com variação anatômica (StatPearls, \"Anatomy, Bones\", PubMed; Cleveland Clinic, \"Bones\"; 23/12/2026)",
+    "Moleira de trás fecha em geral com 1 a 2 meses; a de cima, entre 7 e 19 meses (MedlinePlus, \"Fontanelles - bulging\", 23/12/2026)",
+    "Patela é cartilagem ao nascer e começa a virar osso em geral entre 2 e 6 anos (Healthline citando Rady Children's Hospital, 23/12/2026; fonte secundária)"
+  ],
+  "beats": [
+    {
+      "fala": "Um bebê recém-nascido tem mais ossos do que você. São dezenas a mais. Então, para onde eles vão?",
+      "enfase": [
+        "mais ossos",
+        "para onde"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "teddy_bear",
+        "texto": "MAIS OSSOS",
+        "fundo": "mapa_borrado",
+        "sub": "QUE VOCÊ?"
+      },
+      "titulo": "MAIS QUE VOCÊ"
+    },
+    {
+      "fala": "Os números variam conforme a contagem. Mas um bebê nasce com algo entre duzentos e setenta e trezentos ossos. Um adulto costuma ter duzentos e seis.",
+      "enfase": [
+        "contagem",
+        "trezentos",
+        "duzentos e seis"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "bone",
+        "texto": "300 X 206",
+        "fundo": "mapa_borrado",
+        "sub": "BEBÊ X ADULTO"
+      },
+      "titulo": "300 CONTRA 206"
+    },
+    {
+      "fala": "Nenhum osso é arrancado. A resposta é união: várias peças separadas se juntam e viram uma só.",
+      "enfase": [
+        "união",
+        "viram uma só"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "puzzle_piece",
+        "texto": "UNIÃO",
+        "fundo": "mapa_borrado",
+        "sub": "VIRAM UMA"
+      },
+      "titulo": "ELES SE UNEM"
+    },
+    {
+      "fala": "A primeira pista está na cabeça. O crânio do bebê é formado por placas separadas. Entre elas ficam as moleiras, aqueles pontos macios.",
+      "enfase": [
+        "na cabeça",
+        "moleiras"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "MOLEIRA",
+        "fundo": "mapa_borrado",
+        "sub": "NO CRÂNIO"
+      },
+      "titulo": "A MOLEIRA",
+      "broll": {
+        "fonte": "propria",
+        "arquivo": "broll/020_ossos_bebe/cranio.jpg",
+        "tipo": "photo",
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "Ilustração própria"
+      }
+    },
+    {
+      "fala": "Essa folga ajuda a cabeça a se moldar no parto e deixa o cérebro crescer. A moleira de trás costuma fechar com um ou dois meses. A de cima, entre sete e dezenove meses.",
+      "enfase": [
+        "no parto",
+        "um ou dois meses",
+        "dezenove meses"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "brain",
+        "texto": "7 A 19",
+        "fundo": "mapa_borrado",
+        "sub": "MESES"
+      },
+      "titulo": "ELA FECHA"
+    },
+    {
+      "fala": "A segunda pista é a cartilagem. É um material firme, mas flexível, como o da ponta do seu nariz. Muitas partes do bebê ainda são assim.",
+      "enfase": [
+        "cartilagem",
+        "ponta do seu nariz"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "magnifying_glass_tilted_left",
+        "texto": "CARTILAGEM",
+        "fundo": "mapa_borrado",
+        "sub": "FLEXÍVEL"
+      },
+      "titulo": "AINDA MOLE"
+    },
+    {
+      "fala": "O joelho é um bom exemplo. A rótula do bebê existe, mas é de cartilagem. Em geral, ela começa a virar osso só entre os dois e os seis anos.",
+      "enfase": [
+        "joelho",
+        "começa a virar osso"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "bone",
+        "texto": "RÓTULA",
+        "fundo": "mapa_borrado",
+        "sub": "2 A 6 ANOS"
+      },
+      "titulo": "E O JOELHO?",
+      "broll": {
+        "fonte": "propria",
+        "arquivo": "broll/020_ossos_bebe/joelho.jpg",
+        "tipo": "photo",
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "Ilustração própria"
+      }
+    },
+    {
+      "fala": "Nos braços e nas pernas, faixas de cartilagem perto das pontas permitem que os ossos cresçam. Quando o crescimento termina, essas faixas também viram osso.",
+      "enfase": [
+        "pontas",
+        "também viram osso"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "CRESCER",
+        "fundo": "mapa_borrado",
+        "sub": "NAS PONTAS"
+      },
+      "titulo": "COMO CRESCE",
+      "broll": {
+        "fonte": "propria",
+        "arquivo": "broll/020_ossos_bebe/pontas.jpg",
+        "tipo": "photo",
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "Ilustração própria"
+      }
+    },
+    {
+      "fala": "E duzentos e seis não é regra rígida. Algumas pessoas têm uma costela ou um ossinho a mais, ou a menos.",
+      "enfase": [
+        "não é uma regra rígida",
+        "a mais"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "balance_scale",
+        "texto": "NEM TODOS",
+        "fundo": "mapa_borrado",
+        "sub": "SÃO IGUAIS"
+      },
+      "titulo": "PODE VARIAR"
+    },
+    {
+      "fala": "Então o bebê não perde esqueleto pelo caminho. Ele começa com mais peças, e elas se unem enquanto ele cresce. Qual dessas você não conhecia? Conta nos comentários.",
+      "enfase": [
+        "se unem",
+        "comentários"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "SE UNEM",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTE"
+      },
+      "titulo": "SÓ SE UNEM"
+    }
+  ]
+}
