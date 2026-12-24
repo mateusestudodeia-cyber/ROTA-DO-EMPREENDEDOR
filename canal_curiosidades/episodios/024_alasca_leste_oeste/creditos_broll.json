@@ -1,0 +1,90 @@
+[
+  {
+    "beat": 6,
+    "id": "b06",
+    "arquivo": "b06.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-24T13:33:19",
+    "role": "photo",
+    "title": "Perspective View of Okmok Volcano, Aleutian Islands, Alaska #2",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA03511",
+    "file_url": "https://images-assets.nasa.gov/image/PIA03511/PIA03511~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2001-11-04T00:04:41Z",
+      "secondary_creator": "NASA/JPL/ASF"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 1,
+    "id": "b01",
+    "arquivo": "b01.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-24T13:33:15",
+    "role": "photo",
+    "title": "Aleutian Islands area of Alaska from Skylab",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/sl4-140-4111",
+    "file_url": "https://images-assets.nasa.gov/image/sl4-140-4111/sl4-140-4111~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "1974-01-14T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 5,
+    "id": "b05",
+    "arquivo": "b05.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-24T13:33:17",
+    "role": "photo",
+    "title": "Snow-capped mountain tops of Alaska's Aleutian Islands pierce through the clouds",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/iss074e0008922",
+    "file_url": "https://images-assets.nasa.gov/image/iss074e0008922/iss074e0008922~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2025-12-15T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 9,
+    "id": "b09",
+    "arquivo": "b09.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-24T13:33:20",
+    "role": "photo",
+    "title": "Attu, Alaska",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA01913",
+    "file_url": "https://images-assets.nasa.gov/image/PIA01913/PIA01913~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2006-06-19T17:57:45Z",
+      "secondary_creator": "NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team"
+    },
+    "modifications": "sem alteração"
+  }
+]

@@ -1,0 +1,342 @@
+{
+  "slug": "024_alasca_leste_oeste",
+  "titulo_youtube": "O Alasca é o estado mais a oeste e também o mais a leste dos EUA",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "leve_otimista",
+  "fontes": [
+    "WorldAtlas, \"The Easternmost Point in North America Is Actually West of Alaska\": Amatignak 179°8′ O e Semisopochnoi 179°46′ L, extremos dos EUA por longitude (vista via busca em 24/12/2026)",
+    "OpenMapLab citando USGS: cerca de 63 milhas (~101 km) entre os dois pontos; outras compilações dizem 71 milhas",
+    "TheTimeHQ e Trip Jaunt: a Linha Internacional de Data contorna as Aleutas e mantém todo o Alasca na mesma data",
+    "Verbete Attu Island (Wikipedia, cópia) e WorldAtlas: pelo sentido da viagem, o extremo oeste é Attu e o extremo leste é West Quoddy Head, no Maine"
+  ],
+  "beats": [
+    {
+      "fala": "O Alasca é o estado mais a oeste dos Estados Unidos. E também é o mais a leste. Os dois ao mesmo tempo.",
+      "enfase": [
+        "mais a oeste",
+        "mais a leste"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": -165,
+            "lat": 58,
+            "zoom": 1.7
+          },
+          {
+            "lon": -175,
+            "lat": 55,
+            "zoom": 2.0
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "United States of America",
+            "cor": "#ff9f1c",
+            "de": -0.2
+          }
+        ],
+        "rotulos": [
+          {
+            "txt": "ALASCA",
+            "lon": -152,
+            "lat": 65,
+            "cor": "#ff9f1c",
+            "de": -0.2
+          }
+        ]
+      },
+      "titulo": "OESTE E LESTE?"
+    },
+    {
+      "fala": "Como um lugar fica nas duas pontas? A resposta está numa linha invisível: o meridiano cento e oitenta.",
+      "enfase": [
+        "duas pontas",
+        "cento e oitenta"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "COMO?",
+        "fundo": "mapa_borrado",
+        "sub": "UMA LINHA"
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "Aleutian Islands",
+        "tipo": "photo",
+        "pick": 8,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA · ilustrativa: ilhas Aleutas",
+        "arquivo": "broll/024_alasca_leste_oeste/b01.jpg"
+      }
+    },
+    {
+      "fala": "Os mapas medem leste e oeste a partir de uma linha que passa em Londres. Para um lado, os graus contam como oeste. Para o outro, como leste.",
+      "enfase": [
+        "Londres",
+        "como leste"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "LONDRES",
+        "fundo": "mapa_borrado",
+        "sub": "GRAU ZERO"
+      },
+      "titulo": "GRAU ZERO"
+    },
+    {
+      "fala": "As duas contagens se encontram do lado oposto do planeta, no grau cento e oitenta, no meio do Oceano Pacífico.",
+      "enfase": [
+        "se encontram",
+        "Pacífico"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": 180,
+            "lat": 35,
+            "zoom": 1.0
+          },
+          {
+            "lon": 180,
+            "lat": 48,
+            "zoom": 1.5
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "United States of America",
+            "cor": "#ff9f1c",
+            "de": 0
+          }
+        ],
+        "rotulos": [
+          {
+            "txt": "OESTE →",
+            "lon": -160,
+            "lat": 35,
+            "cor": "#ff9f1c",
+            "de": 0.2
+          },
+          {
+            "txt": "← LESTE",
+            "lon": 160,
+            "lat": 35,
+            "cor": "#38e1ff",
+            "de": 0.35
+          },
+          {
+            "txt": "180°",
+            "lon": 180,
+            "lat": 22,
+            "cor": "#ffffff",
+            "de": 0.5
+          }
+        ]
+      },
+      "titulo": "GRAU 180"
+    },
+    {
+      "fala": "E o Alasca tem uma fileira de ilhas vulcânicas, as Aleutas, tão comprida que atravessa essa linha.",
+      "enfase": [
+        "Aleutas",
+        "atravessa"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": 180,
+            "lat": 52,
+            "zoom": 2.6
+          },
+          {
+            "lon": 180,
+            "lat": 52,
+            "zoom": 3.2
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "United States of America",
+            "cor": "#ff9f1c",
+            "de": 0
+          }
+        ],
+        "rotulos": [
+          {
+            "txt": "ALEUTAS",
+            "lon": -176,
+            "lat": 55,
+            "cor": "#ff9f1c",
+            "de": 0.2
+          }
+        ]
+      },
+      "titulo": "AS ALEUTAS"
+    },
+    {
+      "fala": "A ilha Amatignak fica um pouco antes da linha. Pelo número no mapa, ela é a terra mais a oeste do país inteiro.",
+      "enfase": [
+        "Amatignak",
+        "mais a oeste"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "mountain",
+        "texto": "AMATIGNAK",
+        "fundo": "mapa_borrado",
+        "sub": "PONTA OESTE"
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "Aleutian Islands",
+        "tipo": "photo",
+        "pick": 9,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA · ilustrativa: ilhas Aleutas",
+        "arquivo": "broll/024_alasca_leste_oeste/b05.jpg"
+      }
+    },
+    {
+      "fala": "Já a ilha Semisopochnoi, um vulcão sem moradores, fica logo depois da linha. Por isso já conta como leste, e vira a terra mais a leste.",
+      "enfase": [
+        "logo depois",
+        "mais a leste"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "volcano",
+        "texto": "LESTE",
+        "fundo": "mapa_borrado",
+        "sub": "UM VULCÃO"
+      }
+    },
+    {
+      "fala": "E quanto separa essas duas pontas? Pouco mais de cem quilômetros.",
+      "enfase": [
+        "Pouco mais",
+        "cem quilômetros"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "100 KM",
+        "fundo": "mapa_borrado",
+        "sub": "ENTRE AS PONTAS"
+      },
+      "titulo": "SÓ ISSO?"
+    },
+    {
+      "fala": "Então uma ilha está um dia na frente da outra? Não. A linha da data faz um desvio e deixa o Alasca inteiro no mesmo dia.",
+      "enfase": [
+        "Não",
+        "mesmo dia"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "hourglass_not_done",
+        "texto": "MESMO DIA",
+        "fundo": "mapa_borrado",
+        "sub": "A LINHA DESVIA"
+      },
+      "titulo": "E A DATA?"
+    },
+    {
+      "fala": "Mas atenção: isso vale pela conta dos mapas. Para quem segue viagem sempre rumo ao oeste, o ponto mais distante é a ilha de Attu, também no Alasca.",
+      "enfase": [
+        "pela conta dos mapas",
+        "Attu"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "motor_boat",
+        "texto": "ATTU",
+        "fundo": "mapa_borrado",
+        "sub": "PELA VIAGEM"
+      },
+      "titulo": "MAS ATENÇÃO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Attu Island",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA · ilha de Attu",
+        "arquivo": "broll/024_alasca_leste_oeste/b09.jpg"
+      }
+    },
+    {
+      "fala": "E quem segue viagem rumo ao leste termina numa ponta do estado do Maine, lá do outro lado do país.",
+      "enfase": [
+        "Maine"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": -85,
+            "lat": 42,
+            "zoom": 1.9
+          },
+          {
+            "lon": -72,
+            "lat": 44,
+            "zoom": 2.5
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "United States of America",
+            "cor": "#ff9f1c",
+            "de": 0
+          }
+        ],
+        "rotulos": [
+          {
+            "txt": "MAINE",
+            "lon": -69,
+            "lat": 45,
+            "cor": "#38e1ff",
+            "de": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "fala": "Ou seja, o Alasca ganha as duas pontas porque atravessa a linha onde o oeste vira leste. Qual estado você achava que era o mais a leste? Comente.",
+      "enfase": [
+        "oeste vira leste",
+        "Comente"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "E VOCÊ?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTE"
+      },
+      "titulo": "VOCÊ SABIA?"
+    }
+  ]
+}

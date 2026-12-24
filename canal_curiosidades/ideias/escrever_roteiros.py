@@ -707,6 +707,53 @@ EPS['023_oxigenio_mar'] = {
     ],
 }
 
+EPS['024_alasca_leste_oeste'] = {
+    'slug': '024_alasca_leste_oeste', 'titulo_youtube': 'O Alasca é o estado mais a oeste e também o mais a leste dos EUA',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'leve_otimista',
+    'fontes': ['WorldAtlas, "The Easternmost Point in North America Is Actually West of Alaska": Amatignak 179°8′ O e Semisopochnoi 179°46′ L, extremos dos EUA por longitude (vista via busca em 24/12/2026)',
+               'OpenMapLab citando USGS: cerca de 63 milhas (~101 km) entre os dois pontos; outras compilações dizem 71 milhas',
+               'TheTimeHQ e Trip Jaunt: a Linha Internacional de Data contorna as Aleutas e mantém todo o Alasca na mesma data',
+               'Verbete Attu Island (Wikipedia, cópia) e WorldAtlas: pelo sentido da viagem, o extremo oeste é Attu e o extremo leste é West Quoddy Head, no Maine'],
+    'beats': [
+        beat('O Alasca é o estado mais a oeste dos Estados Unidos. E também é o mais a leste. Os dois ao mesmo tempo.',
+             mapa('United States of America', '#ff9f1c', [{'lon': -165, 'lat': 58, 'zoom': 1.7}, {'lon': -175, 'lat': 55, 'zoom': 2.0}],
+                  rotulos=[{'txt': 'ALASCA', 'lon': -152, 'lat': 65, 'cor': '#ff9f1c', 'de': -0.2}], extra={'destaques': [{'pais': 'United States of America', 'cor': '#ff9f1c', 'de': -0.2}]}),
+             enfase=['mais a oeste', 'mais a leste'], sfx='impact', titulo='OESTE E LESTE?'),
+        beat('Como um lugar fica nas duas pontas? A resposta está numa linha invisível: o meridiano cento e oitenta.',
+             emo('thinking_face', 'COMO?', 'UMA LINHA'), enfase=['duas pontas', 'cento e oitenta'], sfx='tick',
+             broll={'fonte': 'nasa', 'q': 'Aleutian Islands', 'tipo': 'photo', 'pick': 8, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA · ilustrativa: ilhas Aleutas'}),
+        beat('Os mapas medem leste e oeste a partir de uma linha que passa em Londres. Para um lado, os graus contam como oeste. Para o outro, como leste.',
+             emo('globe_showing_americas', 'LONDRES', 'GRAU ZERO'), enfase=['Londres', 'como leste'], sfx='whoosh', titulo='GRAU ZERO'),
+        beat('As duas contagens se encontram do lado oposto do planeta, no grau cento e oitenta, no meio do Oceano Pacífico.',
+             mapa('United States of America', '#ff9f1c', [{'lon': 180, 'lat': 35, 'zoom': 1.0}, {'lon': 180, 'lat': 48, 'zoom': 1.5}],
+                  rotulos=[{'txt': 'OESTE →', 'lon': -160, 'lat': 35, 'cor': '#ff9f1c', 'de': 0.2}, {'txt': '← LESTE', 'lon': 160, 'lat': 35, 'cor': '#38e1ff', 'de': 0.35},
+                           {'txt': '180°', 'lon': 180, 'lat': 22, 'cor': '#ffffff', 'de': 0.5}]),
+             enfase=['se encontram', 'Pacífico'], sfx='subida_tensao', titulo='GRAU 180'),
+        beat('E o Alasca tem uma fileira de ilhas vulcânicas, as Aleutas, tão comprida que atravessa essa linha.',
+             mapa('United States of America', '#ff9f1c', [{'lon': 180, 'lat': 52, 'zoom': 2.6}, {'lon': 180, 'lat': 52, 'zoom': 3.2}],
+                  rotulos=[{'txt': 'ALEUTAS', 'lon': -176, 'lat': 55, 'cor': '#ff9f1c', 'de': 0.2}]),
+             enfase=['Aleutas', 'atravessa'], sfx='impact', titulo='AS ALEUTAS'),
+        beat('A ilha Amatignak fica um pouco antes da linha. Pelo número no mapa, ela é a terra mais a oeste do país inteiro.',
+             emo('mountain', 'AMATIGNAK', 'PONTA OESTE'), enfase=['Amatignak', 'mais a oeste'], sfx='pop',
+             broll={'fonte': 'nasa', 'q': 'Aleutian Islands', 'tipo': 'photo', 'pick': 9, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA · ilustrativa: ilhas Aleutas'}),
+        beat('Já a ilha Semisopochnoi, um vulcão sem moradores, fica logo depois da linha. Por isso já conta como leste, e vira a terra mais a leste.',
+             emo('volcano', 'LESTE', 'UM VULCÃO'), enfase=['logo depois', 'mais a leste'], sfx='pop'),
+        beat('E quanto separa essas duas pontas? Pouco mais de cem quilômetros.',
+             emo('straight_ruler', '100 KM', 'ENTRE AS PONTAS'), enfase=['Pouco mais', 'cem quilômetros'], sfx='impact', titulo='SÓ ISSO?'),
+        beat('Então uma ilha está um dia na frente da outra? Não. A linha da data faz um desvio e deixa o Alasca inteiro no mesmo dia.',
+             emo('hourglass_not_done', 'MESMO DIA', 'A LINHA DESVIA'), enfase=['Não', 'mesmo dia'], sfx='tick', titulo='E A DATA?'),
+        beat('Mas atenção: isso vale pela conta dos mapas. Para quem segue viagem sempre rumo ao oeste, o ponto mais distante é a ilha de Attu, também no Alasca.',
+             emo('motor_boat', 'ATTU', 'PELA VIAGEM'), enfase=['pela conta dos mapas', 'Attu'], sfx='subida_tensao', titulo='MAS ATENÇÃO',
+             broll={'fonte': 'nasa', 'q': 'Attu Island', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA · ilha de Attu'}),
+        beat('E quem segue viagem rumo ao leste termina numa ponta do estado do Maine, lá do outro lado do país.',
+             mapa('United States of America', '#ff9f1c', [{'lon': -85, 'lat': 42, 'zoom': 1.9}, {'lon': -72, 'lat': 44, 'zoom': 2.5}],
+                  rotulos=[{'txt': 'MAINE', 'lon': -69, 'lat': 45, 'cor': '#38e1ff', 'de': 0.2}]),
+             enfase=['Maine'], sfx='whoosh'),
+        beat('Ou seja, o Alasca ganha as duas pontas porque atravessa a linha onde o oeste vira leste. Qual estado você achava que era o mais a leste? Comente.',
+             emo('thinking_face', 'E VOCÊ?', 'COMENTE'), enfase=['oeste vira leste', 'Comente'], sfx='pop', titulo='VOCÊ SABIA?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
