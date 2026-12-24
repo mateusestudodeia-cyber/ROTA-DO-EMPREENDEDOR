@@ -124,6 +124,20 @@ export const Mapa: React.FC<{cena: any; p: number; f: number; fps: number; desfo
     );
   }
 
+  // linhas: traçados que se desenham (ex.: dorsal meso-oceânica), sempre rotulados como aproximados
+  (cena.linhas || []).forEach((l: any, i: number) => {
+    const a = fase(p, l.de ?? 0, l.ate ?? 0.6);
+    if (a <= 0) return;
+    const d = path({type: 'MultiLineString', coordinates: l.trechos} as any) || '';
+    camadas.push(
+      <g key={'l' + i} fill="none" stroke={l.cor} strokeLinecap="round" strokeLinejoin="round">
+        <path d={d} pathLength={1} strokeDasharray={`${a} 1`} strokeOpacity={0.3} strokeWidth={28} />
+        <path d={d} pathLength={1} strokeDasharray={`${a} 1`} strokeWidth={9} />
+      </g>,
+    );
+    if (l.nota) camadas.push(<text key={'ln' + i} x={W / 2} y={470} textAnchor="middle" fill="#fff" fillOpacity={0.85} stroke="#000" strokeWidth={6} paintOrder="stroke" fontFamily={FONTE} fontSize={34}>{l.nota}</text>);
+  });
+
   (cena.rotulos || []).forEach((r: any, i: number) => {
     const s = fase(p, r.de ?? 0, (r.de ?? 0) + 0.12);
     if (s <= 0) return;

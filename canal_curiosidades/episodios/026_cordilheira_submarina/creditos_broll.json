@@ -1,0 +1,112 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-24T19:47:32",
+    "role": "photo",
+    "title": "Most Amazing High Definition Image of Earth - Blue Marble 2012",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001386",
+    "file_url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001386/GSFC_20171208_Archive_e001386~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "GSFC",
+      "date_created": "2017-12-08T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 3,
+    "id": "b03",
+    "arquivo": "b03.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-24T19:47:34",
+    "role": "photo",
+    "title": "Argentina, Chile and the Andes mountains",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/iss058e006004",
+    "file_url": "https://images-assets.nasa.gov/image/iss058e006004/iss058e006004~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2019-01-25T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 7,
+    "id": "b07",
+    "arquivo": "b07.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-24T19:47:35",
+    "role": "photo",
+    "title": "March 2024 Iceland Eruption",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA26288",
+    "file_url": "https://images-assets.nasa.gov/image/PIA26288/PIA26288~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2024-03-29T00:00:00Z",
+      "secondary_creator": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 9,
+    "id": "b09",
+    "arquivo": "b09.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-24T19:47:37",
+    "role": "photo",
+    "title": "Iceland",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000775",
+    "file_url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000775/GSFC_20171208_Archive_e000775~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "GSFC",
+      "date_created": "2017-12-08T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 10,
+    "id": "b10",
+    "arquivo": "b10.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-24T19:47:49",
+    "role": "photo",
+    "title": "Iceland",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000775",
+    "file_url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000775/GSFC_20171208_Archive_e000775~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "GSFC",
+      "date_created": "2017-12-08T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  }
+]

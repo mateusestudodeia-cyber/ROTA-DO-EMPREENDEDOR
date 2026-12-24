@@ -1,0 +1,583 @@
+{
+  "slug": "026_cordilheira_submarina",
+  "titulo_youtube": "A maior cordilheira do planeta está quase toda no fundo do mar",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "misterio",
+  "fontes": [
+    "NOAA Ocean Exploration, \"What is a mid-ocean ridge?\": quase 65 mil km, mais de 90% embaixo da água, topo a 2.500 m em média (vista via busca em 24/12/2026)",
+    "NOAA Ocean Explorer, \"What Is The Mid-Ocean Ridge?\": placas se afastam de 1 a 20 cm por ano; vale de 1 a 3 km; emerge na Islândia; erupção de 1783 com mais de 12 km³ de lava",
+    "USGS, \"Surrounded by volcanoes\": Dorsal Mesoatlântica se abre cerca de 2,5 cm por ano e emerge como a Islândia",
+    "Comprimento dos Andes: fontes divergem entre cerca de 7.000 e 8.900 km; a fala usa \"menos de nove mil\""
+  ],
+  "beats": [
+    {
+      "fala": "A maior cordilheira do planeta não é a dos Andes, nem a do Himalaia. Ela está quase toda no fundo do mar.",
+      "enfase": [
+        "não é",
+        "fundo do mar"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "water_wave",
+        "texto": "NO MAR",
+        "fundo": "mapa_borrado",
+        "sub": "A MAIOR CORDILHEIRA"
+      },
+      "titulo": "NÃO É OS ANDES",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Blue Marble Earth",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "NASA · Terra",
+        "arquivo": "broll/026_cordilheira_submarina/b00.jpg"
+      }
+    },
+    {
+      "fala": "Ela se chama dorsal meso-oceânica: uma fileira quase contínua de montanhas e vulcões que dá a volta no mundo.",
+      "enfase": [
+        "dorsal",
+        "volta no mundo"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": -30,
+            "lat": 10,
+            "zoom": 1.0
+          },
+          {
+            "lon": -30,
+            "lat": 10,
+            "zoom": 1.25
+          }
+        ],
+        "destaques": [],
+        "linhas": [
+          {
+            "trechos": [
+              [
+                [
+                  -5,
+                  80
+                ],
+                [
+                  -8,
+                  72
+                ],
+                [
+                  -18,
+                  65
+                ],
+                [
+                  -30,
+                  55
+                ],
+                [
+                  -29,
+                  40
+                ],
+                [
+                  -44,
+                  30
+                ],
+                [
+                  -46,
+                  16
+                ],
+                [
+                  -30,
+                  6
+                ],
+                [
+                  -14,
+                  0
+                ],
+                [
+                  -14,
+                  -20
+                ],
+                [
+                  -14,
+                  -35
+                ],
+                [
+                  -2,
+                  -52
+                ],
+                [
+                  30,
+                  -45
+                ],
+                [
+                  58,
+                  -35
+                ],
+                [
+                  70,
+                  -25
+                ]
+              ],
+              [
+                [
+                  57,
+                  13
+                ],
+                [
+                  68,
+                  0
+                ],
+                [
+                  68,
+                  -12
+                ],
+                [
+                  70,
+                  -25
+                ],
+                [
+                  90,
+                  -45
+                ],
+                [
+                  120,
+                  -50
+                ],
+                [
+                  145,
+                  -60
+                ],
+                [
+                  175,
+                  -64
+                ]
+              ],
+              [
+                [
+                  175,
+                  -64
+                ],
+                [
+                  -150,
+                  -62
+                ],
+                [
+                  -120,
+                  -55
+                ],
+                [
+                  -112,
+                  -38
+                ],
+                [
+                  -112,
+                  -20
+                ],
+                [
+                  -104,
+                  -5
+                ],
+                [
+                  -103,
+                  10
+                ],
+                [
+                  -108,
+                  22
+                ]
+              ]
+            ],
+            "cor": "#ff4d3d",
+            "de": 0.05,
+            "ate": 0.85,
+            "nota": "TRAÇADO APROXIMADO"
+          }
+        ]
+      },
+      "titulo": "QUE MONTANHA?"
+    },
+    {
+      "fala": "Qual o tamanho disso? Segundo a agência americana dos oceanos, são quase sessenta e cinco mil quilômetros.",
+      "enfase": [
+        "sessenta e cinco mil"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "65 MIL KM",
+        "fundo": "mapa_borrado",
+        "sub": "DE MONTANHAS"
+      },
+      "titulo": "O TAMANHO"
+    },
+    {
+      "fala": "Para comparar, os Andes não chegam a nove mil quilômetros. A dorsal é mais de sete vezes maior.",
+      "enfase": [
+        "nove mil",
+        "sete vezes"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "mountain",
+        "texto": "7 VEZES",
+        "fundo": "mapa_borrado",
+        "sub": "OS ANDES"
+      },
+      "titulo": "E OS ANDES?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Andes mountains from space",
+        "tipo": "photo",
+        "pick": 1,
+        "de": 0.0,
+        "ate": 0.7,
+        "credito": "NASA · Andes",
+        "arquivo": "broll/026_cordilheira_submarina/b03.jpg"
+      }
+    },
+    {
+      "fala": "Esticada, ela daria mais de uma volta e meia na linha do Equador.",
+      "enfase": [
+        "uma volta e meia"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": 40,
+            "lat": -10,
+            "zoom": 1.0
+          },
+          {
+            "lon": 110,
+            "lat": -25,
+            "zoom": 1.15
+          }
+        ],
+        "destaques": [],
+        "equador": true,
+        "linhas": [
+          {
+            "trechos": [
+              [
+                [
+                  -5,
+                  80
+                ],
+                [
+                  -8,
+                  72
+                ],
+                [
+                  -18,
+                  65
+                ],
+                [
+                  -30,
+                  55
+                ],
+                [
+                  -29,
+                  40
+                ],
+                [
+                  -44,
+                  30
+                ],
+                [
+                  -46,
+                  16
+                ],
+                [
+                  -30,
+                  6
+                ],
+                [
+                  -14,
+                  0
+                ],
+                [
+                  -14,
+                  -20
+                ],
+                [
+                  -14,
+                  -35
+                ],
+                [
+                  -2,
+                  -52
+                ],
+                [
+                  30,
+                  -45
+                ],
+                [
+                  58,
+                  -35
+                ],
+                [
+                  70,
+                  -25
+                ]
+              ],
+              [
+                [
+                  57,
+                  13
+                ],
+                [
+                  68,
+                  0
+                ],
+                [
+                  68,
+                  -12
+                ],
+                [
+                  70,
+                  -25
+                ],
+                [
+                  90,
+                  -45
+                ],
+                [
+                  120,
+                  -50
+                ],
+                [
+                  145,
+                  -60
+                ],
+                [
+                  175,
+                  -64
+                ]
+              ],
+              [
+                [
+                  175,
+                  -64
+                ],
+                [
+                  -150,
+                  -62
+                ],
+                [
+                  -120,
+                  -55
+                ],
+                [
+                  -112,
+                  -38
+                ],
+                [
+                  -112,
+                  -20
+                ],
+                [
+                  -104,
+                  -5
+                ],
+                [
+                  -103,
+                  10
+                ],
+                [
+                  -108,
+                  22
+                ]
+              ]
+            ],
+            "cor": "#ff4d3d",
+            "de": 0.0,
+            "ate": 0.7,
+            "nota": "TRAÇADO APROXIMADO"
+          }
+        ]
+      },
+      "titulo": "DÁ A VOLTA"
+    },
+    {
+      "fala": "Então por que você nunca vê essa cordilheira? Mais de noventa por cento está debaixo d'água, com o topo, em média, a dois mil e quinhentos metros de fundura.",
+      "enfase": [
+        "noventa por cento",
+        "dois mil e quinhentos"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "diving_mask",
+        "texto": "90%",
+        "fundo": "mapa_borrado",
+        "sub": "SOB A ÁGUA"
+      },
+      "titulo": "CADÊ ELA?"
+    },
+    {
+      "fala": "E de onde ela vem? A superfície da Terra é quebrada em placas enormes. Ali na dorsal, duas placas se afastam.",
+      "enfase": [
+        "placas",
+        "se afastam"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "puzzle_piece",
+        "texto": "PLACAS",
+        "fundo": "mapa_borrado",
+        "sub": "SE AFASTAM"
+      },
+      "titulo": "DE ONDE VEM?"
+    },
+    {
+      "fala": "A rocha derretida sobe pela abertura, esfria e vira fundo do mar novo. O oceano está ganhando chão agora mesmo.",
+      "enfase": [
+        "rocha derretida",
+        "chão"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "volcano",
+        "texto": "CHÃO NOVO",
+        "fundo": "mapa_borrado",
+        "sub": "NASCE ALI"
+      },
+      "titulo": "CHÃO NOVO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "lava eruption Iceland",
+        "tipo": "photo",
+        "pick": 5,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA · lava na Islândia, imagem térmica",
+        "arquivo": "broll/026_cordilheira_submarina/b07.jpg"
+      }
+    },
+    {
+      "fala": "Tudo isso devagar: de um a vinte centímetros por ano.",
+      "enfase": [
+        "devagar",
+        "vinte centímetros"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "snail",
+        "texto": "1 A 20 CM",
+        "fundo": "mapa_borrado",
+        "sub": "POR ANO"
+      },
+      "titulo": "QUE PRESSA?"
+    },
+    {
+      "fala": "No Atlântico, onde o ritmo é lento, o alto da cordilheira tem um vale no meio, com um a três quilômetros de profundidade.",
+      "enfase": [
+        "um vale no meio",
+        "três quilômetros"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "national_park",
+        "texto": "UM VALE",
+        "fundo": "mapa_borrado",
+        "sub": "NO ALTO"
+      },
+      "titulo": "NO MEIO"
+    },
+    {
+      "fala": "E existe um lugar onde dá para pisar nela: a Islândia. Ali, a dorsal aparece acima do nível do mar.",
+      "enfase": [
+        "pisar",
+        "Islândia"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": -28,
+            "lat": 55,
+            "zoom": 2.0
+          },
+          {
+            "lon": -19,
+            "lat": 65,
+            "zoom": 3.4
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Iceland",
+            "cor": "#ff9f1c",
+            "de": 0
+          }
+        ],
+        "rotulos": [
+          {
+            "txt": "ISLÂNDIA",
+            "lon": -19,
+            "lat": 65,
+            "cor": "#38e1ff",
+            "de": 0.2
+          }
+        ]
+      },
+      "titulo": "DÁ PRA VER?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Iceland MODIS satellite",
+        "tipo": "photo",
+        "pick": 5,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "NASA · Islândia",
+        "arquivo": "broll/026_cordilheira_submarina/b10.jpg"
+      }
+    },
+    {
+      "fala": "Em mil setecentos e oitenta e três, uma erupção ali soltou mais de doze quilômetros cúbicos de lava.",
+      "enfase": [
+        "doze quilômetros cúbicos"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "fire",
+        "texto": "1783",
+        "fundo": "mapa_borrado",
+        "sub": "MUITA LAVA"
+      },
+      "titulo": "E A LAVA"
+    },
+    {
+      "fala": "Ou seja, a maior cordilheira do planeta ficou escondida porque nasce onde o fundo do mar se abre. Você já tinha ouvido falar dela? Comente.",
+      "enfase": [
+        "escondida",
+        "Comente"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "E VOCÊ?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTE"
+      },
+      "titulo": "VOCÊ SABIA?"
+    }
+  ]
+}

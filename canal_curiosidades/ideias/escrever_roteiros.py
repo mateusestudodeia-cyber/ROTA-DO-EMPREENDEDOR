@@ -792,6 +792,55 @@ EPS['025_sol_massa'] = {
     ],
 }
 
+DORSAL = [[[-5, 80], [-8, 72], [-18, 65], [-30, 55], [-29, 40], [-44, 30], [-46, 16], [-30, 6], [-14, 0], [-14, -20], [-14, -35], [-2, -52], [30, -45], [58, -35], [70, -25]],
+          [[57, 13], [68, 0], [68, -12], [70, -25], [90, -45], [120, -50], [145, -60], [175, -64]],
+          [[175, -64], [-150, -62], [-120, -55], [-112, -38], [-112, -20], [-104, -5], [-103, 10], [-108, 22]]]
+
+EPS['026_cordilheira_submarina'] = {
+    'slug': '026_cordilheira_submarina', 'titulo_youtube': 'A maior cordilheira do planeta está quase toda no fundo do mar',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'misterio',
+    'fontes': ['NOAA Ocean Exploration, "What is a mid-ocean ridge?": quase 65 mil km, mais de 90% embaixo da água, topo a 2.500 m em média (vista via busca em 24/12/2026)',
+               'NOAA Ocean Explorer, "What Is The Mid-Ocean Ridge?": placas se afastam de 1 a 20 cm por ano; vale de 1 a 3 km; emerge na Islândia; erupção de 1783 com mais de 12 km³ de lava',
+               'USGS, "Surrounded by volcanoes": Dorsal Mesoatlântica se abre cerca de 2,5 cm por ano e emerge como a Islândia',
+               'Comprimento dos Andes: fontes divergem entre cerca de 7.000 e 8.900 km; a fala usa "menos de nove mil"'],
+    'beats': [
+        beat('A maior cordilheira do planeta não é a dos Andes, nem a do Himalaia. Ela está quase toda no fundo do mar.',
+             emo('water_wave', 'NO MAR', 'A MAIOR CORDILHEIRA'), enfase=['não é', 'fundo do mar'], sfx='impact', titulo='NÃO É OS ANDES',
+             broll={'fonte': 'nasa', 'q': 'Blue Marble Earth', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 1.0, 'credito': 'NASA · Terra'}),
+        beat('Ela se chama dorsal meso-oceânica: uma fileira quase contínua de montanhas e vulcões que dá a volta no mundo.',
+             mapa('__nenhum__', '#38e1ff', [{'lon': -30, 'lat': 10, 'zoom': 1.0}, {'lon': -30, 'lat': 10, 'zoom': 1.25}],
+                  extra={'destaques': [], 'linhas': [{'trechos': DORSAL, 'cor': '#ff4d3d', 'de': 0.05, 'ate': 0.85, 'nota': 'TRAÇADO APROXIMADO'}]}), enfase=['dorsal', 'volta no mundo'], sfx='tick', titulo='QUE MONTANHA?'),
+        beat('Qual o tamanho disso? Segundo a agência americana dos oceanos, são quase sessenta e cinco mil quilômetros.',
+             emo('straight_ruler', '65 MIL KM', 'DE MONTANHAS'), enfase=['sessenta e cinco mil'], sfx='impact', titulo='O TAMANHO'),
+        beat('Para comparar, os Andes não chegam a nove mil quilômetros. A dorsal é mais de sete vezes maior.',
+             emo('mountain', '7 VEZES', 'OS ANDES'), enfase=['nove mil', 'sete vezes'], sfx='pop', titulo='E OS ANDES?',
+             broll={'fonte': 'nasa', 'q': 'Andes mountains from space', 'tipo': 'photo', 'pick': 1, 'de': 0.0, 'ate': 0.7, 'credito': 'NASA · Andes'}),
+        beat('Esticada, ela daria mais de uma volta e meia na linha do Equador.',
+             mapa('__nenhum__', '#38e1ff', [{'lon': 40, 'lat': -10, 'zoom': 1.0}, {'lon': 110, 'lat': -25, 'zoom': 1.15}],
+                  extra={'destaques': [], 'equador': True, 'linhas': [{'trechos': DORSAL, 'cor': '#ff4d3d', 'de': 0.0, 'ate': 0.7, 'nota': 'TRAÇADO APROXIMADO'}]}), enfase=['uma volta e meia'], sfx='whoosh', titulo='DÁ A VOLTA'),
+        beat('Então por que você nunca vê essa cordilheira? Mais de noventa por cento está debaixo d\'água, com o topo, em média, a dois mil e quinhentos metros de fundura.',
+             emo('diving_mask', '90%', 'SOB A ÁGUA'), enfase=['noventa por cento', 'dois mil e quinhentos'], sfx='subida_tensao', titulo='CADÊ ELA?'),
+        beat('E de onde ela vem? A superfície da Terra é quebrada em placas enormes. Ali na dorsal, duas placas se afastam.',
+             emo('puzzle_piece', 'PLACAS', 'SE AFASTAM'), enfase=['placas', 'se afastam'], sfx='tick', titulo='DE ONDE VEM?'),
+        beat('A rocha derretida sobe pela abertura, esfria e vira fundo do mar novo. O oceano está ganhando chão agora mesmo.',
+             emo('volcano', 'CHÃO NOVO', 'NASCE ALI'), enfase=['rocha derretida', 'chão'], sfx='impact', titulo='CHÃO NOVO',
+             broll={'fonte': 'nasa', 'q': 'lava eruption Iceland', 'tipo': 'photo', 'pick': 5, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA · lava na Islândia, imagem térmica'}),
+        beat('Tudo isso devagar: de um a vinte centímetros por ano.',
+             emo('snail', '1 A 20 CM', 'POR ANO'), enfase=['devagar', 'vinte centímetros'], sfx='pop', titulo='QUE PRESSA?'),
+        beat('No Atlântico, onde o ritmo é lento, o alto da cordilheira tem um vale no meio, com um a três quilômetros de profundidade.',
+             emo('national_park', 'UM VALE', 'NO ALTO'), enfase=['um vale no meio', 'três quilômetros'], sfx='tick', titulo='NO MEIO'),
+        beat('E existe um lugar onde dá para pisar nela: a Islândia. Ali, a dorsal aparece acima do nível do mar.',
+             mapa('Iceland', '#ff9f1c', [{'lon': -28, 'lat': 55, 'zoom': 2.0}, {'lon': -19, 'lat': 65, 'zoom': 3.4}],
+                  rotulos=[{'txt': 'ISLÂNDIA', 'lon': -19, 'lat': 65, 'cor': '#38e1ff', 'de': 0.2}]),
+             enfase=['pisar', 'Islândia'], sfx='whoosh', titulo='DÁ PRA VER?',
+             broll={'fonte': 'nasa', 'q': 'Iceland MODIS satellite', 'tipo': 'photo', 'pick': 5, 'de': 0.0, 'ate': 1.0, 'credito': 'NASA · Islândia'}),
+        beat('Em mil setecentos e oitenta e três, uma erupção ali soltou mais de doze quilômetros cúbicos de lava.',
+             emo('fire', '1783', 'MUITA LAVA'), enfase=['doze quilômetros cúbicos'], sfx='impact', titulo='E A LAVA'),
+        beat('Ou seja, a maior cordilheira do planeta ficou escondida porque nasce onde o fundo do mar se abre. Você já tinha ouvido falar dela? Comente.',
+             emo('thinking_face', 'E VOCÊ?', 'COMENTE'), enfase=['escondida', 'Comente'], sfx='pop', titulo='VOCÊ SABIA?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
