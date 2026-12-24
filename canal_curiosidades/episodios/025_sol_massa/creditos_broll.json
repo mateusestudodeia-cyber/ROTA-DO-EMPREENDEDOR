@@ -1,0 +1,90 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-24T16:24:26",
+    "role": "photo",
+    "title": "NASA's SDO Sees Giant Filament on the Sun",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000790",
+    "file_url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000790/GSFC_20171208_Archive_e000790~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "GSFC",
+      "date_created": "2017-12-08T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 4,
+    "id": "b04",
+    "arquivo": "b04.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-24T16:24:38",
+    "role": "photo",
+    "title": "Jupiter from Voyager 2",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA01369",
+    "file_url": "https://images-assets.nasa.gov/image/PIA01369/PIA01369~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "1998-12-05T14:11:26Z",
+      "secondary_creator": "NASA/JPL"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 5,
+    "id": "b05",
+    "arquivo": "b05.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-24T16:24:29",
+    "role": "photo",
+    "title": "Most Amazing High Definition Image of Earth - Blue Marble 2012",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001386",
+    "file_url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001386/GSFC_20171208_Archive_e001386~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "GSFC",
+      "date_created": "2017-12-08T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 7,
+    "id": "b07",
+    "arquivo": "b07.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-24T16:24:40",
+    "role": "photo",
+    "title": "Mid-level Solar Flare",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000963",
+    "file_url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000963/GSFC_20171208_Archive_e000963~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "GSFC",
+      "date_created": "2017-12-08T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  }
+]

@@ -754,6 +754,44 @@ EPS['024_alasca_leste_oeste'] = {
     ],
 }
 
+EPS['025_sol_massa'] = {
+    'slug': '025_sol_massa', 'titulo_youtube': 'Todos os planetas juntos não chegam a 1% da massa do Sistema Solar',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'suspense',
+    'fontes': ['NASA Science, "Sun: Facts": o Sol tem 99,8% da massa do Sistema Solar; mais de 330 mil Terras para igualar a massa do Sol (vista via busca em 24/12/2026)',
+               'NASA Science, "Jupiter Facts": Júpiter tem mais que o dobro da massa dos outros planetas somados',
+               'NASA Space Place, "What Is a Barycenter?": o baricentro Sol-Júpiter fica logo fora da superfície do Sol'],
+    'beats': [
+        beat('Some a Terra, Júpiter, Saturno e todos os outros. Juntos, os planetas não chegam a um por cento da massa do Sistema Solar.',
+             emo('sun', '99,8%', 'ESTÁ NO SOL'), enfase=['todos os outros', 'um por cento'], sfx='impact', titulo='MENOS DE 1%',
+             broll={'fonte': 'nasa', 'q': 'Sun SDO', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 1.0, 'credito': 'NASA · Sol'}),
+        beat('Então onde está o resto? No Sol. Segundo a NASA, ele tem noventa e nove vírgula oito por cento de toda a massa.',
+             emo('sun', '99,8%', 'DA MASSA'), enfase=['No Sol', 'noventa e nove'], sfx='tick', titulo='E O RESTO?'),
+        beat('Imagine que todo o Sistema Solar valesse mil reais. O Sol ficaria com novecentos e noventa e oito reais.',
+             emo('abacus', 'R$ 998', 'PARA O SOL'), enfase=['mil reais', 'novecentos e noventa e oito'], sfx='pop', titulo='MIL REAIS'),
+        beat('Para todo o resto, sobrariam só dois reais. Planetas, luas e asteroides dividiriam esse troco.',
+             emo('comet', 'R$ 2', 'PARA O RESTO'), enfase=['dois reais', 'troco'], sfx='impact', titulo='SÓ O TROCO'),
+        beat('E quem leva a maior parte do troco? Júpiter. Ele tem mais que o dobro da massa de todos os outros planetas somados.',
+             emo('ringed_planet', 'JÚPITER', 'MAIOR FATIA'), enfase=['Júpiter', 'dobro'], sfx='whoosh', titulo='QUEM LEVA?',
+             broll={'fonte': 'nasa', 'q': 'Jupiter', 'tipo': 'photo', 'pick': 11, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA · Júpiter'}),
+        beat('E a Terra, onde você mora? Seriam precisas mais de trezentas e trinta mil Terras para igualar a massa do Sol.',
+             emo('globe_showing_americas', '330 MIL', 'TERRAS = 1 SOL'), enfase=['você mora', 'trezentas e trinta mil'], sfx='subida_tensao', titulo='E A TERRA?',
+             broll={'fonte': 'nasa', 'q': 'Blue Marble Earth', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.55, 'credito': 'NASA · Terra'}),
+        beat('Na conta dos mil reais, a Terra inteira, com tudo dentro, valeria menos de um centavo.',
+             emo('balance_scale', 'R$ 0,00', 'MENOS DE 1 CENTAVO'), enfase=['Terra inteira', 'menos de um centavo'], sfx='impact', titulo='A TERRA VALE'),
+        beat('É essa massa toda que faz a gravidade do Sol segurar os planetas. Quanto mais massa, mais forte é o puxão.',
+             emo('cyclone', 'GRAVIDADE', 'O PUXÃO DO SOL'), enfase=['gravidade', 'puxão'], sfx='tick', titulo='O PUXÃO',
+             broll={'fonte': 'nasa', 'q': 'solar flare SDO', 'tipo': 'photo', 'pick': 7, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA · Sol (SDO)'}),
+        beat('Mas o Sol também é puxado de volta. Júpiter é tão pesado que o ponto de equilíbrio entre os dois fica fora do Sol.',
+             emo('balance_scale', 'FORA', 'DO SOL'), enfase=['puxado de volta', 'fora do Sol'], sfx='subida_tensao', titulo='MAS ATENÇÃO'),
+        beat('Fica logo acima da superfície. Os dois giram em volta desse ponto, e por isso o Sol balança um pouco enquanto Júpiter dá a volta.',
+             emo('exploding_head', 'O SOL', 'BALANÇA'), enfase=['logo acima', 'balança'], sfx='pop', titulo='ELE BALANÇA'),
+        beat('Essa conta é só da dupla. Com todos os planetas na conta, o ponto muda de lugar, às vezes dentro do Sol, às vezes fora.',
+             emo('magnifying_glass_tilted_left', 'O PONTO', 'MUDA DE LUGAR'), enfase=['a dupla', 'muda de lugar'], sfx='tick'),
+        beat('Ou seja, o Sistema Solar é quase só Sol, e os planetas são o troco. Você imaginava que a Terra fosse tão pequena nessa conta? Comente.',
+             emo('thinking_face', 'E AÍ?', 'COMENTE'), enfase=['quase só Sol', 'Comente'], sfx='pop', titulo='VOCÊ SABIA?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
