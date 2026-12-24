@@ -33,4 +33,4 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 24. O Alasca é o estado mais a oeste e também o mais a leste dos EUA (mapa, meridiano 180) (feito: ep 024, 24/12 12h; extremos por longitude nas Aleutas; pelo sentido da viagem, Attu e Maine)
 25. De onde vem o oxigênio que você respira? Cerca de metade vem do oceano (NOAA) (feito: ep 023, 24/12 09h; NOAA: cerca de metade da produção vem do oceano)
 26. A maior cordilheira do planeta está quase toda embaixo do mar (dorsal meso-oceânica)
-27. O Sol concentra quase toda a massa do Sistema Solar
+27. O Sol concentra quase toda a massa do Sistema Solar (em produção: ep 025, 24/12 15h)
