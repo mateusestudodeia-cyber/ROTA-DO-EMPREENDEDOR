@@ -677,6 +677,36 @@ EPS['022_saturno_boia'] = {
     ],
 }
 
+EPS['023_oxigenio_mar'] = {
+    'slug': '023_oxigenio_mar', 'titulo_youtube': 'Metade do oxigênio da Terra é produzida no mar',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'leve',
+    'fontes': ['NOAA National Ocean Service, "How much oxygen comes from the ocean?": cerca de metade da produção vem do oceano (plâncton); Prochlorococcus até 20% da biosfera, mais que as florestas tropicais; vida marinha consome aproximadamente o mesmo (estimativas; consultado em 24/12/2026)',
+               'MIT News / MIT Technology Review: Prochlorococcus descoberto nos anos 1980; cem cabem na largura de um fio de cabelo (MIT Biology); mais de 100.000 por mililitro',
+               'Scott Denning (The Conversation, reproduzido por PBS e Live Science): reserva de oxigênio acumulada em milhões de anos porque pequena parte da matéria morta é enterrada antes de se decompor'],
+    'beats': [
+        beat('Cerca de metade do oxigênio produzido na Terra não vem de árvore nenhuma. Vem do mar.',
+             emo('water_wave', 'METADE', 'VEM DO MAR'), enfase=['metade', 'Vem do mar'], sfx='impact', titulo='OXIGÊNIO'),
+        beat('Mas quem faz esse oxigênio, se no meio do oceano não existe floresta? Quem faz é o plâncton, a vida que boia levada pela água.',
+             emo('thinking_face', 'QUEM FAZ?', 'O PLÂNCTON'), enfase=['quem faz', 'plâncton'], sfx='tick'),
+        beat('Parte do plâncton são algas e bactérias minúsculas. Como as plantas, elas usam a luz do Sol e soltam oxigênio.',
+             emo('microbe', 'ALGAS', 'E BACTÉRIAS'), enfase=['minúsculas', 'soltam oxigênio'], sfx='pop'),
+        beat('Cada uma é pequena demais para os seus olhos. Mas são tantas que satélites acompanham, do espaço, as manchas que elas formam no oceano.',
+             emo('satellite', 'DO ESPAÇO', 'DÁ PARA VER'), enfase=['satélites', 'do espaço'], sfx='whoosh', titulo='VISTAS DE CIMA'),
+        beat('Uma dessas bactérias se chama Proclorococo. É o menor ser conhecido que faz fotossíntese, e só foi descoberto nos anos oitenta. Cem delas, lado a lado, cabem na largura de um fio de cabelo.',
+             emo('microscope', 'O MENOR', 'ANOS 80'), enfase=['Proclorococo', 'anos oitenta'], sfx='subida_tensao'),
+        beat('Num único mililitro de água do mar, umas vinte gotas, podem viver mais de cem mil delas.',
+             emo('droplet', '100 MIL', 'EM 20 GOTAS'), enfase=['vinte gotas', 'cem mil'], sfx='pop', titulo='20 GOTAS'),
+        beat('Segundo a agência americana dos oceanos, só essa bactéria pode fazer até vinte por cento do oxigênio produzido no planeta. Mais do que todas as florestas tropicais juntas.',
+             emo('deciduous_tree', 'ATÉ 20%', 'DO PLANETA'), enfase=['vinte por cento', 'florestas tropicais'], sfx='impact', titulo='ATÉ 20%'),
+        beat('Só não pense que o mar manda metade do ar até você. A vida marinha gasta quase o mesmo tanto, para respirar e para decompor o que morre.',
+             emo('fish', 'O MAR GASTA', 'QUASE TUDO'), enfase=['não pense', 'o mesmo tanto'], sfx='subida_tensao', titulo='MAS ATENÇÃO'),
+        beat('Então de onde vem o ar que você respira? De uma reserva enorme, juntada em milhões de anos. Uma sobrinha de matéria morta foi enterrada antes de apodrecer, e o oxigênio ficou no ar.',
+             emo('hourglass_not_done', 'RESERVA', 'MUITO ANTIGA'), enfase=['reserva enorme', 'milhões de anos'], sfx='boom_grave', titulo='E O SEU AR?'),
+        beat('Ou seja, metade da produção vem do mar, mas o estoque é antigo. Você achava que era tudo das árvores? Comente.',
+             emo('deciduous_tree', 'E VOCÊ?', 'COMENTE'), enfase=['estoque é antigo', 'Comente'], sfx='pop', titulo='VOCÊ SABIA?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
