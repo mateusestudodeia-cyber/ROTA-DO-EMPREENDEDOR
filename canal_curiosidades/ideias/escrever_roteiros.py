@@ -922,6 +922,47 @@ EPS['028_krakatoa_som'] = {
     ],
 }
 
+EPS['029_planetas_terra_lua'] = {
+    'slug': '029_planetas_terra_lua', 'titulo_youtube': 'Todos os planetas cabem entre a Terra e a Lua? Depende de um detalhe',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'suspense',
+    'fontes': ['NASA Science, "Moon Facts": distância média de 384.400 km (visto via busca em 25/12/2026)',
+               'NASA JPL Education, "What\'s a Supermoon": apogeu médio ~405.500 km, perigeu médio ~363.300 km (centro a centro; visto via busca)',
+               'Diâmetros equatoriais (NASA Planetary Fact Sheet, via busca): Mercúrio 4.879, Vênus 12.104, Marte 6.792, Júpiter 142.984, Saturno 120.536, Urano 51.118, Netuno 49.528 km = 387.941 km',
+               'Diâmetros polares (RASC Calgary, via busca): Júpiter 133.708, Saturno 108.728, Urano 49.946, Netuno 48.682 km; soma dos sete ~364.800 km (cálculo próprio)',
+               'Vão entre superfícies = distância entre centros menos raios médios da Terra (6.371) e da Lua (1.737) km (cálculo próprio)'],
+    'beats': [
+        beat('Todos os outros sete planetas cabem entre a Terra e a Lua. Mas só se você arrumar do jeito certo.',
+             emo('ringed_planet', '7 PLANETAS', 'CABEM?'), enfase=['sete planetas', 'jeito certo'], sfx='impact', titulo='CABEM MESMO?',
+             broll={'fonte': 'nasa', 'q': 'Moon and Earth from space', 'tipo': 'photo', 'pick': 19, 'de': 0.0, 'ate': 1.0, 'credito': 'NASA · Terra e Lua'}),
+        beat('Parece absurdo, mas a Lua está, em média, a trezentos e oitenta e quatro mil quilômetros.',
+             emo('full_moon', '384 MIL KM', 'EM MÉDIA'), enfase=['em média', 'trezentos e oitenta e quatro mil'], sfx='tick', titulo='QUÃO LONGE?',
+             broll={'fonte': 'nasa', 'q': 'full Moon', 'tipo': 'photo', 'pick': 6, 'de': 0.0, 'ate': 0.75, 'credito': 'NASA · Lua'}),
+        beat('A medida vai de centro a centro. Entre as superfícies, sobra um vão de uns trezentos e setenta e seis mil.',
+             emo('straight_ruler', '376 MIL KM', 'DE VÃO'), enfase=['centro', 'trezentos e setenta e seis mil'], sfx='pop', titulo='O VÃO'),
+        beat('Agora enfileire os planetas. O maior é Júpiter, com quase cento e quarenta e três mil quilômetros no equador.',
+             emo('ringed_planet', '143 MIL KM', 'JÚPITER'), enfase=['Júpiter', 'cento e quarenta e três mil'], sfx='impact', titulo='O GIGANTE',
+             broll={'fonte': 'nasa', 'q': 'Jupiter full disk', 'tipo': 'photo', 'pick': 3, 'de': 0.0, 'ate': 0.75, 'credito': 'NASA · Júpiter'}),
+        beat('Depois vem Saturno, com cento e vinte mil. Sem contar os anéis.',
+             emo('ringed_planet', '120 MIL KM', 'SEM ANÉIS'), enfase=['Saturno', 'Sem contar os anéis'], sfx='tick', titulo='E SATURNO?',
+             broll={'fonte': 'nasa', 'q': 'Saturn Cassini full view', 'tipo': 'photo', 'pick': 3, 'de': 0.0, 'ate': 0.75, 'credito': 'NASA · Saturno'}),
+        beat('Urano e Netuno somam cerca de cem mil. Vênus, Marte e Mercúrio, juntos, não chegam a vinte e quatro mil.',
+             emo('abacus', 'OS OUTROS', '5 PLANETAS'), enfase=['cem mil', 'vinte e quatro mil'], sfx='pop', titulo='O RESTO'),
+        beat('Somando as sete larguras no equador, dá quase trezentos e oitenta e oito mil quilômetros. O vão tem trezentos e setenta e seis.',
+             emo('chart_increasing', '388 MIL KM', 'DE FILA'), enfase=['trezentos e oitenta e oito mil'], sfx='subida_tensao', titulo='A SOMA'),
+        beat('Ou seja: não cabe. Faltam quase doze mil quilômetros, quase uma Terra inteira.',
+             emo('cross_mark', 'NÃO CABE', 'POR 1 TERRA'), enfase=['não cabe', 'doze mil'], sfx='boom_grave', titulo='E AGORA?'),
+        beat('Só que planetas giram, e por isso são achatados. De polo a polo, são mais curtos.',
+             emo('counterclockwise_arrows_button', 'ACHATADOS', 'PELO GIRO'), enfase=['achatados', 'mais curtos'], sfx='whoosh', titulo='O DETALHE'),
+        beat('Empilhe os sete encostando um polo no outro. A fila encolhe para uns trezentos e sessenta e cinco mil. Agora cabe, e sobram mais de onze mil.',
+             emo('check_mark_button', 'AGORA CABE', 'POLO A POLO'), enfase=['polo no outro', 'Agora cabe'], sfx='impact', titulo='POLO A POLO'),
+        beat('E existe outra saída. A órbita da Lua não é um círculo. No ponto mais distante, o vão passa de trezentos e noventa mil, e a fila cabe até pelo equador.',
+             emo('new_moon', 'LUA LONGE', 'TAMBÉM CABE'), enfase=['ponto mais distante', 'até pelo equador'], sfx='whoosh', titulo='LUA LONGE',
+             broll={'fonte': 'nasa', 'q': 'Moon from International Space Station', 'tipo': 'photo', 'pick': 2, 'de': 0.0, 'ate': 0.7, 'credito': 'NASA · Lua vista do espaço'}),
+        beat('Já no ponto mais próximo, não cabe. Então, cabem? Sim, dependendo da posição deles e da Lua. Você achava que cabiam? Comente.',
+             emo('thinking_face', 'E VOCÊ?', 'COMENTE'), enfase=['dependendo', 'Comente'], sfx='pop', titulo='E AÍ?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
