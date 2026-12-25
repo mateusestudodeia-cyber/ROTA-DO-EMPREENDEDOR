@@ -39,5 +39,5 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 29. Por que vemos sempre o mesmo lado da Lua?
 30. Uma colher de estrela de nêutrons pesaria quanto?
 31. Todos os planetas cabem entre a Terra e a Lua?
-32. O som mais alto já registrado deu a volta no mundo (Krakatoa)
+32. O som mais alto já registrado deu a volta no mundo (Krakatoa) (em produção: ep 028, slot 25/12 12h)
 33. Quanto do seu corpo é água, e onde ela está?
