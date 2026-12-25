@@ -25,8 +25,8 @@
 - **Dia por cena:** 1=21, 2=22, 4=23, 5=24, 6=27, 9=29, 11=30, 13=32
 - **Placar da dívida:** R$ 48.000 · faltam 12 meses · pago R$ 0 (não muda neste episódio).
 - **Caixa por cena:** 1=5220, 5=5100, 11=5580, 13=5580
-- **Patrimônio por cena:** 1=-44080, 5=-44200, 11=-43720
-  (patrimônio = caixa − dívida do pai − o que ele deve aos amigos. Cena 1: 5.220 − 48.000 − 1.300 = −44.080. Cena 5, depois de pagar a ferramenta de R$ 120: 5.100 − 48.000 − 1.300 = −44.200. Cena 11, depois de receber R$ 480: 5.580 − 48.000 − 1.300 = −43.720.)
+- **Patrimônio por cena:** 1=-47080, 5=-47200, 11=-46720
+  (patrimônio = caixa − dívida do pai − o que ele deve aos amigos. Cena 1: 5.220 − 48.000 − 1.300 − 3.000 = −47.080. Cena 5, depois de pagar a ferramenta de R$ 120: 5.100 − 48.000 − 1.300 − 3.000 = −47.200. Cena 11, depois de receber R$ 480: 5.580 − 48.000 − 1.300 − 3.000 = −46.720.)
 
 > Todos os personagens, as empresas e os valores são fictícios e ilustrativos.
 > O conceito é uma regra geral e simplificada; o episódio não substitui um contador ou consultor.

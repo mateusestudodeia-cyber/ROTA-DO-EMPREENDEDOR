@@ -26,8 +26,8 @@
 - **Dia por cena:** 1=34, 2=28, 3=28, 4=29, 5=31, 6=33, 7=33, 8=34, 9=34, 10=34, 11=35, 13=37
 - **Placar da dívida:** R$ 48.000 · faltam 12 meses · pago R$ 0 (não muda neste episódio; o ganho de R$ 1.474 vai para o caixa).
 - **Caixa por cena:** 1=7054, 2=5580, 4=6480, 5=6370, 10=7054, 11=7054
-- **Patrimônio por cena:** 2=-43720, 4=-42820, 11=-42246
-  (patrimônio = caixa − 48.000 − 1.300 dos amigos = caixa − 49.300. Início: 5.580 − 49.300 = −43.720. Com a entrada: 6.480 − 49.300 = −42.820. Fim: 7.054 − 49.300 = −42.246.)
+- **Patrimônio por cena:** 2=-46720, 4=-45820, 11=-45246
+  (patrimônio = caixa − 48.000 − 1.300 dos amigos − 3.000 do adiantamento do Henrique = caixa − 52.300. Início: 5.580 − 52.300 = −46.720. Com a entrada: 6.480 − 52.300 = −45.820. Fim: 7.054 − 52.300 = −45.246.)
 
 > Todos os personagens, as empresas e os valores são fictícios e ilustrativos.
 > O conceito é uma regra geral e simplificada; o episódio não substitui um contador ou advogado.
@@ -175,7 +175,7 @@
 - **Valor:** alívio (+) → peso (−) → firmeza (+)
 - **Emoção:** reflexão · **Transição:** corte seco para a segunda-feira · **Edição:** os números entram um a um e se somam; o placar da dívida não muda e fica em destaque.
 
-> **Conferência dos números:** 6 + 2 + 1 = 9 horas · 1.474 ÷ 9 = 163,8, cerca de R$ 164 por hora · 1.800 − 110 − 216 = 1.474 · 5.580 + 1.474 = 7.054 · patrimônio: 7.054 − 49.300 = −42.246 (valores ilustrativos).
+> **Conferência dos números:** 6 + 2 + 1 = 9 horas · 1.474 ÷ 9 = 163,8, cerca de R$ 164 por hora · 1.800 − 110 − 216 = 1.474 · 5.580 + 1.474 = 7.054 · patrimônio: 7.054 − 52.300 = −45.246 (valores ilustrativos).
 
 **Narração**
 > No domingo, o Tiago abriu a planilha com o Carlos. [PAUSA CURTA] Entraram mil e oitocentos. [PAUSA CURTA] Saíram cento e dez da ferramenta e duzentos e dezesseis do bolo. [PAUSA LONGA] Sobraram mil, quatrocentos e setenta e quatro reais. [PAUSA CURTA] O Tiago apontou a linha de baixo. [PAUSA CURTA] Seis horas de IA, duas de conserto e uma de conversa com a Dona Neide. [PAUSA CURTA] Nove horas no total. [PAUSA CURTA] Dava cento e sessenta e quatro reais por hora, e não trezentos. [PAUSA LONGA] O caixa foi de cinco mil, quinhentos e oitenta para sete mil e cinquenta e quatro. [PAUSA LONGA] A dívida do pai continuava em quarenta e oito mil. [PAUSA CURTA] Faltavam doze meses, e nada tinha sido pago ainda. [PAUSA LONGA] Aí o celular vibrou. [PAUSA CURTA] Era o Aurélio: "Viu como é fácil? Vinte padarias, hoje." [PAUSA LONGA] O Carlos pensou no bolo de quarenta e oito reais. [PAUSA CURTA] E respondeu uma linha só: [PAUSA CURTA] "Cada padaria tem um bolo diferente."
