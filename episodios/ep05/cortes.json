@@ -1,0 +1,34 @@
+[
+ {
+  "parte": 1,
+  "ini": 0.0,
+  "fim": 174.95,
+  "dur": 174.9,
+  "abre": "Duzentos e quarenta reais por semana.",
+  "fecha": "Ele respondeu que era só por uma semana."
+ },
+ {
+  "parte": 2,
+  "ini": 174.95,
+  "fim": 347.62,
+  "dur": 172.7,
+  "abre": "Pensou no Henrique, na Dona Rosa, no Seu Márcio.",
+  "fecha": "Ela valia mais do que quarenta centavos, e ele sabia."
+ },
+ {
+  "parte": 3,
+  "ini": 347.62,
+  "fim": 523.45,
+  "dur": 175.8,
+  "abre": "Naquela noite, ele devolveu a meia colher de carne às marmitas.",
+  "fecha": "Perder um cliente doía."
+ },
+ {
+  "parte": 4,
+  "ini": 523.45,
+  "fim": 698.01,
+  "dur": 174.6,
+  "abre": "Mas dava mais lucro do que agradar todos.",
+  "fecha": "Aceitaria o trabalho da Nina, ou ficaria só com as marmitas?"
+ }
+]

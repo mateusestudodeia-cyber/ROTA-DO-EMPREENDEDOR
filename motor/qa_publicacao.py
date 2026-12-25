@@ -86,8 +86,8 @@ rot = f'{d}/roteiro.md'
 if os.path.exists(rot):
     md = open(rot, encoding='utf-8').read()
     md = md[md.find('## CENA'):] if '## CENA' in md else md  # ignora avisos em citação antes das cenas
-    falas = ' '.join(re.findall(r'^> (.*)$', md, flags=re.M))
-    falas = re.sub(r'\*\*Conferência[^>]*', ' ', re.sub(r'\[[^\]]*\]', ' ', falas))
+    falas = ' '.join(l for l in re.findall(r'^> (.*)$', md, flags=re.M) if not l.startswith('**Conferência'))
+    falas = re.sub(r'\*\*Conferência[^\n]*', ' ', re.sub(r'\[[^\]]*\]', ' ', falas))
     inicio = norm(' '.join(falas.split()[:80]))  # ~30 s de fala
     for num in re.findall(r'\d[\d.]*', t):
         n = int(num.replace('.', ''))

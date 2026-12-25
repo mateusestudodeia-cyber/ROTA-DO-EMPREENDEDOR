@@ -27,8 +27,8 @@
 - **Prazo por cena:** 1=15, 8=4, 11=1
 - **Placar da dívida:** R$ 48.000 · faltam 12 meses · pago R$ 0 (a parcela de R$ 1.200 só segura os juros e não baixa a dívida).
 - **Caixa por cena:** 1=5520, 11=4320, 13=5220
-- **Patrimônio por cena:** 1=-43780, 11=-44980, 13=-44080
-  (patrimônio = caixa − dívida do pai − o que o Carlos deve a outros. Cena 1: 5.520 − 48.000 − 1.300 dos amigos = −43.780. Cena 11: a parcela de 1.200 sai do caixa: 4.320 − 49.300 = −44.980. Cena 13: 5.220 − 49.300 = −44.080.)
+- **Patrimônio por cena:** 1=-46780, 11=-47980, 13=-47080
+  (patrimônio = caixa − dívida do pai − o que o Carlos deve a outros. Cena 1: 5.520 − 48.000 − 1.300 dos amigos − 3.000 de adiantamento do Henrique = −46.780. Cena 11: a parcela de 1.200 sai do caixa: 4.320 − 52.300 = −47.980. Cena 13: 5.220 − 52.300 = −47.080.)
 
 > Todos os personagens, as empresas e os valores são fictícios e ilustrativos.
 > O conceito é uma regra geral e simplificada; o episódio não substitui um contador ou advogado.
@@ -157,7 +157,7 @@
 - **Valor:** medo (−) → aceitação (+)
 - **Emoção:** coragem · **Transição:** corte seco para a calculadora · **Edição:** cada bilhete vira uma linha no placar; o cliente que sai vira um risco no caderno.
 
-> **Conferência dos números:** 21 − 8,50 − 4,00 = 8,50; 48 × 8,50 = 408; sem reajuste 60 × 6,50 = 390; 408 > 390. Total da semana: 1.160 + 408 = 1.568 contra 1.390, 178 a mais por semana (valores ilustrativos).
+> **Conferência dos números:** 21 − 8,50 − 4,00 = 8,50; 48 × 8,50 = 408; sem reajuste 60 × 6,50 = 390; 408 é maior que 390. Total da semana: 1.160 + 408 = 1.568 contra 1.390, 178 a mais por semana (valores ilustrativos).
 
 **Narração**
 > Depois foi a vez dos clientes pequenos. [PAUSA CURTA] O Carlos escreveu um bilhete à mão para cada um. [PAUSA CURTA] A marmita passava de dezenove para vinte e um reais. [PAUSA LONGA] E explicava o motivo: a carne subiu. [PAUSA CURTA] Sem desculpa e sem drama, só a conta resumida em duas linhas. [PAUSA CURTA] A Dona Rosa leu duas vezes. [PAUSA CURTA] "Obrigada por avisar", ela disse. [PAUSA CURTA] "É isso que eu queria." [PAUSA LONGA] O Seu Márcio dobrou o papel e foi embora. [PAUSA CURTA] Eram doze marmitas por semana que saíam. [PAUSA LONGA] O Carlos sentiu o estômago afundar. [PAUSA CURTA] Mas o Tiago fez a conta ali mesmo. [PAUSA CURTA] Com quarenta e oito marmitas a oito e cinquenta de margem, a banca ganhava quatrocentos e oito reais. [PAUSA CURTA] Segurando o preço, ganhava trezentos e noventa. [PAUSA LONGA] Perder um cliente doía. [PAUSA CURTA] Mas dava mais lucro do que agradar todos. [PAUSA LONGA] O Carlos aprendeu ali que cliente bom pergunta o motivo. [PAUSA CURTA] Cliente que só olha o preço vai embora de qualquer jeito.
