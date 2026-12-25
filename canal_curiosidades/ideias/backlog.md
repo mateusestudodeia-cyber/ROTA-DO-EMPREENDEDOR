@@ -36,7 +36,7 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 27. O Sol concentra quase toda a massa do Sistema Solar (feito: ep 025, 24/12 15h; NASA: 99,8% no Sol; Júpiter mais que o dobro dos outros; baricentro Sol-Júpiter logo fora do Sol)
 
 28. Há mais árvores na Terra do que estrelas na Via Láctea (feito: ep 027, 25/12 09h; Crowther et al. 2015, Nature)
-29. Por que vemos sempre o mesmo lado da Lua? (em produção: ep 030, 25/12 18h)
+29. Por que vemos sempre o mesmo lado da Lua? (feito: ep 030, 25/12 18h; rotação = órbita = 27,3 dias; NASA: ~59% visível)
 30. Uma colher de estrela de nêutrons pesaria quanto?
 31. Todos os planetas cabem entre a Terra e a Lua? (feito: ep 029, 25/12 15h; vão médio ~376 mil km; equador 388 mil não cabe, polo a polo ~365 mil cabe)
 32. O som mais alto já registrado deu a volta no mundo (Krakatoa) (feito: ep 028, 25/12 12h)
