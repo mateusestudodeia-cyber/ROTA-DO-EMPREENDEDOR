@@ -34,3 +34,10 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 25. De onde vem o oxigênio que você respira? Cerca de metade vem do oceano (NOAA) (feito: ep 023, 24/12 09h; NOAA: cerca de metade da produção vem do oceano)
 26. A maior cordilheira do planeta está quase toda embaixo do mar (dorsal meso-oceânica) (feito: ep 026, 24/12 18h; NOAA: ~65 mil km, mais de 90% sob o mar)
 27. O Sol concentra quase toda a massa do Sistema Solar (feito: ep 025, 24/12 15h; NASA: 99,8% no Sol; Júpiter mais que o dobro dos outros; baricentro Sol-Júpiter logo fora do Sol)
+
+28. Há mais árvores na Terra do que estrelas na Via Láctea (em produção: ep 027, slot 25/12 09h; Crowther et al. 2015, Nature)
+29. Por que vemos sempre o mesmo lado da Lua?
+30. Uma colher de estrela de nêutrons pesaria quanto?
+31. Todos os planetas cabem entre a Terra e a Lua?
+32. O som mais alto já registrado deu a volta no mundo (Krakatoa)
+33. Quanto do seu corpo é água, e onde ela está?
