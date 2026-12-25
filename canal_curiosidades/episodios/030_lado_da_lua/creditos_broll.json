@@ -1,0 +1,90 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-25T19:27:58",
+    "role": "photo",
+    "title": "Earth Moon",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA00405",
+    "file_url": "https://images-assets.nasa.gov/image/PIA00405/PIA00405~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "1998-06-08T15:17:56Z",
+      "secondary_creator": "NASA/JPL/USGS"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 2,
+    "id": "b02",
+    "arquivo": "b02.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-25T19:27:17",
+    "role": "photo",
+    "title": "View of Earth rising over Moon's horizon taken from Apollo 11 spacecraft",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/as11-44-6552",
+    "file_url": "https://images-assets.nasa.gov/image/as11-44-6552/as11-44-6552~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "1969-07-16T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 6,
+    "id": "b06",
+    "arquivo": "b06.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-25T19:27:18",
+    "role": "photo",
+    "title": "Galileo view of Moon orbiting the Earth taken from 3.9 million miles",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/S92-52043",
+    "file_url": "https://images-assets.nasa.gov/image/S92-52043/S92-52043~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "1992-12-16T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 9,
+    "id": "b09",
+    "arquivo": "b09.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-25T19:27:39",
+    "role": "photo",
+    "title": "From a Million Miles Away, NASA Camera Shows Moon Crossing Face of Earth",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/from-a-million-miles-away-nasa-camera-shows-moon-crossing-face-of-earth_20129140980_o",
+    "file_url": "https://images-assets.nasa.gov/image/from-a-million-miles-away-nasa-camera-shows-moon-crossing-face-of-earth_20129140980_o/from-a-million-miles-away-nasa-camera-shows-moon-crossing-face-of-earth_20129140980_o~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "GSFC",
+      "date_created": "2015-08-05T00:00:00Z",
+      "secondary_creator": "NOAA"
+    },
+    "modifications": "sem alteração"
+  }
+]

@@ -963,6 +963,48 @@ EPS['029_planetas_terra_lua'] = {
     ],
 }
 
+EPS['030_lado_da_lua'] = {
+    'slug': '030_lado_da_lua', 'titulo_youtube': 'A Lua gira: por isso vemos sempre o mesmo lado dela',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'misterio',
+    'fontes': ['NASA Science, "Moon Phases" e "Top Moon Questions": órbita e rotação de 27,3 dias, rotação síncrona (vistas via busca em 25/12/2026)',
+               'NASA Science, "Tidal Locking": gravidade da Terra, saliência desalinhada, energia dissipada e rotação freada (vista via busca)',
+               'NASA Science SVS, "Moon Wobble": libração, cerca de 59% da superfície visível (vista via busca)',
+               'NASA Science, "First Photo of the Lunar Far Side": Luna 3, outubro de 1959 (vista via busca)'],
+    'beats': [
+        beat('A Lua gira. E é por causa desse giro que você vê sempre o mesmo lado dela.',
+             emo('full_moon', 'ELA GIRA', 'MESMO LADO'), enfase=['A Lua gira', 'mesmo lado'], sfx='impact', titulo='ELA GIRA?',
+             broll={'fonte': 'nasa', 'q': 'Earth and Moon Galileo spacecraft', 'tipo': 'photo', 'pick': 10, 'de': 0.0, 'ate': 1.0, 'credito': 'NASA · Lua'}),
+        beat('Parece contraditório. Se ela gira, o outro lado não deveria aparecer?',
+             emo('red_question_mark', 'E O OUTRO?', 'LADO'), enfase=['o outro lado'], sfx='tick', titulo='COMO ASSIM?'),
+        beat('O truque está no tempo. A Lua leva cerca de vinte e sete dias para dar uma volta na Terra.',
+             emo('globe_showing_americas', '27 DIAS', 'UMA VOLTA'), enfase=['vinte e sete dias', 'uma volta'], sfx='pop', titulo='A VOLTA',
+             broll={'fonte': 'nasa', 'q': 'Moon and Earth from space', 'tipo': 'photo', 'pick': 19, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA · Terra e Lua'}),
+        beat('E leva esses mesmos vinte e sete dias para dar um giro em torno de si mesma. Os dois tempos empatam.',
+             emo('counterclockwise_arrows_button', '27 DIAS', 'UM GIRO'), enfase=['um giro', 'empatam'], sfx='impact', titulo='O EMPATE'),
+        beat('Teste em casa: ande em volta de uma cadeira, sempre de frente para ela. A cadeira só vê o seu rosto, mas você olhou para todas as paredes.',
+             emo('eyes', 'A CADEIRA', 'FAÇA O TESTE'), enfase=['cadeira', 'todas as paredes'], sfx='whoosh', titulo='TESTE AÍ'),
+        beat('Se a Lua não girasse, aí sim, a cada volta ela mostraria outros lados para nós.',
+             emo('cross_mark', 'SEM GIRO?', 'OUTRA CENA'), enfase=['não girasse', 'outros lados'], sfx='tick', titulo='SEM GIRO'),
+        beat('E o empate não é coincidência. A gravidade da Terra deforma um pouco a Lua, criando uma leve saliência.',
+             emo('magnifying_glass_tilted_left', 'GRAVIDADE', 'DA TERRA'), enfase=['não é coincidência', 'saliência'], sfx='subida_tensao', titulo='POR QUÊ?',
+             broll={'fonte': 'nasa', 'q': 'Earth and Moon Galileo spacecraft', 'tipo': 'photo', 'pick': 1, 'de': 0.0, 'ate': 0.75, 'credito': 'NASA · Terra e Lua'}),
+        beat('No passado, a Lua girava mais rápido. A Terra puxava essa saliência, a Lua se deformava, e o giro perdia energia.',
+             emo('hourglass_not_done', 'FREIO', 'NO GIRO'), enfase=['mais rápido', 'perdia energia'], sfx='pop', titulo='O FREIO'),
+        beat('Ele freou até um giro durar o mesmo que uma volta. É a chamada trava de maré.',
+             emo('balance_scale', 'TRAVA', 'DE MARÉ'), enfase=['trava de maré'], sfx='boom_grave', titulo='TRAVOU'),
+        beat('E o outro lado não é escuro. Ele também recebe luz do Sol. Só fica escondido de quem olha daqui.',
+             emo('sun', 'TEM SOL', 'LÁ TAMBÉM'), enfase=['não é escuro', 'escondido'], sfx='whoosh', titulo='LADO ESCURO?',
+             broll={'fonte': 'nasa', 'q': 'dark side of the moon EPIC DSCOVR', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA · lado oculto'}),
+        beat('A primeira foto dele só veio em mil novecentos e cinquenta e nove, feita pela sonda soviética Luna três.',
+             emo('satellite', '1959', 'LUNA 3'), enfase=['primeira foto', 'Luna três'], sfx='tick', titulo='1ª FOTO',
+             broll={'fonte': 'nasa', 'q': 'Luna 3 first image far side of the Moon', 'tipo': 'photo', 'pick': 1, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA · arquivo'}),
+        beat('E um detalhe: vista daqui, a Lua balança um pouco. Com o tempo, dá para ver uns cinquenta e nove por cento dela, não só a metade.',
+             emo('new_moon', '59%', 'NÃO METADE'), enfase=['balança', 'cinquenta e nove por cento'], sfx='pop', titulo='O BALANÇO'),
+        beat('Então, a resposta é: um giro para cada volta. Você achava que a Lua não girava? Comente.',
+             emo('thinking_face', 'E VOCÊ?', 'COMENTE'), enfase=['um giro para cada volta', 'Comente'], sfx='pop', titulo='E AÍ?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

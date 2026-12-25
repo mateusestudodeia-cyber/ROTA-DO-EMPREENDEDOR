@@ -1,0 +1,270 @@
+{
+  "slug": "030_lado_da_lua",
+  "titulo_youtube": "A Lua gira: por isso vemos sempre o mesmo lado dela",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "misterio",
+  "fontes": [
+    "NASA Science, \"Moon Phases\" e \"Top Moon Questions\": órbita e rotação de 27,3 dias, rotação síncrona (vistas via busca em 25/12/2026)",
+    "NASA Science, \"Tidal Locking\": gravidade da Terra, saliência desalinhada, energia dissipada e rotação freada (vista via busca)",
+    "NASA Science SVS, \"Moon Wobble\": libração, cerca de 59% da superfície visível (vista via busca)",
+    "NASA Science, \"First Photo of the Lunar Far Side\": Luna 3, outubro de 1959 (vista via busca)"
+  ],
+  "beats": [
+    {
+      "fala": "A Lua gira. E é por causa desse giro que você vê sempre o mesmo lado dela.",
+      "enfase": [
+        "A Lua gira",
+        "mesmo lado"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "full_moon",
+        "texto": "ELA GIRA",
+        "fundo": "mapa_borrado",
+        "sub": "MESMO LADO"
+      },
+      "titulo": "ELA GIRA?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Earth and Moon Galileo spacecraft",
+        "tipo": "photo",
+        "pick": 10,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "NASA · Lua",
+        "arquivo": "broll/030_lado_da_lua/b00.jpg"
+      }
+    },
+    {
+      "fala": "Parece contraditório. Se ela gira, o outro lado não deveria aparecer?",
+      "enfase": [
+        "o outro lado"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "red_question_mark",
+        "texto": "E O OUTRO?",
+        "fundo": "mapa_borrado",
+        "sub": "LADO"
+      },
+      "titulo": "COMO ASSIM?"
+    },
+    {
+      "fala": "O truque está no tempo. A Lua leva cerca de vinte e sete dias para dar uma volta na Terra.",
+      "enfase": [
+        "vinte e sete dias",
+        "uma volta"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "27 DIAS",
+        "fundo": "mapa_borrado",
+        "sub": "UMA VOLTA"
+      },
+      "titulo": "A VOLTA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Moon and Earth from space",
+        "tipo": "photo",
+        "pick": 19,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA · Terra e Lua",
+        "arquivo": "broll/030_lado_da_lua/b02.jpg"
+      }
+    },
+    {
+      "fala": "E leva esses mesmos vinte e sete dias para dar um giro em torno de si mesma. Os dois tempos empatam.",
+      "enfase": [
+        "um giro",
+        "empatam"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "counterclockwise_arrows_button",
+        "texto": "27 DIAS",
+        "fundo": "mapa_borrado",
+        "sub": "UM GIRO"
+      },
+      "titulo": "O EMPATE"
+    },
+    {
+      "fala": "Teste em casa: ande em volta de uma cadeira, sempre de frente para ela. A cadeira só vê o seu rosto, mas você olhou para todas as paredes.",
+      "enfase": [
+        "cadeira",
+        "todas as paredes"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "eyes",
+        "texto": "A CADEIRA",
+        "fundo": "mapa_borrado",
+        "sub": "FAÇA O TESTE"
+      },
+      "titulo": "TESTE AÍ"
+    },
+    {
+      "fala": "Se a Lua não girasse, aí sim, a cada volta ela mostraria outros lados para nós.",
+      "enfase": [
+        "não girasse",
+        "outros lados"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "cross_mark",
+        "texto": "SEM GIRO?",
+        "fundo": "mapa_borrado",
+        "sub": "OUTRA CENA"
+      },
+      "titulo": "SEM GIRO"
+    },
+    {
+      "fala": "E o empate não é coincidência. A gravidade da Terra deforma um pouco a Lua, criando uma leve saliência.",
+      "enfase": [
+        "não é coincidência",
+        "saliência"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "magnifying_glass_tilted_left",
+        "texto": "GRAVIDADE",
+        "fundo": "mapa_borrado",
+        "sub": "DA TERRA"
+      },
+      "titulo": "POR QUÊ?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Earth and Moon Galileo spacecraft",
+        "tipo": "photo",
+        "pick": 1,
+        "de": 0.0,
+        "ate": 0.75,
+        "credito": "NASA · Terra e Lua",
+        "arquivo": "broll/030_lado_da_lua/b06.jpg"
+      }
+    },
+    {
+      "fala": "No passado, a Lua girava mais rápido. A Terra puxava essa saliência, a Lua se deformava, e o giro perdia energia.",
+      "enfase": [
+        "mais rápido",
+        "perdia energia"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "hourglass_not_done",
+        "texto": "FREIO",
+        "fundo": "mapa_borrado",
+        "sub": "NO GIRO"
+      },
+      "titulo": "O FREIO"
+    },
+    {
+      "fala": "Ele freou até um giro durar o mesmo que uma volta. É a chamada trava de maré.",
+      "enfase": [
+        "trava de maré"
+      ],
+      "sfx": "boom_grave",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "balance_scale",
+        "texto": "TRAVA",
+        "fundo": "mapa_borrado",
+        "sub": "DE MARÉ"
+      },
+      "titulo": "TRAVOU"
+    },
+    {
+      "fala": "E o outro lado não é escuro. Ele também recebe luz do Sol. Só fica escondido de quem olha daqui.",
+      "enfase": [
+        "não é escuro",
+        "escondido"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sun",
+        "texto": "TEM SOL",
+        "fundo": "mapa_borrado",
+        "sub": "LÁ TAMBÉM"
+      },
+      "titulo": "LADO ESCURO?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "dark side of the moon EPIC DSCOVR",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA · lado oculto",
+        "arquivo": "broll/030_lado_da_lua/b09.jpg"
+      }
+    },
+    {
+      "fala": "A primeira foto dele só veio em mil novecentos e cinquenta e nove, feita pela sonda soviética Luna três.",
+      "enfase": [
+        "primeira foto",
+        "Luna três"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "satellite",
+        "texto": "1959",
+        "fundo": "mapa_borrado",
+        "sub": "LUNA 3"
+      },
+      "titulo": "1ª FOTO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Luna 3 first image far side of the Moon",
+        "tipo": "photo",
+        "pick": 1,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA · arquivo"
+      }
+    },
+    {
+      "fala": "E um detalhe: vista daqui, a Lua balança um pouco. Com o tempo, dá para ver uns cinquenta e nove por cento dela, não só a metade.",
+      "enfase": [
+        "balança",
+        "cinquenta e nove por cento"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "new_moon",
+        "texto": "59%",
+        "fundo": "mapa_borrado",
+        "sub": "NÃO METADE"
+      },
+      "titulo": "O BALANÇO"
+    },
+    {
+      "fala": "Então, a resposta é: um giro para cada volta. Você achava que a Lua não girava? Comente.",
+      "enfase": [
+        "um giro para cada volta",
+        "Comente"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "E VOCÊ?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTE"
+      },
+      "titulo": "E AÍ?"
+    }
+  ]
+}
