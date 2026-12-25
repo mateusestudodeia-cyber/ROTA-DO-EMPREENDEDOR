@@ -27,8 +27,8 @@
 - **Prazo por cena:** 1=15, 8=4, 11=1
 - **Placar da dívida:** R$ 48.000 · faltam 12 meses · pago R$ 0 (a parcela de R$ 1.200 só segura os juros e não baixa a dívida).
 - **Caixa por cena:** 1=5520, 11=4320, 13=5220
-- **Patrimônio por cena:** 1=-46780, 11=-47980, 13=-47080
-  (patrimônio = caixa − dívida do pai − o que o Carlos deve a outros. Cena 1: 5.520 − 48.000 − 1.300 dos amigos − 3.000 de adiantamento do Henrique = −46.780. Cena 11: a parcela de 1.200 sai do caixa: 4.320 − 52.300 = −47.980. Cena 13: 5.220 − 52.300 = −47.080.)
+- **Patrimônio por cena:** 1=-43780, 11=-44980, 13=-44080
+  (patrimônio = caixa − dívida do pai − o que o Carlos deve a outros. Cena 1: 5.520 − 48.000 − 1.300 dos amigos = −43.780. Cena 11: a parcela de 1.200 sai do caixa: 4.320 − 49.300 = −44.980. Cena 13: 5.220 − 49.300 = −44.080.)
 
 > Todos os personagens, as empresas e os valores são fictícios e ilustrativos.
 > O conceito é uma regra geral e simplificada; o episódio não substitui um contador ou advogado.
