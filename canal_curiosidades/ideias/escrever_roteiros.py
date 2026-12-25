@@ -879,6 +879,49 @@ EPS['027_arvores_estrelas'] = {
     ],
 }
 
+EPS['028_krakatoa_som'] = {
+    'slug': '028_krakatoa_som', 'titulo_youtube': 'Este estrondo foi ouvido a quase 4.800 km: o Krakatoa em 1883',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'tensa',
+    'fontes': ['Royal Society, relatório do Comitê do Krakatoa (1888): sons relatados até Rodrigues, a cerca de 4.800 km (certos até o Ceilão, prováveis em Rodrigues); chefe de polícia James Wallis comparou a canhões distantes; cerca de 4 horas (visto via busca em 25/12/2026, The Watchers e ScienceBlog)',
+               'Manômetro da fábrica de gás de Batávia (~160 km): salto de mais de 2,5 polegadas de mercúrio, equivalente calculado a cerca de 172 dB; dor no ouvido perto de 130 dB (visto via busca)',
+               'Barógrafos registraram a onda de pressão várias vezes em cinco dias, ao menos três voltas no planeta, cerca de 36 h por volta (visto via busca)',
+               'Mais de 36 mil mortos, a maioria pelos tsunamis (visto via busca)',
+               'IBGE: Brasil com 4.394,7 km de norte a sul (visto via busca)'],
+    'beats': [
+        beat('Um estrondo foi ouvido mais longe do que o Brasil mede de norte a sul. E é verdade.',
+             emo('volcano', '4.800 KM', 'DE DISTÂNCIA'), enfase=['mais longe', 'norte a sul'], sfx='impact', titulo='OUVIU ISSO?',
+             broll={'fonte': 'nasa', 'q': 'volcano eruption ash plume from space', 'tipo': 'photo', 'pick': 1, 'de': 0.0, 'ate': 1.0, 'credito': 'NASA · outra erupção, ilustrativa'}),
+        beat('Foi em mil oitocentos e oitenta e três, no Krakatoa, um vulcão numa ilha da Indonésia.',
+             mapa('Indonesia', '#ff4d3d', [{'lon': 110, 'lat': -3, 'zoom': 1.6}, {'lon': 106, 'lat': -6, 'zoom': 3.0}],
+                  rotulos=[{'txt': 'KRAKATOA', 'lon': 105.4, 'lat': -6.1, 'cor': '#ffd23f', 'de': 0.2}]), enfase=['Krakatoa'], sfx='whoosh', titulo='DE ONDE VEIO?'),
+        beat('E até onde o som chegou? Até a ilha de Rodrigues, no Oceano Índico, a quase quatro mil e oitocentos quilômetros.',
+             mapa('__nenhum__', '#38e1ff', [{'lon': 85, 'lat': -12, 'zoom': 1.5}, {'lon': 85, 'lat': -14, 'zoom': 1.8}],
+                  rotulos=[{'txt': 'KRAKATOA', 'lon': 105.4, 'lat': -6.1, 'cor': '#ffd23f', 'de': 0.0}, {'txt': 'RODRIGUES', 'lon': 63.4, 'lat': -19.7, 'cor': '#38e1ff', 'de': 0.35}],
+                  extra={'destaques': [], 'linhas': [{'trechos': [[[105.4, -6.1], [95, -11], [84, -15], [74, -18], [63.4, -19.7]]], 'cor': '#ffd23f', 'de': 0.1, 'ate': 0.8, 'nota': 'LINHA ILUSTRATIVA'}]}),
+             enfase=['Rodrigues', 'quatro mil e oitocentos'], sfx='subida_tensao', titulo='ATÉ ONDE?'),
+        beat('Lá, o chefe de polícia anotou que parecia o rugido distante de canhões. O som tinha viajado cerca de quatro horas.',
+             emo('bell', '4 HORAS', 'DE VIAGEM'), enfase=['canhões', 'quatro horas'], sfx='pop', titulo='QUEM OUVIU?'),
+        beat('E perto do vulcão? A cento e sessenta quilômetros, um medidor de pressão de uma fábrica de gás deu um salto repentino.',
+             emo('stopwatch', '160 KM', 'DO VULCÃO'), enfase=['cento e sessenta', 'salto'], sfx='tick', titulo='E DE PERTO?',
+             broll={'fonte': 'nasa', 'q': 'Krakatau', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.7, 'credito': 'NASA · Krakatau, imagem atual'}),
+        beat('Convertido para som, o cálculo dá uns cento e setenta e dois decibéis. A dor no ouvido começa perto de cento e trinta.',
+             emo('speaker_high_volume', '172 dB', 'A 160 KM'), enfase=['cento e setenta e dois', 'dor'], sfx='impact', titulo='QUE VOLUME?'),
+        beat('A erupção também levantou ondas gigantes. Mais de trinta e seis mil pessoas morreram, a maioria por causa delas.',
+             emo('water_wave', '36 MIL', 'VÍTIMAS'), enfase=['ondas gigantes', 'trinta e seis mil'], sfx='boom_grave', titulo='A TRAGÉDIA'),
+        beat('Só que uma onda de pressão continuou viajando, sem ninguém escutar.',
+             emo('dashing_away', 'SILÊNCIO', 'E A ONDA SEGUE'), enfase=['onda de pressão'], sfx='subida_tensao', titulo='E DEPOIS?'),
+        beat('Barômetros, aparelhos que medem o peso do ar, registraram essa onda em vários cantos do mundo, até em Londres.',
+             emo('chart_increasing', 'LONDRES', 'SENTIU'), enfase=['Barômetros', 'Londres'], sfx='tick', titulo='QUEM PERCEBEU?'),
+        beat('Ela foi até o outro lado do planeta, voltou e passou de novo. Em cinco dias, deu pelo menos três voltas na Terra.',
+             emo('globe_showing_americas', '3 VOLTAS', 'NO MÍNIMO'), enfase=['cinco dias', 'três voltas'], sfx='whoosh', titulo='A VOLTA',
+             broll={'fonte': 'nasa', 'q': 'Blue Marble Earth', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.7, 'credito': 'NASA · Terra'}),
+        beat('Cada volta levava cerca de um dia e meio. Mas atenção: isso não quer dizer que o mundo inteiro ouviu. Ali já era só pressão.',
+             emo('warning', 'PRESSÃO', 'NÃO BARULHO'), enfase=['um dia e meio', 'só pressão'], sfx='pop', titulo='ATENÇÃO'),
+        beat('Então, até onde um estrondo chega? Para os ouvidos, quase quatro mil e oitocentos quilômetros. Para os instrumentos, o planeta todo. Qual foi o som mais distante que você já ouviu? Comente.',
+             emo('thinking_face', 'E VOCÊ?', 'COMENTE'), enfase=['ouvidos', 'Comente'], sfx='pop', titulo='E AÍ?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
