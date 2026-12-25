@@ -1,0 +1,34 @@
+[
+ {
+  "parte": 1,
+  "ini": 0.0,
+  "fim": 174.02,
+  "dur": 174.0,
+  "abre": "Quatrocentos reais por um site inteiro.",
+  "fecha": "\"Quatrocentos? Fechado!\""
+ },
+ {
+  "parte": 2,
+  "ini": 174.02,
+  "fim": 349.77,
+  "dur": 175.7,
+  "abre": "Foi rápido demais, e o Carlos sentiu uma alegria boba.",
+  "fecha": "Foram mais cinco horas."
+ },
+ {
+  "parte": 3,
+  "ini": 349.77,
+  "fim": 528.3,
+  "dur": 178.5,
+  "abre": "Segunda de manhã, o site estava pronto, e o Carlos estava de olhos ver",
+  "fecha": "Mas toda escolha tem um preço, inclusive a de ficar quieto."
+ },
+ {
+  "parte": 4,
+  "ini": 528.3,
+  "fim": 703.38,
+  "dur": 175.1,
+  "abre": "O Carlos apertou enviar com a mão fria.",
+  "fecha": "Clicaria?"
+ }
+]

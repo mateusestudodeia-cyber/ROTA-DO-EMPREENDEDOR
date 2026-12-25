@@ -25,6 +25,16 @@ const THUMBS={
   ${TX(1380,330,'−R$ 240',190,'#FFFFFF','#1A1A1A',-3)}
   ${TX(1380,560,'POR SEMANA',110,'#FFFFFF','#1A1A1A',2)}
   ${TX(1460,840,'CARNE +R$ 0,60',78,'#1A1A1A','#FAF7F0',-2)}`,
+ ep06:()=>`<rect width="1920" height="1080" fill="#0A1F42"/><circle cx="540" cy="640" r="470" fill="#FAF7F0"/>
+  ${figura({tipo:'carlos',x:540,y:1180,s:2.6,pose:'desespero',expr:'exausto'})}
+  ${TX(1380,330,'R$ 400',200,'#FFFFFF','#0A1F42',-3)}
+  ${TX(1380,520,'UM SITE INTEIRO',92,'#F8D008','#0A1F42',2)}
+  ${TX(1380,800,'R$ 12/HORA',126,'#F84038','#0A1F42',-4)}`,
+ ep07:()=>`<rect width="1920" height="1080" fill="#F8D008"/><circle cx="540" cy="640" r="470" fill="#0A1F42"/>
+  ${figura({tipo:'carlos',x:540,y:1180,s:2.6,pose:'desespero',expr:'surpreso'})}
+  ${TX(1380,330,'BOLO R$ 48',150,'#1A1A1A','#FAF7F0',-3)}
+  ${TX(1380,600,'R$ 4,80',230,'#F84038','#FAF7F0',3)}
+  ${TX(1380,860,'A IA ERROU',104,'#0A1F42','#F8D008',-2)}`,
  ep02:()=>`<rect width="1920" height="1080" fill="#22293D"/><circle cx="520" cy="660" r="500" fill="#FAF7F0"/>
   ${figura({tipo:'carlos',x:520,y:1180,s:2.6,pose:'desespero',expr:'desesperado'})}
   <g transform="translate(820,200) rotate(8)"><rect x="-150" y="-55" width="300" height="100" rx="18" fill="#FFFFFF" stroke="#E4572E" stroke-width="8"/><text x="0" y="18" font-family="DejaVu Sans" font-weight="900" font-size="54" fill="#E4572E" text-anchor="middle">"golpe?"</text></g>
