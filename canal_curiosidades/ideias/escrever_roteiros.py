@@ -841,6 +841,44 @@ EPS['026_cordilheira_submarina'] = {
     ],
 }
 
+EPS['027_arvores_estrelas'] = {
+    'slug': '027_arvores_estrelas', 'titulo_youtube': 'Há mais árvores na Terra do que estrelas na Via Láctea',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'calma',
+    'fontes': ['Crowther et al., "Mapping tree density at a global scale", Nature 525, 2015: cerca de 3,04 trilhões de árvores; mais de 15 bilhões cortadas por ano; queda de cerca de 46% desde o começo da civilização; mais de 400 mil medições no chão e satélite (resumo visto via busca em 25/12/2026)',
+               'Nature Plants, "Three trillion trees", 2015: cerca de 422 árvores por pessoa; maiores densidades nas florestas boreais (visto via busca)',
+               'NASA Science, "How Big is Our Galaxy, the Milky Way?": de 100 a 400 bilhões de estrelas (visto via busca em 25/12/2026)'],
+    'beats': [
+        beat('Há mais árvores na Terra do que estrelas na Via Láctea. E a diferença é enorme.',
+             emo('deciduous_tree', 'MAIS ÁRVORE', 'QUE ESTRELA'), enfase=['mais árvores', 'estrelas'], sfx='impact', titulo='ÁRVORE x ESTRELA',
+             broll={'fonte': 'nasa', 'q': 'forest aerial', 'tipo': 'photo', 'pick': 1, 'de': 0.0, 'ate': 1.0, 'credito': 'NASA · ilustração (recorte)'}),
+        beat('Parece impossível, porque a Via Láctea é a nossa galáxia inteira. Segundo a NASA, ela tem de cem bilhões a quatrocentos bilhões de estrelas.',
+             emo('milky_way', '400 BILHÕES', 'NO MÁXIMO'), enfase=['galáxia inteira', 'quatrocentos bilhões'], sfx='tick', titulo='AS ESTRELAS',
+             broll={'fonte': 'nasa', 'q': 'Milky Way Spitzer infrared panorama', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.75, 'credito': 'NASA · Via Láctea'}),
+        beat('E as árvores? Um estudo publicado na revista Nature, em dois mil e quinze, chegou a cerca de três trilhões.',
+             emo('evergreen_tree', '3 TRILHÕES', 'DE ÁRVORES'), enfase=['três trilhões'], sfx='impact', titulo='E AS ÁRVORES?'),
+        beat('Faça a conta: mesmo usando o número mais alto de estrelas, existem mais de sete árvores para cada estrela da galáxia.',
+             emo('abacus', '7 POR 1', 'NO MÍNIMO'), enfase=['mais de sete'], sfx='pop', titulo='A CONTA'),
+        beat('Mas quem contou tanta árvore? Ninguém contou uma por uma. O número é uma estimativa.',
+             emo('magnifying_glass_tilted_left', 'ESTIMATIVA', 'NÃO CENSO'), enfase=['estimativa'], sfx='tick', titulo='QUEM CONTOU?'),
+        beat('Os cientistas juntaram mais de quatrocentas mil medições feitas no chão, em florestas, com imagens de satélite. Depois, um modelo calculou o resto do planeta.',
+             emo('satellite', '400 MIL', 'MEDIÇÕES'), enfase=['quatrocentas mil', 'satélite'], sfx='whoosh', titulo='COMO SABEM?',
+             broll={'fonte': 'nasa', 'q': 'Amazon rainforest from space', 'tipo': 'photo', 'pick': 7, 'de': 0.0, 'ate': 0.7, 'credito': 'NASA · floresta vista do espaço'}),
+        beat('Onde as árvores ficam mais apertadas? Nas florestas frias do norte, como no Canadá, na Rússia e na Escandinávia.',
+             mapa('Russia', '#2ecc71', [{'lon': -40, 'lat': 62, 'zoom': 1.0}, {'lon': 40, 'lat': 63, 'zoom': 1.2}],
+                  extra={'destaques': [{'pais': 'Russia', 'cor': '#2ecc71', 'de': 0}, {'pais': 'Canada', 'cor': '#2ecc71', 'de': 0},
+                                       {'pais': 'Sweden', 'cor': '#2ecc71', 'de': 0.4}, {'pais': 'Norway', 'cor': '#2ecc71', 'de': 0.4},
+                                       {'pais': 'Finland', 'cor': '#2ecc71', 'de': 0.4}]}), enfase=['florestas frias'], sfx='whoosh', titulo='ONDE ESTÃO?'),
+        beat('Se o total fosse dividido por igual, o estudo dava cerca de quatrocentas e vinte e duas árvores para cada pessoa, na população daquele ano.',
+             emo('busts_in_silhouette', '422', 'POR PESSOA'), enfase=['quatrocentas e vinte e duas'], sfx='pop', titulo='SUA PARTE'),
+        beat('Só que o mesmo estudo traz um alerta. Mais de quinze bilhões de árvores são cortadas por ano.',
+             emo('axe', '15 BILHÕES', 'POR ANO'), enfase=['alerta', 'quinze bilhões'], sfx='impact', titulo='O ALERTA'),
+        beat('E, desde o começo da civilização humana, a quantidade de árvores no planeta caiu quase pela metade: cerca de quarenta e seis por cento.',
+             emo('chart_decreasing', '46% MENOS', 'ÁRVORES'), enfase=['metade', 'quarenta e seis'], sfx='subida_tensao', titulo='O QUE MUDOU'),
+        beat('Então, sim: a Terra tem mais árvores do que a Via Láctea tem estrelas, mesmo sendo hoje um número bem menor do que já foi. Você apostaria nas árvores ou nas estrelas? Comente.',
+             emo('thinking_face', 'E VOCÊ?', 'COMENTE'), enfase=['mais árvores', 'Comente'], sfx='pop', titulo='E AÍ?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

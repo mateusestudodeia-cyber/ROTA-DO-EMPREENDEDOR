@@ -1,0 +1,250 @@
+{
+  "slug": "027_arvores_estrelas",
+  "titulo_youtube": "Há mais árvores na Terra do que estrelas na Via Láctea",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "calma",
+  "fontes": [
+    "Crowther et al., \"Mapping tree density at a global scale\", Nature 525, 2015: cerca de 3,04 trilhões de árvores; mais de 15 bilhões cortadas por ano; queda de cerca de 46% desde o começo da civilização; mais de 400 mil medições no chão e satélite (resumo visto via busca em 25/12/2026)",
+    "Nature Plants, \"Three trillion trees\", 2015: cerca de 422 árvores por pessoa; maiores densidades nas florestas boreais (visto via busca)",
+    "NASA Science, \"How Big is Our Galaxy, the Milky Way?\": de 100 a 400 bilhões de estrelas (visto via busca em 25/12/2026)"
+  ],
+  "beats": [
+    {
+      "fala": "Há mais árvores na Terra do que estrelas na Via Láctea. E a diferença é enorme.",
+      "enfase": [
+        "mais árvores",
+        "estrelas"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "deciduous_tree",
+        "texto": "MAIS ÁRVORE",
+        "fundo": "mapa_borrado",
+        "sub": "QUE ESTRELA"
+      },
+      "titulo": "ÁRVORE x ESTRELA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "forest aerial",
+        "tipo": "photo",
+        "pick": 1,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "NASA · ilustração (recorte)",
+        "arquivo": "broll/027_arvores_estrelas/b00.jpg"
+      }
+    },
+    {
+      "fala": "Parece impossível, porque a Via Láctea é a nossa galáxia inteira. Segundo a NASA, ela tem de cem bilhões a quatrocentos bilhões de estrelas.",
+      "enfase": [
+        "galáxia inteira",
+        "quatrocentos bilhões"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "milky_way",
+        "texto": "400 BILHÕES",
+        "fundo": "mapa_borrado",
+        "sub": "NO MÁXIMO"
+      },
+      "titulo": "AS ESTRELAS",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Milky Way Spitzer infrared panorama",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.75,
+        "credito": "NASA · Via Láctea",
+        "arquivo": "broll/027_arvores_estrelas/b01.jpg"
+      }
+    },
+    {
+      "fala": "E as árvores? Um estudo publicado na revista Nature, em dois mil e quinze, chegou a cerca de três trilhões.",
+      "enfase": [
+        "três trilhões"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "evergreen_tree",
+        "texto": "3 TRILHÕES",
+        "fundo": "mapa_borrado",
+        "sub": "DE ÁRVORES"
+      },
+      "titulo": "E AS ÁRVORES?"
+    },
+    {
+      "fala": "Faça a conta: mesmo usando o número mais alto de estrelas, existem mais de sete árvores para cada estrela da galáxia.",
+      "enfase": [
+        "mais de sete"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "abacus",
+        "texto": "7 POR 1",
+        "fundo": "mapa_borrado",
+        "sub": "NO MÍNIMO"
+      },
+      "titulo": "A CONTA"
+    },
+    {
+      "fala": "Mas quem contou tanta árvore? Ninguém contou uma por uma. O número é uma estimativa.",
+      "enfase": [
+        "estimativa"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "magnifying_glass_tilted_left",
+        "texto": "ESTIMATIVA",
+        "fundo": "mapa_borrado",
+        "sub": "NÃO CENSO"
+      },
+      "titulo": "QUEM CONTOU?"
+    },
+    {
+      "fala": "Os cientistas juntaram mais de quatrocentas mil medições feitas no chão, em florestas, com imagens de satélite. Depois, um modelo calculou o resto do planeta.",
+      "enfase": [
+        "quatrocentas mil",
+        "satélite"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "satellite",
+        "texto": "400 MIL",
+        "fundo": "mapa_borrado",
+        "sub": "MEDIÇÕES"
+      },
+      "titulo": "COMO SABEM?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Amazon rainforest from space",
+        "tipo": "photo",
+        "pick": 7,
+        "de": 0.0,
+        "ate": 0.7,
+        "credito": "NASA · floresta vista do espaço",
+        "arquivo": "broll/027_arvores_estrelas/b05.jpg"
+      }
+    },
+    {
+      "fala": "Onde as árvores ficam mais apertadas? Nas florestas frias do norte, como no Canadá, na Rússia e na Escandinávia.",
+      "enfase": [
+        "florestas frias"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": -40,
+            "lat": 62,
+            "zoom": 1.0
+          },
+          {
+            "lon": 40,
+            "lat": 63,
+            "zoom": 1.2
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Russia",
+            "cor": "#2ecc71",
+            "de": 0
+          },
+          {
+            "pais": "Canada",
+            "cor": "#2ecc71",
+            "de": 0
+          },
+          {
+            "pais": "Sweden",
+            "cor": "#2ecc71",
+            "de": 0.4
+          },
+          {
+            "pais": "Norway",
+            "cor": "#2ecc71",
+            "de": 0.4
+          },
+          {
+            "pais": "Finland",
+            "cor": "#2ecc71",
+            "de": 0.4
+          }
+        ]
+      },
+      "titulo": "ONDE ESTÃO?"
+    },
+    {
+      "fala": "Se o total fosse dividido por igual, o estudo dava cerca de quatrocentas e vinte e duas árvores para cada pessoa, na população daquele ano.",
+      "enfase": [
+        "quatrocentas e vinte e duas"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "busts_in_silhouette",
+        "texto": "422",
+        "fundo": "mapa_borrado",
+        "sub": "POR PESSOA"
+      },
+      "titulo": "SUA PARTE"
+    },
+    {
+      "fala": "Só que o mesmo estudo traz um alerta. Mais de quinze bilhões de árvores são cortadas por ano.",
+      "enfase": [
+        "alerta",
+        "quinze bilhões"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "axe",
+        "texto": "15 BILHÕES",
+        "fundo": "mapa_borrado",
+        "sub": "POR ANO"
+      },
+      "titulo": "O ALERTA"
+    },
+    {
+      "fala": "E, desde o começo da civilização humana, a quantidade de árvores no planeta caiu quase pela metade: cerca de quarenta e seis por cento.",
+      "enfase": [
+        "metade",
+        "quarenta e seis"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "chart_decreasing",
+        "texto": "46% MENOS",
+        "fundo": "mapa_borrado",
+        "sub": "ÁRVORES"
+      },
+      "titulo": "O QUE MUDOU"
+    },
+    {
+      "fala": "Então, sim: a Terra tem mais árvores do que a Via Láctea tem estrelas, mesmo sendo hoje um número bem menor do que já foi. Você apostaria nas árvores ou nas estrelas? Comente.",
+      "enfase": [
+        "mais árvores",
+        "Comente"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "E VOCÊ?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTE"
+      },
+      "titulo": "E AÍ?"
+    }
+  ]
+}

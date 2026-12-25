@@ -1,0 +1,68 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-25T10:28:13",
+    "role": "photo",
+    "title": "TTBW-90-aerial-forest-16x9-2-no-logo",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/TTBW-90-aerial-forest-16x9-2-no-logo",
+    "file_url": "https://images-assets.nasa.gov/image/TTBW-90-aerial-forest-16x9-2-no-logo/TTBW-90-aerial-forest-16x9-2-no-logo~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "HQ",
+      "date_created": "2021-06-01T00:00:00Z",
+      "secondary_creator": "Vehicle image created by Scott Anders Rich Wahls Lillian Gipson Forest Imagery franckreporter E plus GettyImages"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 1,
+    "id": "b01",
+    "arquivo": "b01.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-25T10:28:15",
+    "role": "photo",
+    "title": "Great Observatories Unique Views of the Milky Way",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA12348",
+    "file_url": "https://images-assets.nasa.gov/image/PIA12348/PIA12348~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2009-11-10T17:55:16Z",
+      "secondary_creator": "NASA/JPL-Caltech/ESA/CXC/STScI"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 5,
+    "id": "b05",
+    "arquivo": "b05.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-25T10:30:51",
+    "role": "photo",
+    "title": "Earth Observations taken by the Expedition 13 crew",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/iss013e74843",
+    "file_url": "https://images-assets.nasa.gov/image/iss013e74843/iss013e74843~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2006-09-02T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  }
+]
