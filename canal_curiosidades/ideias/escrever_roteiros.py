@@ -1005,6 +1005,47 @@ EPS['030_lado_da_lua'] = {
     ],
 }
 
+EPS['031_colher_neutrons'] = {
+    'slug': '031_colher_neutrons', 'titulo_youtube': 'Uma colher de estrela de nêutrons pesaria mais de um bilhão de toneladas',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'tensa',
+    'fontes': ['NASA, "Beaming with the Light of Millions of Suns": uma colher de chá pesaria mais de um bilhão de toneladas, como uma montanha (vista via busca em 26/12/2026)',
+               'NASA Science, "Neutron Stars Are Weird!": até duas massas solares numa esfera do diâmetro de uma cidade (vista via busca)',
+               'NASA/GSFC (HEASARC e Imagine the Universe): no colapso do núcleo, prótons e elétrons formam nêutrons; supernova (vistas via busca)',
+               'Astronomy.com, "What would happen if a tablespoonful of a neutron star was brought to Earth?": sem a gravidade da estrela a matéria se expandiria rápido (vista via busca)'],
+    'beats': [
+        beat('Uma colher de chá desta estrela pesaria mais do que cem milhões de elefantes.',
+             emo('elephant', '100 MILHÕES', 'DE ELEFANTES'), enfase=['colher de chá', 'cem milhões de elefantes'], sfx='impact', titulo='UMA COLHER',
+             broll={'fonte': 'nasa', 'q': 'pulsar artist concept', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.75, 'credito': 'NASA · ilustração'}),
+        beat('Como tanta coisa cabe numa colher? A resposta está dentro dos átomos.',
+             emo('red_question_mark', 'COMO CABE?', 'NA COLHER'), enfase=['cabe numa colher', 'átomos'], sfx='tick', titulo='COMO?'),
+        beat('Segundo a Nasa, são mais de um bilhão de toneladas numa colherzinha. É o peso de uma montanha.',
+             emo('mountain', '1 BILHÃO', 'DE TONELADAS'), enfase=['um bilhão de toneladas', 'uma montanha'], sfx='impact', titulo='O PESO'),
+        beat('Faça a conta: um elefante grande tem umas seis toneladas. Um bilhão de toneladas dá bem mais de cem milhões deles.',
+             emo('elephant', 'SEIS', 'TONELADAS CADA'), enfase=['seis toneladas', 'cem milhões'], sfx='pop', titulo='A CONTA'),
+        beat('Essa estrela se chama estrela de nêutrons. Ela guarda mais massa que o Sol numa bola do tamanho de uma cidade.',
+             emo('cityscape', 'UMA CIDADE', 'MAIS QUE O SOL'), enfase=['estrela de nêutrons', 'tamanho de uma cidade'], sfx='pop', titulo='O TAMANHO',
+             broll={'fonte': 'nasa', 'q': 'neutron star illustration', 'tipo': 'photo', 'pick': 1, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA · ilustração'}),
+        beat('Ela nasce quando uma estrela muito grande, bem maior que o Sol, fica sem combustível no centro.',
+             emo('fire', 'SEM', 'COMBUSTÍVEL'), enfase=['sem combustível'], sfx='subida_tensao', titulo='COMO NASCE',
+             broll={'fonte': 'nasa', 'q': 'Cassiopeia A supernova remnant', 'tipo': 'photo', 'pick': 9, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA · resto de supernova'}),
+        beat('Sem energia para se segurar, o núcleo desaba sob o próprio peso. E o resto da estrela explode numa supernova.',
+             emo('collision', 'DESABA', 'E EXPLODE'), enfase=['o núcleo desaba', 'supernova'], sfx='boom_grave', titulo='O COLAPSO',
+             broll={'fonte': 'nasa', 'q': 'Crab Nebula Hubble', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA · resto de supernova'}),
+        beat('Agora o truque. Um átomo comum é quase todo espaço vazio: o centro é minúsculo, e os elétrons ficam longe dele. Se o átomo fosse um estádio, esse centro seria uma bolinha de gude no meio do campo.',
+             emo('atom_symbol', 'QUASE TUDO', 'É VAZIO'), enfase=['espaço vazio', 'minúsculo'], sfx='whoosh', titulo='O TRUQUE'),
+        beat('No colapso, a força é tão grande que os elétrons são esmagados contra os prótons. Juntos, eles viram nêutrons.',
+             emo('hammer', 'ESMAGADOS', 'VIRAM NÊUTRONS'), enfase=['esmagados', 'viram nêutrons'], sfx='impact', titulo='O ESMAGAMENTO'),
+        beat('O espaço vazio some. Os nêutrons ficam apertados, quase encostados, como o miolo de um átomo do tamanho de uma cidade.',
+             emo('white_circle', 'SEM VAZIO', 'TUDO JUNTO'), enfase=['espaço vazio some', 'apertados'], sfx='pop', titulo='SEM VAZIO'),
+        beat('Mas não dá para trazer essa colher para casa. Longe da gravidade da estrela, a matéria se expandiria com violência.',
+             emo('cross_mark', 'NÃO DÁ', 'PRA LEVAR'), enfase=['não dá', 'com violência'], sfx='subida_tensao', titulo='E EM CASA?'),
+        beat('É o que a física prevê. Ninguém nunca fez esse teste.',
+             emo('test_tube', 'PREVISÃO', 'SEM TESTE'), enfase=['a física prevê', 'Ninguém'], sfx='tick', titulo='ATENÇÃO'),
+        beat('Então, a colher pesa tanto porque o vazio dos átomos foi espremido para fora. Com o que você compararia esse peso? Comente.',
+             emo('thinking_face', 'E VOCÊ?', 'COMENTE'), enfase=['vazio dos átomos', 'Comente'], sfx='pop', titulo='E AÍ?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

@@ -1,0 +1,90 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-26T10:31:55",
+    "role": "photo",
+    "title": "Pulsar Artist Concept",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA21085",
+    "file_url": "https://images-assets.nasa.gov/image/PIA21085/PIA21085~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2017-01-06T16:07:01Z",
+      "secondary_creator": "NASA/JPL-Caltech"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 4,
+    "id": "b04",
+    "arquivo": "b04.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-26T10:31:57",
+    "role": "photo",
+    "title": "Magnetic Fields Around an Ultraluminous X-ray Source (Illustration)",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA25781",
+    "file_url": "https://images-assets.nasa.gov/image/PIA25781/PIA25781~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2023-04-06T00:00:00Z",
+      "secondary_creator": "NASA/JPL-Caltech"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 5,
+    "id": "b05",
+    "arquivo": "b05.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-26T10:31:58",
+    "role": "photo",
+    "title": "Dead Star Rumbles",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA03517",
+    "file_url": "https://images-assets.nasa.gov/image/PIA03517/PIA03517~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2005-06-10T00:17:38Z",
+      "secondary_creator": "NASA/JPL-Caltech/University of Arizona"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 6,
+    "id": "b06",
+    "arquivo": "b06.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-26T10:32:00",
+    "role": "photo",
+    "title": "Most Detailed Image of the Crab Nebula",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA03606",
+    "file_url": "https://images-assets.nasa.gov/image/PIA03606/PIA03606~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2005-12-01T21:09:21Z",
+      "secondary_creator": "NASA/ESA/JPL/Arizona State Univ."
+    },
+    "modifications": "sem alteração"
+  }
+]

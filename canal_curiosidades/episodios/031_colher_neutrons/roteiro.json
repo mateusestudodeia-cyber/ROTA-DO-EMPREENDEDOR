@@ -1,0 +1,262 @@
+{
+  "slug": "031_colher_neutrons",
+  "titulo_youtube": "Uma colher de estrela de nêutrons pesaria mais de um bilhão de toneladas",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "tensa",
+  "fontes": [
+    "NASA, \"Beaming with the Light of Millions of Suns\": uma colher de chá pesaria mais de um bilhão de toneladas, como uma montanha (vista via busca em 26/12/2026)",
+    "NASA Science, \"Neutron Stars Are Weird!\": até duas massas solares numa esfera do diâmetro de uma cidade (vista via busca)",
+    "NASA/GSFC (HEASARC e Imagine the Universe): no colapso do núcleo, prótons e elétrons formam nêutrons; supernova (vistas via busca)",
+    "Astronomy.com, \"What would happen if a tablespoonful of a neutron star was brought to Earth?\": sem a gravidade da estrela a matéria se expandiria rápido (vista via busca)"
+  ],
+  "beats": [
+    {
+      "fala": "Uma colher de chá desta estrela pesaria mais do que cem milhões de elefantes.",
+      "enfase": [
+        "colher de chá",
+        "cem milhões de elefantes"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "elephant",
+        "texto": "100 MILHÕES",
+        "fundo": "mapa_borrado",
+        "sub": "DE ELEFANTES"
+      },
+      "titulo": "UMA COLHER",
+      "broll": {
+        "fonte": "nasa",
+        "q": "pulsar artist concept",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.75,
+        "credito": "NASA · ilustração",
+        "arquivo": "broll/031_colher_neutrons/b00.jpg"
+      }
+    },
+    {
+      "fala": "Como tanta coisa cabe numa colher? A resposta está dentro dos átomos.",
+      "enfase": [
+        "cabe numa colher",
+        "átomos"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "red_question_mark",
+        "texto": "COMO CABE?",
+        "fundo": "mapa_borrado",
+        "sub": "NA COLHER"
+      },
+      "titulo": "COMO?"
+    },
+    {
+      "fala": "Segundo a Nasa, são mais de um bilhão de toneladas numa colherzinha. É o peso de uma montanha.",
+      "enfase": [
+        "um bilhão de toneladas",
+        "uma montanha"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "mountain",
+        "texto": "1 BILHÃO",
+        "fundo": "mapa_borrado",
+        "sub": "DE TONELADAS"
+      },
+      "titulo": "O PESO"
+    },
+    {
+      "fala": "Faça a conta: um elefante grande tem umas seis toneladas. Um bilhão de toneladas dá bem mais de cem milhões deles.",
+      "enfase": [
+        "seis toneladas",
+        "cem milhões"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "elephant",
+        "texto": "SEIS",
+        "fundo": "mapa_borrado",
+        "sub": "TONELADAS CADA"
+      },
+      "titulo": "A CONTA"
+    },
+    {
+      "fala": "Essa estrela se chama estrela de nêutrons. Ela guarda mais massa que o Sol numa bola do tamanho de uma cidade.",
+      "enfase": [
+        "estrela de nêutrons",
+        "tamanho de uma cidade"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "cityscape",
+        "texto": "UMA CIDADE",
+        "fundo": "mapa_borrado",
+        "sub": "MAIS QUE O SOL"
+      },
+      "titulo": "O TAMANHO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "neutron star illustration",
+        "tipo": "photo",
+        "pick": 1,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA · ilustração",
+        "arquivo": "broll/031_colher_neutrons/b04.jpg"
+      }
+    },
+    {
+      "fala": "Ela nasce quando uma estrela muito grande, bem maior que o Sol, fica sem combustível no centro.",
+      "enfase": [
+        "sem combustível"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "fire",
+        "texto": "SEM",
+        "fundo": "mapa_borrado",
+        "sub": "COMBUSTÍVEL"
+      },
+      "titulo": "COMO NASCE",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Cassiopeia A supernova remnant",
+        "tipo": "photo",
+        "pick": 9,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA · resto de supernova",
+        "arquivo": "broll/031_colher_neutrons/b05.jpg"
+      }
+    },
+    {
+      "fala": "Sem energia para se segurar, o núcleo desaba sob o próprio peso. E o resto da estrela explode numa supernova.",
+      "enfase": [
+        "o núcleo desaba",
+        "supernova"
+      ],
+      "sfx": "boom_grave",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "collision",
+        "texto": "DESABA",
+        "fundo": "mapa_borrado",
+        "sub": "E EXPLODE"
+      },
+      "titulo": "O COLAPSO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Crab Nebula Hubble",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA · resto de supernova",
+        "arquivo": "broll/031_colher_neutrons/b06.jpg"
+      }
+    },
+    {
+      "fala": "Agora o truque. Um átomo comum é quase todo espaço vazio: o centro é minúsculo, e os elétrons ficam longe dele. Se o átomo fosse um estádio, esse centro seria uma bolinha de gude no meio do campo.",
+      "enfase": [
+        "espaço vazio",
+        "minúsculo"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "atom_symbol",
+        "texto": "QUASE TUDO",
+        "fundo": "mapa_borrado",
+        "sub": "É VAZIO"
+      },
+      "titulo": "O TRUQUE"
+    },
+    {
+      "fala": "No colapso, a força é tão grande que os elétrons são esmagados contra os prótons. Juntos, eles viram nêutrons.",
+      "enfase": [
+        "esmagados",
+        "viram nêutrons"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "hammer",
+        "texto": "ESMAGADOS",
+        "fundo": "mapa_borrado",
+        "sub": "VIRAM NÊUTRONS"
+      },
+      "titulo": "O ESMAGAMENTO"
+    },
+    {
+      "fala": "O espaço vazio some. Os nêutrons ficam apertados, quase encostados, como o miolo de um átomo do tamanho de uma cidade.",
+      "enfase": [
+        "espaço vazio some",
+        "apertados"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "white_circle",
+        "texto": "SEM VAZIO",
+        "fundo": "mapa_borrado",
+        "sub": "TUDO JUNTO"
+      },
+      "titulo": "SEM VAZIO"
+    },
+    {
+      "fala": "Mas não dá para trazer essa colher para casa. Longe da gravidade da estrela, a matéria se expandiria com violência.",
+      "enfase": [
+        "não dá",
+        "com violência"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "cross_mark",
+        "texto": "NÃO DÁ",
+        "fundo": "mapa_borrado",
+        "sub": "PRA LEVAR"
+      },
+      "titulo": "E EM CASA?"
+    },
+    {
+      "fala": "É o que a física prevê. Ninguém nunca fez esse teste.",
+      "enfase": [
+        "a física prevê",
+        "Ninguém"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "test_tube",
+        "texto": "PREVISÃO",
+        "fundo": "mapa_borrado",
+        "sub": "SEM TESTE"
+      },
+      "titulo": "ATENÇÃO"
+    },
+    {
+      "fala": "Então, a colher pesa tanto porque o vazio dos átomos foi espremido para fora. Com o que você compararia esse peso? Comente.",
+      "enfase": [
+        "vazio dos átomos",
+        "Comente"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "E VOCÊ?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTE"
+      },
+      "titulo": "E AÍ?"
+    }
+  ]
+}
