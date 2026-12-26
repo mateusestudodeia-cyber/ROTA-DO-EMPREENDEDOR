@@ -1132,6 +1132,47 @@ EPS['033_agua_no_corpo'] = {
     ],
 }
 
+EPS['034_poeira_saara'] = {
+    'slug': '034_poeira_saara', 'titulo_youtube': 'Como o Saara ajuda a adubar a Amazônia?',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'misterio',
+    'fontes': ['NASA SVS / Goddard, "Satellite Tracks Saharan Dust to Amazon in 3-D" (2015; Hongbin Yu e outros, Geophysical Research Letters; satélite CALIPSO, média 2007-2013): 182 milhões de t saem da borda oeste do Saara por ano; 27,7 milhões caem na bacia amazônica; ~22 mil t de fósforo (~0,08% da poeira), parecido com o perdido por chuva e enchentes; 86% de variação entre 2007 e 2011 (vista via busca em 26/12/2026)',
+               'NASA Earth Observatory, "Another Dusty Day in the Bodélé Depression" (2023): antigo leito do lago Megachade, rico em diatomito (restos de algas diatomáceas) (vista via busca em 26/12/2026)',
+               'Limites: origem em disputa (Yu et al. 2020, GRL: Bodélé não seria a fonte principal para a Amazônia; visto em resumos secundários); o fósforo medido é o total depositado, não o disponível de imediato'],
+    'beats': [
+        beat('Um deserto ajuda a adubar a maior floresta tropical do planeta, do outro lado do oceano.',
+             emo('desert_island', 'DESERTO', 'ADUBA FLORESTA'), enfase=['deserto', 'floresta tropical'], sfx='impact', titulo='DO DESERTO',
+             broll={'fonte': 'nasa', 'q': 'Saharan dust Atlantic', 'tipo': 'photo', 'pick': 6, 'de': 0.0, 'ate': 1.0, 'credito': 'poeira no Saara (1992) · NASA'}),
+        beat('Como a poeira do Saara vai parar na Amazônia?',
+             emo('red_question_mark', 'COMO?', 'SAARA E AMAZÔNIA'), enfase=['Saara', 'Amazônia'], sfx='tick', titulo='COMO?'),
+        beat('O vento carrega a poeira por cima do Atlântico, e um satélite da NASA mediu essa viagem em três dimensões, entre dois mil e sete e dois mil e treze.',
+             emo('satellite', 'SATÉLITE', 'DE 2007 A 2013'), enfase=['vento', 'satélite', 'três dimensões'], sfx='whoosh', titulo='A MEDIÇÃO'),
+        beat('Em média, cento e oitenta e dois milhões de toneladas de poeira deixam a borda oeste do Saara a cada ano.',
+             mapa('Mauritania', '#ff9f1c', [{'lon': -15, 'lat': 18, 'zoom': 1.8}, {'lon': -22, 'lat': 16, 'zoom': 2.2}], rotulos=None), enfase=['cento e oitenta e dois milhões'], sfx='subida_tensao', titulo='A SAÍDA'),
+        beat('Parte cai no caminho, parte segue adiante, e cerca de vinte e sete milhões de toneladas chegam à bacia amazônica.',
+             mapa('Brazil', '#2ecc71', [{'lon': -35, 'lat': 6, 'zoom': 1.4}, {'lon': -58, 'lat': -5, 'zoom': 2.2}]), enfase=['vinte e sete milhões', 'bacia amazônica'], sfx='impact', titulo='A CHEGADA'),
+        beat('Mas por que uma floresta tão verde precisaria de pó de deserto?',
+             emo('deciduous_tree', 'POR QUÊ?', 'PRECISA DE PÓ'), enfase=['floresta tão verde', 'pó de deserto'], sfx='tick', titulo='POR QUÊ?'),
+        beat('Porque o solo amazônico perde nutrientes. A chuva e as enchentes vão levando embora, entre eles o fósforo, que as plantas usam para crescer.',
+             emo('seedling', 'FÓSFORO', 'A CHUVA LEVA'), enfase=['perde nutrientes', 'fósforo'], sfx='whoosh', titulo='O SOLO',
+             broll={'fonte': 'nasa', 'q': 'Amazon River astronaut', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.7, 'credito': 'Amazônia vista do espaço · NASA'}),
+        beat('E a poeira traz fósforo. Só uma fração minúscula dela: menos de um décimo por cento.',
+             emo('microscope', 'QUASE NADA', 'MENOS DE 0,1%'), enfase=['traz fósforo', 'minúscula'], sfx='pop', titulo='NA POEIRA'),
+        beat('Mas, somando tudo, dá cerca de vinte e duas mil toneladas por ano.',
+             emo('balance_scale', '22 MIL T', 'POR ANO'), enfase=['vinte e duas mil'], sfx='impact', titulo='SOMANDO'),
+        beat('Segundo a NASA, é quase a mesma quantidade que a Amazônia perde com a chuva e as enchentes.',
+             emo('check_mark_button', 'EMPATE', 'CHEGA E SAI'), enfase=['quase a mesma', 'NASA'], sfx='pop', titulo='A CONTA'),
+        beat('De onde sai essa poeira? Uma das fontes é um antigo fundo de lago no Chade, cheio de restos de algas microscópicas.',
+             emo('microbe', 'LAGO SECO', 'NO CHADE'), enfase=['fundo de lago', 'algas'], sfx='subida_tensao', titulo='A ORIGEM',
+             broll={'fonte': 'nasa', 'q': 'Lake Chad', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.8, 'credito': 'Lago Chade visto do espaço (1994) · NASA'}),
+        beat('Só que os cientistas ainda discutem quanto vem de lá e quanto vem de outras partes do deserto.',
+             mapa('Chad', '#ff9f1c', [{'lon': 12, 'lat': 17, 'zoom': 2.0}, {'lon': 0, 'lat': 19, 'zoom': 1.6}]), enfase=['discutem', 'outras partes'], sfx='tick', titulo='EM DEBATE'),
+        beat('E atenção: nem todo esse fósforo fica disponível para as raízes de imediato. E a quantidade muda bastante de um ano para outro.',
+             emo('warning', 'ATENÇÃO', 'VARIA POR ANO'), enfase=['disponível', 'muda bastante'], sfx='whoosh', titulo='O LIMITE'),
+        beat('Então, o vento leva pelo oceano parte do fósforo que a chuva tira da floresta. Você já sabia disso? Comente.',
+             emo('thinking_face', 'E VOCÊ?', 'COMENTE'), enfase=['o vento', 'Comente'], sfx='pop', titulo='E AÍ?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
