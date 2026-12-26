@@ -42,7 +42,7 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 32. O som mais alto já registrado deu a volta no mundo (Krakatoa) (feito: ep 028, 25/12 12h)
 33. Quanto do seu corpo é água, e onde ela está? (feito: ep 033, 26/12 15h; USGS: homem ~60%, ossos 31%; ~2/3 dentro das células; plasma menos de um décimo)
 34. O pôr do sol em Marte é azul (feito: ep 032, 26/12 12h; NASA: poeira fina mantém o azul perto do Sol)
-35. A poeira do Saara aduba a Amazônia (em produção: ep 034, 26/12 18h)
+35. A poeira do Saara aduba a Amazônia (feito: ep 034, 26/12 18h; NASA/CALIPSO 2007-2013: 182 milhões t saem do Saara, 27,7 milhões caem na bacia amazônica, ~22 mil t de fósforo; origem em disputa)
 36. A Torre Eiffel fica mais alta no verão (dilatação do ferro)
 37. Os continentes se movem na velocidade em que as unhas crescem
 38. Quanto pesa uma nuvem?
