@@ -29,16 +29,17 @@
       "titulo": "É AZUL",
       "broll": {
         "fonte": "nasa",
-        "q": "Mars sunset Curiosity",
+        "q": "Curiosity sunset Gale Crater",
         "tipo": "photo",
         "pick": 0,
         "de": 0.0,
         "ate": 1.0,
-        "credito": "NASA/JPL-Caltech"
+        "credito": "NASA/JPL-Caltech",
+        "arquivo": "broll/032_marte_por_do_sol/b00.jpg"
       }
     },
     {
-      "fala": "No planeta vermelho, o fim da tarde ganha um brilho com a cor que a gente liga ao céu do meio-dia. Por quê?",
+      "fala": "No planeta vermelho, o fim da tarde ganha a cor do nosso céu. Por quê?",
       "enfase": [
         "planeta vermelho",
         "Por quê"
@@ -54,9 +55,9 @@
       "titulo": "POR QUÊ?"
     },
     {
-      "fala": "E não é desenho. Em dois mil e quinze, o robô Curiosity, da Nasa, fotografou o Sol se pondo em Marte, com um tom azulado em volta.",
+      "fala": "Não é desenho. Em dois mil e quinze, o robô Curiosity, da Nasa, fotografou o Sol se pondo em Marte, com um tom azulado.",
       "enfase": [
-        "não é desenho",
+        "Não é desenho",
         "Curiosity"
       ],
       "sfx": "pop",
@@ -75,11 +76,12 @@
         "pick": 1,
         "de": 0.0,
         "ate": 0.8,
-        "credito": "NASA/JPL-Caltech"
+        "credito": "NASA/JPL-Caltech",
+        "arquivo": "broll/032_marte_por_do_sol/b02.jpg"
       }
     },
     {
-      "fala": "Para entender, comece pela Terra. A luz do Sol parece branca, mas é uma mistura de várias cores.",
+      "fala": "Comece pela Terra. A luz do Sol parece branca, mas é uma mistura de várias cores.",
       "enfase": [
         "mistura de várias cores"
       ],
@@ -94,7 +96,7 @@
       "titulo": "A LUZ"
     },
     {
-      "fala": "O nosso ar é feito de moléculas muito pequenas. Elas espalham a luz azul bem mais que a vermelha, e por isso o céu fica azul.",
+      "fala": "As moléculas do nosso ar espalham a luz azul bem mais que a vermelha. Por isso o céu fica azul.",
       "enfase": [
         "espalham a luz azul",
         "céu fica azul"
@@ -142,16 +144,17 @@
       "titulo": "EM MARTE",
       "broll": {
         "fonte": "nasa",
-        "q": "Mars global view planet",
+        "q": "Mars Hubble",
         "tipo": "photo",
         "pick": 0,
         "de": 0.0,
         "ate": 0.8,
-        "credito": "NASA"
+        "credito": "NASA · Hubble",
+        "arquivo": "broll/032_marte_por_do_sol/b06.jpg"
       }
     },
     {
-      "fala": "Em compensação, esse ar vive cheio de uma poeira bem fininha. E é essa poeira que manda na cor do céu.",
+      "fala": "Mas esse ar vive cheio de poeira bem fininha. É ela que manda na cor do céu.",
       "enfase": [
         "poeira bem fininha",
         "manda na cor"
@@ -169,14 +172,15 @@
         "fonte": "nasa",
         "q": "Mars dust storm rover",
         "tipo": "photo",
-        "pick": 0,
+        "pick": 6,
         "de": 0.0,
         "ate": 0.8,
-        "credito": "NASA/JPL-Caltech"
+        "credito": "NASA/JPL-Caltech",
+        "arquivo": "broll/032_marte_por_do_sol/b07.jpg"
       }
     },
     {
-      "fala": "Segundo a Nasa, os grãos têm o tamanho certo para deixar a luz azul passar um pouco melhor que as outras.",
+      "fala": "Segundo a Nasa, os grãos têm o tamanho certo para a luz azul passar um pouco melhor.",
       "enfase": [
         "tamanho certo",
         "luz azul"
@@ -192,7 +196,7 @@
       "titulo": "OS GRÃOS"
     },
     {
-      "fala": "E quando o azul bate nessa poeira, ele se desvia pouco. Continua perto da direção do Sol.",
+      "fala": "Quando o azul bate nela, se desvia pouco e continua perto do Sol.",
       "enfase": [
         "se desvia pouco",
         "perto da direção do Sol"
@@ -224,12 +228,13 @@
       "titulo": "DE DIA",
       "broll": {
         "fonte": "nasa",
-        "q": "Mars landscape sky Curiosity panorama",
+        "q": "Curiosity Mount Sharp view",
         "tipo": "photo",
-        "pick": 0,
+        "pick": 12,
         "de": 0.0,
         "ate": 0.8,
-        "credito": "NASA/JPL-Caltech"
+        "credito": "NASA/JPL-Caltech",
+        "arquivo": "broll/032_marte_por_do_sol/b10.jpg"
       }
     },
     {
@@ -249,19 +254,20 @@
       "titulo": "O BRILHO",
       "broll": {
         "fonte": "nasa",
-        "q": "Mars Pathfinder sunset",
+        "q": "Curiosity sunset Gale Crater",
         "tipo": "photo",
         "pick": 0,
         "de": 0.0,
         "ate": 0.8,
-        "credito": "NASA/JPL"
+        "credito": "NASA/JPL-Caltech",
+        "arquivo": "broll/032_marte_por_do_sol/b11.jpg"
       }
     },
     {
-      "fala": "Mas atenção: não é o céu inteiro que fica azul. É a região perto do Sol. O resto continua amarelado.",
+      "fala": "Atenção: o céu inteiro não fica azul. Longe do Sol, ele continua amarelado. E, até hoje, nenhuma pessoa viu isso de lá: só as câmeras dos robôs.",
       "enfase": [
-        "não é o céu inteiro",
-        "perto do Sol"
+        "céu inteiro",
+        "amarelado"
       ],
       "sfx": "tick",
       "cena": {
@@ -274,7 +280,7 @@
       "titulo": "ATENÇÃO"
     },
     {
-      "fala": "Então, o pôr do sol de Marte é azul porque a poeira deixa o azul concentrado perto do Sol. Você queria ver isso de perto? Comente.",
+      "fala": "Então, ele é azul porque a poeira deixa o azul concentrado perto do Sol. Você queria ver isso? Comente.",
       "enfase": [
         "poeira",
         "Comente"
