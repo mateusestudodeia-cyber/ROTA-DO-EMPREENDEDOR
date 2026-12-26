@@ -1092,6 +1092,46 @@ EPS['032_marte_por_do_sol'] = {
     ],
 }
 
+EPS['033_agua_no_corpo'] = {
+    'slug': '033_agua_no_corpo', 'titulo_youtube': 'Onde fica a água do seu corpo?',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'leve',
+    'fontes': ['USGS Water Science School, "The Water in You: Water and the Human Body": homem adulto ~60%, mulher ~55% (gordura tem menos água); bebês ~78%, ~65% com um ano; pulmões 83%, músculos e rins 79%, cérebro e coração 73%, pele 64%, ossos 31% (Mitchell e outros, 1945) (vista via busca em 26/12/2026)',
+               'Compartimentos de líquido corporal (Achievable e PastPaperHero, material de fisiologia; regra 60-40-20): ~2/3 dentro das células, ~1/3 fora; do líquido de fora ~75% entre as células e ~25% plasma (vistas via busca em 26/12/2026)'],
+    'beats': [
+        beat('Até os seus ossos têm água. Quase um terço deles.',
+             emo('bone', 'ATÉ O OSSO', 'TEM ÁGUA'), enfase=['ossos', 'um terço'], sfx='impact', titulo='NOS OSSOS',
+             broll={'fonte': 'nasa', 'q': 'blood cells', 'tipo': 'photo', 'pick': 9, 'de': 0.0, 'ate': 1.0, 'credito': 'exame da coluna · NASA'}),
+        beat('Então onde fica a água do seu corpo?',
+             emo('red_question_mark', 'ONDE ESTÁ', 'A ÁGUA?'), enfase=['onde fica'], sfx='tick', titulo='ONDE?'),
+        beat('Num homem adulto, a água é cerca de sessenta por cento do corpo. Numa mulher adulta, cerca de cinquenta e cinco.',
+             emo('droplet', 'MAIS DA', 'METADE'), enfase=['sessenta por cento', 'cinquenta e cinco'], sfx='pop', titulo='QUANTO?'),
+        beat('A diferença vem em boa parte da gordura: o tecido gorduroso guarda menos água que o resto.',
+             emo('balance_scale', 'GORDURA', 'MENOS ÁGUA'), enfase=['gordura', 'menos água'], sfx='whoosh', titulo='A GORDURA'),
+        beat('E os bebês? Nascem com cerca de setenta e oito por cento de água. Com um ano, já estão perto de sessenta e cinco.',
+             emo('baby_bottle', 'BEBÊ', '78 POR CENTO'), enfase=['bebês', 'setenta e oito'], sfx='pop', titulo='NOS BEBÊS'),
+        beat('Agora, os órgãos. Segundo o Serviço Geológico dos Estados Unidos, os pulmões lideram: oitenta e três por cento.',
+             emo('lungs', 'PULMÕES', '83%'), enfase=['pulmões lideram', 'oitenta e três'], sfx='subida_tensao', titulo='OS PULMÕES'),
+        beat('Os músculos e os rins têm cerca de setenta e nove por cento. O cérebro e o coração, setenta e três.',
+             emo('brain', 'CÉREBRO', '73%'), enfase=['setenta e nove', 'setenta e três'], sfx='tick', titulo='OS ÓRGÃOS'),
+        beat('A pele tem sessenta e quatro. E os ossos, aqueles do começo, trinta e um.',
+             emo('bone', 'OSSOS', '31%'), enfase=['sessenta e quatro', 'trinta e um'], sfx='pop', titulo='PELE E OSSO'),
+        beat('Mas qual é o endereço da maior parte dessa água? Muita gente apostaria no sangue.',
+             emo('drop_of_blood', 'NO SANGUE?', 'SERÁ?'), enfase=['maior parte', 'sangue'], sfx='subida_tensao', titulo='NO SANGUE?',
+             broll={'fonte': 'nasa', 'q': 'blood cells', 'tipo': 'photo', 'pick': 4, 'de': 0.0, 'ate': 0.8, 'credito': 'pesquisa com células · NASA'}),
+        beat('Só que não. Cerca de dois terços da água do corpo ficam dentro das células.',
+             emo('microbe', 'DENTRO DAS', 'CÉLULAS'), enfase=['Só que não', 'dentro das células'], sfx='impact', titulo='A RESPOSTA',
+             broll={'fonte': 'nasa', 'q': 'bone', 'tipo': 'photo', 'pick': 6, 'de': 0.0, 'ate': 0.8, 'credito': 'células em laboratório · NASA'}),
+        beat('O terço restante fica do lado de fora: a maior parte banha as células, por entre elas.',
+             emo('water_wave', 'DO LADO', 'DE FORA'), enfase=['terço restante', 'banha as células'], sfx='whoosh', titulo='E O RESTO?'),
+        beat('E o plasma, a parte líquida do sangue, guarda só cerca de um quarto desse terço. Dá menos de um décimo de toda a água.',
+             emo('drop_of_blood', 'PLASMA', 'SÓ UM POUCO'), enfase=['plasma', 'menos de um décimo'], sfx='pop', titulo='O PLASMA'),
+        beat('São valores aproximados, que variam de pessoa para pessoa.',
+             emo('eyes', 'VALORES', 'APROXIMADOS'), enfase=['aproximados'], sfx='tick', titulo='ATENÇÃO'),
+        beat('Então, a maior parte da sua água está escondida dentro das células, e não correndo nas veias. Qual número mais te surpreendeu? Comente.',
+             emo('thinking_face', 'E VOCÊ?', 'COMENTE'), enfase=['dentro das células', 'Comente'], sfx='pop', titulo='E AÍ?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

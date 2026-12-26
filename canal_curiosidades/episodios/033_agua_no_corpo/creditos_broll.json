@@ -1,0 +1,68 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-26T16:52:21",
+    "role": "photo",
+    "title": "jsc2026e034362",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/jsc2026e034362",
+    "file_url": "https://images-assets.nasa.gov/image/jsc2026e034362/jsc2026e034362~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2026-04-28T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 8,
+    "id": "b08",
+    "arquivo": "b08.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-26T16:52:23",
+    "role": "photo",
+    "title": "International Space Station’s Life Sciences Glovebox",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/iss074e0669773",
+    "file_url": "https://images-assets.nasa.gov/image/iss074e0669773/iss074e0669773~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2026-06-04T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 9,
+    "id": "b09",
+    "arquivo": "b09.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-26T16:52:24",
+    "role": "photo",
+    "title": "PRO Imagery Submittal - Microgravity Associated Bone Loss-B (MABL-B)",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/jsc2025e065389",
+    "file_url": "https://images-assets.nasa.gov/image/jsc2025e065389/jsc2025e065389~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2025-06-26T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  }
+]
