@@ -1046,6 +1046,52 @@ EPS['031_colher_neutrons'] = {
     ],
 }
 
+EPS['032_marte_por_do_sol'] = {
+    'slug': '032_marte_por_do_sol', 'titulo_youtube': 'Em Marte, o pôr do sol é azul',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'suspense',
+    'fontes': ['NASA Science, "What Do Sunrises and Sunsets Look Like on Mars?": poeira fina mantém o azul perto do Sol; resto do céu amarelo a laranja (vista via busca em 26/12/2026)',
+               'NASA Science, "Sunset at Mars\' Gale Crater (Curiosity)": sequência de 2015; a luz azul penetra com mais eficiência (vista via busca)',
+               'NASA/GSFC (ICP Aerosols e Lecture 4): moléculas do ar espalham mais o azul; no horizonte sobra o vermelho (vista via busca)',
+               'NASA APOD 02/03/2014 "Martian Sunset": atmosfera fina e brilho azulado perto do Sol (vista via busca)',
+               'SpaceDaily: pressão de Marte cerca de um por cento da terrestre (vista via busca)'],
+    'beats': [
+        beat('O pôr do sol em Marte não é vermelho. Ele é azul.',
+             emo('sunset', 'PÔR DO SOL', 'É AZUL'), enfase=['não é vermelho', 'azul'], sfx='impact', titulo='É AZUL',
+             broll={'fonte': 'nasa', 'q': 'Mars sunset Curiosity', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 1.0, 'credito': 'NASA/JPL-Caltech'}),
+        beat('No planeta vermelho, o fim da tarde ganha um brilho com a cor que a gente liga ao céu do meio-dia. Por quê?',
+             emo('red_question_mark', 'POR QUÊ?', 'EM MARTE'), enfase=['planeta vermelho', 'Por quê'], sfx='tick', titulo='POR QUÊ?'),
+        beat('E não é desenho. Em dois mil e quinze, o robô Curiosity, da Nasa, fotografou o Sol se pondo em Marte, com um tom azulado em volta.',
+             emo('robot', 'FOTO', 'DE VERDADE'), enfase=['não é desenho', 'Curiosity'], sfx='pop', titulo='A FOTO',
+             broll={'fonte': 'nasa', 'q': 'Curiosity sunset Gale Crater', 'tipo': 'photo', 'pick': 1, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA/JPL-Caltech'}),
+        beat('Para entender, comece pela Terra. A luz do Sol parece branca, mas é uma mistura de várias cores.',
+             emo('rainbow', 'LUZ DO SOL', 'VÁRIAS CORES'), enfase=['mistura de várias cores'], sfx='whoosh', titulo='A LUZ'),
+        beat('O nosso ar é feito de moléculas muito pequenas. Elas espalham a luz azul bem mais que a vermelha, e por isso o céu fica azul.',
+             emo('globe_showing_americas', 'NA TERRA', 'CÉU AZUL'), enfase=['espalham a luz azul', 'céu fica azul'], sfx='pop', titulo='NA TERRA'),
+        beat('No fim da tarde, a luz atravessa muito mais ar. O azul se perde pelo caminho, e sobram o laranja e o vermelho.',
+             emo('sunset', 'NA TERRA', 'FIM LARANJA'), enfase=['muito mais ar', 'laranja e o vermelho'], sfx='tick', titulo='O FIM DA TARDE'),
+        beat('Marte é diferente. O ar de lá é muito fino, com cerca de um por cento da pressão do nosso.',
+             emo('ringed_planet', 'AR FINO', 'UM POR CENTO'), enfase=['muito fino', 'um por cento'], sfx='subida_tensao', titulo='EM MARTE',
+             broll={'fonte': 'nasa', 'q': 'Mars global view planet', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA'}),
+        beat('Em compensação, esse ar vive cheio de uma poeira bem fininha. E é essa poeira que manda na cor do céu.',
+             emo('dashing_away', 'POEIRA', 'BEM FININHA'), enfase=['poeira bem fininha', 'manda na cor'], sfx='whoosh', titulo='A POEIRA',
+             broll={'fonte': 'nasa', 'q': 'Mars dust storm rover', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA/JPL-Caltech'}),
+        beat('Segundo a Nasa, os grãos têm o tamanho certo para deixar a luz azul passar um pouco melhor que as outras.',
+             emo('magnifying_glass_tilted_left', 'O TAMANHO', 'CERTO'), enfase=['tamanho certo', 'luz azul'], sfx='pop', titulo='OS GRÃOS'),
+        beat('E quando o azul bate nessa poeira, ele se desvia pouco. Continua perto da direção do Sol.',
+             emo('blue_circle', 'O AZUL', 'FICA PERTO'), enfase=['se desvia pouco', 'perto da direção do Sol'], sfx='tick', titulo='O AZUL'),
+        beat('Já o amarelo e o vermelho se espalham pelo céu todo. Por isso, de dia, o céu de Marte puxa para o caramelo.',
+             emo('orange_circle', 'DE DIA', 'CARAMELO'), enfase=['céu todo', 'caramelo'], sfx='pop', titulo='DE DIA',
+             broll={'fonte': 'nasa', 'q': 'Mars landscape sky Curiosity panorama', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA/JPL-Caltech'}),
+        beat('No pôr do sol, a luz atravessa ainda mais poeira, e o brilho azul em volta do Sol aparece.',
+             emo('sunset', 'MAIS POEIRA', 'MAIS AZUL'), enfase=['mais poeira', 'brilho azul'], sfx='subida_tensao', titulo='O BRILHO',
+             broll={'fonte': 'nasa', 'q': 'Mars Pathfinder sunset', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.8, 'credito': 'NASA/JPL'}),
+        beat('Mas atenção: não é o céu inteiro que fica azul. É a região perto do Sol. O resto continua amarelado.',
+             emo('eyes', 'SÓ PERTO', 'DO SOL'), enfase=['não é o céu inteiro', 'perto do Sol'], sfx='tick', titulo='ATENÇÃO'),
+        beat('Então, o pôr do sol de Marte é azul porque a poeira deixa o azul concentrado perto do Sol. Você queria ver isso de perto? Comente.',
+             emo('thinking_face', 'E VOCÊ?', 'COMENTE'), enfase=['poeira', 'Comente'], sfx='pop', titulo='E AÍ?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

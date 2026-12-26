@@ -1,0 +1,293 @@
+{
+  "slug": "032_marte_por_do_sol",
+  "titulo_youtube": "Em Marte, o pôr do sol é azul",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "suspense",
+  "fontes": [
+    "NASA Science, \"What Do Sunrises and Sunsets Look Like on Mars?\": poeira fina mantém o azul perto do Sol; resto do céu amarelo a laranja (vista via busca em 26/12/2026)",
+    "NASA Science, \"Sunset at Mars' Gale Crater (Curiosity)\": sequência de 2015; a luz azul penetra com mais eficiência (vista via busca)",
+    "NASA/GSFC (ICP Aerosols e Lecture 4): moléculas do ar espalham mais o azul; no horizonte sobra o vermelho (vista via busca)",
+    "NASA APOD 02/03/2014 \"Martian Sunset\": atmosfera fina e brilho azulado perto do Sol (vista via busca)",
+    "SpaceDaily: pressão de Marte cerca de um por cento da terrestre (vista via busca)"
+  ],
+  "beats": [
+    {
+      "fala": "O pôr do sol em Marte não é vermelho. Ele é azul.",
+      "enfase": [
+        "não é vermelho",
+        "azul"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sunset",
+        "texto": "PÔR DO SOL",
+        "fundo": "mapa_borrado",
+        "sub": "É AZUL"
+      },
+      "titulo": "É AZUL",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Mars sunset Curiosity",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "NASA/JPL-Caltech"
+      }
+    },
+    {
+      "fala": "No planeta vermelho, o fim da tarde ganha um brilho com a cor que a gente liga ao céu do meio-dia. Por quê?",
+      "enfase": [
+        "planeta vermelho",
+        "Por quê"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "red_question_mark",
+        "texto": "POR QUÊ?",
+        "fundo": "mapa_borrado",
+        "sub": "EM MARTE"
+      },
+      "titulo": "POR QUÊ?"
+    },
+    {
+      "fala": "E não é desenho. Em dois mil e quinze, o robô Curiosity, da Nasa, fotografou o Sol se pondo em Marte, com um tom azulado em volta.",
+      "enfase": [
+        "não é desenho",
+        "Curiosity"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "robot",
+        "texto": "FOTO",
+        "fundo": "mapa_borrado",
+        "sub": "DE VERDADE"
+      },
+      "titulo": "A FOTO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Curiosity sunset Gale Crater",
+        "tipo": "photo",
+        "pick": 1,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA/JPL-Caltech"
+      }
+    },
+    {
+      "fala": "Para entender, comece pela Terra. A luz do Sol parece branca, mas é uma mistura de várias cores.",
+      "enfase": [
+        "mistura de várias cores"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "rainbow",
+        "texto": "LUZ DO SOL",
+        "fundo": "mapa_borrado",
+        "sub": "VÁRIAS CORES"
+      },
+      "titulo": "A LUZ"
+    },
+    {
+      "fala": "O nosso ar é feito de moléculas muito pequenas. Elas espalham a luz azul bem mais que a vermelha, e por isso o céu fica azul.",
+      "enfase": [
+        "espalham a luz azul",
+        "céu fica azul"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "NA TERRA",
+        "fundo": "mapa_borrado",
+        "sub": "CÉU AZUL"
+      },
+      "titulo": "NA TERRA"
+    },
+    {
+      "fala": "No fim da tarde, a luz atravessa muito mais ar. O azul se perde pelo caminho, e sobram o laranja e o vermelho.",
+      "enfase": [
+        "muito mais ar",
+        "laranja e o vermelho"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sunset",
+        "texto": "NA TERRA",
+        "fundo": "mapa_borrado",
+        "sub": "FIM LARANJA"
+      },
+      "titulo": "O FIM DA TARDE"
+    },
+    {
+      "fala": "Marte é diferente. O ar de lá é muito fino, com cerca de um por cento da pressão do nosso.",
+      "enfase": [
+        "muito fino",
+        "um por cento"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "ringed_planet",
+        "texto": "AR FINO",
+        "fundo": "mapa_borrado",
+        "sub": "UM POR CENTO"
+      },
+      "titulo": "EM MARTE",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Mars global view planet",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA"
+      }
+    },
+    {
+      "fala": "Em compensação, esse ar vive cheio de uma poeira bem fininha. E é essa poeira que manda na cor do céu.",
+      "enfase": [
+        "poeira bem fininha",
+        "manda na cor"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "dashing_away",
+        "texto": "POEIRA",
+        "fundo": "mapa_borrado",
+        "sub": "BEM FININHA"
+      },
+      "titulo": "A POEIRA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Mars dust storm rover",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA/JPL-Caltech"
+      }
+    },
+    {
+      "fala": "Segundo a Nasa, os grãos têm o tamanho certo para deixar a luz azul passar um pouco melhor que as outras.",
+      "enfase": [
+        "tamanho certo",
+        "luz azul"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "magnifying_glass_tilted_left",
+        "texto": "O TAMANHO",
+        "fundo": "mapa_borrado",
+        "sub": "CERTO"
+      },
+      "titulo": "OS GRÃOS"
+    },
+    {
+      "fala": "E quando o azul bate nessa poeira, ele se desvia pouco. Continua perto da direção do Sol.",
+      "enfase": [
+        "se desvia pouco",
+        "perto da direção do Sol"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "blue_circle",
+        "texto": "O AZUL",
+        "fundo": "mapa_borrado",
+        "sub": "FICA PERTO"
+      },
+      "titulo": "O AZUL"
+    },
+    {
+      "fala": "Já o amarelo e o vermelho se espalham pelo céu todo. Por isso, de dia, o céu de Marte puxa para o caramelo.",
+      "enfase": [
+        "céu todo",
+        "caramelo"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "orange_circle",
+        "texto": "DE DIA",
+        "fundo": "mapa_borrado",
+        "sub": "CARAMELO"
+      },
+      "titulo": "DE DIA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Mars landscape sky Curiosity panorama",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA/JPL-Caltech"
+      }
+    },
+    {
+      "fala": "No pôr do sol, a luz atravessa ainda mais poeira, e o brilho azul em volta do Sol aparece.",
+      "enfase": [
+        "mais poeira",
+        "brilho azul"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sunset",
+        "texto": "MAIS POEIRA",
+        "fundo": "mapa_borrado",
+        "sub": "MAIS AZUL"
+      },
+      "titulo": "O BRILHO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Mars Pathfinder sunset",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA/JPL"
+      }
+    },
+    {
+      "fala": "Mas atenção: não é o céu inteiro que fica azul. É a região perto do Sol. O resto continua amarelado.",
+      "enfase": [
+        "não é o céu inteiro",
+        "perto do Sol"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "eyes",
+        "texto": "SÓ PERTO",
+        "fundo": "mapa_borrado",
+        "sub": "DO SOL"
+      },
+      "titulo": "ATENÇÃO"
+    },
+    {
+      "fala": "Então, o pôr do sol de Marte é azul porque a poeira deixa o azul concentrado perto do Sol. Você queria ver isso de perto? Comente.",
+      "enfase": [
+        "poeira",
+        "Comente"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "E VOCÊ?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTE"
+      },
+      "titulo": "E AÍ?"
+    }
+  ]
+}
