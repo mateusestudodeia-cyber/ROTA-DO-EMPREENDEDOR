@@ -41,4 +41,4 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 31. Todos os planetas cabem entre a Terra e a Lua? (feito: ep 029, 25/12 15h; vão médio ~376 mil km; equador 388 mil não cabe, polo a polo ~365 mil cabe)
 32. O som mais alto já registrado deu a volta no mundo (Krakatoa) (feito: ep 028, 25/12 12h)
 33. Quanto do seu corpo é água, e onde ela está?
-34. O pôr do sol em Marte é azul (em produção: ep 032, 26/12 12h; NASA: poeira fina mantém o azul perto do Sol)
+34. O pôr do sol em Marte é azul (feito: ep 032, 26/12 12h; NASA: poeira fina mantém o azul perto do Sol)
