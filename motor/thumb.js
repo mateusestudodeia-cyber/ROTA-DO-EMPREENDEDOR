@@ -29,6 +29,9 @@ const THUMBS={
   ${[0,1,2].map(k=>`<g transform="translate(${220+(k%2)*50},${1000-k*95}) rotate(${k%2?5:-5}) scale(1.2)">${P.marmita({vapor:k})}</g>`).join('')}
   ${figura({tipo:'carlos',x:720,y:1180,s:2.6,pose:'desespero',expr:'desesperado'})}
   ${TX(1465,300,'R$ 14 A MARMITA',130,'#1A1A1A','#F8D008')}${TX(1465,470,'11 POR DIA',150,'#1A1A1A','#F8D008')}${TX(1465,780,'PARCELA PAGA',150,'#3FA34D','#22293D',-3)}`,
+ ep06:()=>`<rect width="1920" height="1080" fill="#FAF7F0"/><rect x="1010" y="0" width="910" height="1080" fill="#22293D"/>
+  ${figura({tipo:'carlos',x:520,y:1180,s:2.6,pose:'desespero',expr:'desesperado'})}
+  ${TX(1465,300,'DESCONTO DE',130,'#FFFFFF','#22293D')}${TX(1465,460,'R$ 20 MIL?',150,'#E4572E','#22293D')}${TX(1465,780,'CUSTO OCULTO',140,'#FFFFFF','#22293D',-3)}`,
 };
 (async()=>{const {chromium}=require('playwright');const b=await chromium.launch();const p=await b.newPage({viewport:{width:1920,height:1080}});
  await p.setContent(`<body style="margin:0"><svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080">${THUMBS[EP]()}</svg></body>`);
