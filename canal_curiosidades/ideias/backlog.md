@@ -44,7 +44,7 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 34. O pôr do sol em Marte é azul (feito: ep 032, 26/12 12h; NASA: poeira fina mantém o azul perto do Sol)
 35. A poeira do Saara aduba a Amazônia (feito: ep 034, 26/12 18h; NASA/CALIPSO 2007-2013: 182 milhões t saem do Saara, 27,7 milhões caem na bacia amazônica, ~22 mil t de fósforo; origem em disputa)
 36. A Torre Eiffel fica mais alta no verão (dilatação do ferro)
-37. Os continentes se movem na velocidade em que as unhas crescem
+37. Os continentes se movem na velocidade em que as unhas crescem (em produção: ep 036, 27/12 12h)
 38. Quanto pesa uma nuvem? (feito: ep 035, 27/12 09h; USGS: cúmulo de 1 km de lado, ~500 t de gotículas; estimativa)
 39. Os rios voadores: a água que a Amazônia lança no céu
 40. O Canadá tem mais lagos que muitos países juntos

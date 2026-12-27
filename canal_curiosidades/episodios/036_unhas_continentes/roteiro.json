@@ -1,0 +1,273 @@
+{
+  "slug": "036_unhas_continentes",
+  "titulo_youtube": "O Brasil e a África se afastam quase no ritmo das suas unhas",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "leve_lenta",
+  "fontes": [
+    "USGS, This Dynamic Earth, \"Understanding plate motions\": a dorsal Mesoatlântica se abre em média ~2,5 cm/ano (25 km por milhão de anos) e corta a Islândia (vista via busca em 27/12/2026)",
+    "Yaemsiri et al., JEADV, 2010: unhas das mãos crescem em média 3,47 mm/mês (22 adultos jovens) (vista via busca em 27/12/2026)",
+    "USGS, This Dynamic Earth, \"The Himalayas\": Pangeia começa a se romper há ~200 milhões de anos; Índia colide com a Ásia há 40 a 50 milhões de anos, formando o Himalaia (vista via busca em 27/12/2026)",
+    "Cálculos próprios: 3,47 mm x 12 = ~4 cm/ano; 2,5 cm x 80 anos = 2 m",
+    "Limite: 2,5 cm/ano é média da dorsal Mesoatlântica; outras placas vão mais devagar ou bem mais rápido"
+  ],
+  "beats": [
+    {
+      "fala": "Enquanto a sua unha cresce, o Brasil e a África se afastam um do outro. Agora, neste momento.",
+      "enfase": [
+        "unha",
+        "se afastam"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "SE AFASTAM",
+        "fundo": "mapa_borrado",
+        "sub": "BRASIL E ÁFRICA"
+      },
+      "titulo": "AGORA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Atlantic ocean Africa South America Earth from space",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "a Terra vista do espaço · NASA"
+      }
+    },
+    {
+      "fala": "Mas quão rápido? Quase no mesmo ritmo das unhas.",
+      "enfase": [
+        "quão rápido",
+        "unhas"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "stopwatch",
+        "texto": "QUÃO RÁPIDO?",
+        "fundo": "mapa_borrado"
+      },
+      "titulo": "A PERGUNTA"
+    },
+    {
+      "fala": "A unha da mão cresce, em média, três milímetros e meio por mês. Dá uns quatro centímetros por ano.",
+      "enfase": [
+        "três milímetros e meio",
+        "quatro centímetros"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "4 CM",
+        "fundo": "mapa_borrado",
+        "sub": "DE UNHA/ANO"
+      },
+      "titulo": "A UNHA"
+    },
+    {
+      "fala": "Já o fundo do Atlântico se abre, em média, dois centímetros e meio por ano, segundo o Serviço Geológico dos Estados Unidos.",
+      "enfase": [
+        "dois centímetros e meio"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": -20,
+            "lat": 0,
+            "zoom": 1.2
+          },
+          {
+            "lon": -15,
+            "lat": -5,
+            "zoom": 1.6
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Brazil",
+            "cor": "#2ecc71",
+            "de": 0
+          }
+        ]
+      },
+      "titulo": "O OCEANO"
+    },
+    {
+      "fala": "É um pouco mais lento que a unha. Mas a unha você corta. O oceano continua abrindo.",
+      "enfase": [
+        "mais lento",
+        "continua"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "water_wave",
+        "texto": "NÃO PARA",
+        "fundo": "mapa_borrado",
+        "sub": "O OCEANO"
+      },
+      "titulo": "SEM PARAR"
+    },
+    {
+      "fala": "E onde isso acontece? Numa enorme cordilheira no meio do Atlântico, quase toda embaixo da água.",
+      "enfase": [
+        "cordilheira",
+        "embaixo da água"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "mountain",
+        "texto": "NO FUNDO",
+        "fundo": "mapa_borrado",
+        "sub": "DO MAR"
+      },
+      "titulo": "ONDE?"
+    },
+    {
+      "fala": "Ali, rocha quente sobe do interior da Terra, esfria e vira chão novo. Os dois lados vão sendo empurrados.",
+      "enfase": [
+        "chão novo",
+        "empurrados"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "volcano",
+        "texto": "CHÃO NOVO",
+        "fundo": "mapa_borrado",
+        "sub": "NASCE ALI"
+      },
+      "titulo": "O MOTOR"
+    },
+    {
+      "fala": "Na Islândia, essa divisão aparece em terra firme. Rachaduras no chão vão ficando mais largas.",
+      "enfase": [
+        "Islândia",
+        "mais largas"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "desert_island",
+        "texto": "ISLÂNDIA",
+        "fundo": "mapa_borrado",
+        "sub": "RACHA"
+      },
+      "titulo": "A PROVA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Iceland from space",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "Islândia vista do espaço · NASA"
+      }
+    },
+    {
+      "fala": "Satélites de posicionamento, como os do GPS, conseguem medir esse movimento com precisão de milímetros.",
+      "enfase": [
+        "GPS",
+        "milímetros"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "satellite",
+        "texto": "GPS MEDE",
+        "fundo": "mapa_borrado",
+        "sub": "MILÍMETROS"
+      },
+      "titulo": "A MEDIDA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "GPS satellite orbit Earth",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "ilustração de satélite · NASA"
+      }
+    },
+    {
+      "fala": "Parece pouco. Em oitenta anos, dá uns dois metros. Em um milhão de anos, vinte e cinco quilômetros.",
+      "enfase": [
+        "dois metros",
+        "vinte e cinco quilômetros"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "hourglass_not_done",
+        "texto": "25 KM",
+        "fundo": "mapa_borrado",
+        "sub": "1 MILHÃO ANOS"
+      },
+      "titulo": "SOMANDO"
+    },
+    {
+      "fala": "Há cerca de duzentos milhões de anos, os continentes formavam um só bloco, a Pangeia. Depois, ela começou a se partir.",
+      "enfase": [
+        "Pangeia",
+        "se partir"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "puzzle_piece",
+        "texto": "PANGEIA",
+        "fundo": "mapa_borrado",
+        "sub": "UM SÓ BLOCO"
+      },
+      "titulo": "ANTES"
+    },
+    {
+      "fala": "E esse mesmo movimento também ergue montanhas. A Índia bateu na Ásia e levantou o Himalaia.",
+      "enfase": [
+        "ergue montanhas",
+        "Himalaia"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "snow-capped_mountain",
+        "texto": "HIMALAIA",
+        "fundo": "mapa_borrado",
+        "sub": "DA BATIDA"
+      },
+      "titulo": "A BATIDA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Himalayas from space station",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "Himalaia visto do espaço · NASA"
+      }
+    },
+    {
+      "fala": "Então os continentes andam sim, devagar como uma unha crescendo. Qual lugar você queria ver daqui a um milhão de anos?",
+      "enfase": [
+        "andam sim",
+        "Qual lugar"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "E VOCÊ?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTE"
+      },
+      "titulo": "E AÍ?"
+    }
+  ]
+}

@@ -1214,6 +1214,48 @@ EPS['035_peso_nuvem'] = {
     ],
 }
 
+EPS['036_unhas_continentes'] = {
+    'slug': '036_unhas_continentes', 'titulo_youtube': 'O Brasil e a África se afastam quase no ritmo das suas unhas',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'leve_lenta',
+    'fontes': ['USGS, This Dynamic Earth, "Understanding plate motions": a dorsal Mesoatlântica se abre em média ~2,5 cm/ano (25 km por milhão de anos) e corta a Islândia (vista via busca em 27/12/2026)',
+               'Yaemsiri et al., JEADV, 2010: unhas das mãos crescem em média 3,47 mm/mês (22 adultos jovens) (vista via busca em 27/12/2026)',
+               'USGS, This Dynamic Earth, "The Himalayas": Pangeia começa a se romper há ~200 milhões de anos; Índia colide com a Ásia há 40 a 50 milhões de anos, formando o Himalaia (vista via busca em 27/12/2026)',
+               'Cálculos próprios: 3,47 mm x 12 = ~4 cm/ano; 2,5 cm x 80 anos = 2 m',
+               'Limite: 2,5 cm/ano é média da dorsal Mesoatlântica; outras placas vão mais devagar ou bem mais rápido'],
+    'beats': [
+        beat('Enquanto a sua unha cresce, o Brasil e a África se afastam um do outro. Agora, neste momento.',
+             emo('globe_showing_americas', 'SE AFASTAM', 'BRASIL E ÁFRICA'), enfase=['unha', 'se afastam'], sfx='impact', titulo='AGORA',
+             broll={'fonte': 'nasa', 'q': 'Atlantic ocean Africa South America Earth from space', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 1.0, 'credito': 'a Terra vista do espaço · NASA'}),
+        beat('Mas quão rápido? Quase no mesmo ritmo das unhas.',
+             emo('stopwatch', 'QUÃO RÁPIDO?'), enfase=['quão rápido', 'unhas'], sfx='tick', titulo='A PERGUNTA'),
+        beat('A unha da mão cresce, em média, três milímetros e meio por mês. Dá uns quatro centímetros por ano.',
+             emo('straight_ruler', '4 CM', 'DE UNHA/ANO'), enfase=['três milímetros e meio', 'quatro centímetros'], sfx='pop', titulo='A UNHA'),
+        beat('Já o fundo do Atlântico se abre, em média, dois centímetros e meio por ano, segundo o Serviço Geológico dos Estados Unidos.',
+             mapa('Brazil', '#2ecc71', [{'lon': -20, 'lat': 0, 'zoom': 1.2}, {'lon': -15, 'lat': -5, 'zoom': 1.6}]), enfase=['dois centímetros e meio'], sfx='impact', titulo='O OCEANO'),
+        beat('É um pouco mais lento que a unha. Mas a unha você corta. O oceano continua abrindo.',
+             emo('water_wave', 'NÃO PARA', 'O OCEANO'), enfase=['mais lento', 'continua'], sfx='whoosh', titulo='SEM PARAR'),
+        beat('E onde isso acontece? Numa enorme cordilheira no meio do Atlântico, quase toda embaixo da água.',
+             emo('mountain', 'NO FUNDO', 'DO MAR'), enfase=['cordilheira', 'embaixo da água'], sfx='subida_tensao', titulo='ONDE?'),
+        beat('Ali, rocha quente sobe do interior da Terra, esfria e vira chão novo. Os dois lados vão sendo empurrados.',
+             emo('volcano', 'CHÃO NOVO', 'NASCE ALI'), enfase=['chão novo', 'empurrados'], sfx='whoosh', titulo='O MOTOR'),
+        beat('Na Islândia, essa divisão aparece em terra firme. Rachaduras no chão vão ficando mais largas.',
+             emo('desert_island', 'ISLÂNDIA', 'RACHA'), enfase=['Islândia', 'mais largas'], sfx='pop', titulo='A PROVA',
+             broll={'fonte': 'nasa', 'q': 'Iceland from space', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 1.0, 'credito': 'Islândia vista do espaço · NASA'}),
+        beat('Satélites de posicionamento, como os do GPS, conseguem medir esse movimento com precisão de milímetros.',
+             emo('satellite', 'GPS MEDE', 'MILÍMETROS'), enfase=['GPS', 'milímetros'], sfx='tick', titulo='A MEDIDA',
+             broll={'fonte': 'nasa', 'q': 'GPS satellite orbit Earth', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.8, 'credito': 'ilustração de satélite · NASA'}),
+        beat('Parece pouco. Em oitenta anos, dá uns dois metros. Em um milhão de anos, vinte e cinco quilômetros.',
+             emo('hourglass_not_done', '25 KM', '1 MILHÃO ANOS'), enfase=['dois metros', 'vinte e cinco quilômetros'], sfx='impact', titulo='SOMANDO'),
+        beat('Há cerca de duzentos milhões de anos, os continentes formavam um só bloco, a Pangeia. Depois, ela começou a se partir.',
+             emo('puzzle_piece', 'PANGEIA', 'UM SÓ BLOCO'), enfase=['Pangeia', 'se partir'], sfx='subida_tensao', titulo='ANTES'),
+        beat('E esse mesmo movimento também ergue montanhas. A Índia bateu na Ásia e levantou o Himalaia.',
+             emo('snow-capped_mountain', 'HIMALAIA', 'DA BATIDA'), enfase=['ergue montanhas', 'Himalaia'], sfx='impact', titulo='A BATIDA',
+             broll={'fonte': 'nasa', 'q': 'Himalayas from space station', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 1.0, 'credito': 'Himalaia visto do espaço · NASA'}),
+        beat('Então os continentes andam sim, devagar como uma unha crescendo. Qual lugar você queria ver daqui a um milhão de anos?',
+             emo('thinking_face', 'E VOCÊ?', 'COMENTE'), enfase=['andam sim', 'Qual lugar'], sfx='pop', titulo='E AÍ?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
