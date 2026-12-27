@@ -1255,6 +1255,46 @@ EPS['036_unhas_continentes'] = {
     ],
 }
 
+EPS['037_rios_voadores'] = {
+    'slug': '037_rios_voadores', 'titulo_youtube': 'A Amazônia lança no céu mais água por dia do que o rio Amazonas leva ao mar',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'esperanca',
+    'fontes': ['Antonio Donato Nobre (INPE), "O Futuro Climático da Amazônia" (2014) e entrevista no portal RedesFito/Fiocruz: ~20 bilhões de t/dia de água transpiradas na bacia; Amazonas despeja ~17 bilhões de t/dia (vista via busca em 27/12/2026)',
+               'Nobre: árvore grande, copa de 10 m de raio, mais de mil litros por dia (vista via busca em 27/12/2026)',
+               'Projeto Rios Voadores (riosvoadores.com.br): umidade segue até os Andes e alimenta chuvas no Centro-Oeste, Sudeste e Sul (vista via busca em 27/12/2026)',
+               'Limite: são estimativas para a bacia inteira; nem toda chuva dessas regiões vem da Amazônia'],
+    'beats': [
+        beat('Existe um rio maior que o Amazonas. E ele corre no céu, bem em cima da floresta.',
+             emo('cloud', 'RIO NO CÉU', 'MAIOR QUE O AMAZONAS'), enfase=['maior que o Amazonas', 'no céu'], sfx='impact', titulo='NO CÉU?',
+             broll={'fonte': 'nasa', 'q': 'Amazon rainforest clouds from space station', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 1.0, 'credito': 'nuvens sobre a Amazônia vistas do espaço · NASA'}),
+        beat('Não é um rio de água líquida. É vapor, invisível, saindo das árvores.',
+             emo('droplet', 'VAPOR', 'INVISÍVEL'), enfase=['vapor', 'das árvores'], sfx='whoosh', titulo='O QUE É'),
+        beat('Funciona assim: as raízes puxam água do solo, e as folhas soltam essa água no ar. É como se a floresta inteira suasse, o dia todo.',
+             emo('deciduous_tree', 'RAIZ → FOLHA', 'A FLORESTA SUA'), enfase=['raízes', 'folhas', 'suasse'], sfx='pop', titulo='COMO?'),
+        beat('Uma única árvore grande pode soltar mais de mil litros de água num só dia, segundo o cientista Antonio Nobre.',
+             emo('deciduous_tree', '1000 LITROS', 'UMA ÁRVORE'), enfase=['mil litros', 'num só dia'], sfx='impact', titulo='UMA ÁRVORE'),
+        beat('Agora some a floresta inteira. Nobre calcula cerca de vinte bilhões de toneladas de água por dia.',
+             mapa('Brazil', '#2ecc71', [{'lon': -62, 'lat': -5, 'zoom': 1.5}, {'lon': -60, 'lat': -6, 'zoom': 1.9}]), enfase=['vinte bilhões'], sfx='subida_tensao', titulo='TUDO JUNTO'),
+        beat('E o rio Amazonas, o maior do mundo em volume de água? Leva ao mar uns dezessete bilhões de toneladas por dia.',
+             emo('water_wave', '17 BILHÕES', 'TONELADAS/DIA'), enfase=['rio Amazonas', 'dezessete bilhões'], sfx='tick', titulo='O RIVAL',
+             broll={'fonte': 'nasa', 'q': 'Amazon River from space', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 1.0, 'credito': 'rio Amazonas visto do espaço · NASA'}),
+        beat('Ou seja: o rio de vapor é maior que o rio de água. São três bilhões de toneladas a mais, todos os dias.',
+             emo('balance_scale', '20 X 17', 'O CÉU GANHA'), enfase=['maior', 'três bilhões'], sfx='impact', titulo='A CONTA'),
+        beat('Mas para onde vai tanta água? Parte volta como chuva na própria floresta, e depois sobe de novo.',
+             emo('cloud_with_rain', 'CHOVE', 'E SOBE DE NOVO'), enfase=['para onde', 'sobe de novo'], sfx='whoosh', titulo='E DEPOIS?'),
+        beat('O vento leva outra parte para oeste, até esbarrar nos Andes, uma parede de montanhas.',
+             emo('snow-capped_mountain', 'OS ANDES', 'UMA PAREDE'), enfase=['oeste', 'Andes'], sfx='pop', titulo='A PAREDE',
+             broll={'fonte': 'nasa', 'q': 'Andes mountains from space station', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 1.0, 'credito': 'Cordilheira dos Andes vista do espaço · NASA'}),
+        beat('Dali, a umidade pode fazer a curva e descer para o Centro-Oeste, o Sudeste e o Sul do Brasil.',
+             mapa('Brazil', '#3498db', [{'lon': -55, 'lat': -15, 'zoom': 1.5}, {'lon': -48, 'lat': -22, 'zoom': 1.8}]), enfase=['fazer a curva', 'Sudeste'], sfx='whoosh', titulo='A CURVA'),
+        beat('Então uma parte da chuva que cai na sua cidade pode ter passado antes por uma folha, lá na Amazônia.',
+             emo('cloud_with_rain', 'SUA CHUVA', 'VEIO DE LÁ?'), enfase=['sua cidade', 'uma folha'], sfx='pop', titulo='NA SUA RUA'),
+        beat('Só que não é toda a chuva: o oceano também manda muita umidade. E esses números são estimativas. Mesmo assim, o tamanho do fenômeno é enorme.',
+             emo('magnifying_glass_tilted_left', 'É UMA', 'ESTIMATIVA'), enfase=['estimativas', 'enorme'], sfx='tick', titulo='O LIMITE'),
+        beat('O maior rio da Amazônia pode não ser o que a gente vê no mapa. E na sua cidade, anda chovendo mais ou menos do que antes?',
+             emo('thinking_face', 'E AÍ?', 'COMENTE'), enfase=['não ser o que a gente vê', 'sua cidade'], sfx='pop', titulo='E VOCÊ?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

@@ -1,0 +1,280 @@
+{
+  "slug": "037_rios_voadores",
+  "titulo_youtube": "A Amazônia lança no céu mais água por dia do que o rio Amazonas leva ao mar",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "esperanca",
+  "fontes": [
+    "Antonio Donato Nobre (INPE), \"O Futuro Climático da Amazônia\" (2014) e entrevista no portal RedesFito/Fiocruz: ~20 bilhões de t/dia de água transpiradas na bacia; Amazonas despeja ~17 bilhões de t/dia (vista via busca em 27/12/2026)",
+    "Nobre: árvore grande, copa de 10 m de raio, mais de mil litros por dia (vista via busca em 27/12/2026)",
+    "Projeto Rios Voadores (riosvoadores.com.br): umidade segue até os Andes e alimenta chuvas no Centro-Oeste, Sudeste e Sul (vista via busca em 27/12/2026)",
+    "Limite: são estimativas para a bacia inteira; nem toda chuva dessas regiões vem da Amazônia"
+  ],
+  "beats": [
+    {
+      "fala": "Existe um rio maior que o Amazonas. E ele corre no céu, bem em cima da floresta.",
+      "enfase": [
+        "maior que o Amazonas",
+        "no céu"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "cloud",
+        "texto": "RIO NO CÉU",
+        "fundo": "mapa_borrado",
+        "sub": "MAIOR QUE O AMAZONAS"
+      },
+      "titulo": "NO CÉU?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Amazon rainforest clouds from space station",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "nuvens sobre a Amazônia vistas do espaço · NASA"
+      }
+    },
+    {
+      "fala": "Não é um rio de água líquida. É vapor, invisível, saindo das árvores.",
+      "enfase": [
+        "vapor",
+        "das árvores"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "droplet",
+        "texto": "VAPOR",
+        "fundo": "mapa_borrado",
+        "sub": "INVISÍVEL"
+      },
+      "titulo": "O QUE É"
+    },
+    {
+      "fala": "Funciona assim: as raízes puxam água do solo, e as folhas soltam essa água no ar. É como se a floresta inteira suasse, o dia todo.",
+      "enfase": [
+        "raízes",
+        "folhas",
+        "suasse"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "deciduous_tree",
+        "texto": "RAIZ → FOLHA",
+        "fundo": "mapa_borrado",
+        "sub": "A FLORESTA SUA"
+      },
+      "titulo": "COMO?"
+    },
+    {
+      "fala": "Uma única árvore grande pode soltar mais de mil litros de água num só dia, segundo o cientista Antonio Nobre.",
+      "enfase": [
+        "mil litros",
+        "num só dia"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "deciduous_tree",
+        "texto": "1000 LITROS",
+        "fundo": "mapa_borrado",
+        "sub": "UMA ÁRVORE"
+      },
+      "titulo": "UMA ÁRVORE"
+    },
+    {
+      "fala": "Agora some a floresta inteira. Nobre calcula cerca de vinte bilhões de toneladas de água por dia.",
+      "enfase": [
+        "vinte bilhões"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": -62,
+            "lat": -5,
+            "zoom": 1.5
+          },
+          {
+            "lon": -60,
+            "lat": -6,
+            "zoom": 1.9
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Brazil",
+            "cor": "#2ecc71",
+            "de": 0
+          }
+        ]
+      },
+      "titulo": "TUDO JUNTO"
+    },
+    {
+      "fala": "E o rio Amazonas, o maior do mundo em volume de água? Leva ao mar uns dezessete bilhões de toneladas por dia.",
+      "enfase": [
+        "rio Amazonas",
+        "dezessete bilhões"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "water_wave",
+        "texto": "17 BILHÕES",
+        "fundo": "mapa_borrado",
+        "sub": "TONELADAS/DIA"
+      },
+      "titulo": "O RIVAL",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Amazon River from space",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "rio Amazonas visto do espaço · NASA"
+      }
+    },
+    {
+      "fala": "Ou seja: o rio de vapor é maior que o rio de água. São três bilhões de toneladas a mais, todos os dias.",
+      "enfase": [
+        "maior",
+        "três bilhões"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "balance_scale",
+        "texto": "20 X 17",
+        "fundo": "mapa_borrado",
+        "sub": "O CÉU GANHA"
+      },
+      "titulo": "A CONTA"
+    },
+    {
+      "fala": "Mas para onde vai tanta água? Parte volta como chuva na própria floresta, e depois sobe de novo.",
+      "enfase": [
+        "para onde",
+        "sobe de novo"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "cloud_with_rain",
+        "texto": "CHOVE",
+        "fundo": "mapa_borrado",
+        "sub": "E SOBE DE NOVO"
+      },
+      "titulo": "E DEPOIS?"
+    },
+    {
+      "fala": "O vento leva outra parte para oeste, até esbarrar nos Andes, uma parede de montanhas.",
+      "enfase": [
+        "oeste",
+        "Andes"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "snow-capped_mountain",
+        "texto": "OS ANDES",
+        "fundo": "mapa_borrado",
+        "sub": "UMA PAREDE"
+      },
+      "titulo": "A PAREDE",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Andes mountains from space station",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "Cordilheira dos Andes vista do espaço · NASA"
+      }
+    },
+    {
+      "fala": "Dali, a umidade pode fazer a curva e descer para o Centro-Oeste, o Sudeste e o Sul do Brasil.",
+      "enfase": [
+        "fazer a curva",
+        "Sudeste"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": -55,
+            "lat": -15,
+            "zoom": 1.5
+          },
+          {
+            "lon": -48,
+            "lat": -22,
+            "zoom": 1.8
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Brazil",
+            "cor": "#3498db",
+            "de": 0
+          }
+        ]
+      },
+      "titulo": "A CURVA"
+    },
+    {
+      "fala": "Então uma parte da chuva que cai na sua cidade pode ter passado antes por uma folha, lá na Amazônia.",
+      "enfase": [
+        "sua cidade",
+        "uma folha"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "cloud_with_rain",
+        "texto": "SUA CHUVA",
+        "fundo": "mapa_borrado",
+        "sub": "VEIO DE LÁ?"
+      },
+      "titulo": "NA SUA RUA"
+    },
+    {
+      "fala": "Só que não é toda a chuva: o oceano também manda muita umidade. E esses números são estimativas. Mesmo assim, o tamanho do fenômeno é enorme.",
+      "enfase": [
+        "estimativas",
+        "enorme"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "magnifying_glass_tilted_left",
+        "texto": "É UMA",
+        "fundo": "mapa_borrado",
+        "sub": "ESTIMATIVA"
+      },
+      "titulo": "O LIMITE"
+    },
+    {
+      "fala": "O maior rio da Amazônia pode não ser o que a gente vê no mapa. E na sua cidade, anda chovendo mais ou menos do que antes?",
+      "enfase": [
+        "não ser o que a gente vê",
+        "sua cidade"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "E AÍ?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTE"
+      },
+      "titulo": "E VOCÊ?"
+    }
+  ]
+}

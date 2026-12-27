@@ -46,5 +46,5 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 36. A Torre Eiffel fica mais alta no verão (dilatação do ferro)
 37. Os continentes se movem na velocidade em que as unhas crescem (feito: ep 036, 27/12 12h; USGS: dorsal Mesoatlântica ~2,5 cm/ano; unhas ~3,47 mm/mês)
 38. Quanto pesa uma nuvem? (feito: ep 035, 27/12 09h; USGS: cúmulo de 1 km de lado, ~500 t de gotículas; estimativa)
-39. Os rios voadores: a água que a Amazônia lança no céu
+39. Os rios voadores: a água que a Amazônia lança no céu (em produção: ep 037, 27/12 15h)
 40. O Canadá tem mais lagos que muitos países juntos
