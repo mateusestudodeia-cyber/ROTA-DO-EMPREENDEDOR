@@ -43,8 +43,8 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 33. Quanto do seu corpo é água, e onde ela está? (feito: ep 033, 26/12 15h; USGS: homem ~60%, ossos 31%; ~2/3 dentro das células; plasma menos de um décimo)
 34. O pôr do sol em Marte é azul (feito: ep 032, 26/12 12h; NASA: poeira fina mantém o azul perto do Sol)
 35. A poeira do Saara aduba a Amazônia (feito: ep 034, 26/12 18h; NASA/CALIPSO 2007-2013: 182 milhões t saem do Saara, 27,7 milhões caem na bacia amazônica, ~22 mil t de fósforo; origem em disputa)
-36. A Torre Eiffel fica mais alta no verão (dilatação do ferro)
+36. A Torre Eiffel fica mais alta no verão (dilatação do ferro) (ATENÇÃO 27/12: site oficial diz poucos milímetros, ~15 cm é o círculo que o topo descreve; outras fontes dizem 12–15 cm; resolver antes)
 37. Os continentes se movem na velocidade em que as unhas crescem (feito: ep 036, 27/12 12h; USGS: dorsal Mesoatlântica ~2,5 cm/ano; unhas ~3,47 mm/mês)
 38. Quanto pesa uma nuvem? (feito: ep 035, 27/12 09h; USGS: cúmulo de 1 km de lado, ~500 t de gotículas; estimativa)
-39. Os rios voadores: a água que a Amazônia lança no céu (em produção: ep 037, 27/12 15h)
+39. Os rios voadores: a água que a Amazônia lança no céu (feito: ep 037, 27/12 15h; Nobre/INPE: ~20 bi t/dia transpiradas contra ~17 bi t/dia do Amazonas; estimativa)
 40. O Canadá tem mais lagos que muitos países juntos
