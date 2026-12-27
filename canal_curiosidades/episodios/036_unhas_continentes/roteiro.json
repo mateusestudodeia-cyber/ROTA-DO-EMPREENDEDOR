@@ -31,10 +31,11 @@
         "fonte": "nasa",
         "q": "Atlantic ocean Africa South America Earth from space",
         "tipo": "photo",
-        "pick": 0,
+        "pick": 2,
         "de": 0.0,
         "ate": 1.0,
-        "credito": "a Terra vista do espaço · NASA"
+        "credito": "os dois lados do Atlântico, Apollo 8 · NASA",
+        "arquivo": "broll/036_unhas_continentes/b00.jpg"
       }
     },
     {
@@ -165,10 +166,11 @@
         "fonte": "nasa",
         "q": "Iceland from space",
         "tipo": "photo",
-        "pick": 0,
+        "pick": 7,
         "de": 0.0,
         "ate": 1.0,
-        "credito": "Islândia vista do espaço · NASA"
+        "credito": "Islândia vista do espaço · NASA",
+        "arquivo": "broll/036_unhas_continentes/b07.jpg"
       }
     },
     {
@@ -185,16 +187,7 @@
         "fundo": "mapa_borrado",
         "sub": "MILÍMETROS"
       },
-      "titulo": "A MEDIDA",
-      "broll": {
-        "fonte": "nasa",
-        "q": "GPS satellite orbit Earth",
-        "tipo": "photo",
-        "pick": 0,
-        "de": 0.0,
-        "ate": 0.8,
-        "credito": "ilustração de satélite · NASA"
-      }
+      "titulo": "A MEDIDA"
     },
     {
       "fala": "Parece pouco. Em oitenta anos, dá uns dois metros. Em um milhão de anos, vinte e cinco quilômetros.",
@@ -213,7 +206,7 @@
       "titulo": "SOMANDO"
     },
     {
-      "fala": "Há cerca de duzentos milhões de anos, os continentes formavam um só bloco, a Pangeia. Depois, ela começou a se partir.",
+      "fala": "Há cerca de duzentos milhões de anos, os continentes formavam um só bloco, a Pangeia. Depois, ela começou a se partir, e o Atlântico foi surgindo no meio.",
       "enfase": [
         "Pangeia",
         "se partir"
@@ -247,10 +240,11 @@
         "fonte": "nasa",
         "q": "Himalayas from space station",
         "tipo": "photo",
-        "pick": 0,
+        "pick": 18,
         "de": 0.0,
         "ate": 1.0,
-        "credito": "Himalaia visto do espaço · NASA"
+        "credito": "Himalaia visto do espaço · NASA",
+        "arquivo": "broll/036_unhas_continentes/b11.jpg"
       }
     },
     {
