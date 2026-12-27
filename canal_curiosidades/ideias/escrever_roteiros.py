@@ -1295,6 +1295,47 @@ EPS['037_rios_voadores'] = {
     ],
 }
 
+EPS['038_lagos_canada'] = {
+    'slug': '038_lagos_canada', 'titulo_youtube': 'O Canadá tem mais lagos grandes e médios que o resto do mundo somado, segundo levantamento',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'misterio',
+    'fontes': ['Messager et al. 2016, Nature Communications (HydroLAKES, Universidade McGill): ~1,42 milhão de lagos com 10 ha ou mais; Canadá ~879.800 (~62%), Rússia ~201.200 (vista via busca em 27/12/2026; artigo não aberto)',
+               'Geleiras: mantos de gelo da última era glacial escavaram o Escudo Canadense; rocha dura drena mal (explicação geral, vista via busca em 27/12/2026)',
+               'Lago Baikal: ~23.600 km³, cerca de 20% da água doce de superfície não congelada (vista via busca em 27/12/2026)',
+               'Limite: a contagem depende do tamanho mínimo e do método de mapeamento; número de lagos não é volume de água'],
+    'beats': [
+        beat('Um único país tem mais lagos do que todos os outros países do mundo somados.',
+             emo('water_wave', 'MAIS LAGOS', 'QUE O RESTO'), enfase=['único país', 'somados'], sfx='impact', titulo='UM SÓ PAÍS',
+             broll={'fonte': 'nasa', 'q': 'lakes northern Canada from space station', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 1.0, 'credito': 'lagos congelados no Canadá vistos do espaço · NASA', 'arquivo': 'broll/038_lagos_canada/b00.jpg'}),
+        beat('Esse país é o Canadá. A conta vale para lagos de dez hectares para cima, mais ou menos catorze campos de futebol.',
+             mapa('Canada', '#e74c3c', [{'lon': -95, 'lat': 57, 'zoom': 1.2}, {'lon': -95, 'lat': 60, 'zoom': 1.5}]), enfase=['Canadá', 'catorze campos'], sfx='whoosh', titulo='QUAL PAÍS?'),
+        beat('Um levantamento da Universidade McGill contou perto de um milhão e quatrocentos mil lagos desse porte no planeta.',
+             emo('magnifying_glass_tilted_left', '1,4 MILHÃO', 'NO PLANETA'), enfase=['McGill', 'um milhão e quatrocentos mil'], sfx='tick', titulo='A CONTAGEM'),
+        beat('Desses, quase oitocentos e oitenta mil ficam no Canadá. É cerca de sessenta e dois por cento do total.',
+             emo('chart_increasing', '62%', 'NO CANADÁ'), enfase=['oitocentos e oitenta mil', 'sessenta e dois por cento'], sfx='impact', titulo='A FATIA'),
+        beat('A Rússia, que é bem maior que o Canadá, fica em segundo lugar nesse levantamento, com uns duzentos mil lagos.',
+             mapa('Russia', '#3498db', [{'lon': 90, 'lat': 60, 'zoom': 1.0}, {'lon': 100, 'lat': 62, 'zoom': 1.2}]), enfase=['Rússia', 'duzentos mil'], sfx='pop', titulo='O SEGUNDO'),
+        beat('Então por que tanto lago num lugar só? A resposta começa com gelo, muito gelo.',
+             emo('snowflake', 'POR QUÊ?', 'PENSE EM GELO'), enfase=['por que', 'gelo'], sfx='subida_tensao', titulo='POR QUÊ?',
+             broll={'fonte': 'nasa', 'q': 'glacier ice sheet aerial', 'tipo': 'photo', 'pick': 1, 'de': 0.0, 'ate': 1.0, 'credito': 'gelo na Groenlândia, foto atual · NASA', 'arquivo': 'broll/038_lagos_canada/b05.jpg'}),
+        beat('Na última era do gelo, uma camada gigantesca de gelo cobria quase todo o território canadense.',
+             emo('snow-capped_mountain', 'ERA DO GELO', 'QUASE TUDO'), enfase=['era do gelo', 'quase todo'], sfx='whoosh', titulo='O GELO'),
+        beat('Esse gelo se arrastava sobre o chão e raspava a rocha, abrindo milhares e milhares de buracos de todos os tamanhos.',
+             emo('rock', 'RASPOU', 'E CAVOU'), enfase=['raspava a rocha', 'buracos'], sfx='impact', titulo='A LIXA'),
+        beat('Quando o gelo derreteu, há milhares de anos, os buracos se encheram de água do próprio degelo e, depois, de chuva e neve.',
+             emo('droplet', 'DERRETEU', 'E ENCHEU'), enfase=['derreteu', 'encheram'], sfx='pop', titulo='E DEPOIS?',
+             broll={'fonte': 'nasa', 'q': 'Quebec lakes from space station', 'tipo': 'photo', 'pick': 1, 'de': 0.0, 'ate': 1.0, 'credito': 'lagos congelados em Quebec, Canadá · NASA', 'arquivo': 'broll/038_lagos_canada/b08.jpg'}),
+        beat('E a água ficou presa. Boa parte do Canadá é rocha dura, com pouco solo, e o escoamento é ruim.',
+             emo('mountain', 'ROCHA DURA', 'ÁGUA PRESA'), enfase=['ficou presa', 'rocha dura'], sfx='tick', titulo='PRESA'),
+        beat('Agora vem a surpresa: ter mais lagos não significa ter mais água dentro deles.',
+             emo('balance_scale', 'QUANTIDADE', 'NÃO É VOLUME'), enfase=['surpresa', 'mais água'], sfx='subida_tensao', titulo='MAS...'),
+        beat('Um único lago da Rússia, o Baikal, guarda cerca de um quinto da água doce líquida da superfície da Terra.',
+             mapa('Russia', '#9b59b6', [{'lon': 107, 'lat': 53, 'zoom': 2.0}, {'lon': 108, 'lat': 54, 'zoom': 3.0}]), enfase=['Baikal', 'um quinto'], sfx='impact', titulo='O GIGANTE',
+             broll={'fonte': 'nasa', 'q': 'Lake Baikal from space', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 1.0, 'credito': 'Lago Baikal visto do espaço · NASA', 'arquivo': 'broll/038_lagos_canada/b11.jpg'}),
+        beat('Ou seja: o Canadá ganha na quantidade, graças ao gelo. Mas um lago fundo pode valer por milhares. Na sua cidade, tem lago ou represa?',
+             emo('thinking_face', 'E AÍ?', 'COMENTE'), enfase=['ganha na quantidade', 'sua cidade'], sfx='pop', titulo='E VOCÊ?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

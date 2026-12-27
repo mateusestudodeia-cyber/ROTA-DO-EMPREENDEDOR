@@ -1,0 +1,90 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-27T19:24:48",
+    "role": "photo",
+    "title": "iss067e032452",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/iss067e032452",
+    "file_url": "https://images-assets.nasa.gov/image/iss067e032452/iss067e032452~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2022-04-25T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 5,
+    "id": "b05",
+    "arquivo": "b05.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-27T19:24:49",
+    "role": "photo",
+    "title": "Chutes and Fissures in Greenland",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/chutes-and-fissures-in-greenland_17572779961_o",
+    "file_url": "https://images-assets.nasa.gov/image/chutes-and-fissures-in-greenland_17572779961_o/chutes-and-fissures-in-greenland_17572779961_o~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "GSFC",
+      "date_created": "2015-05-12T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 8,
+    "id": "b08",
+    "arquivo": "b08.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-27T19:24:51",
+    "role": "photo",
+    "title": "iss071e009989",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/iss071e009989",
+    "file_url": "https://images-assets.nasa.gov/image/iss071e009989/iss071e009989~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2024-04-18T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 11,
+    "id": "b11",
+    "arquivo": "b11.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-27T19:24:53",
+    "role": "photo",
+    "title": "Lake Baikal, Russia as seen by STS-60",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/sts060-87-087",
+    "file_url": "https://images-assets.nasa.gov/image/sts060-87-087/sts060-87-087~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "1994-02-09T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  }
+]
