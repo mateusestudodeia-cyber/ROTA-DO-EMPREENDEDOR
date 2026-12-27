@@ -1,0 +1,252 @@
+{
+  "slug": "035_peso_nuvem",
+  "titulo_youtube": "Quanto pesa uma nuvem?",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "suspense",
+  "fontes": [
+    "USGS Water Science School, \"How Much Does a Cloud Weigh?\": cúmulo de 1 km de lado, ~0,5 g de água por m3, ~500.000 kg de gotículas; ar úmido da nuvem menos denso que o mesmo volume de ar seco (vista via busca em 27/12/2026)",
+    "UCAR Center for Science Education, tamanhos de gotas: gotícula de nuvem ~0,02 mm, gota de chuva ~2 mm (vista via busca em 27/12/2026)",
+    "NASA JPL, \"NASA Solves a Drizzle Riddle\": correntes de ar ascendentes seguram gotículas até crescerem demais (vista via busca em 27/12/2026)",
+    "Cálculos próprios: 500 t = cerca de 333 carros de 1,5 t; ar de 1 km3 a ~1 kg/m3 = ~1 milhão de t; gota com diâmetro 100 vezes maior = volume 1 milhão de vezes maior",
+    "Limite: estimativa para uma nuvem de tamanho e densidade supostos; nuvens variam muito"
+  ],
+  "beats": [
+    {
+      "fala": "Essa nuvem branquinha pode carregar o peso de trezentos carros. Em água. Flutuando em cima de você.",
+      "enfase": [
+        "trezentos carros",
+        "água"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "cloud",
+        "texto": "300 CARROS",
+        "fundo": "mapa_borrado",
+        "sub": "EM ÁGUA"
+      },
+      "titulo": "A NUVEM",
+      "broll": {
+        "fonte": "nasa",
+        "q": "cumulus",
+        "tipo": "photo",
+        "pick": 10,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "cúmulos vistos do espaço · NASA",
+        "arquivo": "broll/035_peso_nuvem/b00.jpg"
+      }
+    },
+    {
+      "fala": "Como algo tão pesado não despenca?",
+      "enfase": [
+        "não despenca"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "red_question_mark",
+        "texto": "NÃO CAI?",
+        "fundo": "mapa_borrado",
+        "sub": "POR QUÊ"
+      },
+      "titulo": "COMO?"
+    },
+    {
+      "fala": "Primeiro, o peso. O Serviço Geológico dos Estados Unidos faz a conta com uma nuvem de bom tempo, com um quilômetro de cada lado.",
+      "enfase": [
+        "peso",
+        "um quilômetro"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "1 KM",
+        "fundo": "mapa_borrado",
+        "sub": "CADA LADO"
+      },
+      "titulo": "A CONTA"
+    },
+    {
+      "fala": "Cada metro cúbico dela tem cerca de meio grama de água. Meio grama: menos que uma moeda.",
+      "enfase": [
+        "meio grama"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "droplet",
+        "texto": "MEIO GRAMA",
+        "fundo": "mapa_borrado",
+        "sub": "POR METRO"
+      },
+      "titulo": "QUASE NADA"
+    },
+    {
+      "fala": "Só que ali cabe um bilhão de metros cúbicos. Somando, dá perto de quinhentas toneladas de gotinhas.",
+      "enfase": [
+        "um bilhão",
+        "quinhentas toneladas"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "balance_scale",
+        "texto": "500 T",
+        "fundo": "mapa_borrado",
+        "sub": "DE ÁGUA"
+      },
+      "titulo": "SOMANDO"
+    },
+    {
+      "fala": "É um valor aproximado. Nuvens maiores ou mais carregadas pesam bem mais.",
+      "enfase": [
+        "aproximado",
+        "bem mais"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "warning",
+        "texto": "ESTIMATIVA",
+        "fundo": "mapa_borrado",
+        "sub": "VARIA MUITO"
+      },
+      "titulo": "O LIMITE"
+    },
+    {
+      "fala": "Então por que não caem? Porque as quinhentas toneladas estão divididas em gotículas minúsculas, de cerca de dois centésimos de milímetro.",
+      "enfase": [
+        "gotículas minúsculas",
+        "dois centésimos"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "microscope",
+        "texto": "GOTÍCULAS",
+        "fundo": "mapa_borrado",
+        "sub": "0,02 MM"
+      },
+      "titulo": "A PISTA"
+    },
+    {
+      "fala": "Tão leves que caem muito devagar. E o ar que sobe dentro da nuvem consegue segurá-las lá em cima.",
+      "enfase": [
+        "muito devagar",
+        "ar que sobe"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "wind_face",
+        "texto": "AR QUE SOBE",
+        "fundo": "mapa_borrado",
+        "sub": "SEGURA"
+      },
+      "titulo": "O AR",
+      "broll": {
+        "fonte": "nasa",
+        "q": "cumulus",
+        "tipo": "photo",
+        "pick": 14,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "nuvens pequenas sobre o Pacífico · NASA",
+        "arquivo": "broll/035_peso_nuvem/b07.jpg"
+      }
+    },
+    {
+      "fala": "E tem outra razão. O ar úmido da nuvem é um pouco menos denso que o ar seco em volta. É como algo que boia.",
+      "enfase": [
+        "menos denso",
+        "boia"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "balloon",
+        "texto": "MAIS LEVE",
+        "fundo": "mapa_borrado",
+        "sub": "QUE O AR SECO"
+      },
+      "titulo": "A BOIA"
+    },
+    {
+      "fala": "A água é só uma parte mínima desse peso. O ar dentro dessa nuvem pesa cerca de um milhão de toneladas.",
+      "enfase": [
+        "parte mínima",
+        "um milhão"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "dashing_away",
+        "texto": "1 MILHÃO",
+        "fundo": "mapa_borrado",
+        "sub": "DE TONELADAS"
+      },
+      "titulo": "O AR PESA"
+    },
+    {
+      "fala": "E a chuva? Ela começa quando as gotinhas se juntam e crescem.",
+      "enfase": [
+        "chuva",
+        "se juntam"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "cloud_with_rain",
+        "texto": "CHUVA",
+        "fundo": "mapa_borrado",
+        "sub": "GOTAS CRESCEM"
+      },
+      "titulo": "E A CHUVA?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "thunderstorm clouds from space station",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "tempestade vista do espaço · NASA",
+        "arquivo": "broll/035_peso_nuvem/b10.jpg"
+      }
+    },
+    {
+      "fala": "Uma gota de chuva comum tem cerca de um milhão de vezes mais água que uma gotícula. Aí o ar já não segura.",
+      "enfase": [
+        "um milhão de vezes",
+        "não segura"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "umbrella",
+        "texto": "UM MILHÃO",
+        "fundo": "mapa_borrado",
+        "sub": "DE VEZES"
+      },
+      "titulo": "A QUEDA"
+    },
+    {
+      "fala": "Então a nuvem pesa muito, mas fica no alto porque o peso vem repartido em gotinhas que o ar sustenta. Você imaginava isso? Comente.",
+      "enfase": [
+        "repartido",
+        "Comente"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "E VOCÊ?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTE"
+      },
+      "titulo": "E AÍ?"
+    }
+  ]
+}

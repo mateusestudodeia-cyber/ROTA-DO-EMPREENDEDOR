@@ -1173,6 +1173,47 @@ EPS['034_poeira_saara'] = {
     ],
 }
 
+EPS['035_peso_nuvem'] = {
+    'slug': '035_peso_nuvem', 'titulo_youtube': 'Quanto pesa uma nuvem?',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'suspense',
+    'fontes': ['USGS Water Science School, "How Much Does a Cloud Weigh?": cúmulo de 1 km de lado, ~0,5 g de água por m3, ~500.000 kg de gotículas; ar úmido da nuvem menos denso que o mesmo volume de ar seco (vista via busca em 27/12/2026)',
+               'UCAR Center for Science Education, tamanhos de gotas: gotícula de nuvem ~0,02 mm, gota de chuva ~2 mm (vista via busca em 27/12/2026)',
+               'NASA JPL, "NASA Solves a Drizzle Riddle": correntes de ar ascendentes seguram gotículas até crescerem demais (vista via busca em 27/12/2026)',
+               'Cálculos próprios: 500 t = cerca de 333 carros de 1,5 t; ar de 1 km3 a ~1 kg/m3 = ~1 milhão de t; gota com diâmetro 100 vezes maior = volume 1 milhão de vezes maior',
+               'Limite: estimativa para uma nuvem de tamanho e densidade supostos; nuvens variam muito'],
+    'beats': [
+        beat('Essa nuvem branquinha pode carregar o peso de trezentos carros. Em água. Flutuando em cima de você.',
+             emo('cloud', '300 CARROS', 'EM ÁGUA'), enfase=['trezentos carros', 'água'], sfx='impact', titulo='A NUVEM',
+             broll={'fonte': 'nasa', 'q': 'cumulus', 'tipo': 'photo', 'pick': 10, 'de': 0.0, 'ate': 1.0, 'credito': 'cúmulos vistos do espaço · NASA'}),
+        beat('Como algo tão pesado não despenca?',
+             emo('red_question_mark', 'NÃO CAI?', 'POR QUÊ'), enfase=['não despenca'], sfx='tick', titulo='COMO?'),
+        beat('Primeiro, o peso. O Serviço Geológico dos Estados Unidos faz a conta com uma nuvem de bom tempo, com um quilômetro de cada lado.',
+             emo('straight_ruler', '1 KM', 'CADA LADO'), enfase=['peso', 'um quilômetro'], sfx='whoosh', titulo='A CONTA'),
+        beat('Cada metro cúbico dela tem cerca de meio grama de água. Meio grama: menos que uma moeda.',
+             emo('droplet', 'MEIO GRAMA', 'POR METRO'), enfase=['meio grama'], sfx='pop', titulo='QUASE NADA'),
+        beat('Só que ali cabe um bilhão de metros cúbicos. Somando, dá perto de quinhentas toneladas de gotinhas.',
+             emo('balance_scale', '500 T', 'DE ÁGUA'), enfase=['um bilhão', 'quinhentas toneladas'], sfx='impact', titulo='SOMANDO'),
+        beat('É um valor aproximado. Nuvens maiores ou mais carregadas pesam bem mais.',
+             emo('warning', 'ESTIMATIVA', 'VARIA MUITO'), enfase=['aproximado', 'bem mais'], sfx='whoosh', titulo='O LIMITE'),
+        beat('Então por que não caem? Porque as quinhentas toneladas estão divididas em gotículas minúsculas, de cerca de dois centésimos de milímetro.',
+             emo('microscope', 'GOTÍCULAS', '0,02 MM'), enfase=['gotículas minúsculas', 'dois centésimos'], sfx='subida_tensao', titulo='A PISTA'),
+        beat('Tão leves que caem muito devagar. E o ar que sobe dentro da nuvem consegue segurá-las lá em cima.',
+             emo('wind_face', 'AR QUE SOBE', 'SEGURA'), enfase=['muito devagar', 'ar que sobe'], sfx='whoosh', titulo='O AR',
+             broll={'fonte': 'nasa', 'q': 'cumulus', 'tipo': 'photo', 'pick': 14, 'de': 0.0, 'ate': 0.8, 'credito': 'nuvens pequenas sobre o Pacífico · NASA'}),
+        beat('E tem outra razão. O ar úmido da nuvem é um pouco menos denso que o ar seco em volta. É como algo que boia.',
+             emo('balloon', 'MAIS LEVE', 'QUE O AR SECO'), enfase=['menos denso', 'boia'], sfx='pop', titulo='A BOIA'),
+        beat('A água é só uma parte mínima desse peso. O ar dentro dessa nuvem pesa cerca de um milhão de toneladas.',
+             emo('dashing_away', '1 MILHÃO', 'DE TONELADAS'), enfase=['parte mínima', 'um milhão'], sfx='subida_tensao', titulo='O AR PESA'),
+        beat('E a chuva? Ela começa quando as gotinhas se juntam e crescem.',
+             emo('cloud_with_rain', 'CHUVA', 'GOTAS CRESCEM'), enfase=['chuva', 'se juntam'], sfx='tick', titulo='E A CHUVA?',
+             broll={'fonte': 'nasa', 'q': 'thunderstorm clouds from space station', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.8, 'credito': 'tempestade vista do espaço · NASA'}),
+        beat('Uma gota de chuva comum tem cerca de um milhão de vezes mais água que uma gotícula. Aí o ar já não segura.',
+             emo('umbrella', 'UM MILHÃO', 'DE VEZES'), enfase=['um milhão de vezes', 'não segura'], sfx='impact', titulo='A QUEDA'),
+        beat('Então a nuvem pesa muito, mas fica no alto porque o peso vem repartido em gotinhas que o ar sustenta. Você imaginava isso? Comente.',
+             emo('thinking_face', 'E VOCÊ?', 'COMENTE'), enfase=['repartido', 'Comente'], sfx='pop', titulo='E AÍ?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
