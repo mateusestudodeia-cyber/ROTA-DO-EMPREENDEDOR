@@ -47,4 +47,4 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 37. Os continentes se movem na velocidade em que as unhas crescem (feito: ep 036, 27/12 12h; USGS: dorsal Mesoatlântica ~2,5 cm/ano; unhas ~3,47 mm/mês)
 38. Quanto pesa uma nuvem? (feito: ep 035, 27/12 09h; USGS: cúmulo de 1 km de lado, ~500 t de gotículas; estimativa)
 39. Os rios voadores: a água que a Amazônia lança no céu (feito: ep 037, 27/12 15h; Nobre/INPE: ~20 bi t/dia transpiradas contra ~17 bi t/dia do Amazonas; estimativa)
-40. O Canadá tem mais lagos que muitos países juntos
+40. O Canadá tem mais lagos que muitos países juntos (em produção: ep 038, 27/12 18h)
