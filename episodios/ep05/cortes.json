@@ -1,0 +1,34 @@
+[
+ {
+  "parte": 1,
+  "ini": 0.0,
+  "fim": 109.15,
+  "dur": 109.2,
+  "abre": "Esse é o Carlos.",
+  "fecha": "Isso se chama margem."
+ },
+ {
+  "parte": 2,
+  "ini": 109.15,
+  "fim": 220.36,
+  "dur": 111.2,
+  "abre": "É o que sobra de cada venda depois de pagar o que foi preciso para faz",
+  "fecha": "O buraco era o movimento."
+ },
+ {
+  "parte": 3,
+  "ini": 220.36,
+  "fim": 332.24,
+  "dur": 111.9,
+  "abre": "Dependia do tempo, da obra e de gente que ele não controlava.",
+  "fecha": "A carta do banco chegou na sexta."
+ },
+ {
+  "parte": 4,
+  "ini": 332.24,
+  "fim": 443.39,
+  "dur": 111.2,
+  "abre": "O acordo estava em revisão, com prazo de trinta dias para o valor fina",
+  "fecha": "Até lá, a parcela está paga e a banca está aberta."
+ }
+]
