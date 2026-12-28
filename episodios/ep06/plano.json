@@ -1,0 +1,4183 @@
+{
+ "slug": "ep06",
+ "titulo": "EP06 — \"Quanto custa dizer não\"",
+ "personagem": "carlos",
+ "cenario": "cozinha",
+ "longo": true,
+ "planos": [
+  {
+   "tipo": "abertura",
+   "rotulo": "EPISÓDIO",
+   "dia": 6,
+   "total": 6,
+   "sub": "ROTA DO EMPREENDEDOR",
+   "t0": 0,
+   "t1": 1.085,
+   "fala": "",
+   "id": "abertura"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 1.085,
+   "t1": 1.385,
+   "fala": "Esse é o Carlos.",
+   "id": "1.0.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 1.385,
+   "t1": 3.574,
+   "fala": "Ele quer apagar a dívida de quarenta e oito mil reais de uma vez.",
+   "id": "1.1.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "icone",
+    "icone": "💰",
+    "tam": 320
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 3.574,
+   "t1": 5.762,
+   "fala": "Ele quer apagar a dívida de quarenta e oito mil reais de uma vez.",
+   "id": "1.1.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "sobe",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 5.762,
+   "t1": 8.191,
+   "fala": "Depois de dois meses de marmita, o caixa chegou a dois mil e seiscentos reais.",
+   "id": "1.2.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "CAIXA: R$ 2.600"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 8.191,
+   "t1": 10.621,
+   "fala": "Depois de dois meses de marmita, o caixa chegou a dois mil e seiscentos reais.",
+   "id": "1.2.1"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "DÍVIDA: R$ 48.000"
+    ],
+    "cores": [
+     "verm"
+    ]
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 10.621,
+   "t1": 11.857,
+   "fala": "Não é muito.",
+   "id": "1.3.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 11.857,
+   "t1": 14.776,
+   "fala": "Mas é o maior número que ele já teve na mão.",
+   "id": "1.4.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "icone": "📱",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 14.776,
+   "t1": 16.756,
+   "fala": "Foi aí que o telefone tocou.",
+   "id": "1.5.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 16.756,
+   "t1": 18.837,
+   "fala": "E do outro lado, uma voz oferecendo a saída que ele tanto queria.",
+   "id": "1.6.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 18.837,
+   "t1": 20.919,
+   "fala": "E do outro lado, uma voz oferecendo a saída que ele tanto queria.",
+   "id": "1.6.1",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "PRAZO: 12 MESES"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 20.919,
+   "t1": 23.242,
+   "fala": "Só que nenhuma saída é de graça.",
+   "id": "1.7.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "sobe",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 23.242,
+   "t1": 26.117,
+   "fala": "Essa história começa com uma pergunta simples:",
+   "id": "1.8.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 26.117,
+   "t1": 29.258,
+   "fala": "quanto custa, de verdade, dizer não?",
+   "id": "1.9.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 29.258,
+   "t1": 31.101,
+   "fala": "No dia seguinte, um homem de terno bateu na porta da casa.",
+   "id": "2.0.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "icone",
+    "icone": "🏠",
+    "tam": 320
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 31.101,
+   "t1": 32.944,
+   "fala": "No dia seguinte, um homem de terno bateu na porta da casa.",
+   "id": "2.0.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 32.944,
+   "t1": 35.058,
+   "fala": "Entregou um cartão preto, com o nome de uma empresa de consultoria.",
+   "id": "2.1.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "CONSULTORIA DE",
+     "CRÉDITO"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 35.058,
+   "t1": 37.171,
+   "fala": "Entregou um cartão preto, com o nome de uma empresa de consultoria.",
+   "id": "2.1.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "pan",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 37.171,
+   "t1": 39.274,
+   "fala": "No canto do cartão, o mesmo símbolo que o Carlos já tinha visto em três cartas do banco: um V dentro de um círculo.",
+   "id": "2.2.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "V"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 39.274,
+   "t1": 41.378,
+   "fala": "No canto do cartão, o mesmo símbolo que o Carlos já tinha visto em três cartas do banco: um V dentro de um círculo.",
+   "id": "2.2.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "sobe",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 41.378,
+   "t1": 43.481,
+   "fala": "No canto do cartão, o mesmo símbolo que o Carlos já tinha visto em três cartas do banco: um V dentro de um círculo.",
+   "id": "2.2.2",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "animado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 43.481,
+   "t1": 44.909,
+   "fala": "O homem sorriu.",
+   "id": "2.3.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 44.909,
+   "t1": 47.63,
+   "fala": "Disse que a empresa comprava dívidas como a dele. E que podia encerrar tudo em uma semana.",
+   "id": "2.4.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "icone",
+    "icone": "🏢",
+    "tam": 320
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 47.63,
+   "t1": 50.352,
+   "fala": "Disse que a empresa comprava dívidas como a dele. E que podia encerrar tudo em uma semana.",
+   "id": "2.4.1"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "AQUI SE RESOLVE"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 50.352,
+   "t1": 52.291,
+   "fala": "Carlos ficou desconfiado.",
+   "id": "2.5.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 52.291,
+   "t1": 54.58,
+   "fala": "Mas a dívida pesava, e ele queria, mais do que tudo, que ela acabasse.",
+   "id": "2.6.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 20,
+   "t0": 54.58,
+   "t1": 56.869,
+   "fala": "Mas a dívida pesava, e ele queria, mais do que tudo, que ela acabasse.",
+   "id": "2.6.1",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "sobe",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 56.869,
+   "t1": 59.039,
+   "fala": "A proposta dizia que a dívida de quarenta e oito mil poderia ser encerrada por vinte e oito mil, à vista.",
+   "id": "3.0.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "contador",
+    "de": 48000,
+    "ate": 28000,
+    "pre": "R$ ",
+    "cor": "verm"
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 59.039,
+   "t1": 61.209,
+   "fala": "A proposta dizia que a dívida de quarenta e oito mil poderia ser encerrada por vinte e oito mil, à vista.",
+   "id": "3.0.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 61.209,
+   "t1": 63.379,
+   "fala": "A proposta dizia que a dívida de quarenta e oito mil poderia ser encerrada por vinte e oito mil, à vista.",
+   "id": "3.0.2",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "icone": "💰",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 63.379,
+   "t1": 65.383,
+   "fala": "Vinte mil reais de desconto.",
+   "id": "3.1.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 65.383,
+   "t1": 67.153,
+   "fala": "Era mais do que o Carlos juntaria em um ano de marmita.",
+   "id": "3.2.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "icone",
+    "icone": "🍱",
+    "tam": 320
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 67.153,
+   "t1": 68.922,
+   "fala": "Era mais do que o Carlos juntaria em um ano de marmita.",
+   "id": "3.2.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "pan",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 68.922,
+   "t1": 72.354,
+   "fala": "O homem disse que a oferta valia só até o fim da semana.",
+   "id": "3.3.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "animado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "sobe",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 72.354,
+   "t1": 74.777,
+   "fala": "E que, para fechar, bastava assinar um contrato de consultoria, por doze meses.",
+   "id": "3.4.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "ASSINE HOJE"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 74.777,
+   "t1": 77.2,
+   "fala": "E que, para fechar, bastava assinar um contrato de consultoria, por doze meses.",
+   "id": "3.4.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 77.2,
+   "t1": 79.616,
+   "fala": "Quem tem pressa paga duas vezes.",
+   "id": "3.5.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 79.616,
+   "t1": 82.003,
+   "fala": "O Carlos já tinha aprendido isso.",
+   "id": "3.6.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 82.003,
+   "t1": 84.227,
+   "fala": "Mesmo assim, a vontade de acabar com a dívida falou mais alto.",
+   "id": "3.7.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 84.227,
+   "t1": 86.45,
+   "fala": "Mesmo assim, a vontade de acabar com a dívida falou mais alto.",
+   "id": "3.7.1",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "icone": "🖊️",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 86.45,
+   "t1": 88.291,
+   "fala": "Ele pegou a caneta.",
+   "id": "4.0.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 88.291,
+   "t1": 90.413,
+   "fala": "Mas, antes de assinar, viu uma linha pequena no fim da página: taxa a definir.",
+   "id": "4.1.0",
+   "escala": 1.85,
+   "enq": "medio",
+   "icone": "📄"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "TAXA: a definir"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 90.413,
+   "t1": 92.535,
+   "fala": "Mas, antes de assinar, viu uma linha pequena no fim da página: taxa a definir.",
+   "id": "4.1.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 92.535,
+   "t1": 94.398,
+   "fala": "Perguntou ao homem, que respondeu rápido, sem olhar para o papel.",
+   "id": "4.2.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "icone",
+    "icone": "📄",
+    "tam": 320
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 94.398,
+   "t1": 96.26,
+   "fala": "Perguntou ao homem, que respondeu rápido, sem olhar para o papel.",
+   "id": "4.2.1"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "CONTRATO DE",
+     "CONSULTORIA"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 96.26,
+   "t1": 99.356,
+   "fala": "Disse que a taxa seria apresentada depois.",
+   "id": "4.3.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "com": "lucia",
+   "expr2": "neutro",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 99.356,
+   "t1": 102.296,
+   "fala": "A dona Lúcia encostou na porta e não falou nada.",
+   "id": "4.4.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "pan",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 102.296,
+   "t1": 104.62,
+   "fala": "Mas o olhar dela dizia tudo.",
+   "id": "4.5.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "triste",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "sobe",
+   "icone": "🖊️",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 104.62,
+   "t1": 107.59,
+   "fala": "Lembrou do bilhete do pai: não assina sem ler.",
+   "id": "4.6.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "contador",
+    "de": 0,
+    "ate": 12,
+    "suf": " MESES"
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 107.59,
+   "t1": 108.797,
+   "fala": "Carlos parou.",
+   "id": "4.7.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 108.797,
+   "t1": 111.805,
+   "fala": "E pediu uma cópia para ler com calma.",
+   "id": "4.8.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 111.805,
+   "t1": 114.1,
+   "fala": "Na cópia, a taxa estava escrita em letra pequena: seis por cento ao mês.",
+   "id": "5.0.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "TAXA: 6% AO MÊS"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 114.1,
+   "t1": 116.395,
+   "fala": "Na cópia, a taxa estava escrita em letra pequena: seis por cento ao mês.",
+   "id": "5.0.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 116.395,
+   "t1": 117.774,
+   "fala": "Parecia pouco.",
+   "id": "5.1.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "pan",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 117.774,
+   "t1": 120.174,
+   "fala": "Mas seis por cento ao mês, durante doze meses. Não é seis por cento no ano.",
+   "id": "5.2.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "PRAZO: 12 MESES"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 120.174,
+   "t1": 122.575,
+   "fala": "Mas seis por cento ao mês, durante doze meses. Não é seis por cento no ano.",
+   "id": "5.2.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "sobe",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 122.575,
+   "t1": 123.832,
+   "fala": "É muito mais.",
+   "id": "5.3.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 123.832,
+   "t1": 125.999,
+   "fala": "A parcela mensal era de dois mil, quatrocentos e cinquenta reais.",
+   "id": "5.4.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "PARCELA: R$ 2.450"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 125.999,
+   "t1": 128.166,
+   "fala": "A parcela mensal era de dois mil, quatrocentos e cinquenta reais.",
+   "id": "5.4.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 128.166,
+   "t1": 130.572,
+   "fala": "Mais do que o caixa inteiro do Carlos.",
+   "id": "5.5.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 130.572,
+   "t1": 133.209,
+   "fala": "Ele olhou para o caixa, depois para a parcela. E depois para a data da primeira cobrança.",
+   "id": "5.6.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 133.209,
+   "t1": 135.845,
+   "fala": "Ele olhou para o caixa, depois para a parcela. E depois para a data da primeira cobrança.",
+   "id": "5.6.1",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 135.845,
+   "t1": 137.039,
+   "fala": "Uma semana.",
+   "id": "5.7.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 137.039,
+   "t1": 140.22,
+   "fala": "Era pouco tempo para qualquer decisão grande.",
+   "id": "5.8.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 140.22,
+   "t1": 142.75,
+   "fala": "E a conta da consultoria, que ele não tinha pedido, estava somada a cada parcela.",
+   "id": "5.9.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 142.75,
+   "t1": 145.279,
+   "fala": "E a conta da consultoria, que ele não tinha pedido, estava somada a cada parcela.",
+   "id": "5.9.1",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 145.279,
+   "t1": 146.857,
+   "fala": "Ele respirou fundo.",
+   "id": "5.10.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 146.857,
+   "t1": 148.618,
+   "fala": "E começou a fazer a conta do jeito que tinha aprendido.",
+   "id": "5.11.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 148.618,
+   "t1": 150.38,
+   "fala": "E começou a fazer a conta do jeito que tinha aprendido.",
+   "id": "5.11.1",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 150.38,
+   "t1": 153.81,
+   "fala": "Mas quanto, exatamente, ele estava pagando pela pressa?",
+   "id": "5.12.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 153.81,
+   "t1": 156.578,
+   "fala": "Ninguém tinha escrito isso em lugar nenhum.",
+   "id": "5.13.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "surpreso",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 156.578,
+   "t1": 159.273,
+   "fala": "Então ele mesmo precisava descobrir.",
+   "id": "5.14.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 159.273,
+   "t1": 162.07,
+   "fala": "Pegou a folha em branco e começou a riscar. Linha por linha, o que cada número significava.",
+   "id": "5.15.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 162.07,
+   "t1": 164.866,
+   "fala": "Pegou a folha em branco e começou a riscar. Linha por linha, o que cada número significava.",
+   "id": "5.15.1",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 164.866,
+   "t1": 167.008,
+   "fala": "Parcela, taxa, prazo, multa.",
+   "id": "5.16.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 21,
+   "t0": 167.008,
+   "t1": 170.123,
+   "fala": "Cada palavra tinha um custo escondido.",
+   "id": "5.17.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 170.123,
+   "t1": 172.642,
+   "fala": "Dois mil, quatrocentos e cinquenta vezes doze dá vinte e nove mil e quatrocentos.",
+   "id": "6.0.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "2.450 × 12",
+     "= R$ 29.400"
+    ]
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 172.642,
+   "t1": 175.16,
+   "fala": "Dois mil, quatrocentos e cinquenta vezes doze dá vinte e nove mil e quatrocentos.",
+   "id": "6.0.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "animado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "sobe",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 175.16,
+   "t1": 177.835,
+   "fala": "Comparado com os vinte e oito mil à vista. O contrato custava mil e quatrocentos a mais.",
+   "id": "6.1.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "CUSTO ALÉM DA",
+     "DÍVIDA: R$ 1.400"
+    ],
+    "cores": [
+     "verm",
+     "verm"
+    ]
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 177.835,
+   "t1": 180.51,
+   "fala": "Comparado com os vinte e oito mil à vista. O contrato custava mil e quatrocentos a mais.",
+   "id": "6.1.1"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "MAIS R$ 20.000 EM",
+     "CONSULTORIA"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 180.51,
+   "t1": 183.641,
+   "fala": "E ainda tinha a consultoria, que nunca foi explicada.",
+   "id": "6.2.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 183.641,
+   "t1": 185.708,
+   "fala": "Ele fez uma segunda conta.",
+   "id": "6.3.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 185.708,
+   "t1": 187.711,
+   "fala": "Quanto ele pagaria, no total, se nada disso existisse e ele apenas pagasse a dívida original no prazo?",
+   "id": "6.4.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 187.711,
+   "t1": 189.715,
+   "fala": "Quanto ele pagaria, no total, se nada disso existisse e ele apenas pagasse a dívida original no prazo?",
+   "id": "6.4.1",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 189.715,
+   "t1": 191.718,
+   "fala": "Quanto ele pagaria, no total, se nada disso existisse e ele apenas pagasse a dívida original no prazo?",
+   "id": "6.4.2",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 191.718,
+   "t1": 194.295,
+   "fala": "A resposta mudou a cara do episódio.",
+   "id": "6.5.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "surpreso",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 194.295,
+   "t1": 197.135,
+   "fala": "O desconto de vinte mil não era desconto.",
+   "id": "6.6.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 197.135,
+   "t1": 199.477,
+   "fala": "Era só um jeito de esconder o preço.",
+   "id": "6.7.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 199.477,
+   "t1": 201.719,
+   "fala": "E se fosse assim com ele, quantas outras ofertas teriam feito o mesmo?",
+   "id": "6.8.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 201.719,
+   "t1": 203.96,
+   "fala": "E se fosse assim com ele, quantas outras ofertas teriam feito o mesmo?",
+   "id": "6.8.1",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 203.96,
+   "t1": 206.263,
+   "fala": "Carlos lembrou das promoções de marmita que tinha visto no bairro. Das parcelas sem juros que não eram sem juros.",
+   "id": "6.9.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close",
+   "icone": "🍱"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "icone",
+    "icone": "🍱",
+    "tam": 320
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 206.263,
+   "t1": 208.565,
+   "fala": "Carlos lembrou das promoções de marmita que tinha visto no bairro. Das parcelas sem juros que não eram sem juros.",
+   "id": "6.9.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 208.565,
+   "t1": 210.868,
+   "fala": "Carlos lembrou das promoções de marmita que tinha visto no bairro. Das parcelas sem juros que não eram sem juros.",
+   "id": "6.9.2",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 210.868,
+   "t1": 212.936,
+   "fala": "A pergunta ficou na cabeça:",
+   "id": "6.10.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 212.936,
+   "t1": 215.011,
+   "fala": "quanto custa, de verdade, cada coisa que parece barata?",
+   "id": "6.11.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 215.011,
+   "t1": 217.086,
+   "fala": "quanto custa, de verdade, cada coisa que parece barata?",
+   "id": "6.11.1",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "com": "lucia",
+   "expr2": "neutro",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 217.086,
+   "t1": 219.368,
+   "fala": "A dona Lúcia olhou a conta e fez uma pergunta que o Carlos não tinha feito.",
+   "id": "7.0.0"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "A PERGUNTA CERTA:",
+     "QUANTO CUSTA",
+     "ESPERAR?"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 219.368,
+   "t1": 221.65,
+   "fala": "A dona Lúcia olhou a conta e fez uma pergunta que o Carlos não tinha feito.",
+   "id": "7.0.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 221.65,
+   "t1": 223.305,
+   "fala": "Quanto custa esperar?",
+   "id": "7.1.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "confiante",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 223.305,
+   "t1": 225.232,
+   "fala": "Ele não sabia responder.",
+   "id": "7.2.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 225.232,
+   "t1": 227.138,
+   "fala": "Ela explicou com calma: se a dívida fica parada, ela cresce.",
+   "id": "7.3.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 227.138,
+   "t1": 229.045,
+   "fala": "Ela explicou com calma: se a dívida fica parada, ela cresce.",
+   "id": "7.3.1",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "confiante",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 229.045,
+   "t1": 231.437,
+   "fala": "Mas se o dinheiro é usado para pagar uma parte e negociar o resto com o próprio banco. O custo pode ser menor.",
+   "id": "7.4.0",
+   "escala": 1.85,
+   "enq": "medio",
+   "icone": "🏦"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "icone",
+    "icone": "🏦",
+    "tam": 320
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 231.437,
+   "t1": 233.829,
+   "fala": "Mas se o dinheiro é usado para pagar uma parte e negociar o resto com o próprio banco. O custo pode ser menor.",
+   "id": "7.4.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "confiante",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 233.829,
+   "t1": 236.221,
+   "fala": "Mas se o dinheiro é usado para pagar uma parte e negociar o resto com o próprio banco. O custo pode ser menor.",
+   "id": "7.4.2",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 236.221,
+   "t1": 238.16,
+   "fala": "Essa é a conta que quase ninguém faz: o custo de oportunidade.",
+   "id": "7.5.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 238.16,
+   "t1": 240.098,
+   "fala": "Essa é a conta que quase ninguém faz: o custo de oportunidade.",
+   "id": "7.5.1",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "confiante",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 240.098,
+   "t1": 242.329,
+   "fala": "O que você deixa de fazer com o dinheiro quando o gasta de um jeito caro.",
+   "id": "7.6.0",
+   "escala": 1.85,
+   "enq": "medio",
+   "icone": "💰"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "icone",
+    "icone": "💰",
+    "tam": 320
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 242.329,
+   "t1": 244.56,
+   "fala": "O que você deixa de fazer com o dinheiro quando o gasta de um jeito caro.",
+   "id": "7.6.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "confiante",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "sobe",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 244.56,
+   "t1": 247.023,
+   "fala": "Carlos percebeu que tinha olhado só a parcela, e nunca o custo de cada caminho.",
+   "id": "7.7.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "confiante",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2600,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 247.023,
+   "t1": 249.486,
+   "fala": "Carlos percebeu que tinha olhado só a parcela, e nunca o custo de cada caminho.",
+   "id": "7.7.1",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "noite",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 249.486,
+   "t1": 252.482,
+   "fala": "Naquela semana, a primeira cobrança chegou.",
+   "id": "8.0.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "TAXA DE ADESÃO:",
+     "R$ 500"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 252.482,
+   "t1": 255.282,
+   "fala": "Quinhentos reais, chamados de taxa de adesão.",
+   "id": "8.1.0"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "CAIXA: R$ 1.950"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 255.282,
+   "t1": 258.328,
+   "fala": "O caixa caiu para mil, novecentos e cinquenta.",
+   "id": "8.2.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "noite",
+   "mov": "dolly",
+   "icone": "📱",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 258.328,
+   "t1": 260.512,
+   "fala": "Carlos ligou para a empresa.",
+   "id": "8.3.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "animado",
+   "cenario": "cozinha",
+   "luz": "noite",
+   "mov": "pan",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 260.512,
+   "t1": 262.717,
+   "fala": "Do outro lado, a voz disse que a taxa estava no contrato, na página sete.",
+   "id": "8.4.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "icone",
+    "icone": "📄",
+    "tam": 320
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 262.717,
+   "t1": 264.922,
+   "fala": "Do outro lado, a voz disse que a taxa estava no contrato, na página sete.",
+   "id": "8.4.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "noite",
+   "mov": "sobe",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 264.922,
+   "t1": 266.833,
+   "fala": "Ele tinha lido a página um, a página três e a página cinco.",
+   "id": "8.5.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "icone",
+    "icone": "📄",
+    "tam": 320
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 266.833,
+   "t1": 268.744,
+   "fala": "Ele tinha lido a página um, a página três e a página cinco.",
+   "id": "8.5.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "noite",
+   "mov": "dolly",
+   "icone": "📄",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 268.744,
+   "t1": 272.153,
+   "fala": "Quantas outras páginas ele tinha deixado para depois?",
+   "id": "8.6.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "noite",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 272.153,
+   "t1": 274.719,
+   "fala": "Pensou na conta de água, na conta de luz. No aluguel que ainda não tinha pago inteiro.",
+   "id": "8.7.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "noite",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 274.719,
+   "t1": 277.285,
+   "fala": "Pensou na conta de água, na conta de luz. No aluguel que ainda não tinha pago inteiro.",
+   "id": "8.7.1",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "noite",
+   "mov": "orbita",
+   "icone": "📄",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 277.285,
+   "t1": 279.63,
+   "fala": "A página sete ele não tinha lido.",
+   "id": "8.8.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "noite",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 279.63,
+   "t1": 282.773,
+   "fala": "Sentou na cadeira e ficou quieto por um tempo.",
+   "id": "8.9.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "noite",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 282.773,
+   "t1": 285.413,
+   "fala": "Não era a dívida que estava pesando agora.",
+   "id": "8.10.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "noite",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 22,
+   "t0": 285.413,
+   "t1": 287.541,
+   "fala": "Era a própria pressa.",
+   "id": "8.11.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "determinado",
+   "cenario": "grade",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 287.541,
+   "t1": 290.265,
+   "fala": "Ele escreveu as três opções lado a lado.",
+   "id": "9.0.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "grade",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 290.265,
+   "t1": 292.569,
+   "fala": "Assinar a consultoria: vinte e nove mil e quatrocentos. Mais quinhentos de taxa, e a conta ainda não tinha fim.",
+   "id": "9.1.0",
+   "escala": 1.85,
+   "enq": "medio",
+   "icone": "🖊️"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "ASSINAR: R$ 29.400 + R$ 500"
+    ]
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 292.569,
+   "t1": 294.874,
+   "fala": "Assinar a consultoria: vinte e nove mil e quatrocentos. Mais quinhentos de taxa, e a conta ainda não tinha fim.",
+   "id": "9.1.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "grade",
+   "luz": "dia",
+   "mov": "sobe",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 294.874,
+   "t1": 297.178,
+   "fala": "Assinar a consultoria: vinte e nove mil e quatrocentos. Mais quinhentos de taxa, e a conta ainda não tinha fim.",
+   "id": "9.1.2",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "grade",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 297.178,
+   "t1": 299.608,
+   "fala": "Pagar no prazo: quarenta e oito mil com juros do banco. Num prazo que ele já sabia.",
+   "id": "9.2.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "PAGAR NO PRAZO: R$ 48.000 + JUROS"
+    ]
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 299.608,
+   "t1": 302.038,
+   "fala": "Pagar no prazo: quarenta e oito mil com juros do banco. Num prazo que ele já sabia.",
+   "id": "9.2.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "grade",
+   "luz": "dia",
+   "mov": "orbita",
+   "icone": "🏦",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 302.038,
+   "t1": 305.475,
+   "fala": "Negociar com o banco: a conta ainda não estava feita.",
+   "id": "9.3.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "confiante",
+   "cenario": "grade",
+   "luz": "dia",
+   "mov": "dolly",
+   "icone": "📄",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 305.475,
+   "t1": 308.5,
+   "fala": "Mas, pela primeira vez, ele tinha as três no papel.",
+   "id": "9.4.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "NEGOCIAR: A CALCULAR"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 308.5,
+   "t1": 310.745,
+   "fala": "E isso já era uma vantagem.",
+   "id": "9.5.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "confiante",
+   "cenario": "grade",
+   "luz": "dia",
+   "mov": "pan",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 310.745,
+   "t1": 313.414,
+   "fala": "Quem compara o custo total escolhe melhor.",
+   "id": "9.6.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "confiante",
+   "cenario": "grade",
+   "luz": "dia",
+   "mov": "sobe",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 313.414,
+   "t1": 315.666,
+   "fala": "Quem olha só a parcela, escolhe o que cabe no mês e paga o resto depois.",
+   "id": "9.7.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "confiante",
+   "cenario": "grade",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 315.666,
+   "t1": 317.918,
+   "fala": "Quem olha só a parcela, escolhe o que cabe no mês e paga o resto depois.",
+   "id": "9.7.1",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "grade",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 317.918,
+   "t1": 320.047,
+   "fala": "Qual dos dois você teria escolhido, antes de fazer a conta?",
+   "id": "9.8.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "grade",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 320.047,
+   "t1": 322.175,
+   "fala": "Qual dos dois você teria escolhido, antes de fazer a conta?",
+   "id": "9.8.1",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "icone": "📱",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 322.175,
+   "t1": 323.947,
+   "fala": "Carlos ligou de volta.",
+   "id": "10.0.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "icone": "🖊️",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 323.947,
+   "t1": 325.905,
+   "fala": "Disse que não assinaria.",
+   "id": "10.1.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 325.905,
+   "t1": 327.651,
+   "fala": "O homem insistiu, falou em oferta única, falou em semana.",
+   "id": "10.2.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "NÃO"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 327.651,
+   "t1": 329.398,
+   "fala": "O homem insistiu, falou em oferta única, falou em semana.",
+   "id": "10.2.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 329.398,
+   "t1": 331.326,
+   "fala": "Carlos repetiu: não.",
+   "id": "10.3.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 331.326,
+   "t1": 333.457,
+   "fala": "Não porque tinha medo, e sim porque a conta mostrava que o caminho era outro.",
+   "id": "10.4.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 333.457,
+   "t1": 335.588,
+   "fala": "Não porque tinha medo, e sim porque a conta mostrava que o caminho era outro.",
+   "id": "10.4.1",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "animado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 335.588,
+   "t1": 337.787,
+   "fala": "Ele pediu para devolver o contrato, e a empresa aceitou, sem drama.",
+   "id": "10.5.0",
+   "escala": 1.85,
+   "enq": "medio",
+   "icone": "📄"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "icone",
+    "icone": "📄",
+    "tam": 320
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 337.787,
+   "t1": 339.986,
+   "fala": "Ele pediu para devolver o contrato, e a empresa aceitou, sem drama.",
+   "id": "10.5.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 339.986,
+   "t1": 342.596,
+   "fala": "Foi a primeira vez, em meses, que ele saiu de uma negociação sem sentir que tinha perdido.",
+   "id": "10.6.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "icone",
+    "icone": "⏳",
+    "tam": 320
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 342.596,
+   "t1": 345.207,
+   "fala": "Foi a primeira vez, em meses, que ele saiu de uma negociação sem sentir que tinha perdido.",
+   "id": "10.6.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 345.207,
+   "t1": 346.337,
+   "fala": "Por quê?",
+   "id": "10.7.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "DEVOLVER O CONTRATO"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 346.337,
+   "t1": 349.256,
+   "fala": "Porque tinha feito a conta antes de responder.",
+   "id": "10.8.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 349.256,
+   "t1": 351.396,
+   "fala": "A pressa tinha ido embora.",
+   "id": "10.9.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "determinado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 351.396,
+   "t1": 353.207,
+   "fala": "No caderno, ao lado do não, escreveu o número que faltava:",
+   "id": "10.10.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "determinado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "sobe",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 353.207,
+   "t1": 355.018,
+   "fala": "No caderno, ao lado do não, escreveu o número que faltava:",
+   "id": "10.10.1",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 355.018,
+   "t1": 357.125,
+   "fala": "o caminho com o banco, em trinta dias, com o valor por escrito.",
+   "id": "10.11.0",
+   "escala": 1.85,
+   "enq": "medio",
+   "icone": "🏦"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "CUSTO TOTAL MAIOR",
+     "QUE O BANCO"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 357.125,
+   "t1": 359.232,
+   "fala": "o caminho com o banco, em trinta dias, com o valor por escrito.",
+   "id": "10.11.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 359.232,
+   "t1": 361.111,
+   "fala": "Aquela noite, o Carlos pensou no que tinha quase acontecido.",
+   "id": "11.0.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 361.111,
+   "t1": 362.99,
+   "fala": "Aquela noite, o Carlos pensou no que tinha quase acontecido.",
+   "id": "11.0.1",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "pan",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 362.99,
+   "t1": 365.446,
+   "fala": "Um desconto grande, uma assinatura rápida, uma taxa escondida na página sete.",
+   "id": "11.1.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "TAXA ESCONDIDA",
+     "= CUSTO ESCONDIDO"
+    ]
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 365.446,
+   "t1": 367.902,
+   "fala": "Um desconto grande, uma assinatura rápida, uma taxa escondida na página sete.",
+   "id": "11.1.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "sobe",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 367.902,
+   "t1": 370.101,
+   "fala": "É o mesmo padrão de sempre: o preço não some, ele só muda de lugar.",
+   "id": "11.2.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 370.101,
+   "t1": 372.299,
+   "fala": "É o mesmo padrão de sempre: o preço não some, ele só muda de lugar.",
+   "id": "11.2.1",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 372.299,
+   "t1": 374.204,
+   "fala": "Por isso a regra é simples:",
+   "id": "11.3.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "LEIA ATÉ O FIM"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 374.204,
+   "t1": 376.746,
+   "fala": "olhe o custo total, não a parcela.",
+   "id": "11.4.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 376.746,
+   "t1": 380.112,
+   "fala": "E some todas as taxas, mesmo as que parecem pequenas.",
+   "id": "11.5.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "pan",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 1950,
+    "patrimonio": null
+   },
+   "dia": 23,
+   "t0": 380.112,
+   "t1": 383.09,
+   "fala": "Mesmo as que ninguém explica direito.",
+   "id": "11.6.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "confiante",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "sobe",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2100,
+    "patrimonio": null
+   },
+   "dia": 24,
+   "t0": 383.09,
+   "t1": 386.306,
+   "fala": "A lição do episódio não é fugir de toda oferta.",
+   "id": "12.0.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "confiante",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "orbita",
+   "icone": "🖊️",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2100,
+    "patrimonio": null
+   },
+   "dia": 24,
+   "t0": 386.306,
+   "t1": 388.562,
+   "fala": "É comparar antes de assinar.",
+   "id": "12.1.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "titulo": "MISSÃO 1",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "somar o custo",
+     "total"
+    ]
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2100,
+    "patrimonio": null
+   },
+   "dia": 24,
+   "t0": 388.562,
+   "t1": 391.714,
+   "fala": "Missão um: somar o custo total, com todas as taxas.",
+   "id": "12.2.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "determinado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2100,
+    "patrimonio": null
+   },
+   "dia": 24,
+   "t0": 391.714,
+   "t1": 393.994,
+   "fala": "Missão dois: procurar a taxa em todas as páginas do contrato, até a última.",
+   "id": "12.3.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "info",
+   "titulo": "MISSÃO 2",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "procurar a taxa em",
+     "todas as páginas"
+    ]
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2100,
+    "patrimonio": null
+   },
+   "dia": 24,
+   "t0": 393.994,
+   "t1": 396.274,
+   "fala": "Missão dois: procurar a taxa em todas as páginas do contrato, até a última.",
+   "id": "12.3.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "determinado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2100,
+    "patrimonio": null
+   },
+   "dia": 24,
+   "t0": 396.274,
+   "t1": 398.659,
+   "fala": "Missão três: comparar com o caminho de esperar, negociando com quem já é credor.",
+   "id": "12.4.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "info",
+   "titulo": "MISSÃO 3",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "comparar com o",
+     "caminho de esperar"
+    ]
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2100,
+    "patrimonio": null
+   },
+   "dia": 24,
+   "t0": 398.659,
+   "t1": 401.044,
+   "fala": "Missão três: comparar com o caminho de esperar, negociando com quem já é credor.",
+   "id": "12.4.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "confiante",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "pan",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2100,
+    "patrimonio": null
+   },
+   "dia": 24,
+   "t0": 401.044,
+   "t1": 403.631,
+   "fala": "O Carlos não ficou rico nesta semana.",
+   "id": "12.5.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "cozinha",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2100,
+    "patrimonio": null
+   },
+   "dia": 24,
+   "t0": 403.631,
+   "t1": 405.784,
+   "fala": "Mas deixou de perder dinheiro com uma pressa que não era dele.",
+   "id": "12.6.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "checklist",
+    "itens": [
+     "somar o custo total",
+     "procurar a taxa em",
+     "comparar com o caminho"
+    ]
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2100,
+    "patrimonio": null
+   },
+   "dia": 24,
+   "t0": 405.784,
+   "t1": 407.938,
+   "fala": "Mas deixou de perder dinheiro com uma pressa que não era dele.",
+   "id": "12.6.1",
+   "titulo": "CHECKLIST"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "NEGOCIAÇÃO COM O",
+     "BANCO: 30 DIAS"
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2100,
+    "patrimonio": null
+   },
+   "dia": 24,
+   "t0": 407.938,
+   "t1": 410.43,
+   "fala": "Trinta dias para negociar com o banco.",
+   "id": "13.0.0"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "grade",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2100,
+    "patrimonio": null
+   },
+   "dia": 24,
+   "t0": 410.43,
+   "t1": 413.334,
+   "fala": "E uma pergunta que ainda não tinha resposta.",
+   "id": "13.1.0",
+   "escala": 1.3,
+   "y": 900,
+   "forca": 0.25,
+   "enq": "geral"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "preocupado",
+   "cenario": "grade",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2100,
+    "patrimonio": null
+   },
+   "dia": 24,
+   "t0": 413.334,
+   "t1": 415.298,
+   "fala": "Quanto o banco aceita perder, se o Carlos pagar uma parte agora?",
+   "id": "13.2.0",
+   "escala": 2.5,
+   "y": 1130,
+   "forca": 0.6,
+   "enq": "close"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "icone",
+    "icone": "🏦",
+    "tam": 320
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2100,
+    "patrimonio": null
+   },
+   "dia": 24,
+   "t0": 415.298,
+   "t1": 417.262,
+   "fala": "Quanto o banco aceita perder, se o Carlos pagar uma parte agora?",
+   "id": "13.2.1"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "neutro",
+   "cenario": "grade",
+   "luz": "dia",
+   "mov": "dolly",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2100,
+    "patrimonio": null
+   },
+   "dia": 24,
+   "t0": 417.262,
+   "t1": 419.25,
+   "fala": "Na sexta-feira, a resposta vai aparecer no caderno, linha por linha.",
+   "id": "13.3.0",
+   "escala": 1.85,
+   "enq": "medio"
+  },
+  {
+   "tipo": "info",
+   "grafico": {
+    "tipo": "frase",
+    "linhas": [
+     "PRÓXIMO EP."
+    ],
+    "cores": null
+   },
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2100,
+    "patrimonio": null
+   },
+   "dia": 24,
+   "t0": 419.25,
+   "t1": 421.238,
+   "fala": "Na sexta-feira, a resposta vai aparecer no caderno, linha por linha.",
+   "id": "13.3.1",
+   "selo": "PRÓXIMO EP. · TERÇA"
+  },
+  {
+   "tipo": "personagem",
+   "quem": "carlos",
+   "expr": "pensativo",
+   "cenario": "grade",
+   "luz": "dia",
+   "mov": "pan",
+   "placar": {
+    "pago": 0,
+    "total": 48000,
+    "meses": 12,
+    "caixa": 2100,
+    "patrimonio": null
+   },
+   "dia": 24,
+   "t0": 421.238,
+   "t1": 424.3,
+   "fala": "Até lá, a conta ainda está em aberto.",
+   "id": "13.4.0",
+   "escala": 1.85,
+   "enq": "medio",
+   "selo": "PRÓXIMO EP. · TERÇA"
+  }
+ ]
+}

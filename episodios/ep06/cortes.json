@@ -1,0 +1,34 @@
+[
+ {
+  "parte": 1,
+  "ini": 0.0,
+  "fim": 107.44,
+  "dur": 107.4,
+  "abre": "Esse é o Carlos.",
+  "fecha": "Lembrou do bilhete do pai: não assina sem ler."
+ },
+ {
+  "parte": 2,
+  "ini": 107.44,
+  "fim": 212.79,
+  "dur": 105.3,
+  "abre": "Carlos parou.",
+  "fecha": "A pergunta ficou na cabeça:"
+ },
+ {
+  "parte": 3,
+  "ini": 212.79,
+  "fim": 317.67,
+  "dur": 104.9,
+  "abre": "quanto custa, de verdade, cada coisa que parece barata?",
+  "fecha": "Quem olha só a parcela, escolhe o que cabe no mês e paga o resto depoi"
+ },
+ {
+  "parte": 4,
+  "ini": 317.67,
+  "fim": 424.3,
+  "dur": 106.6,
+  "abre": "Qual dos dois você teria escolhido, antes de fazer a conta?",
+  "fecha": "Até lá, a conta ainda está em aberto."
+ }
+]
