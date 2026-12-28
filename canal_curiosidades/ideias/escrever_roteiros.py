@@ -1370,6 +1370,38 @@ EPS['039_mar_morto_boia'] = {
     ],
 }
 
+EPS['040_fundo_mar_mapa'] = {
+    'slug': '040_fundo_mar_mapa', 'titulo_youtube': 'Mais de dois terços do fundo do mar ainda não têm mapa detalhado',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'calma',
+    'fontes': ['Seabed 2030 (comunicado de 21/06/2025, seabed2030.org): 27,3% do fundo mapeado a padrões modernos; GEBCO_2026 (27/04/2026): 28,7%, cerca de 104 milhões de km²; comunicados não explicam o cálculo (Tavily 28/12/2026)',
+               'NOAA Ocean Exploration, "How much of the ocean has been explored?" (abril de 2026): 28,7% do fundo global com sonar multifeixe moderno; 56% sob águas dos EUA; mais de 90% do oceano é mar profundo, acima de 200 m; menos de 0,001% do fundo profundo visto por exploradores, cerca de Rhode Island (Tavily 28/12/2026; página não aberta na íntegra)',
+               'Sonar multifeixe: navio emite leque de pulsos de som e mede o tempo do eco (descrição geral, compilações de divulgação, 28/12/2026)'],
+    'beats': [
+        beat('Quase três quartos do fundo do mar ainda não têm mapa de alta resolução. Ou seja, grande parte do chão do planeta ainda não está desenhada em detalhe.',
+             emo('globe_showing_americas', '3/4 DO FUNDO', 'SEM MAPA'), enfase=['quase três quartos', 'não está desenhada'], sfx='impact', titulo='O FUNDO SEM MAPA'),
+        beat('Quanto do fundo do oceano já foi mapeado com a tecnologia moderna?',
+             emo('thinking_face', '?', 'QUANTO JÁ?'), enfase=['quanto', 'tecnologia moderna'], sfx='tick'),
+        beat('O método padrão é o sonar multifeixe. O navio emite pulsos de som e mede o eco que volta. Com isso, o relevo do fundo vira mapa.',
+             emo('magnifying_glass_tilted_left', 'ECO', 'SONAR'), enfase=['sonar multifeixe', 'eco'], sfx='whoosh', titulo='O SONAR'),
+        beat('Segundo o projeto Seabed 2030, da Fundação Nippon com a GEBCO, vinte e oito vírgula sete por cento do fundo estava mapeado nesse padrão em abril de 2026.',
+             emo('chart_increasing', '28,7%', 'MAPEADO'), enfase=['vinte e oito vírgula sete', 'abril de 2026'], sfx='subida_tensao', titulo='28,7%'),
+        beat('Mas os comunicados não explicam como esse percentual é calculado. Trate como uma medida aproximada.',
+             emo('straight_ruler', 'APROXIMADO', 'NÃO EXATO'), enfase=['não explicam', 'aproximada'], sfx='tick', titulo='APROXIMADO'),
+        beat('Isso deixa mais de dois terços sem esse mapa. Mapear leva navios e tempo.',
+             emo('rock', '2/3', 'SEM MAPA'), enfase=['dois terços', 'navios e tempo'], sfx='boom_grave'),
+        beat('E o oceano é fundo. Segundo a NOAA, mais de noventa por cento dele tem mais de duzentos metros de profundidade. Cada faixa precisa ser varrida pelo navio.',
+             emo('globe_showing_americas', '200 M', 'PROFUNDIDADE'), enfase=['noventa por cento', 'duzentos metros'], sfx='whoosh', titulo='O OCEANO FUNDO'),
+        beat('Nas águas dos Estados Unidos, o índice é de cerca de cinquenta e seis por cento. Ou seja, mesmo num país com muita pesquisa, quase metade do fundo ainda falta.',
+             emo('chart_increasing', '56%', 'NOS EUA'), enfase=['cinquenta e seis', 'quase metade'], sfx='tick', titulo='NOS EUA'),
+        beat('E mapear não é ver. Segundo a NOAA, exploradores observaram diretamente menos de um milésimo por cento do fundo profundo. É uma área do tamanho de Rhode Island.',
+             emo('magnifying_glass_tilted_left', '0,001%', 'VISTO DIRETO'), enfase=['não é ver', 'Rhode Island'], sfx='impact', titulo='MAPEAR NÃO É VER'),
+        beat('Então a resposta é: cerca de vinte e oito por cento do fundo tem mapa moderno. O resto ainda não tem. Isso não quer dizer que é desconhecido, só que ainda não foi medido com a precisão de hoje.',
+             emo('sparkles', '28,7%', 'MAPEADO'), enfase=['vinte e oito por cento', 'não quer dizer'], sfx='pop', titulo='A RESPOSTA'),
+        beat('Então, quanto do fundo do mar a gente conhece com detalhe? Pouco mais de um quarto. Qual lugar do oceano você gostaria que fosse mapeado primeiro?',
+             emo('thinking_face', '?', 'QUAL LUGAR?'), enfase=['pouco mais de um quarto', 'primeiro'], sfx='pop', titulo='E VOCÊ?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
