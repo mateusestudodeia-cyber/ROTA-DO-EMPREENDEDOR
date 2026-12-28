@@ -1,0 +1,192 @@
+{
+  "slug": "039_mar_morto_boia",
+  "titulo_youtube": "Por que dá para boiar no Mar Morto sem nadar",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "leve",
+  "fontes": [
+    "Sal no Mar Morto: cerca de 340 a 350 g por litro (~34%), ~10x o mar; estudo citado de Ionescu et al. (2012, 347 g/L) e Serviço Geológico de Israel (343 g/L), vistos em páginas de divulgação; artigos primários NÃO abertos (busca Tavily em 28/12/2026)",
+    "Densidade da salmoura ~1,24 g/cm³ vs ~1,0 da água doce e do corpo humano; valor varia com temperatura e amostra; vista em páginas de divulgação, primária NÃO aberta (Tavily 28/12/2026)",
+    "Oceano: salinidade média ~35 g/kg (~3,5%); NOAA, oceanservice.noaa.gov/facts/whysalty.html, trecho visto na busca, página não aberta na íntegra (Tavily 28/12/2026)",
+    "Limite: flutuar não é nadar; afogamento possível com rosto na água; densidade é média, não garante flutuação de todos"
+  ],
+  "beats": [
+    {
+      "fala": "Você consegue ficar deitado na água sem fazer nenhum esforço? No Mar Morto, dá. Mas por quê?",
+      "enfase": [
+        "sem fazer nenhum esforço",
+        "por quê"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "water_wave",
+        "texto": "SEM NADAR",
+        "fundo": "mapa_borrado",
+        "sub": "POR QUÊ?"
+      },
+      "titulo": "SEM NADAR"
+    },
+    {
+      "fala": "A resposta é o sal. Segundo medições publicadas sobre o lago, cada litro de água do Mar Morto tem cerca de trezentos e quarenta gramas de sal.",
+      "enfase": [
+        "o sal",
+        "trezentos e quarenta"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "magnifying_glass_tilted_left",
+        "texto": "340 G",
+        "fundo": "mapa_borrado",
+        "sub": "POR LITRO"
+      },
+      "titulo": "O SAL"
+    },
+    {
+      "fala": "Para comparar, o mar tem cerca de trinta e cinco gramas por litro, segundo a Administração Oceânica e Atmosférica dos Estados Unidos, a NOAA.",
+      "enfase": [
+        "trinta e cinco",
+        "NOAA"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "chart_increasing",
+        "texto": "35 G",
+        "fundo": "mapa_borrado",
+        "sub": "NO MAR"
+      },
+      "titulo": "O MAR"
+    },
+    {
+      "fala": "Com tanto sal, a água fica mais pesada. Medições citadas em estudos dão cerca de um vírgula dois quatro gramas por centímetro cúbico, contra um da água doce.",
+      "enfase": [
+        "mais pesada",
+        "um vírgula dois quatro"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "balance_scale",
+        "texto": "MAIS PESADA",
+        "fundo": "mapa_borrado",
+        "sub": "QUE A ÁGUA DOCE"
+      },
+      "titulo": "MAIS PESADA"
+    },
+    {
+      "fala": "O seu corpo tem densidade parecida com a da água doce. Então a água empurra você para cima com uma força igual ao peso da água que você desloca.",
+      "enfase": [
+        "empurra você",
+        "para cima"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "droplet",
+        "texto": "EMPURRÃO",
+        "fundo": "mapa_borrado",
+        "sub": "PARA CIMA"
+      },
+      "titulo": "O EMPURRÃO",
+      "broll": {
+        "fonte": "commons",
+        "q": "Dead Sea floating person",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "pessoa boiando no Mar Morto · Wikimedia Commons"
+      }
+    },
+    {
+      "fala": "Por isso uma parte grande do corpo fica para fora da água. Você sobe sem precisar se mexer, e pode até ficar de costas, com os braços abertos, só relaxando.",
+      "enfase": [
+        "parte grande",
+        "sem precisar"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "water_wave",
+        "texto": "FORA DA ÁGUA",
+        "fundo": "mapa_borrado",
+        "sub": "SEM ESFORÇO"
+      }
+    },
+    {
+      "fala": "E no mar comum, a flutuação é bem menor. Quase todo mundo precisa se mexer para ficar na superfície.",
+      "enfase": [
+        "bem menor",
+        "se mexer"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "MAR COMUM",
+        "fundo": "mapa_borrado",
+        "sub": "MAIS FRACO"
+      },
+      "titulo": "O MAR COMUM"
+    },
+    {
+      "fala": "Mas flutuar não é o mesmo que nadar. Quem fica de cara para baixo pode engolir água, então o rosto precisa ficar para fora.",
+      "enfase": [
+        "não é o mesmo",
+        "rosto"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "rock",
+        "texto": "RISCO",
+        "fundo": "mapa_borrado",
+        "sub": "DE AFOGAR"
+      },
+      "titulo": "CUIDADO",
+      "broll": {
+        "fonte": "commons",
+        "q": "Dead Sea shore Jordan",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "margem do Mar Morto · Wikimedia Commons"
+      }
+    },
+    {
+      "fala": "Esses números também variam de uma medição para outra, e mudam com a temperatura e o ponto onde a amostra foi coletada. Por isso o certo é dizer \"cerca de\", e não um valor exato.",
+      "enfase": [
+        "variam",
+        "cerca de"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "magnifying_glass_tilted_left",
+        "texto": "CERCA DE",
+        "fundo": "mapa_borrado",
+        "sub": "NÃO EXATO"
+      },
+      "titulo": "O LIMITE"
+    },
+    {
+      "fala": "Então o Mar Morto não tem truque. A água é tão salgada que fica mais pesada que o corpo, e o corpo sobe. Você já boiou em algum lago ou mar? Conte onde.",
+      "enfase": [
+        "não tem truque",
+        "Conte onde"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "E VOCÊ?",
+        "fundo": "mapa_borrado",
+        "sub": "CONTE ONDE"
+      },
+      "titulo": "E VOCÊ?"
+    }
+  ]
+}

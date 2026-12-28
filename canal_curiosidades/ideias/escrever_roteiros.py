@@ -1336,6 +1336,39 @@ EPS['038_lagos_canada'] = {
     ],
 }
 
+EPS['039_mar_morto_boia'] = {
+    'slug': '039_mar_morto_boia', 'titulo_youtube': 'Por que dá para boiar no Mar Morto sem nadar',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'leve',
+    'fontes': ['Sal no Mar Morto: cerca de 340 a 350 g por litro (~34%), ~10x o mar; estudo citado de Ionescu et al. (2012, 347 g/L) e Serviço Geológico de Israel (343 g/L), vistos em páginas de divulgação; artigos primários NÃO abertos (busca Tavily em 28/12/2026)',
+               'Densidade da salmoura ~1,24 g/cm³ vs ~1,0 da água doce e do corpo humano; valor varia com temperatura e amostra; vista em páginas de divulgação, primária NÃO aberta (Tavily 28/12/2026)',
+               'Oceano: salinidade média ~35 g/kg (~3,5%); NOAA, oceanservice.noaa.gov/facts/whysalty.html, trecho visto na busca, página não aberta na íntegra (Tavily 28/12/2026)',
+               'Limite: flutuar não é nadar; afogamento possível com rosto na água; densidade é média, não garante flutuação de todos'],
+    'beats': [
+        beat('Você consegue ficar deitado na água sem fazer nenhum esforço? No Mar Morto, dá. Mas por quê?',
+             emo('water_wave', 'SEM NADAR', 'POR QUÊ?'), enfase=['sem fazer nenhum esforço', 'por quê'], sfx='impact', titulo='SEM NADAR'),
+        beat('A resposta é o sal. Segundo medições publicadas sobre o lago, cada litro de água do Mar Morto tem cerca de trezentos e quarenta gramas de sal.',
+             emo('magnifying_glass_tilted_left', '340 G', 'POR LITRO'), enfase=['o sal', 'trezentos e quarenta'], sfx='tick', titulo='O SAL'),
+        beat('Para comparar, o mar tem cerca de trinta e cinco gramas por litro, segundo a Administração Oceânica e Atmosférica dos Estados Unidos, a NOAA.',
+             emo('chart_increasing', '35 G', 'NO MAR'), enfase=['trinta e cinco', 'NOAA'], sfx='whoosh', titulo='O MAR'),
+        beat('Com tanto sal, a água fica mais pesada. Medições citadas em estudos dão cerca de um vírgula dois quatro gramas por centímetro cúbico, contra um da água doce.',
+             emo('balance_scale', 'MAIS PESADA', 'QUE A ÁGUA DOCE'), enfase=['mais pesada', 'um vírgula dois quatro'], sfx='subida_tensao', titulo='MAIS PESADA'),
+        beat('O seu corpo tem densidade parecida com a da água doce. Então a água empurra você para cima com uma força igual ao peso da água que você desloca.',
+             emo('droplet', 'EMPURRÃO', 'PARA CIMA'), enfase=['empurra você', 'para cima'], sfx='pop', titulo='O EMPURRÃO',
+             broll={'fonte': 'commons', 'q': 'Dead Sea floating person', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'pessoa boiando no Mar Morto · Wikimedia Commons'}),
+        beat('Por isso uma parte grande do corpo fica para fora da água. Você sobe sem precisar se mexer, e pode até ficar de costas, com os braços abertos, só relaxando.',
+             emo('water_wave', 'FORA DA ÁGUA', 'SEM ESFORÇO'), enfase=['parte grande', 'sem precisar'], sfx='tick'),
+        beat('E no mar comum, a flutuação é bem menor. Quase todo mundo precisa se mexer para ficar na superfície.',
+             emo('globe_showing_americas', 'MAR COMUM', 'MAIS FRACO'), enfase=['bem menor', 'se mexer'], sfx='whoosh', titulo='O MAR COMUM'),
+        beat('Mas flutuar não é o mesmo que nadar. Quem fica de cara para baixo pode engolir água, então o rosto precisa ficar para fora.',
+             emo('rock', 'RISCO', 'DE AFOGAR'), enfase=['não é o mesmo', 'rosto'], sfx='impact', titulo='CUIDADO',
+             broll={'fonte': 'commons', 'q': 'Dead Sea shore Jordan', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'margem do Mar Morto · Wikimedia Commons'}),
+        beat('Esses números também variam de uma medição para outra, e mudam com a temperatura e o ponto onde a amostra foi coletada. Por isso o certo é dizer "cerca de", e não um valor exato.',
+             emo('magnifying_glass_tilted_left', 'CERCA DE', 'NÃO EXATO'), enfase=['variam', 'cerca de'], sfx='tick', titulo='O LIMITE'),
+        beat('Então o Mar Morto não tem truque. A água é tão salgada que fica mais pesada que o corpo, e o corpo sobe. Você já boiou em algum lago ou mar? Conte onde.',
+             emo('thinking_face', 'E VOCÊ?', 'CONTE ONDE'), enfase=['não tem truque', 'Conte onde'], sfx='pop', titulo='E VOCÊ?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
