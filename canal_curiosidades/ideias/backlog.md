@@ -52,7 +52,7 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 41. Por que dá para boiar no Mar Morto sem nadar? (feito: ep 039, 28/12 12h; sal ~340 g/L contra ~35 g/L do mar (NOAA); densidade ~1,24 contra ~1,0; fontes primárias não abertas, atribuído)
 42. Quanto do fundo do mar já foi mapeado? Mais de dois terços ainda sem mapa de alta resolução (feito: ep 040, 28/12 15h, slot 15h; Seabed 2030/GEBCO 2026: 28,7% em abril de 2026; NOAA: 56% sob águas dos EUA; menos de 0,001% do fundo profundo visto por exploradores)
 
-43. A Terra está mais perto do Sol em janeiro: por que o verão do Brasil não vem da distância? (em produção: ep 041, slot 18h; NASA: periélio ~147 milhões de km; inclinação de 23,5°; NASA: Hemisfério Sul no verão em dezembro)
+43. A Terra está mais perto do Sol em janeiro: por que o verão do Brasil não vem da distância? (feito: ep 041, 28/12 18h, slot 18h; NASA: periélio ~147 milhões de km; inclinação de 23,5°; NASA: Hemisfério Sul no verão em dezembro)
 44. O Sol é branco, não amarelo (NASA; cor da luz solar fora da atmosfera)
 45. Se toda a água da atmosfera caísse de uma vez, cobriria a Terra com uns 2,5 cm (USGS; estimativa de vapor, ~12.900 km³)
 46. A Terra gira mais rápido no equador: quanto? (NASA/USGS; ~1.670 km/h no equador)

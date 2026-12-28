@@ -1402,6 +1402,40 @@ EPS['040_fundo_mar_mapa'] = {
     ],
 }
 
+EPS['041_perto_sol_verao'] = {
+    'slug': '041_perto_sol_verao', 'titulo_youtube': 'Em janeiro a Terra está mais perto do Sol. Então por que faz calor no Brasil?',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'leve_lenta',
+    'fontes': ['NASA Science, APOD "Welcome to Perihelion" (texto de 4/1/2025): no periélio a Terra está a cerca de 147 milhões de km do Sol; no afélio de julho, cerca de 152 milhões; "a distância do Sol não determina as estações" (aberta via busca Tavily, 28/12/2026)',
+               'Data do próximo periélio: 3/1/2027 às 02:33 UTC, cerca de 147,1 milhões de km; fonte secundária com cálculo de efemérides (owaves.com/perihelion, citando timeanddate e USNO); não é do NASA diretamente, valor arredondado',
+               'NASA Science, "Milutin Milankovitch": inclinação atual do eixo de 23,5° em relação ao plano da órbita; a inclinação varia entre 22,1° e 24,5° num ciclo de cerca de 40 mil anos (aberta via busca, 28/12/2026)',
+               'NASA Watch the Skies (20/12/2021), "December Solstice Brings Winter, Summer Seasons": no solstício de dezembro o Hemisfério Sul recebe a luz mais direta e tem verão; a inclinação praticamente constante (23,5°) (aberta via busca, 28/12/2026)',
+               'Limite: a distância muda cerca de 3% ao longo do ano; a estação é dada pelo ângulo dos raios e pelas horas de luz, não pela proximidade. Não estou afirmando a temperatura exata de qualquer dia'],
+    'beats': [
+        beat('Em janeiro, a Terra chega ao ponto da órbita mais perto do Sol. Então, por que é verão no Brasil?',
+             emo('thinking_face', 'MAIS PERTO', 'E VERÃO?'), enfase=['mais perto', 'verão'], sfx='impact', titulo='MAIS PERTO?', broll={'fonte': 'nasa', 'q': 'Earth from space Sun', 'tipo': 'photo', 'pick': 2, 'de': 0.0, 'ate': 0.6, 'credito': 'Terra vista do espaço · NASA'}),
+        beat('A órbita da Terra não é um círculo perfeito. É um pouco oval.',
+             emo('orange_circle', 'ÓRBITA', 'OVAL'), enfase=['não é um círculo', 'oval'], sfx='whoosh', titulo='ÓRBITA OVAL'),
+        beat('No ponto mais perto, em janeiro, a distância fica em cerca de cento e quarenta e sete milhões de quilômetros.',
+             emo('straight_ruler', '147 MILHÕES', 'DE KM'), enfase=['janeiro', 'cento e quarenta e sete milhões'], sfx='tick', titulo='A DISTÂNCIA', broll={'fonte': 'nasa', 'q': 'Earth orbit from space', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'Terra vista do espaço · NASA'}),
+        beat('Em julho, no ponto mais longe, a distância passa de cento e cinquenta e dois milhões. A diferença é de uns três por cento.',
+             emo('chart_increasing', '3%', 'DIFERENÇA'), enfase=['cento e cinquenta e dois milhões', 'três por cento'], sfx='pop', titulo='A DIFERENÇA'),
+        beat('Se a distância mandasse no clima, o planeta inteiro teria o mesmo verão ao mesmo tempo. Não é isso que acontece.',
+             emo('globe_showing_americas', 'MESMO', 'VERÃO?'), enfase=['mesmo verão', 'Não é isso'], sfx='subida_tensao', titulo='NÃO BATE'),
+        beat('O que manda é a inclinação. O eixo da Terra é inclinado em cerca de vinte e três graus e meio, e ele quase sempre aponta para o mesmo lado.',
+             emo('straight_ruler', '23,5 GRAUS', 'INCLINADO'), enfase=['inclinação', 'vinte e três graus e meio'], sfx='impact', titulo='A INCLINAÇÃO'),
+        beat('Em dezembro e janeiro, o Hemisfério Sul fica inclinado na direção do Sol. Os raios chegam mais retos, e os dias são mais longos. Por isso é verão no Brasil.',
+             emo('sunset', 'SUL INCLINADO', 'VERÃO'), enfase=['Hemisfério Sul', 'mais retos', 'verão no Brasil'], sfx='pop', titulo='O VERÃO', broll={'fonte': 'nasa', 'q': 'Brazil from space', 'tipo': 'photo', 'pick': 1, 'de': 0.0, 'ate': 0.6, 'credito': 'Barra da Tijuca, Rio de Janeiro, visto do espaço · NASA'}),
+        beat('No Hemisfério Norte, a mesma inclinação faz o contrário: lá o eixo se afasta do Sol, os raios chegam mais de lado e o dia é mais curto. É inverno.',
+             emo('snowflake', 'NORTE', 'INVERNO'), enfase=['o contrário', 'inverno'], sfx='tick', titulo='O OUTRO LADO'),
+        beat('Ou seja: as duas metades do planeta vivem estações opostas ao mesmo tempo. A órbita é a mesma para os dois lados.',
+             emo('globe_showing_americas', 'OPOSTAS', 'AO MESMO TEMPO'), enfase=['opostas', 'ao mesmo tempo'], sfx='whoosh', titulo='OPOSTAS'),
+        beat('A proximidade existe, mas pesa pouco. A Nasa diz que a distância não determina as estações.',
+             emo('magnifying_glass_tilted_left', 'PESA POUCO', 'NASA'), enfase=['pesa pouco', 'não determina'], sfx='tick', titulo='O LIMITE'),
+        beat('Então, em janeiro a Terra está mais perto do Sol, e mesmo assim o verão do Brasil acontece. A causa é a inclinação, não a distância. Você achava que era a distância? Conte nos comentários.',
+             emo('sparkles', 'INCLINAÇÃO', 'NÃO DISTÂNCIA'), enfase=['a inclinação, não a distância', 'Conte nos comentários'], sfx='pop', titulo='A RESPOSTA'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
