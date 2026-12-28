@@ -6,12 +6,22 @@
   "musica": "tensa",
   "fontes": [
     "Pressão ao nível do mar 101.325 Pa = 101.325 N/m² (≈10,3 t por m²) (padrão ISO/atmosfera padrão; compilações verificadas em 19/12/2026)",
-    "Massa total da atmosfera ≈ 5,15 × 10^18 kg (NCAR, citado pela NASA e compilações verificadas em 19/12/2026)",
+    "Massa total da atmosfera ≈ 5,15 × 10^18 kg (Wikipedia, Earth's atmosphere; NASA, tabela de densidade/massa com 5,1 × 10^18 kg; verificado em 28/12/2026)",
     "Superfície corporal de adulto ≈ 1,7 m² (valor médio usual; cálculo: 1,7 × 10,3 t ≈ 17 t)"
   ],
   "beats": [
     {
       "fala": "Agora mesmo, existe um peso em cima da sua cabeça que você nunca sentiu. É o ar. E ele pesa muito mais do que parece.",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Earth atmosphere limb from space",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA",
+        "arquivo": "broll/007_atmosfera_cabeca/b00.jpg"
+      },
       "enfase": [
         "peso",
         "muito mais"
@@ -28,6 +38,16 @@
     },
     {
       "fala": "O ar tem massa. Toda a coluna de ar, do chão até o limite da atmosfera, empurra para baixo tudo o que está embaixo dela. Ela é tão real quanto qualquer objeto sólido, mesmo que você não a enxergue.",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Earth atmosphere thin blue layer",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA",
+        "arquivo": "broll/007_atmosfera_cabeca/b01.jpg"
+      },
       "enfase": [
         "massa",
         "tão real"
@@ -90,6 +110,16 @@
     },
     {
       "fala": "E a atmosfera inteira? Ela tem uma massa de cerca de cinco quatrilhões de toneladas. A maior parte fica nos primeiros dez quilômetros acima de você.",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Earth atmosphere limb from space",
+        "tipo": "photo",
+        "pick": 2,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA",
+        "arquivo": "broll/007_atmosfera_cabeca/b05.jpg"
+      },
       "enfase": [
         "cinco quatrilhões",
         "dez quilômetros"
