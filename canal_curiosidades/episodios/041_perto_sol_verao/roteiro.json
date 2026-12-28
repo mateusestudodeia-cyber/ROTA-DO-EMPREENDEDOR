@@ -1,0 +1,223 @@
+{
+  "slug": "041_perto_sol_verao",
+  "titulo_youtube": "Em janeiro a Terra está mais perto do Sol. Então por que faz calor no Brasil?",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "leve_lenta",
+  "fontes": [
+    "NASA Science, APOD \"Welcome to Perihelion\" (texto de 4/1/2025): no periélio a Terra está a cerca de 147 milhões de km do Sol; no afélio de julho, cerca de 152 milhões; \"a distância do Sol não determina as estações\" (aberta via busca Tavily, 28/12/2026)",
+    "Data do próximo periélio: 3/1/2027 às 02:33 UTC, cerca de 147,1 milhões de km; fonte secundária com cálculo de efemérides (owaves.com/perihelion, citando timeanddate e USNO); não é do NASA diretamente, valor arredondado",
+    "NASA Science, \"Milutin Milankovitch\": inclinação atual do eixo de 23,5° em relação ao plano da órbita; a inclinação varia entre 22,1° e 24,5° num ciclo de cerca de 40 mil anos (aberta via busca, 28/12/2026)",
+    "NASA Watch the Skies (20/12/2021), \"December Solstice Brings Winter, Summer Seasons\": no solstício de dezembro o Hemisfério Sul recebe a luz mais direta e tem verão; a inclinação praticamente constante (23,5°) (aberta via busca, 28/12/2026)",
+    "Limite: a distância muda cerca de 3% ao longo do ano; a estação é dada pelo ângulo dos raios e pelas horas de luz, não pela proximidade. Não estou afirmando a temperatura exata de qualquer dia"
+  ],
+  "beats": [
+    {
+      "fala": "Em janeiro, a Terra chega ao ponto da órbita mais perto do Sol. Então, por que é verão no Brasil?",
+      "enfase": [
+        "mais perto",
+        "verão"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "MAIS PERTO",
+        "fundo": "mapa_borrado",
+        "sub": "E VERÃO?"
+      },
+      "titulo": "MAIS PERTO?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Earth from space Sun",
+        "tipo": "photo",
+        "pick": 2,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "Terra vista do espaço · NASA",
+        "arquivo": "broll/041_perto_sol_verao/b00.jpg"
+      }
+    },
+    {
+      "fala": "A órbita da Terra não é um círculo perfeito. É um pouco oval.",
+      "enfase": [
+        "não é um círculo",
+        "oval"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "orange_circle",
+        "texto": "ÓRBITA",
+        "fundo": "mapa_borrado",
+        "sub": "OVAL"
+      },
+      "titulo": "ÓRBITA OVAL"
+    },
+    {
+      "fala": "No ponto mais perto, em janeiro, a distância fica em cerca de cento e quarenta e sete milhões de quilômetros.",
+      "enfase": [
+        "janeiro",
+        "cento e quarenta e sete milhões"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "147 MILHÕES",
+        "fundo": "mapa_borrado",
+        "sub": "DE KM"
+      },
+      "titulo": "A DISTÂNCIA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Earth orbit from space",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "Terra vista do espaço · NASA",
+        "arquivo": "broll/041_perto_sol_verao/b02.jpg"
+      }
+    },
+    {
+      "fala": "Em julho, no ponto mais longe, a distância passa de cento e cinquenta e dois milhões. A diferença é de uns três por cento.",
+      "enfase": [
+        "cento e cinquenta e dois milhões",
+        "três por cento"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "chart_increasing",
+        "texto": "3%",
+        "fundo": "mapa_borrado",
+        "sub": "DIFERENÇA"
+      },
+      "titulo": "A DIFERENÇA"
+    },
+    {
+      "fala": "Se a distância mandasse no clima, o planeta inteiro teria o mesmo verão ao mesmo tempo. Não é isso que acontece.",
+      "enfase": [
+        "mesmo verão",
+        "Não é isso"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "MESMO",
+        "fundo": "mapa_borrado",
+        "sub": "VERÃO?"
+      },
+      "titulo": "NÃO BATE"
+    },
+    {
+      "fala": "O que manda é a inclinação. O eixo da Terra é inclinado em cerca de vinte e três graus e meio, e ele quase sempre aponta para o mesmo lado.",
+      "enfase": [
+        "inclinação",
+        "vinte e três graus e meio"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "23,5 GRAUS",
+        "fundo": "mapa_borrado",
+        "sub": "INCLINADO"
+      },
+      "titulo": "A INCLINAÇÃO"
+    },
+    {
+      "fala": "Em dezembro e janeiro, o Hemisfério Sul fica inclinado na direção do Sol. Os raios chegam mais retos, e os dias são mais longos. Por isso é verão no Brasil.",
+      "enfase": [
+        "Hemisfério Sul",
+        "mais retos",
+        "verão no Brasil"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sunset",
+        "texto": "SUL INCLINADO",
+        "fundo": "mapa_borrado",
+        "sub": "VERÃO"
+      },
+      "titulo": "O VERÃO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Brazil from space",
+        "tipo": "photo",
+        "pick": 1,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "Barra da Tijuca, Rio de Janeiro, visto do espaço · NASA",
+        "arquivo": "broll/041_perto_sol_verao/b06.jpg"
+      }
+    },
+    {
+      "fala": "No Hemisfério Norte, a mesma inclinação faz o contrário: lá o eixo se afasta do Sol, os raios chegam mais de lado e o dia é mais curto. É inverno.",
+      "enfase": [
+        "o contrário",
+        "inverno"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "snowflake",
+        "texto": "NORTE",
+        "fundo": "mapa_borrado",
+        "sub": "INVERNO"
+      },
+      "titulo": "O OUTRO LADO"
+    },
+    {
+      "fala": "Ou seja: as duas metades do planeta vivem estações opostas ao mesmo tempo. A órbita é a mesma para os dois lados.",
+      "enfase": [
+        "opostas",
+        "ao mesmo tempo"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "OPOSTAS",
+        "fundo": "mapa_borrado",
+        "sub": "AO MESMO TEMPO"
+      },
+      "titulo": "OPOSTAS"
+    },
+    {
+      "fala": "A proximidade existe, mas pesa pouco. A Nasa diz que a distância não determina as estações.",
+      "enfase": [
+        "pesa pouco",
+        "não determina"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "magnifying_glass_tilted_left",
+        "texto": "PESA POUCO",
+        "fundo": "mapa_borrado",
+        "sub": "NASA"
+      },
+      "titulo": "O LIMITE"
+    },
+    {
+      "fala": "Então, em janeiro a Terra está mais perto do Sol, e mesmo assim o verão do Brasil acontece. A causa é a inclinação, não a distância. Você achava que era a distância? Conte nos comentários.",
+      "enfase": [
+        "a inclinação, não a distância",
+        "Conte nos comentários"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "INCLINAÇÃO",
+        "fundo": "mapa_borrado",
+        "sub": "NÃO DISTÂNCIA"
+      },
+      "titulo": "A RESPOSTA"
+    }
+  ]
+}
