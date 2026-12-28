@@ -42,7 +42,7 @@
       }
     },
     {
-      "fala": "O método padrão é o sonar multifeixe. O navio emite pulsos de som e mede o eco que volta. Com isso, o relevo do fundo vira mapa.",
+      "fala": "O método padrão é o sonar multifeixe. O navio emite pulsos de som e mede o eco que volta. Assim, o relevo vira mapa.",
       "enfase": [
         "sonar multifeixe",
         "eco"
@@ -121,7 +121,7 @@
       "titulo": "O OCEANO FUNDO"
     },
     {
-      "fala": "Nas águas dos Estados Unidos, o índice é de cerca de cinquenta e seis por cento. Ou seja, mesmo num país com muita pesquisa, quase metade do fundo ainda falta.",
+      "fala": "Nas águas dos Estados Unidos, o índice é de cerca de cinquenta e seis por cento. Quase metade ainda falta.",
       "enfase": [
         "cinquenta e seis",
         "quase metade"
@@ -153,7 +153,7 @@
       "titulo": "MAPEAR NÃO É VER"
     },
     {
-      "fala": "Então a resposta é: cerca de vinte e oito por cento do fundo tem mapa moderno. O resto ainda não tem. Isso não quer dizer que é desconhecido, só que ainda não foi medido com a precisão de hoje.",
+      "fala": "Então a resposta é: cerca de vinte e oito por cento do fundo tem mapa moderno. O resto ainda não tem. Não quer dizer que é desconhecido, só que ainda não foi medido com a precisão de hoje.",
       "enfase": [
         "vinte e oito por cento",
         "não quer dizer"

@@ -50,4 +50,4 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 40. O Canadá tem mais lagos que o resto do mundo somado, a partir de 10 ha (feito: ep 038, 27/12 18h; HydroLAKES: ~879.800 de ~1,42 milhão; contagem não é volume)
 
 41. Por que dá para boiar no Mar Morto sem nadar? (feito: ep 039, 28/12 12h; sal ~340 g/L contra ~35 g/L do mar (NOAA); densidade ~1,24 contra ~1,0; fontes primárias não abertas, atribuído)
-42. Quanto do fundo do mar já foi mapeado? Mais de dois terços ainda sem mapa de alta resolução (em produção: ep 040, slot 15h; Seabed 2030/GEBCO 2026: 28,7% em abril de 2026; NOAA: 56% sob águas dos EUA; menos de 0,001% do fundo profundo visto por exploradores)
+42. Quanto do fundo do mar já foi mapeado? Mais de dois terços ainda sem mapa de alta resolução (feito: ep 040, 28/12 15h, slot 15h; Seabed 2030/GEBCO 2026: 28,7% em abril de 2026; NOAA: 56% sob águas dos EUA; menos de 0,001% do fundo profundo visto por exploradores)
