@@ -8,7 +8,7 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 3. Cavar até o outro lado do mundo (ep 003)
 4. O Everest cabe na Fossa das Marianas (ep 004)
 5. Se o Sol sumisse (ep 005)
-6. Quanto pesa a atmosfera em cima da sua cabeça? (em produção: ep 007, 12/12h)
+6. Quanto pesa a atmosfera em cima da sua cabeça? (feito: ep 007, 28/12 09h; ~10 t por m² ao nível do mar; NOAA/ISA, Wikipedia, UIUC)
 7. Por que os aviões voam numa rota "curva" no mapa (círculo máximo)? (feito: ep 009, 20/12 15h)
 8. Quantos planetas caberiam dentro do Sol? (feito: ep 008, 20/12 09h)
 9. O que é a Lua de Japão nas costas? (ver fatos antes)
@@ -37,7 +37,24 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 
 28. Há mais árvores na Terra do que estrelas na Via Láctea (feito: ep 027, 25/12 09h; Crowther et al. 2015, Nature)
 29. Por que vemos sempre o mesmo lado da Lua? (feito: ep 030, 25/12 18h; rotação = órbita = 27,3 dias; NASA: ~59% visível)
-30. Uma colher de estrela de nêutrons pesaria quanto?
+30. Uma colher de estrela de nêutrons pesaria quanto? (feito: ep 031, 26/12 09h; NASA: colher de chá mais de 1 bilhão de t; Astronomy.com: se expandiria fora da estrela)
 31. Todos os planetas cabem entre a Terra e a Lua? (feito: ep 029, 25/12 15h; vão médio ~376 mil km; equador 388 mil não cabe, polo a polo ~365 mil cabe)
 32. O som mais alto já registrado deu a volta no mundo (Krakatoa) (feito: ep 028, 25/12 12h)
-33. Quanto do seu corpo é água, e onde ela está?
+33. Quanto do seu corpo é água, e onde ela está? (feito: ep 033, 26/12 15h; USGS: homem ~60%, ossos 31%; ~2/3 dentro das células; plasma menos de um décimo)
+34. O pôr do sol em Marte é azul (feito: ep 032, 26/12 12h; NASA: poeira fina mantém o azul perto do Sol)
+35. A poeira do Saara aduba a Amazônia (feito: ep 034, 26/12 18h; NASA/CALIPSO 2007-2013: 182 milhões t saem do Saara, 27,7 milhões caem na bacia amazônica, ~22 mil t de fósforo; origem em disputa)
+36. A Torre Eiffel fica mais alta no verão (dilatação do ferro) (ATENÇÃO 27/12: site oficial diz poucos milímetros, ~15 cm é o círculo que o topo descreve; outras fontes dizem 12–15 cm; resolver antes)
+37. Os continentes se movem na velocidade em que as unhas crescem (feito: ep 036, 27/12 12h; USGS: dorsal Mesoatlântica ~2,5 cm/ano; unhas ~3,47 mm/mês)
+38. Quanto pesa uma nuvem? (feito: ep 035, 27/12 09h; USGS: cúmulo de 1 km de lado, ~500 t de gotículas; estimativa)
+39. Os rios voadores: a água que a Amazônia lança no céu (feito: ep 037, 27/12 15h; Nobre/INPE: ~20 bi t/dia transpiradas contra ~17 bi t/dia do Amazonas; estimativa)
+40. O Canadá tem mais lagos que o resto do mundo somado, a partir de 10 ha (feito: ep 038, 27/12 18h; HydroLAKES: ~879.800 de ~1,42 milhão; contagem não é volume)
+
+41. Por que dá para boiar no Mar Morto sem nadar? (feito: ep 039, 28/12 12h; sal ~340 g/L contra ~35 g/L do mar (NOAA); densidade ~1,24 contra ~1,0; fontes primárias não abertas, atribuído)
+42. Quanto do fundo do mar já foi mapeado? Mais de dois terços ainda sem mapa de alta resolução (feito: ep 040, 28/12 15h, slot 15h; Seabed 2030/GEBCO 2026: 28,7% em abril de 2026; NOAA: 56% sob águas dos EUA; menos de 0,001% do fundo profundo visto por exploradores)
+
+43. A Terra está mais perto do Sol em janeiro: por que o verão do Brasil não vem da distância? (em produção: ep 041, slot 18h; NASA: periélio ~147 milhões de km; inclinação de 23,5°; NASA: Hemisfério Sul no verão em dezembro)
+44. O Sol é branco, não amarelo (NASA; cor da luz solar fora da atmosfera)
+45. Se toda a água da atmosfera caísse de uma vez, cobriria a Terra com uns 2,5 cm (USGS; estimativa de vapor, ~12.900 km³)
+46. A Terra gira mais rápido no equador: quanto? (NASA/USGS; ~1.670 km/h no equador)
+47. A Lua parece maior perto do horizonte, mas não é (ilusão de percepção; explicação e medição)
+48. Há mais água doce embaixo da terra do que em rios e lagos (USGS; água subterrânea vs superfície)

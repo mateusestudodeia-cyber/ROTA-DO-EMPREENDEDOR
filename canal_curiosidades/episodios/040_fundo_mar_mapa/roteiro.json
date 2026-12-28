@@ -1,0 +1,188 @@
+{
+  "slug": "040_fundo_mar_mapa",
+  "titulo_youtube": "Mais de dois terços do fundo do mar ainda não têm mapa detalhado",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "calma",
+  "fontes": [
+    "Seabed 2030 (comunicado de 21/06/2025, seabed2030.org): 27,3% do fundo mapeado a padrões modernos; GEBCO_2026 (27/04/2026): 28,7%, cerca de 104 milhões de km²; comunicados não explicam o cálculo (Tavily 28/12/2026)",
+    "NOAA Ocean Exploration, \"How much of the ocean has been explored?\" (abril de 2026): 28,7% do fundo global com sonar multifeixe moderno; 56% sob águas dos EUA; mais de 90% do oceano é mar profundo, acima de 200 m; menos de 0,001% do fundo profundo visto por exploradores, cerca de Rhode Island (Tavily 28/12/2026; página não aberta na íntegra)",
+    "Sonar multifeixe: navio emite leque de pulsos de som e mede o tempo do eco (descrição geral, compilações de divulgação, 28/12/2026)"
+  ],
+  "beats": [
+    {
+      "fala": "Quase três quartos do fundo do mar ainda não têm mapa de alta resolução. Ou seja, grande parte do chão do planeta ainda não está desenhada em detalhe.",
+      "enfase": [
+        "quase três quartos",
+        "não está desenhada"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "3/4 DO FUNDO",
+        "fundo": "mapa_borrado",
+        "sub": "SEM MAPA"
+      },
+      "titulo": "O FUNDO SEM MAPA"
+    },
+    {
+      "fala": "Quanto do fundo do oceano já foi mapeado com a tecnologia moderna?",
+      "enfase": [
+        "quanto",
+        "tecnologia moderna"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "?",
+        "fundo": "mapa_borrado",
+        "sub": "QUANTO JÁ?"
+      }
+    },
+    {
+      "fala": "O método padrão é o sonar multifeixe. O navio emite pulsos de som e mede o eco que volta. Assim, o relevo vira mapa.",
+      "enfase": [
+        "sonar multifeixe",
+        "eco"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "magnifying_glass_tilted_left",
+        "texto": "ECO",
+        "fundo": "mapa_borrado",
+        "sub": "SONAR"
+      },
+      "titulo": "O SONAR"
+    },
+    {
+      "fala": "Segundo o projeto Seabed 2030, da Fundação Nippon com a GEBCO, vinte e oito vírgula sete por cento do fundo estava mapeado nesse padrão em abril de 2026.",
+      "enfase": [
+        "vinte e oito vírgula sete",
+        "abril de 2026"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "chart_increasing",
+        "texto": "28,7%",
+        "fundo": "mapa_borrado",
+        "sub": "MAPEADO"
+      },
+      "titulo": "28,7%"
+    },
+    {
+      "fala": "Mas os comunicados não explicam como esse percentual é calculado. Trate como uma medida aproximada.",
+      "enfase": [
+        "não explicam",
+        "aproximada"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "APROXIMADO",
+        "fundo": "mapa_borrado",
+        "sub": "NÃO EXATO"
+      },
+      "titulo": "APROXIMADO"
+    },
+    {
+      "fala": "Isso deixa mais de dois terços sem esse mapa. Mapear leva navios e tempo.",
+      "enfase": [
+        "dois terços",
+        "navios e tempo"
+      ],
+      "sfx": "boom_grave",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "rock",
+        "texto": "2/3",
+        "fundo": "mapa_borrado",
+        "sub": "SEM MAPA"
+      }
+    },
+    {
+      "fala": "E o oceano é fundo. Segundo a NOAA, mais de noventa por cento dele tem mais de duzentos metros de profundidade. Cada faixa precisa ser varrida pelo navio.",
+      "enfase": [
+        "noventa por cento",
+        "duzentos metros"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "200 M",
+        "fundo": "mapa_borrado",
+        "sub": "PROFUNDIDADE"
+      },
+      "titulo": "O OCEANO FUNDO"
+    },
+    {
+      "fala": "Nas águas dos Estados Unidos, o índice é de cerca de cinquenta e seis por cento. Quase metade ainda falta.",
+      "enfase": [
+        "cinquenta e seis",
+        "quase metade"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "chart_increasing",
+        "texto": "56%",
+        "fundo": "mapa_borrado",
+        "sub": "NOS EUA"
+      },
+      "titulo": "NOS EUA"
+    },
+    {
+      "fala": "E mapear não é ver. Segundo a NOAA, exploradores observaram diretamente menos de um milésimo por cento do fundo profundo. É uma área do tamanho de Rhode Island.",
+      "enfase": [
+        "não é ver",
+        "Rhode Island"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "magnifying_glass_tilted_left",
+        "texto": "0,001%",
+        "fundo": "mapa_borrado",
+        "sub": "VISTO DIRETO"
+      },
+      "titulo": "MAPEAR NÃO É VER"
+    },
+    {
+      "fala": "Então a resposta é: cerca de vinte e oito por cento do fundo tem mapa moderno. O resto ainda não tem. Não quer dizer que é desconhecido, só que ainda não foi medido com a precisão de hoje.",
+      "enfase": [
+        "vinte e oito por cento",
+        "não quer dizer"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "28,7%",
+        "fundo": "mapa_borrado",
+        "sub": "MAPEADO"
+      },
+      "titulo": "A RESPOSTA"
+    },
+    {
+      "fala": "Então, quanto do fundo do mar a gente conhece com detalhe? Pouco mais de um quarto. Qual lugar do oceano você gostaria que fosse mapeado primeiro?",
+      "enfase": [
+        "pouco mais de um quarto",
+        "primeiro"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "?",
+        "fundo": "mapa_borrado",
+        "sub": "QUAL LUGAR?"
+      },
+      "titulo": "E VOCÊ?"
+    }
+  ]
+}

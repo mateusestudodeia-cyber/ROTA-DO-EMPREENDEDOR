@@ -1,0 +1,68 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-27T10:36:28",
+    "role": "photo",
+    "title": "Earth observations taken from orbiter Discovery during STS-91 mission",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/sts091-708-077",
+    "file_url": "https://images-assets.nasa.gov/image/sts091-708-077/sts091-708-077~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2016-08-24T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 7,
+    "id": "b07",
+    "arquivo": "b07.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-27T10:36:30",
+    "role": "photo",
+    "title": "Oblique view of cloud patterns over Pacific Ocean",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/ast-01-042",
+    "file_url": "https://images-assets.nasa.gov/image/ast-01-042/ast-01-042~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "1975-07-16T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 10,
+    "id": "b10",
+    "arquivo": "b10.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-27T10:36:32",
+    "role": "photo",
+    "title": "Earth Observation taken by the Expedition 20 crew",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/iss020e047807",
+    "file_url": "https://images-assets.nasa.gov/image/iss020e047807/iss020e047807~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2009-10-06T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  }
+]

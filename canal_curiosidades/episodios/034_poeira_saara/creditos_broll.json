@@ -1,0 +1,68 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-26T19:31:40",
+    "role": "photo",
+    "title": "Dust Storm, Sahara Desert, Algeria/Niger Border, Africa",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/s49-92-071",
+    "file_url": "https://images-assets.nasa.gov/image/s49-92-071/s49-92-071~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "1992-05-16T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 6,
+    "id": "b06",
+    "arquivo": "b06.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-26T19:31:43",
+    "role": "photo",
+    "title": "Earth Observations taken by Expedition 38 crewmember",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/iss038e014408",
+    "file_url": "https://images-assets.nasa.gov/image/iss038e014408/iss038e014408~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2013-12-10T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 10,
+    "id": "b10",
+    "arquivo": "b10.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-26T19:31:45",
+    "role": "photo",
+    "title": "Lake Chad, Chad as seen from STS-66",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/sts066-94-020",
+    "file_url": "https://images-assets.nasa.gov/image/sts066-94-020/sts066-94-020~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "1994-11-14T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  }
+]

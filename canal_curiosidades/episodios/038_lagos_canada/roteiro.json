@@ -1,0 +1,308 @@
+{
+  "slug": "038_lagos_canada",
+  "titulo_youtube": "O Canadá tem mais lagos grandes e médios que o resto do mundo somado, segundo levantamento",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "misterio",
+  "fontes": [
+    "Messager et al. 2016, Nature Communications (HydroLAKES, Universidade McGill): ~1,42 milhão de lagos com 10 ha ou mais; Canadá ~879.800 (~62%), Rússia ~201.200 (vista via busca em 27/12/2026; artigo não aberto)",
+    "Geleiras: mantos de gelo da última era glacial escavaram o Escudo Canadense; rocha dura drena mal (explicação geral, vista via busca em 27/12/2026)",
+    "Lago Baikal: ~23.600 km³, cerca de 20% da água doce de superfície não congelada (vista via busca em 27/12/2026)",
+    "Limite: a contagem depende do tamanho mínimo e do método de mapeamento; número de lagos não é volume de água"
+  ],
+  "beats": [
+    {
+      "fala": "Um único país tem mais lagos do que todos os outros países do mundo somados.",
+      "enfase": [
+        "único país",
+        "somados"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "water_wave",
+        "texto": "MAIS LAGOS",
+        "fundo": "mapa_borrado",
+        "sub": "QUE O RESTO"
+      },
+      "titulo": "UM SÓ PAÍS",
+      "broll": {
+        "fonte": "nasa",
+        "q": "lakes northern Canada from space station",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "lagos congelados no Canadá vistos do espaço · NASA",
+        "arquivo": "broll/038_lagos_canada/b00.jpg"
+      }
+    },
+    {
+      "fala": "Esse país é o Canadá. A conta vale para lagos de dez hectares para cima, mais ou menos catorze campos de futebol.",
+      "enfase": [
+        "Canadá",
+        "catorze campos"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": -95,
+            "lat": 57,
+            "zoom": 1.2
+          },
+          {
+            "lon": -95,
+            "lat": 60,
+            "zoom": 1.5
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Canada",
+            "cor": "#e74c3c",
+            "de": 0
+          }
+        ]
+      },
+      "titulo": "QUAL PAÍS?"
+    },
+    {
+      "fala": "Um levantamento da Universidade McGill contou perto de um milhão e quatrocentos mil lagos desse porte no planeta.",
+      "enfase": [
+        "McGill",
+        "um milhão e quatrocentos mil"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "magnifying_glass_tilted_left",
+        "texto": "1,4 MILHÃO",
+        "fundo": "mapa_borrado",
+        "sub": "NO PLANETA"
+      },
+      "titulo": "A CONTAGEM"
+    },
+    {
+      "fala": "Desses, quase oitocentos e oitenta mil ficam no Canadá. É cerca de sessenta e dois por cento do total.",
+      "enfase": [
+        "oitocentos e oitenta mil",
+        "sessenta e dois por cento"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "chart_increasing",
+        "texto": "62%",
+        "fundo": "mapa_borrado",
+        "sub": "NO CANADÁ"
+      },
+      "titulo": "A FATIA"
+    },
+    {
+      "fala": "A Rússia, que é bem maior que o Canadá, fica em segundo lugar nesse levantamento, com uns duzentos mil lagos.",
+      "enfase": [
+        "Rússia",
+        "duzentos mil"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": 90,
+            "lat": 60,
+            "zoom": 1.0
+          },
+          {
+            "lon": 100,
+            "lat": 62,
+            "zoom": 1.2
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Russia",
+            "cor": "#3498db",
+            "de": 0
+          }
+        ]
+      },
+      "titulo": "O SEGUNDO"
+    },
+    {
+      "fala": "Então por que tanto lago num lugar só? A resposta começa com gelo, muito gelo.",
+      "enfase": [
+        "por que",
+        "gelo"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "snowflake",
+        "texto": "POR QUÊ?",
+        "fundo": "mapa_borrado",
+        "sub": "PENSE EM GELO"
+      },
+      "titulo": "POR QUÊ?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "glacier ice sheet aerial",
+        "tipo": "photo",
+        "pick": 1,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "gelo na Groenlândia, foto atual · NASA",
+        "arquivo": "broll/038_lagos_canada/b05.jpg"
+      }
+    },
+    {
+      "fala": "Na última era do gelo, uma camada gigantesca de gelo cobria quase todo o território canadense.",
+      "enfase": [
+        "era do gelo",
+        "quase todo"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "snow-capped_mountain",
+        "texto": "ERA DO GELO",
+        "fundo": "mapa_borrado",
+        "sub": "QUASE TUDO"
+      },
+      "titulo": "O GELO"
+    },
+    {
+      "fala": "Esse gelo se arrastava sobre o chão e raspava a rocha, abrindo milhares e milhares de buracos de todos os tamanhos.",
+      "enfase": [
+        "raspava a rocha",
+        "buracos"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "rock",
+        "texto": "RASPOU",
+        "fundo": "mapa_borrado",
+        "sub": "E CAVOU"
+      },
+      "titulo": "A LIXA"
+    },
+    {
+      "fala": "Quando o gelo derreteu, há milhares de anos, os buracos se encheram de água do próprio degelo e, depois, de chuva e neve.",
+      "enfase": [
+        "derreteu",
+        "encheram"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "droplet",
+        "texto": "DERRETEU",
+        "fundo": "mapa_borrado",
+        "sub": "E ENCHEU"
+      },
+      "titulo": "E DEPOIS?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Quebec lakes from space station",
+        "tipo": "photo",
+        "pick": 1,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "lagos congelados em Quebec, Canadá · NASA",
+        "arquivo": "broll/038_lagos_canada/b08.jpg"
+      }
+    },
+    {
+      "fala": "E a água ficou presa. Boa parte do Canadá é rocha dura, com pouco solo, e o escoamento é ruim.",
+      "enfase": [
+        "ficou presa",
+        "rocha dura"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "mountain",
+        "texto": "ROCHA DURA",
+        "fundo": "mapa_borrado",
+        "sub": "ÁGUA PRESA"
+      },
+      "titulo": "PRESA"
+    },
+    {
+      "fala": "Agora vem a surpresa: ter mais lagos não significa ter mais água dentro deles.",
+      "enfase": [
+        "surpresa",
+        "mais água"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "balance_scale",
+        "texto": "QUANTIDADE",
+        "fundo": "mapa_borrado",
+        "sub": "NÃO É VOLUME"
+      },
+      "titulo": "MAS..."
+    },
+    {
+      "fala": "Um único lago da Rússia, o Baikal, guarda cerca de um quinto da água doce líquida da superfície da Terra.",
+      "enfase": [
+        "Baikal",
+        "um quinto"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": 107,
+            "lat": 53,
+            "zoom": 2.0
+          },
+          {
+            "lon": 108,
+            "lat": 54,
+            "zoom": 3.0
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Russia",
+            "cor": "#9b59b6",
+            "de": 0
+          }
+        ]
+      },
+      "titulo": "O GIGANTE",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Lake Baikal from space",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "Lago Baikal visto do espaço · NASA",
+        "arquivo": "broll/038_lagos_canada/b11.jpg"
+      }
+    },
+    {
+      "fala": "Ou seja: o Canadá ganha na quantidade, graças ao gelo. Mas um lago fundo pode valer por milhares. Na sua cidade, tem lago ou represa?",
+      "enfase": [
+        "ganha na quantidade",
+        "sua cidade"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "E AÍ?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTE"
+      },
+      "titulo": "E VOCÊ?"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "slug": "033_agua_no_corpo",
+  "titulo_youtube": "Onde fica a água do seu corpo?",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "leve",
+  "fontes": [
+    "USGS Water Science School, \"The Water in You: Water and the Human Body\": homem adulto ~60%, mulher ~55% (gordura tem menos água); bebês ~78%, ~65% com um ano; pulmões 83%, músculos e rins 79%, cérebro e coração 73%, pele 64%, ossos 31% (Mitchell e outros, 1945) (vista via busca em 26/12/2026)",
+    "Compartimentos de líquido corporal (Achievable e PastPaperHero, material de fisiologia; regra 60-40-20): ~2/3 dentro das células, ~1/3 fora; do líquido de fora ~75% entre as células e ~25% plasma (vistas via busca em 26/12/2026)"
+  ],
+  "beats": [
+    {
+      "fala": "Até os seus ossos têm água. Quase um terço deles.",
+      "enfase": [
+        "ossos",
+        "um terço"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "bone",
+        "texto": "ATÉ O OSSO",
+        "fundo": "mapa_borrado",
+        "sub": "TEM ÁGUA"
+      },
+      "titulo": "NOS OSSOS",
+      "broll": {
+        "fonte": "nasa",
+        "q": "blood cells",
+        "tipo": "photo",
+        "pick": 9,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "exame da coluna · NASA",
+        "arquivo": "broll/033_agua_no_corpo/b00.jpg"
+      }
+    },
+    {
+      "fala": "Então onde fica a água do seu corpo?",
+      "enfase": [
+        "onde fica"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "red_question_mark",
+        "texto": "ONDE ESTÁ",
+        "fundo": "mapa_borrado",
+        "sub": "A ÁGUA?"
+      },
+      "titulo": "ONDE?"
+    },
+    {
+      "fala": "Num homem adulto, a água é cerca de sessenta por cento do corpo. Numa mulher adulta, cerca de cinquenta e cinco.",
+      "enfase": [
+        "sessenta por cento",
+        "cinquenta e cinco"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "droplet",
+        "texto": "MAIS DA",
+        "fundo": "mapa_borrado",
+        "sub": "METADE"
+      },
+      "titulo": "QUANTO?"
+    },
+    {
+      "fala": "A diferença vem em boa parte da gordura: o tecido gorduroso guarda menos água que o resto.",
+      "enfase": [
+        "gordura",
+        "menos água"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "balance_scale",
+        "texto": "GORDURA",
+        "fundo": "mapa_borrado",
+        "sub": "MENOS ÁGUA"
+      },
+      "titulo": "A GORDURA"
+    },
+    {
+      "fala": "E os bebês? Nascem com cerca de setenta e oito por cento de água. Com um ano, já estão perto de sessenta e cinco.",
+      "enfase": [
+        "bebês",
+        "setenta e oito"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "baby_bottle",
+        "texto": "BEBÊ",
+        "fundo": "mapa_borrado",
+        "sub": "78 POR CENTO"
+      },
+      "titulo": "NOS BEBÊS"
+    },
+    {
+      "fala": "Agora, os órgãos. Segundo o Serviço Geológico dos Estados Unidos, os pulmões lideram: oitenta e três por cento.",
+      "enfase": [
+        "pulmões lideram",
+        "oitenta e três"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "lungs",
+        "texto": "PULMÕES",
+        "fundo": "mapa_borrado",
+        "sub": "83%"
+      },
+      "titulo": "OS PULMÕES"
+    },
+    {
+      "fala": "Os músculos e os rins têm cerca de setenta e nove por cento. O cérebro e o coração, setenta e três.",
+      "enfase": [
+        "setenta e nove",
+        "setenta e três"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "brain",
+        "texto": "CÉREBRO",
+        "fundo": "mapa_borrado",
+        "sub": "73%"
+      },
+      "titulo": "OS ÓRGÃOS"
+    },
+    {
+      "fala": "A pele tem sessenta e quatro. E os ossos, aqueles do começo, trinta e um.",
+      "enfase": [
+        "sessenta e quatro",
+        "trinta e um"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "bone",
+        "texto": "OSSOS",
+        "fundo": "mapa_borrado",
+        "sub": "31%"
+      },
+      "titulo": "PELE E OSSO"
+    },
+    {
+      "fala": "Mas qual é o endereço da maior parte dessa água? Muita gente apostaria no sangue.",
+      "enfase": [
+        "maior parte",
+        "sangue"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "drop_of_blood",
+        "texto": "NO SANGUE?",
+        "fundo": "mapa_borrado",
+        "sub": "SERÁ?"
+      },
+      "titulo": "NO SANGUE?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "blood cells",
+        "tipo": "photo",
+        "pick": 4,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "pesquisa com células · NASA",
+        "arquivo": "broll/033_agua_no_corpo/b08.jpg"
+      }
+    },
+    {
+      "fala": "Só que não. Cerca de dois terços da água do corpo ficam dentro das células.",
+      "enfase": [
+        "Só que não",
+        "dentro das células"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "microbe",
+        "texto": "DENTRO DAS",
+        "fundo": "mapa_borrado",
+        "sub": "CÉLULAS"
+      },
+      "titulo": "A RESPOSTA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "bone",
+        "tipo": "photo",
+        "pick": 6,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "células em laboratório · NASA",
+        "arquivo": "broll/033_agua_no_corpo/b09.jpg"
+      }
+    },
+    {
+      "fala": "O terço restante fica do lado de fora: a maior parte banha as células, por entre elas.",
+      "enfase": [
+        "terço restante",
+        "banha as células"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "water_wave",
+        "texto": "DO LADO",
+        "fundo": "mapa_borrado",
+        "sub": "DE FORA"
+      },
+      "titulo": "E O RESTO?"
+    },
+    {
+      "fala": "E o plasma, a parte líquida do sangue, guarda só cerca de um quarto desse terço. Dá menos de um décimo de toda a água.",
+      "enfase": [
+        "plasma",
+        "menos de um décimo"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "drop_of_blood",
+        "texto": "PLASMA",
+        "fundo": "mapa_borrado",
+        "sub": "SÓ UM POUCO"
+      },
+      "titulo": "O PLASMA"
+    },
+    {
+      "fala": "São valores aproximados, que variam de pessoa para pessoa.",
+      "enfase": [
+        "aproximados"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "eyes",
+        "texto": "VALORES",
+        "fundo": "mapa_borrado",
+        "sub": "APROXIMADOS"
+      },
+      "titulo": "ATENÇÃO"
+    },
+    {
+      "fala": "Então, a maior parte da sua água está escondida dentro das células, e não correndo nas veias. Qual número mais te surpreendeu? Comente.",
+      "enfase": [
+        "dentro das células",
+        "Comente"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "E VOCÊ?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTE"
+      },
+      "titulo": "E AÍ?"
+    }
+  ]
+}

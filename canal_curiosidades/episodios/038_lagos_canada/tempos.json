@@ -1,0 +1,1808 @@
+{
+ "duracao": 82.894,
+ "beats": [
+  {
+   "ini": 0.0,
+   "fim": 4.541,
+   "casadas": 15
+  },
+  {
+   "ini": 4.641,
+   "fim": 11.594,
+   "casadas": 22
+  },
+  {
+   "ini": 11.694,
+   "fim": 17.428,
+   "casadas": 18
+  },
+  {
+   "ini": 17.528,
+   "fim": 24.124,
+   "casadas": 19
+  },
+  {
+   "ini": 24.224,
+   "fim": 30.781,
+   "casadas": 20
+  },
+  {
+   "ini": 30.881,
+   "fim": 35.885,
+   "casadas": 15
+  },
+  {
+   "ini": 35.985,
+   "fim": 41.725,
+   "casadas": 16
+  },
+  {
+   "ini": 41.825,
+   "fim": 47.789,
+   "casadas": 21
+  },
+  {
+   "ini": 47.889,
+   "fim": 55.826,
+   "casadas": 23
+  },
+  {
+   "ini": 55.926,
+   "fim": 62.229,
+   "casadas": 20
+  },
+  {
+   "ini": 62.329,
+   "fim": 66.911,
+   "casadas": 14
+  },
+  {
+   "ini": 67.011,
+   "fim": 72.99,
+   "casadas": 20
+  },
+  {
+   "ini": 73.09,
+   "fim": 82.794,
+   "casadas": 25
+  }
+ ],
+ "palavras": [
+  {
+   "w": "Um",
+   "ini": 0.0,
+   "fim": 0.181,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "único",
+   "ini": 0.181,
+   "fim": 0.46,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "país",
+   "ini": 0.46,
+   "fim": 0.725,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "tem",
+   "ini": 0.725,
+   "fim": 1.018,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "mais",
+   "ini": 1.018,
+   "fim": 1.297,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "lagos",
+   "ini": 1.297,
+   "fim": 1.757,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "do",
+   "ini": 1.757,
+   "fim": 1.855,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "que",
+   "ini": 1.855,
+   "fim": 2.008,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "todos",
+   "ini": 2.008,
+   "fim": 2.58,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "os",
+   "ini": 2.58,
+   "fim": 2.747,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "outros",
+   "ini": 2.747,
+   "fim": 2.998,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "países",
+   "ini": 2.998,
+   "fim": 3.459,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "do",
+   "ini": 3.459,
+   "fim": 3.71,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "mundo",
+   "ini": 3.71,
+   "fim": 3.933,
+   "beat": 0,
+   "enfase": false
+  },
+  {
+   "w": "somados.",
+   "ini": 3.933,
+   "fim": 4.491,
+   "beat": 0,
+   "enfase": true
+  },
+  {
+   "w": "Esse",
+   "ini": 4.641,
+   "fim": 4.818,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "país",
+   "ini": 4.818,
+   "fim": 5.172,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "é",
+   "ini": 5.172,
+   "fim": 5.403,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "o",
+   "ini": 5.403,
+   "fim": 5.471,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "Canadá.",
+   "ini": 5.471,
+   "fim": 6.411,
+   "beat": 1,
+   "enfase": true
+  },
+  {
+   "w": "A",
+   "ini": 6.547,
+   "fim": 6.615,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "conta",
+   "ini": 6.615,
+   "fim": 6.874,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "vale",
+   "ini": 6.874,
+   "fim": 7.16,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "para",
+   "ini": 7.16,
+   "fim": 7.337,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "lagos",
+   "ini": 7.337,
+   "fim": 7.664,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 7.664,
+   "fim": 7.759,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "dez",
+   "ini": 7.759,
+   "fim": 8.018,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "hectares",
+   "ini": 8.018,
+   "fim": 8.521,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "para",
+   "ini": 8.521,
+   "fim": 8.712,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "cima,",
+   "ini": 8.712,
+   "fim": 9.053,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "mais",
+   "ini": 9.42,
+   "fim": 9.638,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "ou",
+   "ini": 9.638,
+   "fim": 9.87,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "menos",
+   "ini": 9.87,
+   "fim": 10.019,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "catorze",
+   "ini": 10.019,
+   "fim": 10.591,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "campos",
+   "ini": 10.591,
+   "fim": 11.041,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 11.041,
+   "fim": 11.109,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "futebol.",
+   "ini": 11.109,
+   "fim": 11.544,
+   "beat": 1,
+   "enfase": false
+  },
+  {
+   "w": "Um",
+   "ini": 11.694,
+   "fim": 11.822,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "levantamento",
+   "ini": 11.822,
+   "fim": 12.547,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "da",
+   "ini": 12.547,
+   "fim": 12.689,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "Universidade",
+   "ini": 12.689,
+   "fim": 13.414,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "McGill",
+   "ini": 13.414,
+   "fim": 13.939,
+   "beat": 2,
+   "enfase": true
+  },
+  {
+   "w": "contou",
+   "ini": 13.939,
+   "fim": 14.309,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "perto",
+   "ini": 14.309,
+   "fim": 14.508,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 14.508,
+   "fim": 14.749,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "um",
+   "ini": 14.749,
+   "fim": 14.849,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "milhão",
+   "ini": 14.849,
+   "fim": 15.104,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "e",
+   "ini": 15.104,
+   "fim": 15.175,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "quatrocentos",
+   "ini": 15.175,
+   "fim": 15.829,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "mil",
+   "ini": 15.829,
+   "fim": 15.928,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "lagos",
+   "ini": 15.928,
+   "fim": 16.355,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "desse",
+   "ini": 16.355,
+   "fim": 16.568,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "porte",
+   "ini": 16.568,
+   "fim": 16.937,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "no",
+   "ini": 16.937,
+   "fim": 17.15,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "planeta.",
+   "ini": 17.15,
+   "fim": 17.378,
+   "beat": 2,
+   "enfase": false
+  },
+  {
+   "w": "Desses,",
+   "ini": 17.528,
+   "fim": 18.035,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "quase",
+   "ini": 18.475,
+   "fim": 18.749,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "oitocentos",
+   "ini": 18.749,
+   "fim": 19.545,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "e",
+   "ini": 19.545,
+   "fim": 19.627,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "oitenta",
+   "ini": 19.627,
+   "fim": 19.984,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "mil",
+   "ini": 19.984,
+   "fim": 20.19,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "ficam",
+   "ini": 20.19,
+   "fim": 20.533,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "no",
+   "ini": 20.533,
+   "fim": 20.602,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "Canadá.",
+   "ini": 20.602,
+   "fim": 21.562,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "É",
+   "ini": 21.576,
+   "fim": 21.713,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "cerca",
+   "ini": 21.713,
+   "fim": 22.015,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 22.015,
+   "fim": 22.249,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "sessenta",
+   "ini": 22.249,
+   "fim": 22.743,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "e",
+   "ini": 22.743,
+   "fim": 22.839,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "dois",
+   "ini": 22.839,
+   "fim": 23.003,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "por",
+   "ini": 23.003,
+   "fim": 23.25,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "cento",
+   "ini": 23.25,
+   "fim": 23.635,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "do",
+   "ini": 23.635,
+   "fim": 23.731,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "total.",
+   "ini": 23.731,
+   "fim": 24.074,
+   "beat": 3,
+   "enfase": false
+  },
+  {
+   "w": "A",
+   "ini": 24.224,
+   "fim": 24.373,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "Rússia,",
+   "ini": 24.373,
+   "fim": 24.9,
+   "beat": 4,
+   "enfase": true
+  },
+  {
+   "w": "que",
+   "ini": 25.293,
+   "fim": 25.36,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "é",
+   "ini": 25.36,
+   "fim": 25.455,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "bem",
+   "ini": 25.455,
+   "fim": 25.644,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "maior",
+   "ini": 25.644,
+   "fim": 26.01,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "que",
+   "ini": 26.01,
+   "fim": 26.172,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "o",
+   "ini": 26.172,
+   "fim": 26.24,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "Canadá,",
+   "ini": 26.24,
+   "fim": 27.011,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "fica",
+   "ini": 27.133,
+   "fim": 27.268,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "em",
+   "ini": 27.268,
+   "fim": 27.417,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "segundo",
+   "ini": 27.417,
+   "fim": 27.647,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "lugar",
+   "ini": 27.647,
+   "fim": 28.025,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "nesse",
+   "ini": 28.025,
+   "fim": 28.309,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "levantamento,",
+   "ini": 28.309,
+   "fim": 29.121,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "com",
+   "ini": 29.324,
+   "fim": 29.473,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "uns",
+   "ini": 29.473,
+   "fim": 29.568,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "duzentos",
+   "ini": 29.568,
+   "fim": 30.068,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "mil",
+   "ini": 30.068,
+   "fim": 30.203,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "lagos.",
+   "ini": 30.203,
+   "fim": 30.731,
+   "beat": 4,
+   "enfase": false
+  },
+  {
+   "w": "Então",
+   "ini": 30.881,
+   "fim": 31.082,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "por",
+   "ini": 31.082,
+   "fim": 31.296,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "que",
+   "ini": 31.296,
+   "fim": 31.43,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "tanto",
+   "ini": 31.43,
+   "fim": 31.604,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "lago",
+   "ini": 31.604,
+   "fim": 31.925,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "num",
+   "ini": 31.925,
+   "fim": 32.046,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "lugar",
+   "ini": 32.046,
+   "fim": 32.314,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "só?",
+   "ini": 32.314,
+   "fim": 32.621,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "A",
+   "ini": 33.237,
+   "fim": 33.371,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "resposta",
+   "ini": 33.371,
+   "fim": 33.786,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "começa",
+   "ini": 33.786,
+   "fim": 34.282,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "com",
+   "ini": 34.282,
+   "fim": 34.523,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "gelo,",
+   "ini": 34.523,
+   "fim": 35.018,
+   "beat": 5,
+   "enfase": true
+  },
+  {
+   "w": "muito",
+   "ini": 35.098,
+   "fim": 35.339,
+   "beat": 5,
+   "enfase": false
+  },
+  {
+   "w": "gelo.",
+   "ini": 35.339,
+   "fim": 35.835,
+   "beat": 5,
+   "enfase": true
+  },
+  {
+   "w": "Na",
+   "ini": 35.985,
+   "fim": 36.188,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "última",
+   "ini": 36.188,
+   "fim": 36.664,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "era",
+   "ini": 36.664,
+   "fim": 36.935,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "do",
+   "ini": 36.935,
+   "fim": 37.085,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "gelo,",
+   "ini": 37.085,
+   "fim": 37.56,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "uma",
+   "ini": 37.709,
+   "fim": 37.872,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "camada",
+   "ini": 37.872,
+   "fim": 38.28,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "gigantesca",
+   "ini": 38.28,
+   "fim": 38.932,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 38.932,
+   "fim": 39.054,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "gelo",
+   "ini": 39.054,
+   "fim": 39.394,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "cobria",
+   "ini": 39.394,
+   "fim": 39.692,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "quase",
+   "ini": 39.692,
+   "fim": 39.991,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "todo",
+   "ini": 39.991,
+   "fim": 40.439,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "o",
+   "ini": 40.439,
+   "fim": 40.521,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "território",
+   "ini": 40.521,
+   "fim": 41.051,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "canadense.",
+   "ini": 41.051,
+   "fim": 41.675,
+   "beat": 6,
+   "enfase": false
+  },
+  {
+   "w": "Esse",
+   "ini": 41.825,
+   "fim": 42.044,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "gelo",
+   "ini": 42.044,
+   "fim": 42.372,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "se",
+   "ini": 42.372,
+   "fim": 42.454,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "arrastava",
+   "ini": 42.454,
+   "fim": 42.945,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "sobre",
+   "ini": 42.945,
+   "fim": 43.164,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "o",
+   "ini": 43.164,
+   "fim": 43.273,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "chão",
+   "ini": 43.273,
+   "fim": 43.464,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "e",
+   "ini": 43.464,
+   "fim": 43.532,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "raspava",
+   "ini": 43.532,
+   "fim": 43.942,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "a",
+   "ini": 43.942,
+   "fim": 44.051,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "rocha,",
+   "ini": 44.051,
+   "fim": 44.488,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "abrindo",
+   "ini": 44.666,
+   "fim": 45.048,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "milhares",
+   "ini": 45.048,
+   "fim": 45.526,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "e",
+   "ini": 45.526,
+   "fim": 45.595,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "milhares",
+   "ini": 45.595,
+   "fim": 45.991,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 45.991,
+   "fim": 46.059,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "buracos",
+   "ini": 46.059,
+   "fim": 46.592,
+   "beat": 7,
+   "enfase": true
+  },
+  {
+   "w": "de",
+   "ini": 46.592,
+   "fim": 46.687,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "todos",
+   "ini": 46.687,
+   "fim": 46.96,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "os",
+   "ini": 46.96,
+   "fim": 47.179,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "tamanhos.",
+   "ini": 47.179,
+   "fim": 47.739,
+   "beat": 7,
+   "enfase": false
+  },
+  {
+   "w": "Quando",
+   "ini": 47.889,
+   "fim": 48.118,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "o",
+   "ini": 48.118,
+   "fim": 48.28,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "gelo",
+   "ini": 48.28,
+   "fim": 48.523,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "derreteu,",
+   "ini": 48.523,
+   "fim": 49.185,
+   "beat": 8,
+   "enfase": true
+  },
+  {
+   "w": "há",
+   "ini": 49.32,
+   "fim": 49.415,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "milhares",
+   "ini": 49.415,
+   "fim": 49.901,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 49.901,
+   "fim": 50.05,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "anos,",
+   "ini": 50.05,
+   "fim": 50.32,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "os",
+   "ini": 50.603,
+   "fim": 50.698,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "buracos",
+   "ini": 50.698,
+   "fim": 51.198,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "se",
+   "ini": 51.198,
+   "fim": 51.306,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "encheram",
+   "ini": 51.306,
+   "fim": 51.63,
+   "beat": 8,
+   "enfase": true
+  },
+  {
+   "w": "de",
+   "ini": 51.63,
+   "fim": 51.738,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "água",
+   "ini": 51.738,
+   "fim": 51.981,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "do",
+   "ini": 51.981,
+   "fim": 52.143,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "próprio",
+   "ini": 52.143,
+   "fim": 52.508,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "degelo",
+   "ini": 52.508,
+   "fim": 53.102,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "e,",
+   "ini": 53.102,
+   "fim": 53.467,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "depois,",
+   "ini": 53.764,
+   "fim": 54.182,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 54.615,
+   "fim": 54.709,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "chuva",
+   "ini": 54.709,
+   "fim": 55.168,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "e",
+   "ini": 55.168,
+   "fim": 55.303,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "neve.",
+   "ini": 55.303,
+   "fim": 55.776,
+   "beat": 8,
+   "enfase": false
+  },
+  {
+   "w": "E",
+   "ini": 55.926,
+   "fim": 56.063,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "a",
+   "ini": 56.063,
+   "fim": 56.145,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "água",
+   "ini": 56.145,
+   "fim": 56.337,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "ficou",
+   "ini": 56.337,
+   "fim": 56.665,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "presa.",
+   "ini": 56.665,
+   "fim": 57.253,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "Boa",
+   "ini": 57.746,
+   "fim": 58.02,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "parte",
+   "ini": 58.02,
+   "fim": 58.321,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "do",
+   "ini": 58.321,
+   "fim": 58.485,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "Canadá",
+   "ini": 58.485,
+   "fim": 58.936,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "é",
+   "ini": 58.936,
+   "fim": 59.032,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "rocha",
+   "ini": 59.032,
+   "fim": 59.292,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "dura,",
+   "ini": 59.292,
+   "fim": 59.675,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "com",
+   "ini": 59.894,
+   "fim": 60.031,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "pouco",
+   "ini": 60.031,
+   "fim": 60.359,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "solo,",
+   "ini": 60.359,
+   "fim": 60.852,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "e",
+   "ini": 61.249,
+   "fim": 61.317,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "o",
+   "ini": 61.317,
+   "fim": 61.386,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "escoamento",
+   "ini": 61.386,
+   "fim": 61.796,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "é",
+   "ini": 61.796,
+   "fim": 61.988,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "ruim.",
+   "ini": 61.988,
+   "fim": 62.179,
+   "beat": 9,
+   "enfase": false
+  },
+  {
+   "w": "Agora",
+   "ini": 62.329,
+   "fim": 62.639,
+   "beat": 10,
+   "enfase": false
+  },
+  {
+   "w": "vem",
+   "ini": 62.639,
+   "fim": 62.892,
+   "beat": 10,
+   "enfase": false
+  },
+  {
+   "w": "a",
+   "ini": 62.892,
+   "fim": 62.977,
+   "beat": 10,
+   "enfase": false
+  },
+  {
+   "w": "surpresa:",
+   "ini": 62.977,
+   "fim": 63.582,
+   "beat": 10,
+   "enfase": true
+  },
+  {
+   "w": "ter",
+   "ini": 63.905,
+   "fim": 64.046,
+   "beat": 10,
+   "enfase": false
+  },
+  {
+   "w": "mais",
+   "ini": 64.046,
+   "fim": 64.313,
+   "beat": 10,
+   "enfase": false
+  },
+  {
+   "w": "lagos",
+   "ini": 64.313,
+   "fim": 64.722,
+   "beat": 10,
+   "enfase": false
+  },
+  {
+   "w": "não",
+   "ini": 64.722,
+   "fim": 64.834,
+   "beat": 10,
+   "enfase": false
+  },
+  {
+   "w": "significa",
+   "ini": 64.834,
+   "fim": 65.102,
+   "beat": 10,
+   "enfase": false
+  },
+  {
+   "w": "ter",
+   "ini": 65.102,
+   "fim": 65.636,
+   "beat": 10,
+   "enfase": false
+  },
+  {
+   "w": "mais",
+   "ini": 65.636,
+   "fim": 65.862,
+   "beat": 10,
+   "enfase": false
+  },
+  {
+   "w": "água",
+   "ini": 65.862,
+   "fim": 66.171,
+   "beat": 10,
+   "enfase": false
+  },
+  {
+   "w": "dentro",
+   "ini": 66.171,
+   "fim": 66.424,
+   "beat": 10,
+   "enfase": false
+  },
+  {
+   "w": "deles.",
+   "ini": 66.424,
+   "fim": 66.861,
+   "beat": 10,
+   "enfase": false
+  },
+  {
+   "w": "Um",
+   "ini": 67.011,
+   "fim": 67.162,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "único",
+   "ini": 67.162,
+   "fim": 67.424,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "lago",
+   "ini": 67.424,
+   "fim": 67.755,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "da",
+   "ini": 67.755,
+   "fim": 67.893,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "Rússia,",
+   "ini": 67.893,
+   "fim": 68.404,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "o",
+   "ini": 68.569,
+   "fim": 68.624,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "Baikal,",
+   "ini": 68.624,
+   "fim": 69.162,
+   "beat": 11,
+   "enfase": true
+  },
+  {
+   "w": "guarda",
+   "ini": 69.369,
+   "fim": 69.783,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "cerca",
+   "ini": 69.783,
+   "fim": 69.976,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "de",
+   "ini": 69.976,
+   "fim": 70.196,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "um",
+   "ini": 70.196,
+   "fim": 70.293,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "quinto",
+   "ini": 70.293,
+   "fim": 70.569,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "da",
+   "ini": 70.569,
+   "fim": 70.734,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "água",
+   "ini": 70.734,
+   "fim": 70.996,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "doce",
+   "ini": 70.996,
+   "fim": 71.396,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "líquida",
+   "ini": 71.396,
+   "fim": 71.768,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "da",
+   "ini": 71.768,
+   "fim": 71.879,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "superfície",
+   "ini": 71.879,
+   "fim": 72.54,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "da",
+   "ini": 72.54,
+   "fim": 72.692,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "Terra.",
+   "ini": 72.692,
+   "fim": 72.94,
+   "beat": 11,
+   "enfase": false
+  },
+  {
+   "w": "Ou",
+   "ini": 73.09,
+   "fim": 73.224,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "seja:",
+   "ini": 73.224,
+   "fim": 73.721,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "o",
+   "ini": 74.109,
+   "fim": 74.163,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "Canadá",
+   "ini": 74.163,
+   "fim": 74.579,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "ganha",
+   "ini": 74.579,
+   "fim": 74.887,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "na",
+   "ini": 74.887,
+   "fim": 74.967,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "quantidade,",
+   "ini": 74.967,
+   "fim": 75.584,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "graças",
+   "ini": 75.906,
+   "fim": 76.348,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "ao",
+   "ini": 76.348,
+   "fim": 76.496,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "gelo.",
+   "ini": 76.496,
+   "fim": 77.233,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "Mas",
+   "ini": 77.354,
+   "fim": 77.528,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "um",
+   "ini": 77.528,
+   "fim": 77.702,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "lago",
+   "ini": 77.702,
+   "fim": 77.904,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "fundo",
+   "ini": 77.904,
+   "fim": 78.199,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "pode",
+   "ini": 78.199,
+   "fim": 78.494,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "valer",
+   "ini": 78.494,
+   "fim": 78.802,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "por",
+   "ini": 78.802,
+   "fim": 78.949,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "milhares.",
+   "ini": 78.949,
+   "fim": 79.526,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "Na",
+   "ini": 80.183,
+   "fim": 80.33,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "sua",
+   "ini": 80.33,
+   "fim": 80.585,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "cidade,",
+   "ini": 80.585,
+   "fim": 81.081,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "tem",
+   "ini": 81.457,
+   "fim": 81.537,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "lago",
+   "ini": 81.537,
+   "fim": 81.912,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "ou",
+   "ini": 81.912,
+   "fim": 82.06,
+   "beat": 12,
+   "enfase": false
+  },
+  {
+   "w": "represa?",
+   "ini": 82.06,
+   "fim": 82.744,
+   "beat": 12,
+   "enfase": false
+  }
+ ]
+}

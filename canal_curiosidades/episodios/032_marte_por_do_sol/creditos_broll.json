@@ -1,0 +1,134 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-26T13:29:08",
+    "role": "photo",
+    "title": "Sunset in Mars Gale Crater",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA19400",
+    "file_url": "https://images-assets.nasa.gov/image/PIA19400/PIA19400~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2015-05-08T23:48:38Z",
+      "secondary_creator": "NASA/JPL-Caltech/MSSS/Texas A&M Univ."
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 2,
+    "id": "b02",
+    "arquivo": "b02.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-26T13:29:10",
+    "role": "photo",
+    "title": "Sunset Sequence in Mars Gale Crater Animation",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA19401",
+    "file_url": "https://images-assets.nasa.gov/image/PIA19401/PIA19401~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2015-05-08T23:48:39Z",
+      "secondary_creator": "NASA/JPL-Caltech/MSSS/Texas A&M Univ."
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 6,
+    "id": "b06",
+    "arquivo": "b06.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-26T13:29:11",
+    "role": "photo",
+    "title": "Hubble Sharpest View Of Mars",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA01249",
+    "file_url": "https://images-assets.nasa.gov/image/PIA01249/PIA01249~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "1998-05-02T16:43:36Z",
+      "secondary_creator": "NASA/JPL"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 7,
+    "id": "b07",
+    "arquivo": "b07.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-26T13:29:13",
+    "role": "photo",
+    "title": "Curiosity's Dusty Selfie",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA22486",
+    "file_url": "https://images-assets.nasa.gov/image/PIA22486/PIA22486~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2018-06-20T00:00:00Z",
+      "secondary_creator": "NASA/JPL-Caltech/MSSS"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 10,
+    "id": "b10",
+    "arquivo": "b10.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-26T13:29:14",
+    "role": "photo",
+    "title": "The Promised Land",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA16068",
+    "file_url": "https://images-assets.nasa.gov/image/PIA16068/PIA16068~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2012-08-17T17:30:07Z",
+      "secondary_creator": "NASA/JPL-Caltech/MSSS"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 11,
+    "id": "b11",
+    "arquivo": "b11.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-26T13:29:16",
+    "role": "photo",
+    "title": "Sunset in Mars Gale Crater",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA19400",
+    "file_url": "https://images-assets.nasa.gov/image/PIA19400/PIA19400~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2015-05-08T23:48:38Z",
+      "secondary_creator": "NASA/JPL-Caltech/MSSS/Texas A&M Univ."
+    },
+    "modifications": "sem alteração"
+  }
+]

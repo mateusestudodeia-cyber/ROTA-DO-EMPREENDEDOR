@@ -1,0 +1,312 @@
+{
+  "slug": "034_poeira_saara",
+  "titulo_youtube": "Como o Saara ajuda a adubar a Amazônia?",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "misterio",
+  "fontes": [
+    "NASA SVS / Goddard, \"Satellite Tracks Saharan Dust to Amazon in 3-D\" (2015; Hongbin Yu e outros, Geophysical Research Letters; satélite CALIPSO, média 2007-2013): 182 milhões de t saem da borda oeste do Saara por ano; 27,7 milhões caem na bacia amazônica; ~22 mil t de fósforo (~0,08% da poeira), parecido com o perdido por chuva e enchentes; 86% de variação entre 2007 e 2011 (vista via busca em 26/12/2026)",
+    "NASA Earth Observatory, \"Another Dusty Day in the Bodélé Depression\" (2023): antigo leito do lago Megachade, rico em diatomito (restos de algas diatomáceas) (vista via busca em 26/12/2026)",
+    "Limites: origem em disputa (Yu et al. 2020, GRL: Bodélé não seria a fonte principal para a Amazônia; visto em resumos secundários); o fósforo medido é o total depositado, não o disponível de imediato"
+  ],
+  "beats": [
+    {
+      "fala": "Um deserto ajuda a adubar a maior floresta tropical do planeta, do outro lado do oceano.",
+      "enfase": [
+        "deserto",
+        "floresta tropical"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "desert_island",
+        "texto": "DESERTO",
+        "fundo": "mapa_borrado",
+        "sub": "ADUBA FLORESTA"
+      },
+      "titulo": "DO DESERTO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Saharan dust Atlantic",
+        "tipo": "photo",
+        "pick": 6,
+        "de": 0.0,
+        "ate": 1.0,
+        "credito": "poeira no Saara (1992) · NASA",
+        "arquivo": "broll/034_poeira_saara/b00.jpg"
+      }
+    },
+    {
+      "fala": "Como a poeira do Saara vai parar na Amazônia?",
+      "enfase": [
+        "Saara",
+        "Amazônia"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "red_question_mark",
+        "texto": "COMO?",
+        "fundo": "mapa_borrado",
+        "sub": "SAARA E AMAZÔNIA"
+      },
+      "titulo": "COMO?"
+    },
+    {
+      "fala": "O vento carrega a poeira por cima do Atlântico, e um satélite da NASA mediu essa viagem em três dimensões, entre dois mil e sete e dois mil e treze.",
+      "enfase": [
+        "vento",
+        "satélite",
+        "três dimensões"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "satellite",
+        "texto": "SATÉLITE",
+        "fundo": "mapa_borrado",
+        "sub": "DE 2007 A 2013"
+      },
+      "titulo": "A MEDIÇÃO"
+    },
+    {
+      "fala": "Em média, cento e oitenta e dois milhões de toneladas de poeira deixam a borda oeste do Saara a cada ano.",
+      "enfase": [
+        "cento e oitenta e dois milhões"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": -15,
+            "lat": 18,
+            "zoom": 1.8
+          },
+          {
+            "lon": -22,
+            "lat": 16,
+            "zoom": 2.2
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Mauritania",
+            "cor": "#ff9f1c",
+            "de": 0
+          }
+        ]
+      },
+      "titulo": "A SAÍDA"
+    },
+    {
+      "fala": "Parte cai no caminho, parte segue adiante, e cerca de vinte e sete milhões de toneladas chegam à bacia amazônica.",
+      "enfase": [
+        "vinte e sete milhões",
+        "bacia amazônica"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": -35,
+            "lat": 6,
+            "zoom": 1.4
+          },
+          {
+            "lon": -58,
+            "lat": -5,
+            "zoom": 2.2
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Brazil",
+            "cor": "#2ecc71",
+            "de": 0
+          }
+        ]
+      },
+      "titulo": "A CHEGADA"
+    },
+    {
+      "fala": "Mas por que uma floresta tão verde precisaria de pó de deserto?",
+      "enfase": [
+        "floresta tão verde",
+        "pó de deserto"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "deciduous_tree",
+        "texto": "POR QUÊ?",
+        "fundo": "mapa_borrado",
+        "sub": "PRECISA DE PÓ"
+      },
+      "titulo": "POR QUÊ?"
+    },
+    {
+      "fala": "Porque o solo amazônico perde nutrientes. A chuva e as enchentes vão levando embora, entre eles o fósforo, que as plantas usam para crescer.",
+      "enfase": [
+        "perde nutrientes",
+        "fósforo"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "seedling",
+        "texto": "FÓSFORO",
+        "fundo": "mapa_borrado",
+        "sub": "A CHUVA LEVA"
+      },
+      "titulo": "O SOLO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Amazon River astronaut",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.7,
+        "credito": "Amazônia vista do espaço · NASA",
+        "arquivo": "broll/034_poeira_saara/b06.jpg"
+      }
+    },
+    {
+      "fala": "E a poeira traz fósforo. Só uma fração minúscula dela: menos de um décimo por cento.",
+      "enfase": [
+        "traz fósforo",
+        "minúscula"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "microscope",
+        "texto": "QUASE NADA",
+        "fundo": "mapa_borrado",
+        "sub": "MENOS DE 0,1%"
+      },
+      "titulo": "NA POEIRA"
+    },
+    {
+      "fala": "Mas, somando tudo, dá cerca de vinte e duas mil toneladas por ano.",
+      "enfase": [
+        "vinte e duas mil"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "balance_scale",
+        "texto": "22 MIL T",
+        "fundo": "mapa_borrado",
+        "sub": "POR ANO"
+      },
+      "titulo": "SOMANDO"
+    },
+    {
+      "fala": "Segundo a NASA, é quase a mesma quantidade que a Amazônia perde com a chuva e as enchentes.",
+      "enfase": [
+        "quase a mesma",
+        "NASA"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "check_mark_button",
+        "texto": "EMPATE",
+        "fundo": "mapa_borrado",
+        "sub": "CHEGA E SAI"
+      },
+      "titulo": "A CONTA"
+    },
+    {
+      "fala": "De onde sai essa poeira? Uma das fontes é um antigo fundo de lago no Chade, cheio de restos de algas microscópicas.",
+      "enfase": [
+        "fundo de lago",
+        "algas"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "microbe",
+        "texto": "LAGO SECO",
+        "fundo": "mapa_borrado",
+        "sub": "NO CHADE"
+      },
+      "titulo": "A ORIGEM",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Lake Chad",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "Lago Chade visto do espaço (1994) · NASA",
+        "arquivo": "broll/034_poeira_saara/b10.jpg"
+      }
+    },
+    {
+      "fala": "Só que os cientistas ainda discutem quanto vem de lá e quanto vem de outras partes do deserto.",
+      "enfase": [
+        "discutem",
+        "outras partes"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "mapa",
+        "cam": [
+          {
+            "lon": 12,
+            "lat": 17,
+            "zoom": 2.0
+          },
+          {
+            "lon": 0,
+            "lat": 19,
+            "zoom": 1.6
+          }
+        ],
+        "destaques": [
+          {
+            "pais": "Chad",
+            "cor": "#ff9f1c",
+            "de": 0
+          }
+        ]
+      },
+      "titulo": "EM DEBATE"
+    },
+    {
+      "fala": "E atenção: nem todo esse fósforo fica disponível para as raízes de imediato. E a quantidade muda bastante de um ano para outro.",
+      "enfase": [
+        "disponível",
+        "muda bastante"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "warning",
+        "texto": "ATENÇÃO",
+        "fundo": "mapa_borrado",
+        "sub": "VARIA POR ANO"
+      },
+      "titulo": "O LIMITE"
+    },
+    {
+      "fala": "Então, o vento leva pelo oceano parte do fósforo que a chuva tira da floresta. Você já sabia disso? Comente.",
+      "enfase": [
+        "o vento",
+        "Comente"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "E VOCÊ?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTE"
+      },
+      "titulo": "E AÍ?"
+    }
+  ]
+}
