@@ -41,7 +41,17 @@
         "fundo": "mapa_borrado",
         "sub": "POR LITRO"
       },
-      "titulo": "O SAL"
+      "titulo": "O SAL",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Dead Sea",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "Mar Morto visto do espaço · NASA",
+        "arquivo": "broll/039_mar_morto_boia/b01.jpg"
+      }
     },
     {
       "fala": "Para comparar, o mar tem cerca de trinta e cinco gramas por litro, segundo a Administração Oceânica e Atmosférica dos Estados Unidos, a NOAA.",
@@ -89,16 +99,7 @@
         "fundo": "mapa_borrado",
         "sub": "PARA CIMA"
       },
-      "titulo": "O EMPURRÃO",
-      "broll": {
-        "fonte": "commons",
-        "q": "Dead Sea floating person",
-        "tipo": "photo",
-        "pick": 0,
-        "de": 0.0,
-        "ate": 0.6,
-        "credito": "pessoa boiando no Mar Morto · Wikimedia Commons"
-      }
+      "titulo": "O EMPURRÃO"
     },
     {
       "fala": "Por isso uma parte grande do corpo fica para fora da água. Você sobe sem precisar se mexer, e pode até ficar de costas, com os braços abertos, só relaxando.",
@@ -145,16 +146,7 @@
         "fundo": "mapa_borrado",
         "sub": "DE AFOGAR"
       },
-      "titulo": "CUIDADO",
-      "broll": {
-        "fonte": "commons",
-        "q": "Dead Sea shore Jordan",
-        "tipo": "photo",
-        "pick": 0,
-        "de": 0.0,
-        "ate": 0.6,
-        "credito": "margem do Mar Morto · Wikimedia Commons"
-      }
+      "titulo": "CUIDADO"
     },
     {
       "fala": "Esses números também variam de uma medição para outra, e mudam com a temperatura e o ponto onde a amostra foi coletada. Por isso o certo é dizer \"cerca de\", e não um valor exato.",

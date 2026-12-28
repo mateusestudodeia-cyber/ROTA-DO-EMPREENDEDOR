@@ -49,4 +49,4 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 39. Os rios voadores: a água que a Amazônia lança no céu (feito: ep 037, 27/12 15h; Nobre/INPE: ~20 bi t/dia transpiradas contra ~17 bi t/dia do Amazonas; estimativa)
 40. O Canadá tem mais lagos que o resto do mundo somado, a partir de 10 ha (feito: ep 038, 27/12 18h; HydroLAKES: ~879.800 de ~1,42 milhão; contagem não é volume)
 
-41. Por que dá para boiar no Mar Morto sem nadar? (em produção: ep 039, slot 12h; sal ~340 g/L contra ~35 g/L do mar (NOAA); densidade ~1,24 contra ~1,0; fontes primárias não abertas, atribuído)
+41. Por que dá para boiar no Mar Morto sem nadar? (feito: ep 039, 28/12 12h; sal ~340 g/L contra ~35 g/L do mar (NOAA); densidade ~1,24 contra ~1,0; fontes primárias não abertas, atribuído)
