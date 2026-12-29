@@ -53,7 +53,7 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 42. Quanto do fundo do mar já foi mapeado? Mais de dois terços ainda sem mapa de alta resolução (feito: ep 040, 28/12 15h, slot 15h; Seabed 2030/GEBCO 2026: 28,7% em abril de 2026; NOAA: 56% sob águas dos EUA; menos de 0,001% do fundo profundo visto por exploradores)
 
 43. A Terra está mais perto do Sol em janeiro: por que o verão do Brasil não vem da distância? (feito: ep 041, 28/12 18h, slot 18h; NASA: periélio ~147 milhões de km; inclinação de 23,5°; NASA: Hemisfério Sul no verão em dezembro)
-44. O Sol é branco, não amarelo (NASA; cor da luz solar fora da atmosfera)
+44. O Sol é branco, não amarelo (em produção, ep 044, 29/12 slot 18h; cor da luz solar fora da atmosfera; NASA via reportagens, página original não aberta)
 45. Se toda a água da atmosfera caísse de uma vez, cobriria a Terra com uns 2,5 cm (USGS; estimativa de vapor, ~12.900 km³)
 46. A Terra gira mais rápido no equador: quanto? (feito: ep 042, 29/12 12h, publicado 12:00 no slot; NASA/Wikipedia: ~1.674 km/h relativo às estrelas)
 47. A Lua parece maior perto do horizonte, mas não é (ilusão de percepção; explicação e medição)

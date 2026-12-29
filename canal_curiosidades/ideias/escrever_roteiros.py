@@ -1490,6 +1490,34 @@ EPS['043_agua_subterranea'] = {
     ],
 }
 
+EPS['044_sol_branco'] = {
+    'slug': '044_sol_branco', 'titulo_youtube': 'Visto do espaço, o Sol é branco',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'leve_lenta',
+    'fontes': ['Sol visto de fora da atmosfera é branco; astronautas descrevem o disco branco da órbita e da Lua: reportagens de divulgação científica citando astronautas e a NASA (spacedaily, ScienceABC, NDTV). Página original da NASA não aberta nesta sessão; atribuição feita como relato.',
+               'Temperatura efetiva da fotosfera em torno de 5.772 a 5.778 K: NASA, Sun Fact Sheet, citada em spacedaily e World of Physics (trecho de busca; página da NASA não aberta)',
+               'Pico de emissão em cerca de 502 nm e curva quase plana no visível: lei de Wien aplicada a 5.772 K (World of Physics; Unseel). Cálculo, não medição direta',
+               'Espalhamento de Rayleigh deixa o céu azul e o Sol amarelado ou avermelhado ao amanhecer e ao entardecer: NASA Space Place, citada em ScienceTimes e BGR (trecho de busca)',
+               'Ressalva sobre fotos: a cor depende de câmera, filtro e exposição (observação de prática fotográfica, sem fonte externa)'],
+    'beats': [
+        beat('Desenhe o Sol. Quase todo mundo pinta um círculo amarelo. Mas, visto de fora da atmosfera, o Sol é branco. O amarelo que você enxerga vem do ar em volta de você.',
+             emo('sun', 'AMARELO?', 'OU BRANCO?'), enfase=['é branco', 'vem do ar'], sfx='impact', titulo='O SOL É BRANCO?', broll={'fonte': 'nasa', 'q': 'Sun corona white light', 'tipo': 'photo', 'pick': 2, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, coronógrafo de luz branca'}),
+        beat('Vamos por partes. Primeiro: qual é a cor da luz do Sol antes de ela atravessar qualquer ar?',
+             emo('thinking_face', 'PRIMEIRO', 'A COR DA LUZ'), enfase=['antes de ela atravessar qualquer ar'], sfx='whoosh', titulo='A PERGUNTA'),
+        beat('A cor depende da temperatura. A superfície do Sol tem cerca de cinco mil e oitocentos kelvin. Um corpo tão quente emite todas as cores do visível ao mesmo tempo. Juntas, elas dão branco.',
+             emo('sparkles', 'TODAS AS CORES', 'JUNTAS'), enfase=['cinco mil e oitocentos kelvin', 'todas as cores'], sfx='tick', titulo='TODAS JUNTAS'),
+        beat('Um detalhe confunde. O pico da curva de emissão fica no verde-azulado, perto de quinhentos nanômetros. Mas a curva é quase plana no visível. Por isso a soma dá branco, e não verde.',
+             emo('rainbow', 'NÃO É VERDE', 'É BRANCO'), enfase=['não é verde', 'quase plana'], sfx='tick', titulo='PICO É VERDE?'),
+        beat('Agora, o ar. A atmosfera espalha a luz azul e a violeta com mais força do que a vermelha e a amarela. É esse espalhamento que deixa o céu azul.',
+             emo('eyes', 'AZUL', 'ESPALHADO'), enfase=['espalha a luz azul', 'deixa o céu azul'], sfx='whoosh', titulo='O AR ESPALHA', broll={'fonte': 'nasa', 'q': 'Earth atmosphere blue limb from space', 'tipo': 'photo', 'pick': 7, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA'}),
+        beat('Com menos azul chegando direto aos seus olhos, o Sol parece amarelado. Ao amanhecer e ao entardecer, a luz atravessa mais ar. Aí quase todo o azul some, e o Sol fica laranja ou vermelho.',
+             emo('sunset', 'AMARELO', 'DO AR'), enfase=['parece amarelado', 'laranja ou vermelho'], sfx='pop', titulo='POR QUE AMARELO'),
+        beat('Fora do ar, a cor é outra. Astronautas que olharam o Sol da órbita e da Lua descrevem um disco branco e intenso. Ressalva: a cor de uma foto depende da câmera e dos filtros.',
+             emo('eyes', 'FORA DO AR', 'É BRANCO'), enfase=['descrevem um disco branco', 'a cor de uma foto'], sfx='impact', titulo='DA ÓRBITA'),
+        beat('Então o amarelo não está no Sol. Ele está no caminho até você. Qual cor você pintou quando desenhou o Sol? Escreva nos comentários.',
+             emo('sun', 'O SOL É', 'BRANCO'), enfase=['não está no Sol', 'Escreva nos comentários'], sfx='pop', titulo='A RESPOSTA'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
