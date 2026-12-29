@@ -55,6 +55,6 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 43. A Terra está mais perto do Sol em janeiro: por que o verão do Brasil não vem da distância? (feito: ep 041, 28/12 18h, slot 18h; NASA: periélio ~147 milhões de km; inclinação de 23,5°; NASA: Hemisfério Sul no verão em dezembro)
 44. O Sol é branco, não amarelo (NASA; cor da luz solar fora da atmosfera)
 45. Se toda a água da atmosfera caísse de uma vez, cobriria a Terra com uns 2,5 cm (USGS; estimativa de vapor, ~12.900 km³)
-46. A Terra gira mais rápido no equador: quanto? (em produção, 29/12 slot 12h; ep 042_chao_equador_gira; NASA/Wikipedia: ~1.674 km/h relativo às estrelas)
+46. A Terra gira mais rápido no equador: quanto? (feito: ep 042, 29/12 12h, publicado 12:00 no slot; NASA/Wikipedia: ~1.674 km/h relativo às estrelas)
 47. A Lua parece maior perto do horizonte, mas não é (ilusão de percepção; explicação e medição)
 48. Há mais água doce embaixo da terra do que em rios e lagos (USGS; água subterrânea vs superfície)
