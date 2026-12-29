@@ -1462,6 +1462,33 @@ EPS['042_chao_equador_gira'] = {
              emo('sparkles', 'PARADO?', 'DEPENDE DE QUEM OLHA'), enfase=['parado em relação ao chão', 'mais devagar'], sfx='pop', titulo='A RESPOSTA'),
     ],
 }
+EPS['043_agua_subterranea'] = {
+    'slug': '043_agua_subterranea', 'titulo_youtube': 'Quase toda a água doce da Terra não está em rios nem em lagos',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'leve',
+    'fontes': ['Água doce como ~2,5% da água da Terra; oceanos ~96,5% da água total: USGS, "How Much Water is There on Earth?" (trecho de busca de usgs.gov; página não aberta nesta sessão)',
+               'Gelo e geleiras ~68,7% da água doce; água subterrânea doce ~30,1%: USGS, tabela "Where is Earth\'s Water?" (trecho de busca de usgs.gov)',
+               'Lagos e pântanos de água doce ~0,29% da água doce; rios ~0,006%; "menos de 1,2% é água de superfície": USGS, "Freshwater (Lakes and Rivers) and the Water Cycle" (trecho de busca de usgs.gov)',
+               'Ordem de grandeza "cerca de cem vezes": 30,1% dividido por 0,3% (cálculo a partir das duas fontes acima)',
+               'Ressalva sobre extração: USGS, "Groundwater Storage and the Water Cycle" (trecho: o tempo que a água leva para entrar e sair do aquífero depende da geologia)'],
+    'beats': [
+        beat('Você deve achar que a maior reserva de água doce do planeta são os rios e os lagos. Não são. Quase toda a água doce da Terra está congelada ou escondida embaixo do chão.',
+             emo('globe_showing_americas', 'NÃO SÃO', 'RIOS E LAGOS'), enfase=['Não são', 'congelada', 'escondida embaixo do chão'], sfx='impact', titulo='RIOS SÃO A MAIOR RESERVA?', broll={'fonte': 'nasa', 'q': 'Earth from space', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA'}),
+        beat('Vamos ver onde está essa água e quanto cabe em cada lugar. Os números vêm do serviço geológico dos Estados Unidos.',
+             emo('abacus', 'ONDE ESTÁ?', 'QUANTO CABE?'), enfase=['onde está essa água'], sfx='whoosh', titulo='A CONTA'),
+        beat('Só cerca de dois e meio por cento da água do planeta é doce. A maior parte do resto está no mar, que é salgado e não dá para beber.',
+             emo('droplet', '2,5%', 'É ÁGUA DOCE'), enfase=['dois e meio por cento', 'salgado'], sfx='tick', titulo='SÓ 2,5% É DOCE'),
+        beat('Você não vê o gelo do polo, nem a água embaixo da sua casa. Dessa água doce, cerca de sessenta e nove por cento está presa em calotas polares e geleiras.',
+             emo('snowflake', '69%', 'NO GELO'), enfase=['Não vê o gelo do polo', 'sessenta e nove por cento'], sfx='tick', titulo='PRESA NO GELO', broll={'fonte': 'nasa', 'q': 'Greenland ice sheet', 'tipo': 'photo', 'pick': 2, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA'}),
+        beat('Logo depois vem a água subterrânea: cerca de trinta por cento da doce. Essa água fica em poros e fendas das rochas e do solo, sob o chão que você pisa.',
+             emo('thinking_face', '30%', 'SUBTERRÂNEA'), enfase=['trinta por cento', 'sob o chão que você pisa'], sfx='pop', titulo='EMBAIXO DO CHÃO'),
+        beat('Você vê rio e lago todo dia, mas eles guardam pouco. Lagos e pântanos somam cerca de três décimos por cento da água doce. Os rios têm ainda menos.',
+             emo('warning', '0,3%', 'LAGOS E RIOS'), enfase=['três décimos por cento', 'ainda menos'], sfx='tick', titulo='LAGOS E RIOS', broll={'fonte': 'nasa', 'q': 'river from space', 'tipo': 'photo', 'pick': 2, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA'}),
+        beat('Ou seja: a água guardada embaixo da terra é cerca de cem vezes a dos lagos e rios juntos. Atenção: isso mede o volume guardado, não o que chega à torneira. Nem toda essa água é fácil de tirar. Depende da rocha, e de quão rápido a água entra e sai do aquífero.',
+             emo('abacus', 'CEM VEZES', 'O SUBTERRÂNEO'), enfase=['cem vezes', 'não o que chega à torneira'], sfx='impact', titulo='NEM TUDO É FÁCIL'),
+        beat('Então, rio e lago não são a grande caixa-d\'água do planeta. A maior parte fica congelada nos polos e nas geleiras. Depois vem o subterrâneo, uma reserva enorme e escondida. Qual você achava que era a maior reserva? Responda nos comentários.',
+             emo('sparkles', 'QUAL?', 'SUA RESPOSTA'), enfase=['não são a grande caixa-d\'água', 'Qual você achava'], sfx='pop', titulo='A RESPOSTA'),
+    ],
+}
 
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio

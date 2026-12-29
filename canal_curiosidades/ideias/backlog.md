@@ -57,4 +57,4 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 45. Se toda a água da atmosfera caísse de uma vez, cobriria a Terra com uns 2,5 cm (USGS; estimativa de vapor, ~12.900 km³)
 46. A Terra gira mais rápido no equador: quanto? (feito: ep 042, 29/12 12h, publicado 12:00 no slot; NASA/Wikipedia: ~1.674 km/h relativo às estrelas)
 47. A Lua parece maior perto do horizonte, mas não é (ilusão de percepção; explicação e medição)
-48. Há mais água doce embaixo da terra do que em rios e lagos (USGS; água subterrânea vs superfície) (em produção: ep 043, 29/12 13h, slot 15h)
+48. Há mais água doce embaixo da terra do que em rios e lagos (USGS; água subterrânea vs superfície) (feito: ep 043, 29/12 15h, publicado 15:00 no slot; USGS: ~30,1% da água doce é subterrânea, ~0,3% está em lagos e pântanos e rios menos ainda)

@@ -1,0 +1,174 @@
+{
+  "slug": "043_agua_subterranea",
+  "titulo_youtube": "Quase toda a água doce da Terra não está em rios nem em lagos",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "leve",
+  "fontes": [
+    "Água doce como ~2,5% da água da Terra; oceanos ~96,5% da água total: USGS, \"How Much Water is There on Earth?\" (trecho de busca de usgs.gov; página não aberta nesta sessão)",
+    "Gelo e geleiras ~68,7% da água doce; água subterrânea doce ~30,1%: USGS, tabela \"Where is Earth's Water?\" (trecho de busca de usgs.gov)",
+    "Lagos e pântanos de água doce ~0,29% da água doce; rios ~0,006%; \"menos de 1,2% é água de superfície\": USGS, \"Freshwater (Lakes and Rivers) and the Water Cycle\" (trecho de busca de usgs.gov)",
+    "Ordem de grandeza \"cerca de cem vezes\": 30,1% dividido por 0,3% (cálculo a partir das duas fontes acima)",
+    "Ressalva sobre extração: USGS, \"Groundwater Storage and the Water Cycle\" (trecho: o tempo que a água leva para entrar e sair do aquífero depende da geologia)"
+  ],
+  "beats": [
+    {
+      "fala": "Você deve achar que a maior reserva de água doce do planeta são os rios e os lagos. Não são. Quase toda a água doce da Terra está congelada ou escondida embaixo do chão.",
+      "enfase": [
+        "Não são",
+        "congelada",
+        "escondida embaixo do chão"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "NÃO SÃO",
+        "fundo": "mapa_borrado",
+        "sub": "RIOS E LAGOS"
+      },
+      "titulo": "RIOS SÃO A MAIOR RESERVA?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Earth from space",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA",
+        "arquivo": "broll/043_agua_subterranea/b00.jpg"
+      }
+    },
+    {
+      "fala": "Vamos ver onde está essa água e quanto cabe em cada lugar. Os números vêm do serviço geológico dos Estados Unidos.",
+      "enfase": [
+        "onde está essa água"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "abacus",
+        "texto": "ONDE ESTÁ?",
+        "fundo": "mapa_borrado",
+        "sub": "QUANTO CABE?"
+      },
+      "titulo": "A CONTA"
+    },
+    {
+      "fala": "Só cerca de dois e meio por cento da água do planeta é doce. A maior parte do resto está no mar, que é salgado e não dá para beber.",
+      "enfase": [
+        "dois e meio por cento",
+        "salgado"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "droplet",
+        "texto": "2,5%",
+        "fundo": "mapa_borrado",
+        "sub": "É ÁGUA DOCE"
+      },
+      "titulo": "SÓ 2,5% É DOCE"
+    },
+    {
+      "fala": "Você não vê o gelo do polo, nem a água embaixo da sua casa. Dessa água doce, cerca de sessenta e nove por cento está presa em calotas polares e geleiras.",
+      "enfase": [
+        "Não vê o gelo do polo",
+        "sessenta e nove por cento"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "snowflake",
+        "texto": "69%",
+        "fundo": "mapa_borrado",
+        "sub": "NO GELO"
+      },
+      "titulo": "PRESA NO GELO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Greenland ice sheet",
+        "tipo": "photo",
+        "pick": 2,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA",
+        "arquivo": "broll/043_agua_subterranea/b03.jpg"
+      }
+    },
+    {
+      "fala": "Logo depois vem a água subterrânea: cerca de trinta por cento da doce. Essa água fica em poros e fendas das rochas e do solo, sob o chão que você pisa.",
+      "enfase": [
+        "trinta por cento",
+        "sob o chão que você pisa"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "30%",
+        "fundo": "mapa_borrado",
+        "sub": "SUBTERRÂNEA"
+      },
+      "titulo": "EMBAIXO DO CHÃO"
+    },
+    {
+      "fala": "Você vê rio e lago todo dia, mas eles guardam pouco. Lagos e pântanos somam cerca de três décimos por cento da água doce. Os rios têm ainda menos.",
+      "enfase": [
+        "três décimos por cento",
+        "ainda menos"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "warning",
+        "texto": "0,3%",
+        "fundo": "mapa_borrado",
+        "sub": "LAGOS E RIOS"
+      },
+      "titulo": "LAGOS E RIOS",
+      "broll": {
+        "fonte": "nasa",
+        "q": "river from space",
+        "tipo": "photo",
+        "pick": 2,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA",
+        "arquivo": "broll/043_agua_subterranea/b05.jpg"
+      }
+    },
+    {
+      "fala": "Ou seja: a água guardada embaixo da terra é cerca de cem vezes a dos lagos e rios juntos. Atenção: isso mede o volume guardado, não o que chega à torneira. Nem toda essa água é fácil de tirar. Depende da rocha, e de quão rápido a água entra e sai do aquífero.",
+      "enfase": [
+        "cem vezes",
+        "não o que chega à torneira"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "abacus",
+        "texto": "CEM VEZES",
+        "fundo": "mapa_borrado",
+        "sub": "O SUBTERRÂNEO"
+      },
+      "titulo": "NEM TUDO É FÁCIL"
+    },
+    {
+      "fala": "Então, rio e lago não são a grande caixa-d'água do planeta. A maior parte fica congelada nos polos e nas geleiras. Depois vem o subterrâneo, uma reserva enorme e escondida. Qual você achava que era a maior reserva? Responda nos comentários.",
+      "enfase": [
+        "não são a grande caixa-d'água",
+        "Qual você achava"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "QUAL?",
+        "fundo": "mapa_borrado",
+        "sub": "SUA RESPOSTA"
+      },
+      "titulo": "A RESPOSTA"
+    }
+  ]
+}
