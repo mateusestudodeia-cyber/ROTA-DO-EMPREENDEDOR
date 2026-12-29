@@ -33,7 +33,7 @@
 - **Emoção:** esperança · **Transição:** corte seco · **Edição:** o número do caixa entra com slam; a dívida fica no canto.
 
 **Narração**
-> Esse é o Carlos. [PAUSA CURTA] Ele quer apagar a dívida de quarenta e oito mil reais de uma vez. [PAUSA LONGA] Depois de dois meses de marmita, o caixa chegou a dois mil e seiscentos reais. [PAUSA CURTA] Não é muito. [PAUSA CURTA] Mas é o maior número que ele já teve na mão. [PAUSA LONGA] Foi aí que o telefone tocou. [PAUSA CURTA] E do outro lado, uma voz oferecendo a saída que ele tanto queria. [PAUSA LONGA] Só que nenhuma saída é de graça. [PAUSA CURTA] Essa história começa com uma pergunta simples: [PAUSA CURTA] quanto custa, de verdade, dizer não? [PAUSA LONGA]
+> Uma oferta que economiza vinte mil reais. [PAUSA CURTA] Parece o melhor negócio do ano. [PAUSA LONGA] Mas tinha um preço escondido, numa página que quase ninguém lê. [PAUSA CURTA] Esse é o Carlos. [PAUSA LONGA] Ele tem dois mil e seiscentos reais no caixa, depois de dois meses de marmita. [PAUSA CURTA] E uma dívida de quarenta e oito mil. [PAUSA LONGA] Foi aí que o telefone tocou. [PAUSA CURTA] Quanto custa, de verdade, dizer não? [PAUSA LONGA]
 
 ---
 
@@ -77,20 +77,20 @@
 - **Emoção:** tristeza · **Transição:** corte seco para a tabela · **Edição:** o 6% aparece em vermelho, com um estalo.
 
 **Narração**
-> Na cópia, a taxa estava escrita em letra pequena: seis por cento ao mês. [PAUSA LONGA] Parecia pouco. [PAUSA CURTA] Mas seis por cento ao mês, durante doze meses. Não é seis por cento no ano. [PAUSA LONGA] É muito mais. [PAUSA CURTA] A parcela mensal era de dois mil, quatrocentos e cinquenta reais. [PAUSA LONGA] Mais do que o caixa inteiro do Carlos. [PAUSA CURTA] Ele olhou para o caixa, depois para a parcela. E depois para a data da primeira cobrança. [PAUSA LONGA] Uma semana. [PAUSA CURTA] Era pouco tempo para qualquer decisão grande. [PAUSA LONGA] E a conta da consultoria, que ele não tinha pedido, estava somada a cada parcela. [PAUSA LONGA] Ele respirou fundo. [PAUSA CURTA] E começou a fazer a conta do jeito que tinha aprendido. [PAUSA LONGA] Mas quanto, exatamente, ele estava pagando pela pressa? [PAUSA CURTA] Ninguém tinha escrito isso em lugar nenhum. [PAUSA LONGA] Então ele mesmo precisava descobrir. [PAUSA CURTA] Pegou a folha em branco e começou a riscar. Linha por linha, o que cada número significava. [PAUSA LONGA] Parcela, taxa, prazo, multa. [PAUSA CURTA] Cada palavra tinha um custo escondido. [PAUSA LONGA]
+> Na cópia, a taxa estava escrita em letra pequena: seis por cento ao mês. [PAUSA LONGA] Parecia pouco. [PAUSA CURTA] Mas seis por cento ao mês, durante doze meses. Não é seis por cento no ano. [PAUSA LONGA] É muito mais. [PAUSA CURTA] A parcela mensal era de dois mil, quatrocentos e cinquenta reais. [PAUSA LONGA] Quase todo o caixa do Carlos, pago de uma vez, todo mês. [PAUSA CURTA] Ele olhou para o caixa, depois para a parcela. E depois para a data da primeira cobrança. [PAUSA LONGA] Uma semana. [PAUSA CURTA] Era pouco tempo para qualquer decisão grande. [PAUSA LONGA] E a conta da consultoria, que ele não tinha pedido, estava somada a cada parcela. [PAUSA LONGA] Ele respirou fundo. [PAUSA CURTA] E começou a fazer a conta do jeito que tinha aprendido. [PAUSA LONGA] Mas quanto, exatamente, ele estava pagando pela pressa? [PAUSA CURTA] Ninguém tinha escrito isso em lugar nenhum. [PAUSA LONGA] Então ele mesmo precisava descobrir. [PAUSA CURTA] Pegou a folha em branco e começou a riscar. Linha por linha, o que cada número significava. [PAUSA LONGA] Parcela, taxa, prazo, multa. [PAUSA CURTA] Cada palavra tinha um custo escondido. [PAUSA LONGA]
 
 ---
 
 ## CENA 6 — O CUSTO TOTAL · *Quanto ele paga no fim*
 - **Visual:** o caderno com uma linha grande: 2.450 × 12 = 29.400. Ao lado, o valor da dívida: 48.000.
-- **Texto na tela:** 2.450 × 12 = R$ 29.400 · CUSTO ALÉM DA DÍVIDA: R$ 1.400 · MAIS R$ 20.000 EM CONSULTORIA
+- **Texto na tela:** CONTRATO: R$ 29.400 + R$ 500 DE ADESÃO · À VISTA: R$ 28.000 · PAGA MAIS: R$ 1.900
 - **Valor:** dúvida (?) → perda (−)
 - **Emoção:** tristeza · **Transição:** corte com a conta crescendo · **Edição:** cada número entra com estalo; o total aparece no fim.
 
 > **Conferência dos números:** 2.450 × 12 = 29.400 de parcelas. 29.400 − 28.000 = 1.400 de custo acima do valor à vista, e a consultoria não está incluída na conta (valores ilustrativos).
 
 **Narração**
-> Dois mil, quatrocentos e cinquenta vezes doze dá vinte e nove mil e quatrocentos. [PAUSA LONGA] Comparado com os vinte e oito mil à vista. O contrato custava mil e quatrocentos a mais. [PAUSA CURTA] E ainda tinha a consultoria, que nunca foi explicada. [PAUSA CURTA] Ele fez uma segunda conta. [PAUSA CURTA] Quanto ele pagaria, no total, se nada disso existisse e ele apenas pagasse a dívida original no prazo? [PAUSA LONGA] A resposta mudou a cara do episódio. [PAUSA CURTA] O desconto de vinte mil não era desconto. [PAUSA LONGA] Era só um jeito de esconder o preço. [PAUSA CURTA] E se fosse assim com ele, quantas outras ofertas teriam feito o mesmo? [PAUSA LONGA] Carlos lembrou das promoções de marmita que tinha visto no bairro. Das parcelas sem juros que não eram sem juros. [PAUSA CURTA] A pergunta ficou na cabeça: [PAUSA CURTA] quanto custa, de verdade, cada coisa que parece barata? [PAUSA LONGA]
+> Dois mil, quatrocentos e cinquenta vezes doze dá vinte e nove mil e quatrocentos. [PAUSA LONGA] Comparado com os vinte e oito mil à vista, o contrato custava mil e quatrocentos a mais. [PAUSA CURTA] E ainda vinha a taxa de adesão de quinhentos, que ninguém tinha mencionado na reunião. [PAUSA LONGA] Total: vinte e nove mil e novecentos. [PAUSA CURTA] Para pagar uma dívida que, à vista, custava vinte e oito. [PAUSA CURTA] Ele fez uma segunda conta. [PAUSA CURTA] Quanto ele pagaria, no total, se nada disso existisse e ele apenas pagasse a dívida original no prazo? [PAUSA LONGA] A resposta mudou a cara do episódio. [PAUSA CURTA] O desconto de vinte mil não era desconto. [PAUSA LONGA] Era só um jeito de esconder o preço. [PAUSA CURTA] E se fosse assim com ele, quantas outras ofertas teriam feito o mesmo? [PAUSA LONGA] Carlos lembrou das promoções de marmita que tinha visto no bairro. Das parcelas sem juros que não eram sem juros. [PAUSA CURTA] A pergunta ficou na cabeça: [PAUSA CURTA] quanto custa, de verdade, cada coisa que parece barata? [PAUSA LONGA]
 
 ---
 
@@ -101,7 +101,7 @@
 - **Emoção:** clareza · **Transição:** corte seco · **Edição:** a pergunta aparece em letra grande, com pausa antes da fala.
 
 **Narração**
-> A dona Lúcia olhou a conta e fez uma pergunta que o Carlos não tinha feito. [PAUSA LONGA] Quanto custa esperar? [PAUSA CURTA] Ele não sabia responder. [PAUSA CURTA] Ela explicou com calma: se a dívida fica parada, ela cresce. [PAUSA CURTA] Mas se o dinheiro é usado para pagar uma parte e negociar o resto com o próprio banco. O custo pode ser menor. [PAUSA LONGA] Essa é a conta que quase ninguém faz: o custo de oportunidade. [PAUSA CURTA] O que você deixa de fazer com o dinheiro quando o gasta de um jeito caro. [PAUSA LONGA] Carlos percebeu que tinha olhado só a parcela, e nunca o custo de cada caminho. [PAUSA CURTA]
+> A dona Lúcia olhou a conta e fez uma pergunta que o Carlos não tinha feito. [PAUSA LONGA] Quanto custa esperar? [PAUSA CURTA] Ele não sabia responder. [PAUSA CURTA] Ela explicou com calma: se a dívida fica parada, ela cresce. [PAUSA CURTA] Mas se o mesmo dinheiro paga uma parte da dívida e negocia o resto com o próprio banco, o custo pode cair. [PAUSA CURTA] Sem pressa, e sem taxa escondida. [PAUSA LONGA] Essa é a conta que quase ninguém faz: o custo de oportunidade. [PAUSA CURTA] O que você deixa de fazer com o dinheiro quando o gasta de um jeito caro. [PAUSA LONGA] Carlos percebeu que tinha olhado só a parcela, e nunca o custo de cada caminho. [PAUSA CURTA]
 
 ---
 
@@ -123,7 +123,7 @@
 - **Emoção:** clareza · **Transição:** corte seco · **Edição:** as três colunas entram uma de cada vez; a terceira fica com um ponto de interrogação.
 
 **Narração**
-> Ele escreveu as três opções lado a lado. [PAUSA CURTA] Assinar a consultoria: vinte e nove mil e quatrocentos. Mais quinhentos de taxa, e a conta ainda não tinha fim. [PAUSA LONGA] Pagar no prazo: quarenta e oito mil com juros do banco. Num prazo que ele já sabia. [PAUSA CURTA] Negociar com o banco: a conta ainda não estava feita. [PAUSA LONGA] Mas, pela primeira vez, ele tinha as três no papel. [PAUSA CURTA] E isso já era uma vantagem. [PAUSA LONGA] Quem compara o custo total escolhe melhor. [PAUSA CURTA] Quem olha só a parcela, escolhe o que cabe no mês e paga o resto depois. [PAUSA LONGA] Qual dos dois você teria escolhido, antes de fazer a conta? [PAUSA LONGA]
+> Ele escreveu as três opções lado a lado. [PAUSA CURTA] Assinar a consultoria: vinte e nove mil e quatrocentos. Mais quinhentos de taxa, e a conta ainda não tinha fim. [PAUSA LONGA] Pagar no prazo: a dívida de quarenta e oito mil, mais os juros que o banco cobra enquanto a conversa não termina. [PAUSA CURTA] Negociar com o banco: a conta ainda não estava feita. [PAUSA LONGA] Mas, pela primeira vez, ele tinha as três no papel. [PAUSA CURTA] E isso já era uma vantagem. [PAUSA LONGA] Quem compara o custo total escolhe melhor. [PAUSA CURTA] Quem olha só a parcela, escolhe o que cabe no mês e paga o resto depois. [PAUSA LONGA] Qual dos dois você teria escolhido, antes de fazer a conta? [PAUSA LONGA]
 
 ---
 
