@@ -39,6 +39,16 @@
         "texto": "40 MIL KM",
         "fundo": "mapa_borrado",
         "sub": "EM VOLTA DO EQUADOR"
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "Earth from Orbit",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA · Terra da órbita",
+        "arquivo": "broll/011_volta_terra_luz/b01.jpg"
       }
     },
     {
@@ -97,6 +107,16 @@
         "texto": "1,28 S",
         "fundo": "mapa_borrado",
         "sub": "LUA ATÉ NÓS"
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "Moon full view",
+        "tipo": "photo",
+        "pick": 2,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA · Lua",
+        "arquivo": "broll/011_volta_terra_luz/b05.jpg"
       }
     },
     {
@@ -132,10 +152,9 @@
       "titulo": "A CONDIÇÃO"
     },
     {
-      "fala": "Ou seja, a Terra mede em tempo de luz: o que parece instantâneo tem um tempo. Ele só é curto demais para os nossos olhos perceberem. Mesmo assim, é um tempo medido, não um palpite.",
+      "fala": "Ou seja, a Terra mede em tempo de luz: o que parece instantâneo tem um tempo. Mesmo assim, é um tempo medido, não um palpite.",
       "enfase": [
-        "tem um tempo",
-        "curto demais"
+        "tem um tempo"
       ],
       "sfx": "pop",
       "cena": {
@@ -160,7 +179,17 @@
         "fundo": "mapa_borrado",
         "sub": "A RESPOSTA"
       },
-      "titulo": "A RESPOSTA"
+      "titulo": "A RESPOSTA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Earth night lights",
+        "tipo": "photo",
+        "pick": 3,
+        "de": 0.0,
+        "ate": 0.8,
+        "credito": "NASA · Terra",
+        "arquivo": "broll/011_volta_terra_luz/b09.jpg"
+      }
     }
   ]
 }

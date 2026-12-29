@@ -1,1 +1,68 @@
-[]
+[
+  {
+    "beat": 1,
+    "id": "b01",
+    "arquivo": "b01.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-29T10:24:07",
+    "role": "photo",
+    "title": "Earth from Orbit 2014",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000746",
+    "file_url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000746/GSFC_20171208_Archive_e000746~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "GSFC",
+      "date_created": "2017-12-08T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 5,
+    "id": "b05",
+    "arquivo": "b05.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-29T10:24:09",
+    "role": "photo",
+    "title": "View of near full Moon photographed by Apollo 13 during transearth journey",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/as13-60-8703",
+    "file_url": "https://images-assets.nasa.gov/image/as13-60-8703/as13-60-8703~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "1970-04-14T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 9,
+    "id": "b09",
+    "arquivo": "b09.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-29T10:24:10",
+    "role": "photo",
+    "title": "City Lights of South America’s Atlantic Coast",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001637",
+    "file_url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001637/GSFC_20171208_Archive_e001637~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "GSFC",
+      "date_created": "2017-12-08T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  }
+]
