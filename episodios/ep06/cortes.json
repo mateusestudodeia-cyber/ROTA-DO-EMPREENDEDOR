@@ -2,33 +2,33 @@
  {
   "parte": 1,
   "ini": 0.0,
-  "fim": 107.44,
-  "dur": 107.4,
-  "abre": "Esse é o Carlos.",
-  "fecha": "Lembrou do bilhete do pai: não assina sem ler."
+  "fim": 146.78,
+  "dur": 146.8,
+  "abre": "Ele ia economizar vinte mil reais.",
+  "fecha": "Carlos disse que esperava."
  },
  {
   "parte": 2,
-  "ini": 107.44,
-  "fim": 212.79,
-  "dur": 105.3,
-  "abre": "Carlos parou.",
-  "fecha": "A pergunta ficou na cabeça:"
+  "ini": 146.78,
+  "fim": 291.32,
+  "dur": 144.5,
+  "abre": "Foi a primeira vez, em semanas, que alguém precisava esperar por ele.",
+  "fecha": "Ele não sabia responder."
  },
  {
   "parte": 3,
-  "ini": 212.79,
-  "fim": 317.67,
-  "dur": 104.9,
-  "abre": "quanto custa, de verdade, cada coisa que parece barata?",
-  "fecha": "Quem olha só a parcela, escolhe o que cabe no mês e paga o resto depoi"
+  "ini": 291.32,
+  "fim": 437.35,
+  "dur": 146.0,
+  "abre": "Ela explicou com calma: se a dívida fica parada, ela cresce.",
+  "fecha": "Carlos ligou de volta."
  },
  {
   "parte": 4,
-  "ini": 317.67,
-  "fim": 424.3,
-  "dur": 106.6,
-  "abre": "Qual dos dois você teria escolhido, antes de fazer a conta?",
-  "fecha": "Até lá, a conta ainda está em aberto."
+  "ini": 437.35,
+  "fim": 584.0,
+  "dur": 146.7,
+  "abre": "Disse que não assinaria.",
+  "fecha": "Até na sexta."
  }
 ]
