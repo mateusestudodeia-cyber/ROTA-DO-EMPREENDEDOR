@@ -1,0 +1,169 @@
+{
+  "slug": "042_chao_equador_gira",
+  "titulo_youtube": "O chão do equador gira a mais de 1.600 km/h. Por que você não sente?",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "calma",
+  "fontes": [
+    "Raio equatorial 6.378,137 km e período de rotação sideral 23,9345 h: NASA, Earth Fact Sheet (trechos de busca que citam nasa.gov; página original não aberta nesta sessão)",
+    "Velocidade do ponto do equador: cerca de 1.674 km/h (Wikipedia, verbete Earth's rotation, trecho de busca; página não aberta nesta sessão). Conta: 40.075 km / 23,9345 h = 1.674 km/h, relativo às estrelas",
+    "Com o dia solar de 24 h, o número cai para cerca de 1.670 km/h (cálculo a partir da mesma circunferência; citado também em trechos de busca de atlas e de sites de divulgação)",
+    "Velocidade constante não se sente: princípio físico geral (sem fonte específica no roteiro)"
+  ],
+  "beats": [
+    {
+      "fala": "Você está parado agora? Não está. No equador, o chão embaixo dos seus pés gira a mais de mil e seiscentos quilômetros por hora.",
+      "enfase": [
+        "Não está",
+        "mais de mil e seiscentos quilômetros por hora"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "1.674 KM/H",
+        "fundo": "mapa_borrado",
+        "sub": "NO EQUADOR"
+      },
+      "titulo": "VOCÊ ESTÁ PARADO?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Earth from space",
+        "tipo": "photo",
+        "pick": 3,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA",
+        "arquivo": "broll/042_chao_equador_gira/b00.jpg"
+      }
+    },
+    {
+      "fala": "O equador é a parte mais larga da Terra, porque o planeta é um pouco achatado nos polos. Em volta dele, o chão faz uma volta inteira em um pouco menos de um dia.",
+      "enfase": [
+        "mais larga",
+        "um pouco menos de um dia"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "MAIS LARGO",
+        "fundo": "mapa_borrado",
+        "sub": "O EQUADOR"
+      },
+      "titulo": "A PARTE MAIS LARGA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Earth equator satellite view clouds",
+        "tipo": "photo",
+        "pick": 1,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA",
+        "arquivo": "broll/042_chao_equador_gira/b01.jpg"
+      }
+    },
+    {
+      "fala": "Essa volta leva vinte e três horas e cinquenta e seis minutos, medidas pelas estrelas. O equador mede cerca de quarenta mil quilômetros.",
+      "enfase": [
+        "vinte e três horas e cinquenta e seis minutos",
+        "quarenta mil quilômetros"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "abacus",
+        "texto": "40 MIL KM",
+        "fundo": "mapa_borrado",
+        "sub": "DA VOLTA"
+      }
+    },
+    {
+      "fala": "Divida a distância pelo tempo: quarenta mil quilômetros por vinte e três horas e cinquenta e seis minutos. O resultado é mil seiscentos e setenta e quatro quilômetros por hora.",
+      "enfase": [
+        "mil seiscentos e setenta e quatro"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "abacus",
+        "texto": "1.674 KM/H",
+        "fundo": "mapa_borrado",
+        "sub": "A CONTA"
+      },
+      "titulo": "A CONTA"
+    },
+    {
+      "fala": "Você não sente isso, porque a velocidade é sempre a mesma. A gente só percebe quando o carro acelera, freia ou faz uma curva.",
+      "enfase": [
+        "sempre a mesma"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "NÃO SENTE",
+        "fundo": "mapa_borrado",
+        "sub": "VELOCIDADE FIXA"
+      }
+    },
+    {
+      "fala": "Isso é só o giro. A Terra também anda em volta do Sol, bem mais rápido. É outro movimento, e não muda o que você sente aqui embaixo.",
+      "enfase": [
+        "bem mais rápido",
+        "outro movimento"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sunset",
+        "texto": "OUTRO MOVIMENTO",
+        "fundo": "mapa_borrado",
+        "sub": "A ÓRBITA"
+      },
+      "titulo": "OUTRO MOVIMENTO"
+    },
+    {
+      "fala": "O número muda com o lugar. Com o dia de vinte e quatro horas, dá perto de mil seiscentos e setenta. E, quanto mais perto do polo, mais devagar o chão gira. Por isso, um lugar perto do polo se move bem menos do que um lugar na linha do equador. No polo, o chão quase não se move.",
+      "enfase": [
+        "mais devagar",
+        "quase não se move"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "warning",
+        "texto": "DEPENDE",
+        "fundo": "mapa_borrado",
+        "sub": "DO LUGAR"
+      },
+      "titulo": "DEPENDE DO LUGAR",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Earth north pole from space",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA",
+        "arquivo": "broll/042_chao_equador_gira/b06.jpg"
+      }
+    },
+    {
+      "fala": "Então, no equador, o chão gira a mil seiscentos e setenta e quatro quilômetros por hora. Você está parado em relação ao chão, mas não em relação às estrelas. Em que lugar do mapa você acha que o chão gira mais devagar? Escreva nos comentários.",
+      "enfase": [
+        "parado em relação ao chão",
+        "mais devagar"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "PARADO?",
+        "fundo": "mapa_borrado",
+        "sub": "DEPENDE DE QUEM OLHA"
+      },
+      "titulo": "A RESPOSTA"
+    }
+  ]
+}

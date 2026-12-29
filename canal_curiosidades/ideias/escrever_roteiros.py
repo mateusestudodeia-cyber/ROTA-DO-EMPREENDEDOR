@@ -1436,6 +1436,33 @@ EPS['041_perto_sol_verao'] = {
     ],
 }
 
+EPS['042_chao_equador_gira'] = {
+    'slug': '042_chao_equador_gira', 'titulo_youtube': 'O chão do equador gira a mais de 1.600 km/h. Por que você não sente?',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'calma',
+    'fontes': ['Raio equatorial 6.378,137 km e período de rotação sideral 23,9345 h: NASA, Earth Fact Sheet (trechos de busca que citam nasa.gov; página original não aberta nesta sessão)',
+               'Velocidade do ponto do equador: cerca de 1.674 km/h (Wikipedia, verbete Earth\'s rotation, trecho de busca; página não aberta nesta sessão). Conta: 40.075 km / 23,9345 h = 1.674 km/h, relativo às estrelas',
+               'Com o dia solar de 24 h, o número cai para cerca de 1.670 km/h (cálculo a partir da mesma circunferência; citado também em trechos de busca de atlas e de sites de divulgação)',
+               'Velocidade constante não se sente: princípio físico geral (sem fonte específica no roteiro)'],
+    'beats': [
+        beat('Você está parado agora? Não está. No equador, o chão embaixo dos seus pés gira a mais de mil e seiscentos quilômetros por hora.',
+             emo('globe_showing_americas', '1.674 KM/H', 'NO EQUADOR'), enfase=['Não está', 'mais de mil e seiscentos quilômetros por hora'], sfx='impact', titulo='VOCÊ ESTÁ PARADO?', broll={'fonte': 'nasa', 'q': 'Earth from space', 'tipo': 'photo', 'pick': 3, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA'}),
+        beat('O equador é a parte mais larga da Terra, porque o planeta é um pouco achatado nos polos. Em volta dele, o chão faz uma volta inteira em um pouco menos de um dia.',
+             emo('straight_ruler', 'MAIS LARGO', 'O EQUADOR'), enfase=['mais larga', 'um pouco menos de um dia'], sfx='tick', titulo='A PARTE MAIS LARGA', broll={'fonte': 'nasa', 'q': 'Earth equator satellite view clouds', 'tipo': 'photo', 'pick': 1, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA'}),
+        beat('Essa volta leva vinte e três horas e cinquenta e seis minutos, medidas pelas estrelas. O equador mede cerca de quarenta mil quilômetros.',
+             emo('abacus', '40 MIL KM', 'DA VOLTA'), enfase=['vinte e três horas e cinquenta e seis minutos', 'quarenta mil quilômetros'], sfx='tick'),
+        beat('Divida a distância pelo tempo: quarenta mil quilômetros por vinte e três horas e cinquenta e seis minutos. O resultado é mil seiscentos e setenta e quatro quilômetros por hora.',
+             emo('abacus', '1.674 KM/H', 'A CONTA'), enfase=['mil seiscentos e setenta e quatro'], sfx='impact', titulo='A CONTA'),
+        beat('Você não sente isso, porque a velocidade é sempre a mesma. A gente só percebe quando o carro acelera, freia ou faz uma curva.',
+             emo('thinking_face', 'NÃO SENTE', 'VELOCIDADE FIXA'), enfase=['sempre a mesma'], sfx='pop'),
+        beat('Isso é só o giro. A Terra também anda em volta do Sol, bem mais rápido. É outro movimento, e não muda o que você sente aqui embaixo.',
+             emo('sunset', 'OUTRO MOVIMENTO', 'A ÓRBITA'), enfase=['bem mais rápido', 'outro movimento'], sfx='whoosh', titulo='OUTRO MOVIMENTO'),
+        beat('O número muda com o lugar. Com o dia de vinte e quatro horas, dá perto de mil seiscentos e setenta. E, quanto mais perto do polo, mais devagar o chão gira. Por isso, um lugar perto do polo se move bem menos do que um lugar na linha do equador. No polo, o chão quase não se move.',
+             emo('warning', 'DEPENDE', 'DO LUGAR'), enfase=['mais devagar', 'quase não se move'], sfx='tick', titulo='DEPENDE DO LUGAR', broll={'fonte': 'nasa', 'q': 'Earth north pole from space', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA'}),
+        beat('Então, no equador, o chão gira a mil seiscentos e setenta e quatro quilômetros por hora. Você está parado em relação ao chão, mas não em relação às estrelas. Em que lugar do mapa você acha que o chão gira mais devagar? Escreva nos comentários.',
+             emo('sparkles', 'PARADO?', 'DEPENDE DE QUEM OLHA'), enfase=['parado em relação ao chão', 'mais devagar'], sfx='pop', titulo='A RESPOSTA'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
