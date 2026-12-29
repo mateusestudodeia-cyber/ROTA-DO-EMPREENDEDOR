@@ -1,0 +1,163 @@
+{
+  "slug": "044_sol_branco",
+  "titulo_youtube": "Visto do espaço, o Sol é branco",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "leve_lenta",
+  "fontes": [
+    "Sol visto de fora da atmosfera é branco; astronautas descrevem o disco branco da órbita e da Lua: reportagens de divulgação científica citando astronautas e a NASA (spacedaily, ScienceABC, NDTV). Página original da NASA não aberta nesta sessão; atribuição feita como relato.",
+    "Temperatura efetiva da fotosfera em torno de 5.772 a 5.778 K: NASA, Sun Fact Sheet, citada em spacedaily e World of Physics (trecho de busca; página da NASA não aberta)",
+    "Pico de emissão em cerca de 502 nm e curva quase plana no visível: lei de Wien aplicada a 5.772 K (World of Physics; Unseel). Cálculo, não medição direta",
+    "Espalhamento de Rayleigh deixa o céu azul e o Sol amarelado ou avermelhado ao amanhecer e ao entardecer: NASA Space Place, citada em ScienceTimes e BGR (trecho de busca)",
+    "Ressalva sobre fotos: a cor depende de câmera, filtro e exposição (observação de prática fotográfica, sem fonte externa)"
+  ],
+  "beats": [
+    {
+      "fala": "Desenhe o Sol. Quase todo mundo pinta um círculo amarelo. Mas, visto de fora da atmosfera, o Sol é branco. O amarelo que você enxerga vem do ar em volta de você.",
+      "enfase": [
+        "é branco",
+        "vem do ar"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sun",
+        "texto": "AMARELO?",
+        "fundo": "mapa_borrado",
+        "sub": "OU BRANCO?"
+      },
+      "titulo": "O SOL É BRANCO?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Sun corona white light",
+        "tipo": "photo",
+        "pick": 2,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, coronógrafo de luz branca",
+        "arquivo": "broll/044_sol_branco/b00.jpg"
+      }
+    },
+    {
+      "fala": "Vamos por partes. Primeiro: qual é a cor da luz do Sol antes de ela atravessar qualquer ar?",
+      "enfase": [
+        "antes de ela atravessar qualquer ar"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "PRIMEIRO",
+        "fundo": "mapa_borrado",
+        "sub": "A COR DA LUZ"
+      },
+      "titulo": "A PERGUNTA"
+    },
+    {
+      "fala": "A cor depende da temperatura. A superfície do Sol tem cerca de cinco mil e oitocentos kelvin. Um corpo tão quente emite todas as cores do visível ao mesmo tempo. Juntas, elas dão branco.",
+      "enfase": [
+        "cinco mil e oitocentos kelvin",
+        "todas as cores"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "TODAS AS CORES",
+        "fundo": "mapa_borrado",
+        "sub": "JUNTAS"
+      },
+      "titulo": "TODAS JUNTAS"
+    },
+    {
+      "fala": "Um detalhe confunde. O pico da curva de emissão fica no verde-azulado, perto de quinhentos nanômetros. Mas a curva é quase plana no visível. Por isso a soma dá branco, e não verde.",
+      "enfase": [
+        "não é verde",
+        "quase plana"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "rainbow",
+        "texto": "NÃO É VERDE",
+        "fundo": "mapa_borrado",
+        "sub": "É BRANCO"
+      },
+      "titulo": "PICO É VERDE?"
+    },
+    {
+      "fala": "Agora, o ar. A atmosfera espalha a luz azul e a violeta com mais força do que a vermelha e a amarela. É esse espalhamento que deixa o céu azul.",
+      "enfase": [
+        "espalha a luz azul",
+        "deixa o céu azul"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "eyes",
+        "texto": "AZUL",
+        "fundo": "mapa_borrado",
+        "sub": "ESPALHADO"
+      },
+      "titulo": "O AR ESPALHA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Earth atmosphere blue limb from space",
+        "tipo": "photo",
+        "pick": 7,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA",
+        "arquivo": "broll/044_sol_branco/b04.jpg"
+      }
+    },
+    {
+      "fala": "Com menos azul chegando direto aos seus olhos, o Sol parece amarelado. Ao amanhecer e ao entardecer, a luz atravessa mais ar. Aí quase todo o azul some, e o Sol fica laranja ou vermelho.",
+      "enfase": [
+        "parece amarelado",
+        "laranja ou vermelho"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sunset",
+        "texto": "AMARELO",
+        "fundo": "mapa_borrado",
+        "sub": "DO AR"
+      },
+      "titulo": "POR QUE AMARELO"
+    },
+    {
+      "fala": "Fora do ar, a cor é outra. Astronautas que olharam o Sol da órbita e da Lua descrevem um disco branco e intenso. Ressalva: a cor de uma foto depende da câmera e dos filtros.",
+      "enfase": [
+        "descrevem um disco branco",
+        "a cor de uma foto"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "eyes",
+        "texto": "FORA DO AR",
+        "fundo": "mapa_borrado",
+        "sub": "É BRANCO"
+      },
+      "titulo": "DA ÓRBITA"
+    },
+    {
+      "fala": "Então o amarelo não está no Sol. Ele está no caminho até você. Qual cor você pintou quando desenhou o Sol? Escreva nos comentários.",
+      "enfase": [
+        "não está no Sol",
+        "Escreva nos comentários"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sun",
+        "texto": "O SOL É",
+        "fundo": "mapa_borrado",
+        "sub": "BRANCO"
+      },
+      "titulo": "A RESPOSTA"
+    }
+  ]
+}
