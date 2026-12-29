@@ -11,6 +11,16 @@ Formato mantido por ordem do dono: vídeos de 80 a 89 s. Dados de 21/12: ~50% sa
 - A cada ~15 s uma virada visual ou uma micropergunta nova (os dados mostram queda contínua até 40 s).
 - Se não houver métricas ainda, siga sem travar. Nunca atrase o post por isso.
 
+## 0a. REGRA DE OURO: CADA VÍDEO TEM QUE SER MELHOR QUE O ANTERIOR (ordem do dono: viralizar)
+Em todo episódio, antes de escrever:
+1. Abra no diario.md as 3 últimas linhas e as métricas do Facebook dos últimos posts (get_post_metrics). Identifique o MELHOR e o PIOR deles e o motivo provável (tema, título, gancho, retenção aos 2, 5 e 10 s).
+2. Escolha UMA melhoria concreta para este episódio e registre no diário como "MELHORIA: ..." (ex.: abertura mais curta, título sem ressalva, imagem de acervo mais forte no gancho, virada visual a cada 15 s, fecho com pergunta).
+3. Escreva 3 aberturas e 3 títulos; fique com os mais fortes e descarte o resto. Pergunte-se: "um desconhecido para de rolar a tela por isso?" Se não, reescreva.
+4. Roteiro: um fato forte por bloco, nenhum bloco de enchimento, payoff claro, fecho com pergunta que gere comentário.
+5. Visual: cada beat com imagem real que prova a fala; a imagem do primeiro segundo é a mais forte do vídeo.
+6. Depois de publicado (no disparo seguinte): compare as métricas com o episódio anterior e anote "RESULTADO: melhorou/piorou em X" para a rotina seguinte repetir o que deu certo e abandonar o que não deu.
+Nada disso atrasa o post: se faltar tempo, publique a versão que passou no QA.
+
 ## 0b. O QUE JÁ FUNCIONOU (dados reais do Facebook, 12 a 29/12; use como molde)
 Melhores posts (5,5 mil a 6 mil visualizações, 33 a 98 curtidas, até 13 seguidores novos): 016 maior deserto não é o Saara (continente de gelo); 017 a Lua se afasta da Terra e um laser mede; 018 Mercúrio, o planeta mais perto do Sol, guarda gelo; 019 o Everest não é o ponto mais longe do centro da Terra; 015 dia de Vênus maior que o ano.
 Padrão: um recorde ou "o óbvio está errado" sobre planeta, Terra ou espaço, com a surpresa JÁ na primeira frase do título, sem hedge. Retenção do melhor: 52% aos 5 s, 32% aos 10 s, 15% aos 30 s.
