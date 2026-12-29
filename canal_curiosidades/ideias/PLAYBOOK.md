@@ -11,6 +11,17 @@ Formato mantido por ordem do dono: vídeos de 80 a 89 s. Dados de 21/12: ~50% sa
 - A cada ~15 s uma virada visual ou uma micropergunta nova (os dados mostram queda contínua até 40 s).
 - Se não houver métricas ainda, siga sem travar. Nunca atrase o post por isso.
 
+## 0b. O QUE JÁ FUNCIONOU (dados reais do Facebook, 12 a 29/12; use como molde)
+Melhores posts (5,5 mil a 6 mil visualizações, 33 a 98 curtidas, até 13 seguidores novos): 016 maior deserto não é o Saara (continente de gelo); 017 a Lua se afasta da Terra e um laser mede; 018 Mercúrio, o planeta mais perto do Sol, guarda gelo; 019 o Everest não é o ponto mais longe do centro da Terra; 015 dia de Vênus maior que o ano.
+Padrão: um recorde ou "o óbvio está errado" sobre planeta, Terra ou espaço, com a surpresa JÁ na primeira frase do título, sem hedge. Retenção do melhor: 52% aos 5 s, 32% aos 10 s, 15% aos 30 s.
+Posts fracos (450 a 1000 visualizações): títulos com ressalva ("depende de um detalhe", "estimativa de um estudo de 2015", "cerca de"), temas abstratos ou sem imagem forte (nuvem, nêutrons, Brasil e África). Dica: a ressalva vai na FALA e na legenda do corpo, o TÍTULO é a afirmação limpa e concreta.
+Regras novas:
+- Prefira temas de espaço, planetas, recordes da Terra, "o maior/mais longe/mais frio", e o senso comum errado. Evite temas sem imagem de acervo forte.
+- Título curto (até 70 caracteres), uma afirmação surpreendente, sem "depende", sem "estimativa", sem "cerca de". Ex.: "A Lua está se afastando da Terra, e um laser mede isso."
+- Legenda do Facebook: título + uma pergunta direta que convide ao comentário (comentários estão em quase zero), depois as hashtags.
+- No Facebook o gancho dos 2 primeiros segundos segurou 83%; mantenha primeiro quadro forte e frase de abertura curta.
+- TikTok segue com ~170 visualizações por vídeo, retenção pior. Não mude o formato por causa dele; priorize o que funciona no Facebook.
+
 ## 1. Antes de escrever (3 linhas + ledger)
 - PROMESSA (o que o espectador entende no fim), PERGUNTA MOTRIZ (lacuna concreta), PAGAMENTO (a resposta). Pergunta específica, nunca "o que está acontecendo?".
 - Escolha por: interesse, evidência, explicabilidade, visualidade.
