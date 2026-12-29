@@ -11,6 +11,25 @@ Formato mantido por ordem do dono: vídeos de 80 a 89 s. Dados de 21/12: ~50% sa
 - A cada ~15 s uma virada visual ou uma micropergunta nova (os dados mostram queda contínua até 40 s).
 - Se não houver métricas ainda, siga sem travar. Nunca atrase o post por isso.
 
+## 0c. PESQUISA DE VIRALIZAÇÃO (29/12; fontes: página de transparência da Meta e blogs de marketing, números dos blogs são indicativos, não provados)
+- Oficial (Meta, Reels do Facebook): o ranking prevê a chance de o espectador assistir até o fim, de pular e de esconder. Conclusão: completar e não pular valem mais que curtir.
+- Padrão mais citado nos ganchos de vídeos educativos: AUTORIDADE ou fato concreto + LACUNA DE CURIOSIDADE (a resposta retida) + PROMESSA cumprida no fim. A promessa tem que ser paga; gancho que não se cumpre derruba retenção.
+- A decisão de ficar ou sair é tomada em 1 a 2 segundos. Primeira frase = a surpresa; primeira imagem = a mais forte.
+- No TikTok, cada vídeo novo é testado numa audiência pequena; só amplia se o pessoal assiste até o fim e revê. Nossos 80 a 89 s completam pouco (1 a 2%). Se o dono permitir, testar versões mais curtas é a alavanca mais forte; enquanto isso, comprimir o meio: cortar enchimento e entregar a resposta parcial cedo.
+- Teste prático de cada roteiro: "alguém mandaria isto para um amigo?" Se não, reescreva o ponto central.
+- LIMITE INEGOCIÁVEL: não publicar afirmação falsa ou enganosa para viralizar. Viralize pela verdade mais surpreendente e pela melhor embalagem. Falsidade gera derrubada de alcance e remoção da conta e destrói a confiança do canal.
+- Não repetir tema já publicado (confira episodios/ e diario.md), exceto refilme explícito.
+
+## 0a. REGRA DE OURO: CADA VÍDEO TEM QUE SER MELHOR QUE O ANTERIOR (ordem do dono: viralizar)
+Em todo episódio, antes de escrever:
+1. Abra no diario.md as 3 últimas linhas e as métricas do Facebook dos últimos posts (get_post_metrics). Identifique o MELHOR e o PIOR deles e o motivo provável (tema, título, gancho, retenção aos 2, 5 e 10 s).
+2. Escolha UMA melhoria concreta para este episódio e registre no diário como "MELHORIA: ..." (ex.: abertura mais curta, título sem ressalva, imagem de acervo mais forte no gancho, virada visual a cada 15 s, fecho com pergunta).
+3. Escreva 3 aberturas e 3 títulos; fique com os mais fortes e descarte o resto. Pergunte-se: "um desconhecido para de rolar a tela por isso?" Se não, reescreva.
+4. Roteiro: um fato forte por bloco, nenhum bloco de enchimento, payoff claro, fecho com pergunta que gere comentário.
+5. Visual: cada beat com imagem real que prova a fala; a imagem do primeiro segundo é a mais forte do vídeo.
+6. Depois de publicado (no disparo seguinte): compare as métricas com o episódio anterior e anote "RESULTADO: melhorou/piorou em X" para a rotina seguinte repetir o que deu certo e abandonar o que não deu.
+Nada disso atrasa o post: se faltar tempo, publique a versão que passou no QA.
+
 ## 0b. O QUE JÁ FUNCIONOU (dados reais do Facebook, 12 a 29/12; use como molde)
 Melhores posts (5,5 mil a 6 mil visualizações, 33 a 98 curtidas, até 13 seguidores novos): 016 maior deserto não é o Saara (continente de gelo); 017 a Lua se afasta da Terra e um laser mede; 018 Mercúrio, o planeta mais perto do Sol, guarda gelo; 019 o Everest não é o ponto mais longe do centro da Terra; 015 dia de Vênus maior que o ano.
 Padrão: um recorde ou "o óbvio está errado" sobre planeta, Terra ou espaço, com a surpresa JÁ na primeira frase do título, sem hedge. Retenção do melhor: 52% aos 5 s, 32% aos 10 s, 15% aos 30 s.
