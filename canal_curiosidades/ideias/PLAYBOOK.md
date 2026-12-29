@@ -11,6 +11,15 @@ Formato mantido por ordem do dono: vídeos de 80 a 89 s. Dados de 21/12: ~50% sa
 - A cada ~15 s uma virada visual ou uma micropergunta nova (os dados mostram queda contínua até 40 s).
 - Se não houver métricas ainda, siga sem travar. Nunca atrase o post por isso.
 
+## 0c. PESQUISA DE VIRALIZAÇÃO (29/12; fontes: página de transparência da Meta e blogs de marketing, números dos blogs são indicativos, não provados)
+- Oficial (Meta, Reels do Facebook): o ranking prevê a chance de o espectador assistir até o fim, de pular e de esconder. Conclusão: completar e não pular valem mais que curtir.
+- Padrão mais citado nos ganchos de vídeos educativos: AUTORIDADE ou fato concreto + LACUNA DE CURIOSIDADE (a resposta retida) + PROMESSA cumprida no fim. A promessa tem que ser paga; gancho que não se cumpre derruba retenção.
+- A decisão de ficar ou sair é tomada em 1 a 2 segundos. Primeira frase = a surpresa; primeira imagem = a mais forte.
+- No TikTok, cada vídeo novo é testado numa audiência pequena; só amplia se o pessoal assiste até o fim e revê. Nossos 80 a 89 s completam pouco (1 a 2%). Se o dono permitir, testar versões mais curtas é a alavanca mais forte; enquanto isso, comprimir o meio: cortar enchimento e entregar a resposta parcial cedo.
+- Teste prático de cada roteiro: "alguém mandaria isto para um amigo?" Se não, reescreva o ponto central.
+- LIMITE INEGOCIÁVEL: não publicar afirmação falsa ou enganosa para viralizar. Viralize pela verdade mais surpreendente e pela melhor embalagem. Falsidade gera derrubada de alcance e remoção da conta e destrói a confiança do canal.
+- Não repetir tema já publicado (confira episodios/ e diario.md), exceto refilme explícito.
+
 ## 0a. REGRA DE OURO: CADA VÍDEO TEM QUE SER MELHOR QUE O ANTERIOR (ordem do dono: viralizar)
 Em todo episódio, antes de escrever:
 1. Abra no diario.md as 3 últimas linhas e as métricas do Facebook dos últimos posts (get_post_metrics). Identifique o MELHOR e o PIOR deles e o motivo provável (tema, título, gancho, retenção aos 2, 5 e 10 s).
