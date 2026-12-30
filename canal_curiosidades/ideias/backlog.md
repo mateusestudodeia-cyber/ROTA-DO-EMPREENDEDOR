@@ -54,7 +54,7 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 
 43. A Terra está mais perto do Sol em janeiro: por que o verão do Brasil não vem da distância? (feito: ep 041, 28/12 18h, slot 18h; NASA: periélio ~147 milhões de km; inclinação de 23,5°; NASA: Hemisfério Sul no verão em dezembro)
 44. O Sol é branco, não amarelo (feito: ep 044, 29/12 18h, publicado 18:03 no Facebook e 18:05 no TikTok; NASA via reportagens, página original não aberta)
-45. Se toda a água da atmosfera caísse de uma vez, cobriria a Terra com uns 2,5 cm (em produção, 30/12, slot 12h; ep 048; USGS: ~12.900 km³ no ar, estimativa; 2,5 cm; 0,001% da água total)
+45. Se toda a água da atmosfera caísse de uma vez, cobriria a Terra com uns 2,5 cm (feito: ep 048, 30/12 12h, publicado 12:00 no slot; USGS: ~12.900 km³ no ar, estimativa; 2,5 cm; 0,001% da água total)
 46. A Terra gira mais rápido no equador: quanto? (feito: ep 042, 29/12 12h, publicado 12:00 no slot; NASA/Wikipedia: ~1.674 km/h relativo às estrelas)
 47. A Lua parece maior perto do horizonte, mas não é (em produção, 30/12, slot 9h; ep 047; Kaufman e Rock 1962, NASA: ~meio grau de diâmetro, explicação debatida)
 48. Há mais água doce embaixo da terra do que em rios e lagos (USGS; água subterrânea vs superfície) (feito: ep 043, 29/12 15h, publicado 15:00 no slot; USGS: ~30,1% da água doce é subterrânea, ~0,3% está em lagos e pântanos e rios menos ainda)
