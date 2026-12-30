@@ -1,0 +1,178 @@
+{
+  "slug": "049_muralha_espaco",
+  "titulo_youtube": "A Muralha da China não dá para ver do espaço a olho nu",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "misterio",
+  "fontes": [
+    "Enciclopédia Britânica: a muralha tinha cerca de 6,5 m de largura na base e 5,8 m no topo (página aberta por trecho de busca, Britannica, How wide is the Great Wall)",
+    "Altitude de cerca de 400 km da Estação Espacial Internacional: referência comum em fontes de divulgação (trechos de busca; cálculo do ângulo feito pelo próprio canal: 6,5 m / 400.000 m = ~3,3 segundos de arco; visão de 20/20 ~1 minuto de arco; ~18 vezes)",
+    "Yang Liwei, 2003: relato de não ter visto a muralha, citado por várias fontes secundárias (trechos de busca; declaração original não aberta, atribuído)",
+    "NASA: afirmação de que a muralha não é visível a olho nu em órbita baixa, citada por fontes secundárias (página da NASA NÃO aberta; atribuído)",
+    "Fotos com lentes longas (Leroy Chiao, 2004; Alexander Gerst, 2018): relatos em fontes secundárias (trechos de busca; atribuído)",
+    "Mito antigo: texto inglês de 1754 citado em checagens (trecho de busca; não aberto na fonte original; atribuído)"
+  ],
+  "beats": [
+    {
+      "fala": "Dá para ver a Muralha da China do espaço? Muita gente acha que sim. A resposta curta é: não, a olho nu. E a conta explica por quê.",
+      "enfase": [
+        "Muita gente acha que sim",
+        "não, a olho nu"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "A OLHO NU",
+        "fundo": "mapa_borrado",
+        "sub": "NÃO DÁ"
+      },
+      "titulo": "DÁ PARA VER?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "city lights at night from space station",
+        "tipo": "photo",
+        "pick": 5,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, observação da Terra pela estação",
+        "arquivo": "broll/049_muralha_espaco/b00.jpg"
+      }
+    },
+    {
+      "fala": "A ideia é mais velha que os foguetes. Segundo checagens sobre o tema, um texto inglês de mil setecentos e cinquenta e quatro já dizia que a muralha podia ser vista da Lua.",
+      "enfase": [
+        "mais velha que os foguetes",
+        "da Lua"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "1754",
+        "fundo": "mapa_borrado",
+        "sub": "A IDEIA ANTIGA"
+      },
+      "titulo": "A IDEIA ANTIGA"
+    },
+    {
+      "fala": "Então vamos fazer a conta. A muralha tem, em média, seis metros e meio de largura na base. Essa medida é da Enciclopédia Britânica.",
+      "enfase": [
+        "seis metros e meio",
+        "Britânica"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "6,5 M",
+        "fundo": "mapa_borrado",
+        "sub": "DE LARGURA"
+      }
+    },
+    {
+      "fala": "A Estação Espacial Internacional voa a cerca de quatrocentos quilômetros de altura. Quatrocentos mil metros.",
+      "enfase": [
+        "quatrocentos quilômetros"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "400 KM",
+        "fundo": "mapa_borrado",
+        "sub": "DE ALTURA"
+      },
+      "titulo": "400 QUILÔMETROS"
+    },
+    {
+      "fala": "Dividindo seis metros e meio por quatrocentos mil metros, a muralha ocupa, para quem olha de lá, um ângulo de uns três segundos. O olho com visão boa separa detalhes de cerca de um minuto. Ou seja: ela é quase dezoito vezes mais fina que o menor detalhe que o olho consegue ver.",
+      "enfase": [
+        "três segundos",
+        "dezoito vezes"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "abacus",
+        "texto": "18 VEZES",
+        "fundo": "mapa_borrado",
+        "sub": "MAIS FINA"
+      },
+      "titulo": "A CONTA"
+    },
+    {
+      "fala": "E o que dizem os astronautas? Segundo relatos divulgados na época, o primeiro astronauta chinês, Yang Liwei, disse em dois mil e três que não a viu da cápsula.",
+      "enfase": [
+        "não a viu",
+        "relatos"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "YANG LIWEI",
+        "fundo": "mapa_borrado",
+        "sub": "2003"
+      },
+      "titulo": "O PRIMEIRO CHINÊS"
+    },
+    {
+      "fala": "Já houve fotos da muralha tiradas da estação, mas com lentes longas, e só em condições boas. Isso não é ver a olho nu.",
+      "enfase": [
+        "lentes longas",
+        "não é ver a olho nu"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "LENTE",
+        "fundo": "mapa_borrado",
+        "sub": "NÃO É OLHO NU"
+      }
+    },
+    {
+      "fala": "O que se vê de lá, à noite, são cidades iluminadas. Elas são muito maiores que a muralha, e por isso aparecem.",
+      "enfase": [
+        "muito maiores",
+        "aparecem"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "cloud",
+        "texto": "CIDADES",
+        "fundo": "mapa_borrado",
+        "sub": "À NOITE"
+      },
+      "titulo": "O QUE APARECE",
+      "broll": {
+        "fonte": "nasa",
+        "q": "city lights at night from space station",
+        "tipo": "photo",
+        "pick": 15,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, luzes noturnas do Mediterrâneo",
+        "arquivo": "broll/049_muralha_espaco/b07.jpg"
+      }
+    },
+    {
+      "fala": "Então, a resposta é: a Muralha da China não dá para ver do espaço a olho nu, porque ela é fina demais para o olho. Você achava que dava? Responda nos comentários: sim ou não?",
+      "enfase": [
+        "fina demais",
+        "sim ou não"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "SIM OU NÃO?",
+        "fundo": "mapa_borrado",
+        "sub": "NOS COMENTÁRIOS"
+      },
+      "titulo": "SIM OU NÃO?"
+    }
+  ]
+}

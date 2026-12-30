@@ -58,3 +58,4 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 46. A Terra gira mais rápido no equador: quanto? (feito: ep 042, 29/12 12h, publicado 12:00 no slot; NASA/Wikipedia: ~1.674 km/h relativo às estrelas)
 47. A Lua parece maior perto do horizonte, mas não é (em produção, 30/12, slot 9h; ep 047; Kaufman e Rock 1962, NASA: ~meio grau de diâmetro, explicação debatida)
 48. Há mais água doce embaixo da terra do que em rios e lagos (USGS; água subterrânea vs superfície) (feito: ep 043, 29/12 15h, publicado 15:00 no slot; USGS: ~30,1% da água doce é subterrânea, ~0,3% está em lagos e pântanos e rios menos ainda)
+49. A Muralha da China não dá para ver do espaço a olho nu (em produção, 30/12, slot 15h; 6,5 m de largura na base, ~400 km: ~18 vezes abaixo do detalhe do olho; Britânica, relatos de astronautas)

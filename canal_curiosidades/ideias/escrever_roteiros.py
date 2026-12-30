@@ -1576,6 +1576,39 @@ EPS['048_agua_atmosfera'] = {
     ],
 }
 
+EPS['049_muralha_espaco'] = {
+    'slug': '049_muralha_espaco', 'titulo_youtube': 'A Muralha da China não dá para ver do espaço a olho nu',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'misterio',
+    'fontes': ['Enciclopédia Britânica: a muralha tinha cerca de 6,5 m de largura na base e 5,8 m no topo (página aberta por trecho de busca, Britannica, How wide is the Great Wall)',
+               'Altitude de cerca de 400 km da Estação Espacial Internacional: referência comum em fontes de divulgação (trechos de busca; cálculo do ângulo feito pelo próprio canal: 6,5 m / 400.000 m = ~3,3 segundos de arco; visão de 20/20 ~1 minuto de arco; ~18 vezes)',
+               'Yang Liwei, 2003: relato de não ter visto a muralha, citado por várias fontes secundárias (trechos de busca; declaração original não aberta, atribuído)',
+               'NASA: afirmação de que a muralha não é visível a olho nu em órbita baixa, citada por fontes secundárias (página da NASA NÃO aberta; atribuído)',
+               'Fotos com lentes longas (Leroy Chiao, 2004; Alexander Gerst, 2018): relatos em fontes secundárias (trechos de busca; atribuído)',
+               'Mito antigo: texto inglês de 1754 citado em checagens (trecho de busca; não aberto na fonte original; atribuído)'],
+    'beats': [
+        beat('Dá para ver a Muralha da China do espaço? Muita gente acha que sim. A resposta curta é: não, a olho nu. E a conta explica por quê.',
+             emo('thinking_face', 'A OLHO NU', 'NÃO DÁ'), enfase=['Muita gente acha que sim', 'não, a olho nu'], sfx='impact', titulo='DÁ PARA VER?',
+             broll={'fonte': 'nasa', 'q': 'city lights at night from space station', 'tipo': 'photo', 'pick': 5, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, observação da Terra pela estação'}),
+        beat('A ideia é mais velha que os foguetes. Segundo checagens sobre o tema, um texto inglês de mil setecentos e cinquenta e quatro já dizia que a muralha podia ser vista da Lua.',
+             emo('exploding_head', '1754', 'A IDEIA ANTIGA'), enfase=['mais velha que os foguetes', 'da Lua'], sfx='whoosh', titulo='A IDEIA ANTIGA'),
+        beat('Então vamos fazer a conta. A muralha tem, em média, seis metros e meio de largura na base. Essa medida é da Enciclopédia Britânica.',
+             emo('straight_ruler', '6,5 M', 'DE LARGURA'), enfase=['seis metros e meio', 'Britânica'], sfx='tick'),
+        beat('A Estação Espacial Internacional voa a cerca de quatrocentos quilômetros de altura. Quatrocentos mil metros.',
+             emo('globe_showing_americas', '400 KM', 'DE ALTURA'), enfase=['quatrocentos quilômetros'], sfx='subida_tensao', titulo='400 QUILÔMETROS'),
+        beat('Dividindo seis metros e meio por quatrocentos mil metros, a muralha ocupa, para quem olha de lá, um ângulo de uns três segundos. O olho com visão boa separa detalhes de cerca de um minuto. Ou seja: ela é quase dezoito vezes mais fina que o menor detalhe que o olho consegue ver.',
+             emo('abacus', '18 VEZES', 'MAIS FINA'), enfase=['três segundos', 'dezoito vezes'], sfx='impact', titulo='A CONTA'),
+        beat('E o que dizem os astronautas? Segundo relatos divulgados na época, o primeiro astronauta chinês, Yang Liwei, disse em dois mil e três que não a viu da cápsula.',
+             emo('thinking_face', 'YANG LIWEI', '2003'), enfase=['não a viu', 'relatos'], sfx='pop', titulo='O PRIMEIRO CHINÊS'),
+        beat('Já houve fotos da muralha tiradas da estação, mas com lentes longas, e só em condições boas. Isso não é ver a olho nu.',
+             emo('sparkles', 'LENTE', 'NÃO É OLHO NU'), enfase=['lentes longas', 'não é ver a olho nu'], sfx='tick'),
+        beat('O que se vê de lá, à noite, são cidades iluminadas. Elas são muito maiores que a muralha, e por isso aparecem.',
+             emo('cloud', 'CIDADES', 'À NOITE'), enfase=['muito maiores', 'aparecem'], sfx='whoosh', titulo='O QUE APARECE',
+             broll={'fonte': 'nasa', 'q': 'city lights at night from space station', 'tipo': 'photo', 'pick': 15, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, luzes noturnas do Mediterrâneo'}),
+        beat('Então, a resposta é: a Muralha da China não dá para ver do espaço a olho nu, porque ela é fina demais para o olho. Você achava que dava? Responda nos comentários: sim ou não?',
+             emo('exploding_head', 'SIM OU NÃO?', 'NOS COMENTÁRIOS'), enfase=['fina demais', 'sim ou não'], sfx='impact', titulo='SIM OU NÃO?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
