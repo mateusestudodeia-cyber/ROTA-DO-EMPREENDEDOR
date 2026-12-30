@@ -1609,6 +1609,41 @@ EPS['049_muralha_espaco'] = {
     ],
 }
 
+EPS['050_tempestade_jupiter'] = {
+    'slug': '050_tempestade_jupiter', 'titulo_youtube': 'Existe uma tempestade maior que a Terra',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'leve',
+    'fontes': ['NASA, Juno/JPL (página de 3 de abril de 2017): Grande Mancha Vermelha com 16.350 km de largura, 1,3 vez a Terra; acompanhada desde 1830; no século 19 mais de duas Terras de largura',
+               'NASA, Voyager 1979: eixo maior de 14.500 milhas (quase o dobro do diâmetro da Terra); NASA Science: ventos de cerca de 500 mph (cerca de 800 km/h); Cassini notou mancha permanente em 1665; registros possíveis de 1632 sem certeza de ser a mesma',
+               'NASA, Juno (julho de 2017, 10 Things): sobrevoo direto; nuvens escuras em forma de veias; NASA: tamanho em diminuição nos tempos recentes. Diâmetro da Terra: 12.742 km (média, NASA)'],
+    'beats': [
+        beat('Uma tempestade pode ser maior que um planeta? Pode. Em Júpiter existe uma assim, e astrônomos a acompanham desde mil oitocentos e trinta.',
+             emo('thinking_face', 'MAIOR?', 'UM PLANETA'), enfase=['Pode', 'mil oitocentos e trinta'], sfx='impact', titulo='UMA TEMPESTADE',
+             broll={'fonte': 'nasa', 'q': 'Jupiter Great Red Spot', 'tipo': 'photo', 'pick': 2, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, Grande Mancha Vermelha de Júpiter'}),
+        beat('Ela se chama Grande Mancha Vermelha. É um grande redemoinho no hemisfério sul de Júpiter, o maior planeta do Sistema Solar.',
+             emo('sparkles', 'VERMELHA', 'GRANDE MANCHA'), enfase=['Grande Mancha Vermelha', 'maior planeta'], sfx='whoosh', titulo='A GRANDE MANCHA'),
+        beat('Há relatos que podem ser de mil seiscentos e trinta e dois, mas não há certeza de que era a mesma mancha. Em mil seiscentos e sessenta e cinco, o astrônomo Giovanni Cassini notou uma mancha permanente.',
+             emo('thinking_face', 'PERMANENTE', 'DESDE 1665'), enfase=['não há certeza', 'permanente'], sfx='tick', titulo='ANTES DA FOTO'),
+        beat('No século dezenove, ela tinha mais de duas Terras de largura.',
+             emo('globe_showing_americas', 'DUAS TERRAS', 'NO SÉCULO 19'), enfase=['mais de duas Terras'], sfx='impact'),
+        beat('Em mil novecentos e setenta e nove, as sondas Voyager mediram a mancha com quase o dobro do diâmetro da Terra.',
+             emo('eyes', 'DOBRO', 'EM 1979'), enfase=['quase o dobro'], sfx='pop',
+             broll={'fonte': 'nasa', 'q': 'Voyager Jupiter Great Red Spot', 'tipo': 'photo', 'pick': 9, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, arquivo de 1979 (imagem de arquivo)'}),
+        beat('Em dois mil e dezessete, a NASA mediu dezesseis mil, trezentos e cinquenta quilômetros de largura. A Terra tem cerca de doze mil, setecentos e quarenta e dois quilômetros de diâmetro. Então a mancha tem cerca de um vírgula três vez a largura da Terra.',
+             emo('straight_ruler', '1,3 VEZ', 'A TERRA'), enfase=['dezesseis mil', 'um vírgula três vez'], sfx='tick', titulo='A MEDIDA DE 2017'),
+        beat('Mas ela está encolhendo. A NASA diz que, em tempos recentes, a mancha parece estar diminuindo de tamanho.',
+             emo('thinking_face', 'ENCOLHE', 'SEGUNDO A NASA'), enfase=['encolhendo', 'diminuindo'], sfx='subida_tensao'),
+        beat('Em julho de dois mil e dezessete, a sonda Juno passou bem sobre a mancha. As fotos mostraram nuvens escuras, em forma de veias, dentro do vermelho.',
+             emo('sparkles', 'VEIAS', 'NUVENS ESCURAS'), enfase=['bem sobre', 'em forma de veias'], sfx='whoosh', titulo='VISTA DE PERTO',
+             broll={'fonte': 'nasa', 'q': 'JunoCam Jupiter', 'tipo': 'photo', 'pick': 2, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, JunoCam, Júpiter na 62ª passagem da sonda'}),
+        beat('Os ventos chegam a cerca de oitocentos quilômetros por hora, e os cientistas ainda estudam por que ela dura tanto.',
+             emo('fire', '800 KM/H', 'OS VENTOS'), enfase=['oitocentos', 'ainda estudam'], sfx='tick'),
+        beat('Então a resposta é sim: existe uma tempestade maior que a Terra, em largura. A medida de dois mil e dezessete é a referência, e hoje ela pode ser menor.',
+             emo('exploding_head', 'SIM', 'EM LARGURA'), enfase=['sim', 'pode ser menor'], sfx='impact', titulo='A RESPOSTA'),
+        beat('Qual fenômeno da natureza você acha mais impossível? Conte nos comentários.',
+             emo('sparkles', 'COMENTE', 'QUAL?'), enfase=['mais impossível', 'comentários'], sfx='pop'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

@@ -1,0 +1,213 @@
+{
+  "slug": "050_tempestade_jupiter",
+  "titulo_youtube": "Existe uma tempestade maior que a Terra",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "leve",
+  "fontes": [
+    "NASA, Juno/JPL (página de 3 de abril de 2017): Grande Mancha Vermelha com 16.350 km de largura, 1,3 vez a Terra; acompanhada desde 1830; no século 19 mais de duas Terras de largura",
+    "NASA, Voyager 1979: eixo maior de 14.500 milhas (quase o dobro do diâmetro da Terra); NASA Science: ventos de cerca de 500 mph (cerca de 800 km/h); Cassini notou mancha permanente em 1665; registros possíveis de 1632 sem certeza de ser a mesma",
+    "NASA, Juno (julho de 2017, 10 Things): sobrevoo direto; nuvens escuras em forma de veias; NASA: tamanho em diminuição nos tempos recentes. Diâmetro da Terra: 12.742 km (média, NASA)"
+  ],
+  "beats": [
+    {
+      "fala": "Uma tempestade pode ser maior que um planeta? Pode. Em Júpiter existe uma assim, e astrônomos a acompanham desde mil oitocentos e trinta.",
+      "enfase": [
+        "Pode",
+        "mil oitocentos e trinta"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "MAIOR?",
+        "fundo": "mapa_borrado",
+        "sub": "UM PLANETA"
+      },
+      "titulo": "UMA TEMPESTADE",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Jupiter Great Red Spot",
+        "tipo": "photo",
+        "pick": 2,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, Grande Mancha Vermelha de Júpiter",
+        "arquivo": "broll/050_tempestade_jupiter/b00.jpg"
+      }
+    },
+    {
+      "fala": "Ela se chama Grande Mancha Vermelha. É um grande redemoinho no hemisfério sul de Júpiter, o maior planeta do Sistema Solar.",
+      "enfase": [
+        "Grande Mancha Vermelha",
+        "maior planeta"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "VERMELHA",
+        "fundo": "mapa_borrado",
+        "sub": "GRANDE MANCHA"
+      },
+      "titulo": "A GRANDE MANCHA"
+    },
+    {
+      "fala": "Há relatos que podem ser de mil seiscentos e trinta e dois, mas não há certeza de que era a mesma mancha. Em mil seiscentos e sessenta e cinco, o astrônomo Giovanni Cassini notou uma mancha permanente.",
+      "enfase": [
+        "não há certeza",
+        "permanente"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "PERMANENTE",
+        "fundo": "mapa_borrado",
+        "sub": "DESDE 1665"
+      },
+      "titulo": "ANTES DA FOTO"
+    },
+    {
+      "fala": "No século dezenove, ela tinha mais de duas Terras de largura.",
+      "enfase": [
+        "mais de duas Terras"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "DUAS TERRAS",
+        "fundo": "mapa_borrado",
+        "sub": "NO SÉCULO 19"
+      }
+    },
+    {
+      "fala": "Em mil novecentos e setenta e nove, as sondas Voyager mediram a mancha com quase o dobro do diâmetro da Terra.",
+      "enfase": [
+        "quase o dobro"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "eyes",
+        "texto": "DOBRO",
+        "fundo": "mapa_borrado",
+        "sub": "EM 1979"
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "Voyager Jupiter Great Red Spot",
+        "tipo": "photo",
+        "pick": 9,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, arquivo de 1979 (imagem de arquivo)",
+        "arquivo": "broll/050_tempestade_jupiter/b04.jpg"
+      }
+    },
+    {
+      "fala": "Em dois mil e dezessete, a NASA mediu dezesseis mil, trezentos e cinquenta quilômetros de largura. A Terra tem cerca de doze mil, setecentos e quarenta e dois quilômetros de diâmetro. Então a mancha tem cerca de um vírgula três vez a largura da Terra.",
+      "enfase": [
+        "dezesseis mil",
+        "um vírgula três vez"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "1,3 VEZ",
+        "fundo": "mapa_borrado",
+        "sub": "A TERRA"
+      },
+      "titulo": "A MEDIDA DE 2017"
+    },
+    {
+      "fala": "Mas ela está encolhendo. A NASA diz que, em tempos recentes, a mancha parece estar diminuindo de tamanho.",
+      "enfase": [
+        "encolhendo",
+        "diminuindo"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "ENCOLHE",
+        "fundo": "mapa_borrado",
+        "sub": "SEGUNDO A NASA"
+      }
+    },
+    {
+      "fala": "Em julho de dois mil e dezessete, a sonda Juno passou bem sobre a mancha. As fotos mostraram nuvens escuras, em forma de veias, dentro do vermelho.",
+      "enfase": [
+        "bem sobre",
+        "em forma de veias"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "VEIAS",
+        "fundo": "mapa_borrado",
+        "sub": "NUVENS ESCURAS"
+      },
+      "titulo": "VISTA DE PERTO",
+      "broll": {
+        "fonte": "nasa",
+        "q": "JunoCam Jupiter",
+        "tipo": "photo",
+        "pick": 2,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, JunoCam, Júpiter na 62ª passagem da sonda",
+        "arquivo": "broll/050_tempestade_jupiter/b07.jpg"
+      }
+    },
+    {
+      "fala": "Os ventos chegam a cerca de oitocentos quilômetros por hora, e os cientistas ainda estudam por que ela dura tanto.",
+      "enfase": [
+        "oitocentos",
+        "ainda estudam"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "fire",
+        "texto": "800 KM/H",
+        "fundo": "mapa_borrado",
+        "sub": "OS VENTOS"
+      }
+    },
+    {
+      "fala": "Então a resposta é sim: existe uma tempestade maior que a Terra, em largura. A medida de dois mil e dezessete é a referência, e hoje ela pode ser menor.",
+      "enfase": [
+        "sim",
+        "pode ser menor"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "SIM",
+        "fundo": "mapa_borrado",
+        "sub": "EM LARGURA"
+      },
+      "titulo": "A RESPOSTA"
+    },
+    {
+      "fala": "Qual fenômeno da natureza você acha mais impossível? Conte nos comentários.",
+      "enfase": [
+        "mais impossível",
+        "comentários"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "COMENTE",
+        "fundo": "mapa_borrado",
+        "sub": "QUAL?"
+      }
+    }
+  ]
+}

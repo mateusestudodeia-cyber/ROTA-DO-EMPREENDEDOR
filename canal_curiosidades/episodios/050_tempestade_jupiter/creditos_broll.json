@@ -1,0 +1,68 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-30T19:27:27",
+    "role": "photo",
+    "title": "Jupiter Great Red Spot",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA01370",
+    "file_url": "https://images-assets.nasa.gov/image/PIA01370/PIA01370~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "1998-12-05T14:11:02Z",
+      "secondary_creator": "NASA/JPL"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 4,
+    "id": "b04",
+    "arquivo": "b04.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-30T19:27:30",
+    "role": "photo",
+    "title": "ARC-1979-AC79-7012",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/ARC-1979-AC79-7012",
+    "file_url": "https://images-assets.nasa.gov/image/ARC-1979-AC79-7012/ARC-1979-AC79-7012~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "ARC",
+      "date_created": "1979-03-07T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 7,
+    "id": "b07",
+    "arquivo": "b07.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-30T19:27:31",
+    "role": "photo",
+    "title": " JunoCam Captures Jupiter on 62nd Flyby",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA26350",
+    "file_url": "https://images-assets.nasa.gov/image/PIA26350/PIA26350~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2024-08-20T00:00:00Z",
+      "secondary_creator": "Image data: NASA/JPL-Caltech/SwRI/MSSS Image processing: Jackie Branc (CC BY)"
+    },
+    "modifications": "sem alteração"
+  }
+]

@@ -59,3 +59,4 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 47. A Lua parece maior perto do horizonte, mas não é (em produção, 30/12, slot 9h; ep 047; Kaufman e Rock 1962, NASA: ~meio grau de diâmetro, explicação debatida)
 48. Há mais água doce embaixo da terra do que em rios e lagos (USGS; água subterrânea vs superfície) (feito: ep 043, 29/12 15h, publicado 15:00 no slot; USGS: ~30,1% da água doce é subterrânea, ~0,3% está em lagos e pântanos e rios menos ainda)
 49. A Muralha da China não dá para ver do espaço a olho nu (feito: ep 049, 30/12 15h, publicado 18:03 UTC no Facebook e 18:05 UTC no TikTok; 6,5 m de largura na base, ~400 km: ~18 vezes abaixo do detalhe do olho; Britânica, relatos de astronautas)
+50. Existe uma tempestade maior que a Terra? A Grande Mancha Vermelha de Júpiter (em produção, 30/12 slot 18h; NASA/JPL 2017: 16.350 km de largura, 1,3 vez a Terra; medida de 2017; encolhendo em tempos recentes; Voyager 1979 quase o dobro)
