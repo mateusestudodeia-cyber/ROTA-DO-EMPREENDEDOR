@@ -1547,6 +1547,35 @@ EPS['047_lua_horizonte'] = {
     ],
 }
 
+EPS['048_agua_atmosfera'] = {
+    'slug': '048_agua_atmosfera', 'titulo_youtube': 'Se toda a água do ar caísse de uma vez, cobriria a Terra com 2,5 cm',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'calma',
+    'fontes': ['Serviço Geológico dos Estados Unidos (USGS), The Atmosphere and the Water Cycle: cerca de 12.900 km³ de água no ar, estimativa; se toda a água caísse de uma vez, camada de 2,5 cm (cerca de 1 polegada); 0,001% da água total; cerca de 90% do vapor vem da evaporação de corpos d\'água, 10% da transpiração; "estrada" e não depósito (texto da mesma página). Verificado em 30/12/2026 por trechos de busca, página original lida em trecho',
+               'Área da superfície da Terra: cerca de 510 milhões de km², segundo a agência espacial americana (NASA Science, Looking Into the Eye of Yutu, 2018; trecho de busca)',
+               'Oceanos com cerca de 96,5% da água da Terra (USGS, How much water is there on Earth; trecho de busca)'],
+    'beats': [
+        beat('Se toda a água que existe no ar caísse de uma vez, ela cobriria a Terra com uma camada de dois centímetros e meio. Por que tão pouco, se tem nuvem no céu o tempo todo?',
+             emo('cloud_with_rain', '2,5 CM', 'A TERRA INTEIRA'), enfase=['dois centímetros e meio', 'Por que tão pouco'], sfx='impact', titulo='2,5 CENTÍMETROS',
+             broll={'fonte': 'nasa', 'q': 'Earth clouds from space', 'tipo': 'photo', 'pick': 14, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, nuvens sobre a Terra'}),
+        beat('Segundo o Serviço Geológico dos Estados Unidos, o ar tem cerca de doze mil e novecentos quilômetros cúbicos de água. É uma estimativa, e ela muda com a temperatura e a umidade.',
+             emo('cloud', '12.900', 'KM³ NO AR'), enfase=['doze mil e novecentos', 'É uma estimativa'], sfx='tick', titulo='A ESTIMATIVA'),
+        beat('Um quilômetro cúbico é um cubo com mil metros de cada lado. O ar guarda o equivalente a doze mil e novecentos desses cubos de água.',
+             emo('straight_ruler', 'CUBO', '1 KM DE LADO'), enfase=['mil metros', 'doze mil e novecentos'], sfx='whoosh'),
+        beat('Agora, divida esse volume pela superfície da Terra, de cerca de quinhentos e dez milhões de quilômetros quadrados, segundo a agência espacial americana. O resultado é uma camada de dois centímetros e meio, cerca de uma polegada.',
+             emo('world_map', '510 MILHÕES', 'DE KM²'), enfase=['quinhentos e dez milhões', 'uma polegada'], sfx='subida_tensao', titulo='A CONTA',
+             broll={'fonte': 'nasa', 'q': 'Earth from space', 'tipo': 'photo', 'pick': 3, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, a Terra vista do espaço'}),
+        beat('Por que é tão pouco? O ar é mais uma estrada do que um depósito. A água sobe dos mares e dos rios, passa pelas nuvens e volta à superfície como chuva. Ela não fica guardada lá em cima.',
+             emo('wind_face', 'ESTRADA', 'NÃO DEPÓSITO'), enfase=['estrada', 'não fica guardada'], sfx='pop', titulo='ESTRADA, NÃO DEPÓSITO'),
+        beat('Quando se compara com toda a água da Terra, o volume do ar é só zero vírgula zero zero um por cento. A maior parte da água está nos oceanos, que guardam cerca de noventa e seis vírgula cinco por cento.',
+             emo('water_wave', '0,001%', 'DA ÁGUA DO PLANETA'), enfase=['zero vírgula zero zero um', 'noventa e seis'], sfx='impact', titulo='0,001%'),
+        beat('Ou seja: as nuvens são só a parte visível. O ar carrega vapor invisível, até em dias sem nuvem nenhuma, e é esse vapor que vira chuva.',
+             emo('cloud', 'VAPOR', 'INVISÍVEL'), enfase=['parte visível', 'invisível'], sfx='whoosh', titulo='O QUE NÃO SE VÊ',
+             broll={'fonte': 'nasa', 'q': 'Earth clouds from space', 'tipo': 'photo', 'pick': 6, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, nuvens sobre o oceano'}),
+        beat('Então, a resposta é: uma camada de dois centímetros e meio, porque o ar não guarda muita água, ele só a transporta. Você imaginava mais ou menos? Escreva o seu palpite nos comentários.',
+             emo('thinking_face', '2,5 CM', 'SEU PALPITE?'), enfase=['dois centímetros e meio', 'Escreva o seu palpite'], sfx='pop', titulo='SEU PALPITE?'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
