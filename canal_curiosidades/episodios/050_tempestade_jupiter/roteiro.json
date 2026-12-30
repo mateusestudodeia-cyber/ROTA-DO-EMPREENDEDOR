@@ -32,8 +32,7 @@
         "pick": 2,
         "de": 0.0,
         "ate": 0.6,
-        "credito": "NASA, Grande Mancha Vermelha de Júpiter",
-        "arquivo": "broll/050_tempestade_jupiter/b00.jpg"
+        "credito": "NASA, Grande Mancha Vermelha de Júpiter"
       }
     },
     {
@@ -53,7 +52,7 @@
       "titulo": "A GRANDE MANCHA"
     },
     {
-      "fala": "Há relatos que podem ser de mil seiscentos e trinta e dois, mas não há certeza de que era a mesma mancha. Em mil seiscentos e sessenta e cinco, o astrônomo Giovanni Cassini notou uma mancha permanente.",
+      "fala": "Há relatos antigos de mil seiscentos e trinta e dois, mas não há certeza de que era a mesma mancha. Em mil seiscentos e sessenta e cinco, Giovanni Cassini notou uma mancha permanente.",
       "enfase": [
         "não há certeza",
         "permanente"
@@ -102,12 +101,11 @@
         "pick": 9,
         "de": 0.0,
         "ate": 0.6,
-        "credito": "NASA, arquivo de 1979 (imagem de arquivo)",
-        "arquivo": "broll/050_tempestade_jupiter/b04.jpg"
+        "credito": "NASA, arquivo de 1979 (imagem de arquivo)"
       }
     },
     {
-      "fala": "Em dois mil e dezessete, a NASA mediu dezesseis mil, trezentos e cinquenta quilômetros de largura. A Terra tem cerca de doze mil, setecentos e quarenta e dois quilômetros de diâmetro. Então a mancha tem cerca de um vírgula três vez a largura da Terra.",
+      "fala": "Em dois mil e dezessete, a NASA mediu dezesseis mil, trezentos e cinquenta quilômetros de largura. A Terra tem doze mil, setecentos e quarenta e dois quilômetros de diâmetro. Então a mancha tem cerca de um vírgula três vez a largura da Terra.",
       "enfase": [
         "dezesseis mil",
         "um vírgula três vez"
@@ -138,7 +136,7 @@
       }
     },
     {
-      "fala": "Em julho de dois mil e dezessete, a sonda Juno passou bem sobre a mancha. As fotos mostraram nuvens escuras, em forma de veias, dentro do vermelho.",
+      "fala": "Em julho de dois mil e dezessete, a sonda Juno passou sobre a mancha. As fotos mostraram nuvens escuras, em forma de veias, dentro do vermelho.",
       "enfase": [
         "bem sobre",
         "em forma de veias"
@@ -159,8 +157,7 @@
         "pick": 2,
         "de": 0.0,
         "ate": 0.6,
-        "credito": "NASA, JunoCam, Júpiter na 62ª passagem da sonda",
-        "arquivo": "broll/050_tempestade_jupiter/b07.jpg"
+        "credito": "NASA, JunoCam, Júpiter na 62ª passagem da sonda"
       }
     },
     {
@@ -179,7 +176,7 @@
       }
     },
     {
-      "fala": "Então a resposta é sim: existe uma tempestade maior que a Terra, em largura. A medida de dois mil e dezessete é a referência, e hoje ela pode ser menor.",
+      "fala": "Então a resposta é sim: existe uma tempestade maior que a Terra, em largura. A medida de dois mil e dezessete é a referência; hoje ela pode ser menor.",
       "enfase": [
         "sim",
         "pode ser menor"
