@@ -1,0 +1,68 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-30T13:28:04",
+    "role": "photo",
+    "title": "View of Earth showing clouds over water taken by Apollo 11 crewmembers",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/as11-36-5299",
+    "file_url": "https://images-assets.nasa.gov/image/as11-36-5299/as11-36-5299~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "1969-07-16T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 3,
+    "id": "b03",
+    "arquivo": "b03.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-30T13:28:06",
+    "role": "photo",
+    "title": "Earth Observation from the International Space Station",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/iss045e013851",
+    "file_url": "https://images-assets.nasa.gov/image/iss045e013851/iss045e013851~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2015-09-17T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 6,
+    "id": "b06",
+    "arquivo": "b06.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-30T13:28:08",
+    "role": "photo",
+    "title": "Clouds and Open Ocean near the Bahamas",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/s04-41-1206",
+    "file_url": "https://images-assets.nasa.gov/image/s04-41-1206/s04-41-1206~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "1982-07-04T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  }
+]
