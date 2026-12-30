@@ -1586,7 +1586,7 @@ EPS['049_muralha_espaco'] = {
                'Fotos com lentes longas (Leroy Chiao, 2004; Alexander Gerst, 2018): relatos em fontes secundárias (trechos de busca; atribuído)',
                'Mito antigo: texto inglês de 1754 citado em checagens (trecho de busca; não aberto na fonte original; atribuído)'],
     'beats': [
-        beat('Dá para ver a Muralha da China do espaço? Muita gente acha que sim. A resposta curta é: não, a olho nu. E a conta explica por quê.',
+        beat('Dá para ver a Muralha da China do espaço? Muita gente acha que sim. A resposta curta é: não, a olho nu.',
              emo('thinking_face', 'A OLHO NU', 'NÃO DÁ'), enfase=['Muita gente acha que sim', 'não, a olho nu'], sfx='impact', titulo='DÁ PARA VER?',
              broll={'fonte': 'nasa', 'q': 'city lights at night from space station', 'tipo': 'photo', 'pick': 5, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, observação da Terra pela estação'}),
         beat('A ideia é mais velha que os foguetes. Segundo checagens sobre o tema, um texto inglês de mil setecentos e cinquenta e quatro já dizia que a muralha podia ser vista da Lua.',
@@ -1602,7 +1602,7 @@ EPS['049_muralha_espaco'] = {
         beat('Já houve fotos da muralha tiradas da estação, mas com lentes longas, e só em condições boas. Isso não é ver a olho nu.',
              emo('sparkles', 'LENTE', 'NÃO É OLHO NU'), enfase=['lentes longas', 'não é ver a olho nu'], sfx='tick'),
         beat('O que se vê de lá, à noite, são cidades iluminadas. Elas são muito maiores que a muralha, e por isso aparecem.',
-             emo('cloud', 'CIDADES', 'À NOITE'), enfase=['muito maiores', 'aparecem'], sfx='whoosh', titulo='O QUE APARECE',
+             emo('globe_showing_americas', 'CIDADES', 'À NOITE'), enfase=['muito maiores', 'aparecem'], sfx='whoosh', titulo='O QUE APARECE',
              broll={'fonte': 'nasa', 'q': 'city lights at night from space station', 'tipo': 'photo', 'pick': 15, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, luzes noturnas do Mediterrâneo'}),
         beat('Então, a resposta é: a Muralha da China não dá para ver do espaço a olho nu, porque ela é fina demais para o olho. Você achava que dava? Responda nos comentários: sim ou não?',
              emo('exploding_head', 'SIM OU NÃO?', 'NOS COMENTÁRIOS'), enfase=['fina demais', 'sim ou não'], sfx='impact', titulo='SIM OU NÃO?'),

@@ -14,7 +14,7 @@
   ],
   "beats": [
     {
-      "fala": "Dá para ver a Muralha da China do espaço? Muita gente acha que sim. A resposta curta é: não, a olho nu. E a conta explica por quê.",
+      "fala": "Dá para ver a Muralha da China do espaço? Muita gente acha que sim. A resposta curta é: não, a olho nu.",
       "enfase": [
         "Muita gente acha que sim",
         "não, a olho nu"
@@ -35,8 +35,7 @@
         "pick": 5,
         "de": 0.0,
         "ate": 0.6,
-        "credito": "NASA, observação da Terra pela estação",
-        "arquivo": "broll/049_muralha_espaco/b00.jpg"
+        "credito": "NASA, observação da Terra pela estação"
       }
     },
     {
@@ -141,7 +140,7 @@
       "sfx": "whoosh",
       "cena": {
         "tipo": "cartao",
-        "emoji": "cloud",
+        "emoji": "globe_showing_americas",
         "texto": "CIDADES",
         "fundo": "mapa_borrado",
         "sub": "À NOITE"
@@ -154,8 +153,7 @@
         "pick": 15,
         "de": 0.0,
         "ate": 0.6,
-        "credito": "NASA, luzes noturnas do Mediterrâneo",
-        "arquivo": "broll/049_muralha_espaco/b07.jpg"
+        "credito": "NASA, luzes noturnas do Mediterrâneo"
       }
     },
     {
