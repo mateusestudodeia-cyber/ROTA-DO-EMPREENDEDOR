@@ -1518,6 +1518,35 @@ EPS['044_sol_branco'] = {
     ],
 }
 
+EPS['047_lua_horizonte'] = {
+    'slug': '047_lua_horizonte', 'titulo_youtube': 'A Lua parece maior no horizonte. Ela não é.',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'misterio',
+    'fontes': ['Kaufman e Rock (1962, Science): lua do horizonte julgada cerca de 1,3 a 1,5 vez maior que a lua a 70° de altura, com o mesmo tamanho angular; ilusão quase some sem paisagem (trechos de busca de Suzuki 2007 e World of Physics; artigo original não aberto)',
+               'Diâmetro angular da Lua: cerca de meio grau (NASA, APOD 2008 e NASA Space Math; trechos de busca)',
+               'Explicação debatida: teoria da distância aparente mais citada, com paradoxo de relatos que dizem que a lua baixa parece mais perto (Astronoo, NeuroLaunch, NASA Science; trechos de busca, sem consenso)'],
+    'beats': [
+        beat('Quando a Lua nasce rente ao horizonte, ela parece enorme. Mas nas fotos ela ocupa quase o mesmo espaço que tem alto no céu.',
+             emo('full_moon', 'PARECE', 'ENORME?'), enfase=['parece enorme', 'quase o mesmo espaço'], sfx='impact', titulo='PARECE ENORME?',
+             broll={'fonte': 'nasa', 'q': 'full moon', 'tipo': 'photo', 'pick': 7, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, lua nascendo sobre a plataforma de lançamento'}),
+        beat('Então ela cresce de verdade? A resposta curta é não. A explicação ainda é debatida. Vamos por partes.',
+             emo('thinking_face', 'CRESCE?', 'NÃO CRESCE'), enfase=['A resposta curta é não', 'ainda é debatida'], sfx='whoosh', titulo='A RESPOSTA CURTA'),
+        beat('Primeiro, a medida. A Lua tem cerca de meio grau de diâmetro no céu, o tamanho da ponta de um dedo com o braço esticado. Esse tamanho quase não muda, esteja ela alta ou baixa.',
+             emo('straight_ruler', 'MEIO GRAU', 'DE DIÂMETRO'), enfase=['meio grau', 'quase não muda'], sfx='tick',
+             broll={'fonte': 'nasa', 'q': 'full moon', 'tipo': 'photo', 'pick': 17, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, Lua cheia'}),
+        beat('Em mil novecentos e sessenta e dois, os psicólogos Lloyd Kaufman e Irvin Rock fizeram um teste. Com paisagem à vista, a lua do horizonte parecia cerca de uma vez e meia maior que a lua alta.',
+             emo('eyes', 'UMA VEZ', 'E MEIA'), enfase=['uma vez e meia maior', 'paisagem à vista'], sfx='pop', titulo='EXPERIMENTO DE 1962'),
+        beat('A paisagem é a chave. Quando ela era tapada, a diferença quase sumia. A teoria mais citada diz que o cérebro lê o horizonte, cheio de casas e árvores, como mais distante. Então ele aumenta a Lua para combinar.',
+             emo('mountain', 'PAISAGEM', 'É A CHAVE'), enfase=['A paisagem é a chave', 'lugar mais distante'], sfx='whoosh',
+             broll={'fonte': 'nasa', 'q': 'moonrise', 'tipo': 'photo', 'pick': 12, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, Lua nascendo sobre Washington'}),
+        beat('Só que a história não fecha. Em relatos de observadores, muita gente diz que a Lua baixa parece mais perto, e não mais longe. Por isso, a explicação ainda não está fechada.',
+             emo('exploding_head', 'NÃO FECHA', 'AINDA'), enfase=['parece mais perto', 'ainda não está fechada'], sfx='tick', titulo='A HISTÓRIA NÃO FECHA'),
+        beat('Então a resposta é esta: a Lua não cresce no horizonte. O que muda é a conta que o seu cérebro faz com a distância.',
+             emo('sparkles', 'NÃO CRESCE', 'O CÉREBRO CONTA'), enfase=['não cresce', 'a conta'], sfx='pop', titulo='A CONTA DO CÉREBRO'),
+        beat('Então ela parece maior no horizonte, mas não é. Da próxima vez que ela nascer baixa, tire uma foto e compare com a Lua alta. Conte nos comentários: você já tinha notado?',
+             emo('full_moon', 'PARECE MAIOR', 'MAS NÃO É'), enfase=['mas não é', 'Conte nos comentários'], sfx='impact', titulo='PARECE, NÃO É'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

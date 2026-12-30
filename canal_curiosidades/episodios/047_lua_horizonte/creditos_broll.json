@@ -1,0 +1,68 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-30T10:36:24",
+    "role": "photo",
+    "title": "Full Moon Rising Over Full Artemis II Stack at Launch Pad 39B",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/Artemis II at the pad Full Snow Moon 02012026_8",
+    "file_url": "https://images-assets.nasa.gov/image/Artemis%20II%20at%20the%20pad%20Full%20Snow%20Moon%2002012026_8/Artemis%20II%20at%20the%20pad%20Full%20Snow%20Moon%2002012026_8~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "MSFC",
+      "date_created": "2026-02-01T00:00:00Z",
+      "secondary_creator": "n/a"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 4,
+    "id": "b04",
+    "arquivo": "b04.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-30T10:36:28",
+    "role": "photo",
+    "title": "Moonrise Over Washington",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/NHQ202110190011",
+    "file_url": "https://images-assets.nasa.gov/image/NHQ202110190011/NHQ202110190011~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "HQ",
+      "date_created": "2021-10-19T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 2,
+    "id": "b02",
+    "arquivo": "b02.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-30T10:37:03",
+    "role": "photo",
+    "title": "Full Moon",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/NHQ202012290002",
+    "file_url": "https://images-assets.nasa.gov/image/NHQ202012290002/NHQ202012290002~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "HQ",
+      "date_created": "2020-12-29T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  }
+]

@@ -1,0 +1,170 @@
+{
+  "slug": "047_lua_horizonte",
+  "titulo_youtube": "A Lua parece maior no horizonte. Ela não é.",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "misterio",
+  "fontes": [
+    "Kaufman e Rock (1962, Science): lua do horizonte julgada cerca de 1,3 a 1,5 vez maior que a lua a 70° de altura, com o mesmo tamanho angular; ilusão quase some sem paisagem (trechos de busca de Suzuki 2007 e World of Physics; artigo original não aberto)",
+    "Diâmetro angular da Lua: cerca de meio grau (NASA, APOD 2008 e NASA Space Math; trechos de busca)",
+    "Explicação debatida: teoria da distância aparente mais citada, com paradoxo de relatos que dizem que a lua baixa parece mais perto (Astronoo, NeuroLaunch, NASA Science; trechos de busca, sem consenso)"
+  ],
+  "beats": [
+    {
+      "fala": "Quando a Lua nasce rente ao horizonte, ela parece enorme. Mas nas fotos ela ocupa quase o mesmo espaço que tem alto no céu.",
+      "enfase": [
+        "parece enorme",
+        "quase o mesmo espaço"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "full_moon",
+        "texto": "PARECE",
+        "fundo": "mapa_borrado",
+        "sub": "ENORME?"
+      },
+      "titulo": "PARECE ENORME?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "full moon",
+        "tipo": "photo",
+        "pick": 7,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, lua nascendo sobre a plataforma de lançamento",
+        "arquivo": "broll/047_lua_horizonte/b00.jpg"
+      }
+    },
+    {
+      "fala": "Então ela cresce de verdade? A resposta curta é não. A explicação ainda é debatida. Vamos por partes.",
+      "enfase": [
+        "A resposta curta é não",
+        "ainda é debatida"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "CRESCE?",
+        "fundo": "mapa_borrado",
+        "sub": "NÃO CRESCE"
+      },
+      "titulo": "A RESPOSTA CURTA"
+    },
+    {
+      "fala": "Primeiro, a medida. A Lua tem cerca de meio grau de diâmetro no céu, o tamanho da ponta de um dedo com o braço esticado. Esse tamanho quase não muda, esteja ela alta ou baixa.",
+      "enfase": [
+        "meio grau",
+        "quase não muda"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "MEIO GRAU",
+        "fundo": "mapa_borrado",
+        "sub": "DE DIÂMETRO"
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "full moon",
+        "tipo": "photo",
+        "pick": 17,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, Lua cheia",
+        "arquivo": "broll/047_lua_horizonte/b02.jpg"
+      }
+    },
+    {
+      "fala": "Em mil novecentos e sessenta e dois, os psicólogos Lloyd Kaufman e Irvin Rock fizeram um teste. Com paisagem à vista, a lua do horizonte parecia cerca de uma vez e meia maior que a lua alta.",
+      "enfase": [
+        "uma vez e meia maior",
+        "paisagem à vista"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "eyes",
+        "texto": "UMA VEZ",
+        "fundo": "mapa_borrado",
+        "sub": "E MEIA"
+      },
+      "titulo": "EXPERIMENTO DE 1962"
+    },
+    {
+      "fala": "A paisagem é a chave. Quando ela era tapada, a diferença quase sumia. A teoria mais citada diz que o cérebro lê o horizonte, cheio de casas e árvores, como mais distante. Então ele aumenta a Lua para combinar.",
+      "enfase": [
+        "A paisagem é a chave",
+        "lugar mais distante"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "mountain",
+        "texto": "PAISAGEM",
+        "fundo": "mapa_borrado",
+        "sub": "É A CHAVE"
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "moonrise",
+        "tipo": "photo",
+        "pick": 12,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, Lua nascendo sobre Washington",
+        "arquivo": "broll/047_lua_horizonte/b04.jpg"
+      }
+    },
+    {
+      "fala": "Só que a história não fecha. Em relatos de observadores, muita gente diz que a Lua baixa parece mais perto, e não mais longe. Por isso, a explicação ainda não está fechada.",
+      "enfase": [
+        "parece mais perto",
+        "ainda não está fechada"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "NÃO FECHA",
+        "fundo": "mapa_borrado",
+        "sub": "AINDA"
+      },
+      "titulo": "A HISTÓRIA NÃO FECHA"
+    },
+    {
+      "fala": "Então a resposta é esta: a Lua não cresce no horizonte. O que muda é a conta que o seu cérebro faz com a distância.",
+      "enfase": [
+        "não cresce",
+        "a conta"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "NÃO CRESCE",
+        "fundo": "mapa_borrado",
+        "sub": "O CÉREBRO CONTA"
+      },
+      "titulo": "A CONTA DO CÉREBRO"
+    },
+    {
+      "fala": "Então ela parece maior no horizonte, mas não é. Da próxima vez que ela nascer baixa, tire uma foto e compare com a Lua alta. Conte nos comentários: você já tinha notado?",
+      "enfase": [
+        "mas não é",
+        "Conte nos comentários"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "full_moon",
+        "texto": "PARECE MAIOR",
+        "fundo": "mapa_borrado",
+        "sub": "MAS NÃO É"
+      },
+      "titulo": "PARECE, NÃO É"
+    }
+  ]
+}
