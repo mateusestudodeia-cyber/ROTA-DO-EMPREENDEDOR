@@ -1644,6 +1644,45 @@ EPS['050_tempestade_jupiter'] = {
     ],
 }
 
+EPS['051_sol_gira_polos'] = {
+    'slug': '051_sol_gira_polos', 'titulo_youtube': 'O Sol não gira como um disco sólido',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'calma',
+    'fontes': ['NASA, SOHO (lição Differential Rotation of the Sun, grades 9–12): o Sol gira a cada 25 dias no equador e até 35 dias nos polos (sohowww.nascom.nasa.gov)',
+               'NASA, Solar Rotation Varies by Latitude (nasa.gov, image-article): equador cerca de 24 dias; polos mais de 30 dias; causa é área de pesquisa atual (trecho de busca; página aberta por trecho)',
+               'NASA, Solar Rotation (solarscience.msfc.nasa.gov): giro medido pelas manchas solares; eixo inclinado cerca de 7,25 graus em relação à órbita da Terra (trecho de busca)',
+               'Ressalva de medição: visto da Terra, o período aparente é maior (cerca de 27 a 28 dias), porque a Terra também se move (trechos de Wikipedia/divulgação; atribuído, não aberto na fonte primária)',
+               'Heliossismologia (ondas sonoras para ver o interior): NASA, Understanding Space Weather (NTRS, trecho de busca)',
+               'Ligação com manchas e erupções: The Conversation (trecho de busca); divulgação, atribuído, não aberto na fonte primária'],
+    'beats': [
+        beat('O Sol gira como um disco sólido? Não. Ele gira mais rápido no meio do que nos polos.',
+             emo('thinking_face', 'NÃO', 'COMO UM DISCO'), enfase=['Não', 'mais rápido no meio'], sfx='impact', titulo='O SOL GIRA?',
+             broll={'fonte': 'nasa', 'q': 'Sun surface sunspots', 'tipo': 'photo', 'pick': 3, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, imagem do Sol (acervo NASA)'}),
+        beat('Isso acontece porque o Sol não é sólido. É uma bola de plasma, e cada faixa dele pode girar no seu ritmo.',
+             emo('sparkles', 'PLASMA', 'GÁS QUENTE'), enfase=['não é sólido', 'no seu ritmo'], sfx='whoosh', titulo='NÃO É SÓLIDO'),
+        beat('Pense num rio: a corrente no meio é mais forte que perto das margens. No Sol acontece algo parecido, só que com gás quente.',
+             emo('globe_showing_americas', 'CORRENTE', 'NO MEIO'), enfase=['no meio é mais forte', 'algo parecido'], sfx='tick'),
+        beat('No equador, segundo a NASA, uma volta leva cerca de vinte e cinco dias.',
+             emo('straight_ruler', '25 DIAS', 'NO EQUADOR'), enfase=['vinte e cinco dias'], sfx='impact', titulo='NO EQUADOR'),
+        beat('Nos polos, a mesma volta leva cerca de trinta e cinco dias. São dez dias a mais.',
+             emo('straight_ruler', '35 DIAS', 'NOS POLOS'), enfase=['trinta e cinco dias', 'dez dias a mais'], sfx='impact', titulo='NOS POLOS'),
+        beat('Uma volta é o tempo que um ponto da superfície leva para voltar ao mesmo lugar, em relação às estrelas.',
+             emo('globe_showing_americas', 'UMA VOLTA', 'ESTRELAS'), enfase=['em relação às estrelas'], sfx='tick'),
+        beat('Ou seja: se você marcasse um ponto no equador e outro perto do polo, eles dariam voltas em ritmos diferentes, mesmo na mesma bola.',
+             emo('thinking_face', 'DOIS RITMOS', 'MESMA BOLA'), enfase=['ritmos diferentes'], sfx='whoosh'),
+        beat('Essa medida começou com as manchas escuras da superfície, que se deslocam com o giro.',
+             emo('eyes', 'MANCHAS', 'NA SUPERFÍCIE'), enfase=['manchas escuras'], sfx='tick',
+             broll={'fonte': 'nasa', 'q': 'sunspots Solar Dynamics Observatory', 'tipo': 'photo', 'pick': 11, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, manchas solares (acervo NASA)'}),
+        beat('Os cientistas ainda estudam a causa exata. Parte dela está no calor que sobe de dentro do Sol e na força que faz a massa de gás girar.',
+             emo('thinking_face', 'AINDA', 'ESTUDAM'), enfase=['ainda estudam'], sfx='subida_tensao'),
+        beat('Segundo fontes de divulgação científica, esse giro diferente torce as linhas do campo magnético, que têm relação com manchas e erupções.',
+             emo('fire', 'CAMPO', 'TORCIDO'), enfase=['torce', 'erupções'], sfx='pop'),
+        beat('E visto da Terra, o número muda um pouco, porque a Terra também anda ao redor do Sol.',
+             emo('globe_showing_americas', 'VISTO DA', 'TERRA'), enfase=['muda um pouco'], sfx='tick'),
+        beat('Então a resposta é não: o equador gira mais rápido que os polos. Você imaginava o Sol assim? Responda nos comentários.',
+             emo('exploding_head', 'RESPOSTA', 'NÃO'), enfase=['não', 'nos comentários'], sfx='impact', titulo='A RESPOSTA'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

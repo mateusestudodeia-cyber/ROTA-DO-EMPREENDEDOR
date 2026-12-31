@@ -1,0 +1,216 @@
+{
+  "slug": "051_sol_gira_polos",
+  "titulo_youtube": "O Sol não gira como um disco sólido",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "calma",
+  "fontes": [
+    "NASA, SOHO (lição Differential Rotation of the Sun, grades 9–12): o Sol gira a cada 25 dias no equador e até 35 dias nos polos (sohowww.nascom.nasa.gov)",
+    "NASA, Solar Rotation Varies by Latitude (nasa.gov, image-article): equador cerca de 24 dias; polos mais de 30 dias; causa é área de pesquisa atual (trecho de busca; página aberta por trecho)",
+    "NASA, Solar Rotation (solarscience.msfc.nasa.gov): giro medido pelas manchas solares; eixo inclinado cerca de 7,25 graus em relação à órbita da Terra (trecho de busca)",
+    "Ressalva de medição: visto da Terra, o período aparente é maior (cerca de 27 a 28 dias), porque a Terra também se move (trechos de Wikipedia/divulgação; atribuído, não aberto na fonte primária)",
+    "Heliossismologia (ondas sonoras para ver o interior): NASA, Understanding Space Weather (NTRS, trecho de busca)",
+    "Ligação com manchas e erupções: The Conversation (trecho de busca); divulgação, atribuído, não aberto na fonte primária"
+  ],
+  "beats": [
+    {
+      "fala": "O Sol gira como um disco sólido? Não. Ele gira mais rápido no meio do que nos polos.",
+      "enfase": [
+        "Não",
+        "mais rápido no meio"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "NÃO",
+        "fundo": "mapa_borrado",
+        "sub": "COMO UM DISCO"
+      },
+      "titulo": "O SOL GIRA?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Sun surface sunspots",
+        "tipo": "photo",
+        "pick": 3,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, imagem do Sol (acervo NASA)",
+        "arquivo": "broll/051_sol_gira_polos/b00.jpg"
+      }
+    },
+    {
+      "fala": "Isso acontece porque o Sol não é sólido. É uma bola de plasma, e cada faixa dele pode girar no seu ritmo.",
+      "enfase": [
+        "não é sólido",
+        "no seu ritmo"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "PLASMA",
+        "fundo": "mapa_borrado",
+        "sub": "GÁS QUENTE"
+      },
+      "titulo": "NÃO É SÓLIDO"
+    },
+    {
+      "fala": "Pense num rio: a corrente no meio é mais forte que perto das margens. No Sol acontece algo parecido, só que com gás quente.",
+      "enfase": [
+        "no meio é mais forte",
+        "algo parecido"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "CORRENTE",
+        "fundo": "mapa_borrado",
+        "sub": "NO MEIO"
+      }
+    },
+    {
+      "fala": "No equador, segundo a NASA, uma volta leva cerca de vinte e cinco dias.",
+      "enfase": [
+        "vinte e cinco dias"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "25 DIAS",
+        "fundo": "mapa_borrado",
+        "sub": "NO EQUADOR"
+      },
+      "titulo": "NO EQUADOR"
+    },
+    {
+      "fala": "Nos polos, a mesma volta leva cerca de trinta e cinco dias. São dez dias a mais.",
+      "enfase": [
+        "trinta e cinco dias",
+        "dez dias a mais"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "35 DIAS",
+        "fundo": "mapa_borrado",
+        "sub": "NOS POLOS"
+      },
+      "titulo": "NOS POLOS"
+    },
+    {
+      "fala": "Uma volta é o tempo que um ponto da superfície leva para voltar ao mesmo lugar, em relação às estrelas.",
+      "enfase": [
+        "em relação às estrelas"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "UMA VOLTA",
+        "fundo": "mapa_borrado",
+        "sub": "ESTRELAS"
+      }
+    },
+    {
+      "fala": "Ou seja: se você marcasse um ponto no equador e outro perto do polo, eles dariam voltas em ritmos diferentes, mesmo na mesma bola.",
+      "enfase": [
+        "ritmos diferentes"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "DOIS RITMOS",
+        "fundo": "mapa_borrado",
+        "sub": "MESMA BOLA"
+      }
+    },
+    {
+      "fala": "Essa medida começou com as manchas escuras da superfície, que se deslocam com o giro.",
+      "enfase": [
+        "manchas escuras"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "eyes",
+        "texto": "MANCHAS",
+        "fundo": "mapa_borrado",
+        "sub": "NA SUPERFÍCIE"
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "sunspots Solar Dynamics Observatory",
+        "tipo": "photo",
+        "pick": 11,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, manchas solares (acervo NASA)",
+        "arquivo": "broll/051_sol_gira_polos/b07.jpg"
+      }
+    },
+    {
+      "fala": "Os cientistas ainda estudam a causa exata. Parte dela está no calor que sobe de dentro do Sol e na força que faz a massa de gás girar.",
+      "enfase": [
+        "ainda estudam"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "AINDA",
+        "fundo": "mapa_borrado",
+        "sub": "ESTUDAM"
+      }
+    },
+    {
+      "fala": "Segundo fontes de divulgação científica, esse giro diferente torce as linhas do campo magnético, que têm relação com manchas e erupções.",
+      "enfase": [
+        "torce",
+        "erupções"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "fire",
+        "texto": "CAMPO",
+        "fundo": "mapa_borrado",
+        "sub": "TORCIDO"
+      }
+    },
+    {
+      "fala": "E visto da Terra, o número muda um pouco, porque a Terra também anda ao redor do Sol.",
+      "enfase": [
+        "muda um pouco"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "VISTO DA",
+        "fundo": "mapa_borrado",
+        "sub": "TERRA"
+      }
+    },
+    {
+      "fala": "Então a resposta é não: o equador gira mais rápido que os polos. Você imaginava o Sol assim? Responda nos comentários.",
+      "enfase": [
+        "não",
+        "nos comentários"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "RESPOSTA",
+        "fundo": "mapa_borrado",
+        "sub": "NÃO"
+      },
+      "titulo": "A RESPOSTA"
+    }
+  ]
+}
