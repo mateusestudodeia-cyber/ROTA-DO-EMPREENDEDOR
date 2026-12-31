@@ -78,7 +78,7 @@
       }
     },
     {
-      "fala": "Ela se aproxima da Via Láctea a cerca de cento e dez quilômetros por segundo. Essa velocidade é calculada a partir da luz que ela emite. Ou seja, é uma medida, não um palpite.",
+      "fala": "Ela se aproxima da Via Láctea a cerca de cento e dez quilômetros por segundo. Essa velocidade é calculada a partir da luz que ela emite.",
       "enfase": [
         "cento e dez quilômetros"
       ],
@@ -99,7 +99,7 @@
       "sfx": "impact",
       "cena": {
         "tipo": "cartao",
-        "emoji": "hourglass",
+        "emoji": "globe_showing_americas",
         "texto": "4 BILHÕES",
         "fundo": "mapa_borrado",
         "sub": "DE ANOS"
