@@ -1,0 +1,68 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-31T13:29:53",
+    "role": "photo",
+    "title": "Andromeda Galaxy",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA04921",
+    "file_url": "https://images-assets.nasa.gov/image/PIA04921/PIA04921~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2003-12-10T22:41:32Z",
+      "secondary_creator": "NASA/JPL/California Institute of Technology"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 2,
+    "id": "b02",
+    "arquivo": "b02.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-31T13:29:55",
+    "role": "photo",
+    "title": "Our Neighbor Andromeda",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA12832",
+    "file_url": "https://images-assets.nasa.gov/image/PIA12832/PIA12832~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2010-02-17T17:00:03Z",
+      "secondary_creator": "NASA/JPL-Caltech/UCLA"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 6,
+    "id": "b06",
+    "arquivo": "b06.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-31T13:29:57",
+    "role": "photo",
+    "title": "Hubble Unveils a Tapestry of Dazzling Diamond-Like Stars",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA20468",
+    "file_url": "https://images-assets.nasa.gov/image/PIA20468/PIA20468~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2016-01-21T21:09:33Z",
+      "secondary_creator": "NASA/STScI"
+    },
+    "modifications": "sem alteração"
+  }
+]

@@ -1683,6 +1683,41 @@ EPS['051_sol_gira_polos'] = {
     ],
 }
 
+EPS['052_andromeda_colisao'] = {
+    'slug': '052_andromeda_colisao', 'titulo_youtube': 'A Via Láctea pode bater em Andrômeda? As estrelas quase não batem',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'misterio',
+    'fontes': ['NASA, Hubble (2012, nasa.gov, Milky Way destined for head-on collision with Andromeda): colisão em cerca de 4 bilhões de anos; estrelas quase não colidem; Sol provavelmente levado para longe do centro; Terra sem risco de destruição (trechos de busca Tavily, 31/12/2026)',
+               'Andrômeda a cerca de 2,5 milhões de anos-luz e aproximando-se a cerca de 110 km/s (trechos de busca Tavily, fontes secundárias citando NASA; página da NASA não aberta)',
+               'Estudo de 2025 (Nature Astronomy, dados Hubble e Gaia): cerca de 50% de chance de fusão em 10 bilhões de anos (trecho do SpaceDaily, atribuído; artigo original não aberto)'],
+    'beats': [
+        beat('A Via Láctea, a nossa galáxia, pode bater numa vizinha. Ela se chama Andrômeda, e está vindo na nossa direção.',
+             emo('eyes', 'ANDRÔMEDA', 'VEM AÍ'), enfase=['pode bater', 'vindo na nossa direção'], sfx='impact', titulo='A VIZINHA',
+             broll={'fonte': 'nasa', 'q': 'Andromeda galaxy', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, galáxia de Andrômeda (acervo NASA)'}),
+        beat('Parece um desastre. Mas antes de medir o estrago, vale perguntar: quando isso acontece, e o que sobra para nós?',
+             emo('thinking_face', 'QUANDO?', 'E O RESTO?'), enfase=['quando', 'o que sobra'], sfx='whoosh'),
+        beat('Andrômeda está a cerca de dois milhões e meio de anos-luz. Isso quer dizer que a luz que chega dela hoje saiu de lá há dois milhões e meio de anos.',
+             emo('globe_showing_americas', '2,5 MILHÕES', 'DE ANOS-LUZ'), enfase=['dois milhões e meio', 'saiu de lá'], sfx='tick', titulo='DISTÂNCIA',
+             broll={'fonte': 'nasa', 'q': 'Andromeda galaxy', 'tipo': 'photo', 'pick': 12, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, Andrômeda, a nossa vizinha (acervo NASA)'}),
+        beat('Ela se aproxima da Via Láctea a cerca de cento e dez quilômetros por segundo. Essa velocidade é calculada a partir da luz que ela emite. Ou seja, é uma medida, não um palpite.',
+             emo('straight_ruler', '110 KM/S', 'SE APROXIMA'), enfase=['cento e dez quilômetros'], sfx='subida_tensao'),
+        beat('Em 2012, a NASA previu o encontro para daqui a cerca de quatro bilhões de anos.',
+             emo('hourglass', '4 BILHÕES', 'DE ANOS'), enfase=['quatro bilhões de anos'], sfx='impact', titulo='QUANDO'),
+        beat('Só que um estudo de 2025, publicado na revista Nature Astronomy, com dados do Hubble e do Gaia, estimou cerca de cinquenta por cento de chance de fusão em dez bilhões de anos.',
+             emo('thinking_face', '50%', 'DE CHANCE'), enfase=['cinquenta por cento', 'dez bilhões'], sfx='tick', titulo='NÃO É CERTO'),
+        beat('Então o encontro é possível, mas não garantido. E aqui vem a parte que muda o medo: mesmo quando as galáxias se fundem, as estrelas quase não batem umas nas outras.',
+             emo('exploding_head', 'QUASE', 'NÃO BATEM'), enfase=['não garantido', 'quase não batem'], sfx='impact', titulo='AS ESTRELAS',
+             broll={'fonte': 'nasa', 'q': 'Milky Way galaxy stars', 'tipo': 'photo', 'pick': 9, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, Via Láctea (acervo NASA)'}),
+        beat('Entre uma estrela e outra existe um vazio enorme. Por isso, uma passagem não significa choque.',
+             emo('sparkles', 'VAZIO', 'ENORME'), enfase=['vazio enorme', 'não significa choque'], sfx='pop'),
+        beat('O que muda é o desenho do céu. As estrelas são jogadas para órbitas novas, e o Sol provavelmente vai parar bem longe do centro atual da galáxia.',
+             emo('globe_showing_americas', 'ÓRBITAS', 'NOVAS'), enfase=['órbitas novas', 'bem longe'], sfx='whoosh', titulo='O CÉU MUDA'),
+        beat('Segundo a NASA, em 2012, a Terra não corre risco de ser destruída. Então a pergunta do começo tem resposta: pode acontecer em bilhões de anos, sem certeza.',
+             emo('straight_ruler', 'A TERRA', 'ESTÁ SEGURA'), enfase=['não corre risco', 'sem certeza'], sfx='tick'),
+        beat('Você já tinha ouvido falar de Andrômeda? Conte nos comentários.',
+             emo('exploding_head', 'COMENTE', 'ABAIXO'), enfase=['Andrômeda', 'nos comentários'], sfx='impact', titulo='SUA VEZ'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
