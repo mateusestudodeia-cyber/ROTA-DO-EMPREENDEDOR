@@ -1753,6 +1753,41 @@ EPS['053_sol_volta_galaxia'] = {
     ],
 }
 
+EPS['054_estacao_nascer_sol'] = {
+    'slug': '054_estacao_nascer_sol', 'titulo_youtube': 'A Estação Espacial vê o nascer do sol quase 16 vezes por dia',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'leve',
+    'fontes': ['NASA Science, "Sunrise to Sunset" (blog Earth Matters, 2016): a estação dá uma volta a cada cerca de 90 min e vê 16 nascentes e poentes por dia',
+               'NASA EOL, "Sunrise to Sunset aboard the Space Station": velocidade de 27.700 km/h e 15 a 16 nascentes por dia',
+               'NASA, stemonstrations sleep-science (PDF): a troca de luz e escuridão afeta a capacidade de ajuste ao ritmo circadiano',
+               'Comparação Terra-Lua-Terra por dia: imprensa e sites de divulgação (Express, QuartzMountain), não NASA diretamente',
+               'Ressalva: a órbita fica entre 90 e 93 min conforme a altitude (NASA Johnson, citado em compilações; página original não aberta na íntegra). Altitude de cerca de 400 km não usada no roteiro'],
+    'beats': [
+        beat('Quantas vezes por dia um astronauta vê o nascer do sol? Na Estação Espacial Internacional, a resposta é perto de dezesseis.',
+             emo('sunset', 'DEZESSEIS?', 'NASCERES POR DIA'), enfase=['perto de dezesseis'], sfx='impact', titulo='A RESPOSTA',
+             broll={'fonte': 'nasa', 'q': 'International Space Station sunrise Earth atmosphere', 'tipo': 'photo', 'pick': 11, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, nascer do sol visto da Estação Espacial (acervo NASA)'}),
+        beat('Parece impossível, porque o Sol não acelera. O truque é que a estação dá a volta na Terra inteira a cada noventa minutos.',
+             emo('satellite', '90 MIN', 'UMA VOLTA'), enfase=['não acelera', 'noventa minutos'], sfx='whoosh'),
+        beat('Ela viaja a quase vinte e oito mil quilômetros por hora. Em uma única hora, percorre mais de vinte e sete mil quilômetros.',
+             emo('straight_ruler', '28 MIL KM/H', 'QUASE'), enfase=['quase vinte e oito mil', 'mais de vinte e sete mil'], sfx='tick',
+             broll={'fonte': 'nasa', 'q': 'International Space Station Earth orbit', 'tipo': 'photo', 'pick': 3, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, rastros de luz da Estação Espacial Internacional (acervo NASA)'}),
+        beat('Em um dia, a estação percorre uma distância parecida com a de ir da Terra à Lua e voltar. São cerca de dezesseis voltas por dia.',
+             emo('rocket', 'IDA E VOLTA', 'À LUA'), enfase=['ir da Terra à Lua', 'dezesseis voltas'], sfx='pop'),
+        beat('A conta é simples. Um dia tem mil e quatrocentos e quarenta minutos. Divida pelos noventa minutos de cada volta, e o resultado é dezesseis.',
+             emo('stopwatch', '1.440 ÷ 90', '= 16'), enfase=['mil e quatrocentos e quarenta', 'dezesseis'], sfx='tick', titulo='A CONTA'),
+        beat('A cada volta, a estação sai da sombra da Terra, entra na luz do Sol e volta para a escuridão. Por isso, cada volta traz um nascer e um pôr do sol.',
+             emo('sun_with_face', 'NASCE E PÕE', 'A CADA VOLTA'), enfase=['cada volta', 'um nascer e um pôr do sol'], sfx='whoosh',
+             broll={'fonte': 'nasa', 'q': 'International Space Station sunrise Earth atmosphere', 'tipo': 'photo', 'pick': 11, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, nascer do sol visto da Estação Espacial (acervo NASA)'}),
+        beat('Mas cada nascer dura pouco. Como a estação corre rápido, o Sol aparece e some em poucos segundos.',
+             emo('hourglass_not_done', 'SEGUNDOS', 'O NASCER DURA'), enfase=['poucos segundos'], sfx='pop', titulo='POUCOS SEGUNDOS'),
+        beat('Dezesseis é um número arredondado. A órbita não tem sempre noventa minutos: ela varia de noventa a noventa e três, conforme a altura da estação.',
+             emo('thinking_face', 'ARREDONDADO', 'NÃO EXATO'), enfase=['arredondado', 'noventa a noventa e três'], sfx='tick'),
+        beat('E essa troca rápida de luz e escuridão tem um custo. A NASA diz que ela dificulta o ajuste do relógio biológico, o ritmo natural de sono.',
+             emo('brain', 'RITMO DO SONO', 'ATRAPALHADO'), enfase=['custo', 'ritmo natural de sono'], sfx='whoosh'),
+        beat('Então a resposta é esta: cerca de dezesseis nascers do sol por dia, porque a estação dá uma volta na Terra a cada noventa minutos. Qual desses números você achou mais difícil de imaginar? Conte nos comentários.',
+             emo('exploding_head', 'COMENTE', 'QUAL NÚMERO?'), enfase=['cerca de dezesseis', 'nos comentários'], sfx='impact', titulo='SUA VEZ'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

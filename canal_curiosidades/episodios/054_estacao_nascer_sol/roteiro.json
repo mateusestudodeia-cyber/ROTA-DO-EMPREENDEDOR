@@ -1,0 +1,198 @@
+{
+  "slug": "054_estacao_nascer_sol",
+  "titulo_youtube": "A Estação Espacial vê o nascer do sol quase 16 vezes por dia",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "leve",
+  "fontes": [
+    "NASA Science, \"Sunrise to Sunset\" (blog Earth Matters, 2016): a estação dá uma volta a cada cerca de 90 min e vê 16 nascentes e poentes por dia",
+    "NASA EOL, \"Sunrise to Sunset aboard the Space Station\": velocidade de 27.700 km/h e 15 a 16 nascentes por dia",
+    "NASA, stemonstrations sleep-science (PDF): a troca de luz e escuridão afeta a capacidade de ajuste ao ritmo circadiano",
+    "Comparação Terra-Lua-Terra por dia: imprensa e sites de divulgação (Express, QuartzMountain), não NASA diretamente",
+    "Ressalva: a órbita fica entre 90 e 93 min conforme a altitude (NASA Johnson, citado em compilações; página original não aberta na íntegra). Altitude de cerca de 400 km não usada no roteiro"
+  ],
+  "beats": [
+    {
+      "fala": "Quantas vezes por dia um astronauta vê o nascer do sol? Na Estação Espacial Internacional, a resposta é perto de dezesseis.",
+      "enfase": [
+        "perto de dezesseis"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sunset",
+        "texto": "DEZESSEIS?",
+        "fundo": "mapa_borrado",
+        "sub": "NASCERES POR DIA"
+      },
+      "titulo": "A RESPOSTA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "International Space Station sunrise Earth atmosphere",
+        "tipo": "photo",
+        "pick": 11,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, nascer do sol visto da Estação Espacial (acervo NASA)",
+        "arquivo": "broll/054_estacao_nascer_sol/b00.jpg"
+      }
+    },
+    {
+      "fala": "Parece impossível, porque o Sol não acelera. O truque é que a estação dá a volta na Terra inteira a cada noventa minutos.",
+      "enfase": [
+        "não acelera",
+        "noventa minutos"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "satellite",
+        "texto": "90 MIN",
+        "fundo": "mapa_borrado",
+        "sub": "UMA VOLTA"
+      }
+    },
+    {
+      "fala": "Ela viaja a quase vinte e oito mil quilômetros por hora. Em uma única hora, percorre mais de vinte e sete mil quilômetros.",
+      "enfase": [
+        "quase vinte e oito mil",
+        "mais de vinte e sete mil"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "28 MIL KM/H",
+        "fundo": "mapa_borrado",
+        "sub": "QUASE"
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "International Space Station Earth orbit",
+        "tipo": "photo",
+        "pick": 3,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, rastros de luz da Estação Espacial Internacional (acervo NASA)",
+        "arquivo": "broll/054_estacao_nascer_sol/b02.jpg"
+      }
+    },
+    {
+      "fala": "Em um dia, a estação percorre uma distância parecida com a de ir da Terra à Lua e voltar. São cerca de dezesseis voltas por dia.",
+      "enfase": [
+        "ir da Terra à Lua",
+        "dezesseis voltas"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "rocket",
+        "texto": "IDA E VOLTA",
+        "fundo": "mapa_borrado",
+        "sub": "À LUA"
+      }
+    },
+    {
+      "fala": "A conta é simples. Um dia tem mil e quatrocentos e quarenta minutos. Divida pelos noventa minutos de cada volta, e o resultado é dezesseis.",
+      "enfase": [
+        "mil e quatrocentos e quarenta",
+        "dezesseis"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "stopwatch",
+        "texto": "1.440 ÷ 90",
+        "fundo": "mapa_borrado",
+        "sub": "= 16"
+      },
+      "titulo": "A CONTA"
+    },
+    {
+      "fala": "A cada volta, a estação sai da sombra da Terra, entra na luz do Sol e volta para a escuridão. Por isso, cada volta traz um nascer e um pôr do sol.",
+      "enfase": [
+        "cada volta",
+        "um nascer e um pôr do sol"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sun_with_face",
+        "texto": "NASCE E PÕE",
+        "fundo": "mapa_borrado",
+        "sub": "A CADA VOLTA"
+      },
+      "broll": {
+        "fonte": "nasa",
+        "q": "International Space Station sunrise Earth atmosphere",
+        "tipo": "photo",
+        "pick": 11,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, nascer do sol visto da Estação Espacial (acervo NASA)",
+        "arquivo": "broll/054_estacao_nascer_sol/b05.jpg"
+      }
+    },
+    {
+      "fala": "Mas cada nascer dura pouco. Como a estação corre rápido, o Sol aparece e some em poucos segundos.",
+      "enfase": [
+        "poucos segundos"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "hourglass_not_done",
+        "texto": "SEGUNDOS",
+        "fundo": "mapa_borrado",
+        "sub": "O NASCER DURA"
+      },
+      "titulo": "POUCOS SEGUNDOS"
+    },
+    {
+      "fala": "Dezesseis é um número arredondado. A órbita não tem sempre noventa minutos: ela varia de noventa a noventa e três, conforme a altura da estação.",
+      "enfase": [
+        "arredondado",
+        "noventa a noventa e três"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "ARREDONDADO",
+        "fundo": "mapa_borrado",
+        "sub": "NÃO EXATO"
+      }
+    },
+    {
+      "fala": "E essa troca rápida de luz e escuridão tem um custo. A NASA diz que ela dificulta o ajuste do relógio biológico, o ritmo natural de sono.",
+      "enfase": [
+        "custo",
+        "ritmo natural de sono"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "brain",
+        "texto": "RITMO DO SONO",
+        "fundo": "mapa_borrado",
+        "sub": "ATRAPALHADO"
+      }
+    },
+    {
+      "fala": "Então a resposta é esta: cerca de dezesseis nascers do sol por dia, porque a estação dá uma volta na Terra a cada noventa minutos. Qual desses números você achou mais difícil de imaginar? Conte nos comentários.",
+      "enfase": [
+        "cerca de dezesseis",
+        "nos comentários"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "COMENTE",
+        "fundo": "mapa_borrado",
+        "sub": "QUAL NÚMERO?"
+      },
+      "titulo": "SUA VEZ"
+    }
+  ]
+}

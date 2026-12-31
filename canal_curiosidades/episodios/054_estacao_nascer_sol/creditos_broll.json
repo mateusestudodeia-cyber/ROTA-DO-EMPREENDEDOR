@@ -1,0 +1,68 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-31T19:29:29",
+    "role": "photo",
+    "title": "iss066e144602",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/iss066e144602",
+    "file_url": "https://images-assets.nasa.gov/image/iss066e144602/iss066e144602~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2022-02-15T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 2,
+    "id": "b02",
+    "arquivo": "b02.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-31T19:29:31",
+    "role": "photo",
+    "title": "Star trails and city lights streak as the International Space Station orbits Earth",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/iss074e0319988",
+    "file_url": "https://images-assets.nasa.gov/image/iss074e0319988/iss074e0319988~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2026-02-21T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 5,
+    "id": "b05",
+    "arquivo": "b05.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2026-12-31T19:29:33",
+    "role": "photo",
+    "title": "iss066e144602",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/iss066e144602",
+    "file_url": "https://images-assets.nasa.gov/image/iss066e144602/iss066e144602~large.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JSC",
+      "date_created": "2022-02-15T00:00:00Z",
+      "secondary_creator": ""
+    },
+    "modifications": "sem alteração"
+  }
+]
