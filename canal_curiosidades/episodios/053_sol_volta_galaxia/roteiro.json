@@ -1,0 +1,216 @@
+{
+  "slug": "053_sol_volta_galaxia",
+  "titulo_youtube": "O Sol já deu cerca de 20 voltas na Via Láctea",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "leve_lenta",
+  "fontes": [
+    "NASA, Sun: Facts (science.nasa.gov/sun/facts): o Sol dá uma volta na Via Láctea em cerca de 230 milhões de anos; velocidade média de cerca de 720 mil km/h (trechos de busca Tavily, 31/12/2026)",
+    "Distância do Sol ao centro da Via Láctea: cerca de 26 mil anos-luz, segundo a ESA (trechos de busca de fontes secundárias, página da ESA não aberta); faixa de duração entre 225 e 250 milhões de anos segundo sites de ciência (atribuída)",
+    "Cerca de 20 voltas = idade do Sistema Solar (cerca de 4,6 bilhões de anos) dividida por 230 milhões: conta simples, não medição direta (estimativa atribuída a sites de ciência)"
+  ],
+  "beats": [
+    {
+      "fala": "O Sol não está parado no espaço. Ele dá voltas enormes em torno do centro da Via Láctea, e já deu cerca de vinte delas desde que nasceu.",
+      "enfase": [
+        "não está parado",
+        "cerca de vinte"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "VINTE VOLTAS",
+        "fundo": "mapa_borrado",
+        "sub": "NO CENTRO DA GALÁXIA"
+      },
+      "titulo": "O SOL NÃO PARA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Milky Way galactic center",
+        "tipo": "photo",
+        "pick": 2,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, centro da Via Láctea (acervo NASA)",
+        "arquivo": "broll/053_sol_volta_galaxia/b00.jpg"
+      }
+    },
+    {
+      "fala": "Quanto tempo leva uma dessas voltas? Os astrônomos usam cerca de duzentos e trinta milhões de anos.",
+      "enfase": [
+        "duzentos e trinta milhões",
+        "duzentos e cinquenta"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "QUANTO TEMPO?",
+        "fundo": "mapa_borrado",
+        "sub": "CERCA DE 230 MI DE ANOS"
+      }
+    },
+    {
+      "fala": "Esse tempo tem nome: ano galáctico. É o intervalo que o Sol leva para completar uma órbita inteira em torno do centro da galáxia.",
+      "enfase": [
+        "ano galáctico",
+        "órbita inteira"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "ANO GALÁCTICO",
+        "fundo": "mapa_borrado",
+        "sub": "UMA ÓRBITA"
+      },
+      "titulo": "ANO GALÁCTICO"
+    },
+    {
+      "fala": "Ele não anda devagar. A NASA informa uma velocidade média de cerca de setecentos e vinte mil quilômetros por hora. Mesmo assim, uma volta leva centenas de milhões de anos.",
+      "enfase": [
+        "setecentos e vinte mil",
+        "centenas de milhões"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "720 MIL KM/H",
+        "fundo": "mapa_borrado",
+        "sub": "VELOCIDADE MÉDIA"
+      }
+    },
+    {
+      "fala": "E o Sol não fica no centro. Ele está a cerca de vinte e seis mil anos-luz do centro, em um braço menor da galáxia, segundo a Agência Espacial Europeia.",
+      "enfase": [
+        "vinte e seis mil",
+        "braço menor"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "globe_showing_americas",
+        "texto": "26 MIL",
+        "fundo": "mapa_borrado",
+        "sub": "ANOS-LUZ DO CENTRO"
+      },
+      "titulo": "ONDE ELE ESTÁ",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Milky Way all sky map",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA/JPL-Caltech, mapa do céu infravermelho WISE (mostra a Via Láctea; não mostra a posição do Sol)",
+        "arquivo": "broll/053_sol_volta_galaxia/b04.jpg"
+      }
+    },
+    {
+      "fala": "Agora a conta. O Sol tem cerca de quatro bilhões e seiscentos milhões de anos. Divida essa idade pela duração de uma volta, e o resultado é cerca de vinte voltas.",
+      "enfase": [
+        "quatro bilhões",
+        "cerca de vinte voltas"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "straight_ruler",
+        "texto": "CONTA SIMPLES",
+        "fundo": "mapa_borrado",
+        "sub": "≈ 20 VOLTAS"
+      },
+      "titulo": "A CONTA"
+    },
+    {
+      "fala": "Isso é uma conta, não uma medição direta. Por isso o número é aproximado.",
+      "enfase": [
+        "conta",
+        "aproximado"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "APROXIMADO",
+        "fundo": "mapa_borrado",
+        "sub": "É UMA CONTA"
+      }
+    },
+    {
+      "fala": "Uma vida humana de oitenta anos cabe em menos de uma milionésima parte de uma dessas voltas. A escala é grande demais para a nossa intuição.",
+      "enfase": [
+        "oitenta anos",
+        "milionésima parte"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "UMA VIDA",
+        "fundo": "mapa_borrado",
+        "sub": "MENOS DE 1 MILIONÉSIMA"
+      },
+      "titulo": "A ESCALA"
+    },
+    {
+      "fala": "E nada disso se sente. Você não percebe o movimento, não treme e não sente vento.",
+      "enfase": [
+        "nada disso se sente",
+        "sem aviso"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "eyes",
+        "texto": "NADA SE SENTE",
+        "fundo": "mapa_borrado",
+        "sub": "NEM UM TREMOR"
+      }
+    },
+    {
+      "fala": "Então a resposta é esta: o Sol já deu cerca de vinte voltas na Via Láctea, e cada volta leva cerca de duzentos e trinta milhões de anos.",
+      "enfase": [
+        "cerca de vinte voltas",
+        "duzentos e trinta milhões"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sparkles",
+        "texto": "VINTE VOLTAS",
+        "fundo": "mapa_borrado",
+        "sub": "E 230 MI DE ANOS"
+      },
+      "titulo": "A RESPOSTA",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Full disk view of the sun",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, disco solar (acervo NASA)",
+        "arquivo": "broll/053_sol_volta_galaxia/b09.jpg"
+      }
+    },
+    {
+      "fala": "Qual desses números você achou mais difícil de imaginar? Conte nos comentários.",
+      "enfase": [
+        "mais difícil",
+        "nos comentários"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "COMENTE",
+        "fundo": "mapa_borrado",
+        "sub": "QUAL NÚMERO?"
+      },
+      "titulo": "SUA VEZ"
+    }
+  ]
+}

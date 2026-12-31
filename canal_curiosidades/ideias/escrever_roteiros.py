@@ -1718,6 +1718,41 @@ EPS['052_andromeda_colisao'] = {
     ],
 }
 
+EPS['053_sol_volta_galaxia'] = {
+    'slug': '053_sol_volta_galaxia', 'titulo_youtube': 'O Sol já deu cerca de 20 voltas na Via Láctea',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'leve_lenta',
+    'fontes': ['NASA, Sun: Facts (science.nasa.gov/sun/facts): o Sol dá uma volta na Via Láctea em cerca de 230 milhões de anos; velocidade média de cerca de 720 mil km/h (trechos de busca Tavily, 31/12/2026)',
+               'Distância do Sol ao centro da Via Láctea: cerca de 26 mil anos-luz, segundo a ESA (trechos de busca de fontes secundárias, página da ESA não aberta); faixa de duração entre 225 e 250 milhões de anos segundo sites de ciência (atribuída)',
+               'Cerca de 20 voltas = idade do Sistema Solar (cerca de 4,6 bilhões de anos) dividida por 230 milhões: conta simples, não medição direta (estimativa atribuída a sites de ciência)'],
+    'beats': [
+        beat('O Sol não está parado no espaço. Ele dá voltas enormes em torno do centro da Via Láctea, e já deu cerca de vinte delas desde que nasceu.',
+             emo('globe_showing_americas', 'VINTE VOLTAS', 'NO CENTRO DA GALÁXIA'), enfase=['não está parado', 'cerca de vinte'], sfx='impact', titulo='O SOL NÃO PARA',
+             broll={'fonte': 'nasa', 'q': 'Milky Way galactic center', 'tipo': 'photo', 'pick': 2, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, centro da Via Láctea (acervo NASA)'}),
+        beat('Quanto tempo leva uma dessas voltas? Os astrônomos usam cerca de duzentos e trinta milhões de anos.',
+             emo('thinking_face', 'QUANTO TEMPO?', 'CERCA DE 230 MI DE ANOS'), enfase=['duzentos e trinta milhões', 'duzentos e cinquenta'], sfx='subida_tensao'),
+        beat('Esse tempo tem nome: ano galáctico. É o intervalo que o Sol leva para completar uma órbita inteira em torno do centro da galáxia.',
+             emo('sparkles', 'ANO GALÁCTICO', 'UMA ÓRBITA'), enfase=['ano galáctico', 'órbita inteira'], sfx='tick', titulo='ANO GALÁCTICO'),
+        beat('Ele não anda devagar. A NASA informa uma velocidade média de cerca de setecentos e vinte mil quilômetros por hora. Mesmo assim, uma volta leva centenas de milhões de anos.',
+             emo('straight_ruler', '720 MIL KM/H', 'VELOCIDADE MÉDIA'), enfase=['setecentos e vinte mil', 'centenas de milhões'], sfx='whoosh'),
+        beat('E o Sol não fica no centro. Ele está a cerca de vinte e seis mil anos-luz do centro, em um braço menor da galáxia, segundo a Agência Espacial Europeia.',
+             emo('globe_showing_americas', '26 MIL', 'ANOS-LUZ DO CENTRO'), enfase=['vinte e seis mil', 'braço menor'], sfx='pop', titulo='ONDE ELE ESTÁ',
+             broll={'fonte': 'nasa', 'q': 'Milky Way all sky map', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA/JPL-Caltech, mapa do céu infravermelho WISE (mostra a Via Láctea; não mostra a posição do Sol)'}),
+        beat('Agora a conta. O Sol tem cerca de quatro bilhões e seiscentos milhões de anos. Divida essa idade pela duração de uma volta, e o resultado é cerca de vinte voltas.',
+             emo('straight_ruler', 'CONTA SIMPLES', '≈ 20 VOLTAS'), enfase=['quatro bilhões', 'cerca de vinte voltas'], sfx='tick', titulo='A CONTA'),
+        beat('Isso é uma conta, não uma medição direta. Por isso o número é aproximado.',
+             emo('thinking_face', 'APROXIMADO', 'É UMA CONTA'), enfase=['conta', 'aproximado'], sfx='pop'),
+        beat('Uma vida humana de oitenta anos cabe em menos de uma milionésima parte de uma dessas voltas. A escala é grande demais para a nossa intuição.',
+             emo('exploding_head', 'UMA VIDA', 'MENOS DE 1 MILIONÉSIMA'), enfase=['oitenta anos', 'milionésima parte'], sfx='impact', titulo='A ESCALA'),
+        beat('E nada disso se sente. Você não percebe o movimento, não treme e não sente vento.',
+             emo('eyes', 'NADA SE SENTE', 'NEM UM TREMOR'), enfase=['nada disso se sente', 'sem aviso'], sfx='whoosh'),
+        beat('Então a resposta é esta: o Sol já deu cerca de vinte voltas na Via Láctea, e cada volta leva cerca de duzentos e trinta milhões de anos.',
+             emo('sparkles', 'VINTE VOLTAS', 'E 230 MI DE ANOS'), enfase=['cerca de vinte voltas', 'duzentos e trinta milhões'], sfx='impact', titulo='A RESPOSTA',
+             broll={'fonte': 'nasa', 'q': 'Full disk view of the sun', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, disco solar (acervo NASA)'}),
+        beat('Qual desses números você achou mais difícil de imaginar? Conte nos comentários.',
+             emo('exploding_head', 'COMENTE', 'QUAL NÚMERO?'), enfase=['mais difícil', 'nos comentários'], sfx='tick', titulo='SUA VEZ'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
