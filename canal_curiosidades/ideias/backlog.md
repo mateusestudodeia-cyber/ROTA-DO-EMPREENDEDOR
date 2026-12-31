@@ -64,3 +64,5 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 52. A Via Láctea pode bater em Andrômeda? As estrelas quase não batem (feito: ep 052, 31/12 slot 12h, publicado 15:01 UTC no Facebook e 15:00 UTC no TikTok; NASA Hubble 2012: ~4 bilhões de anos; estudo 2025: ~50% em 10 bilhões; estrelas quase não colidem)
 
 53. O Sol já deu cerca de 20 voltas na Via Láctea (feito: ep 053, 31/12 slot 15h, publicado 14:58 SP no Facebook e 15:00 SP no TikTok; NASA Sun facts: ~230 milhões de anos por volta, ~720 mil km/h; ESA: ~26 mil anos-luz do centro; contagem de voltas = conta simples)
+
+54. A Estação Espacial vê o nascer do sol cerca de 16 vezes por dia (em produção, 31/12 slot 18h; ep 054; NASA: órbita de cerca de 90 min, ~400 km)
