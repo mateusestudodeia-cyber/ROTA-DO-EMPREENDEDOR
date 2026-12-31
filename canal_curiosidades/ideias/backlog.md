@@ -62,3 +62,5 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 50. Existe uma tempestade maior que a Terra? A Grande Mancha Vermelha de Júpiter (feito: ep 050, 30/12 18h, publicado 18:02 SP no Facebook e 18:05 SP no TikTok; NASA/JPL 2017: 16.350 km de largura, 1,3 vez a Terra; medida de 2017; encolhendo em tempos recentes; Voyager 1979 quase o dobro)
 51. O Sol não gira como um disco sólido: equador ~25 dias, polos ~35 (feito: ep 051, 31/12 slot 09h, publicado 12:00 UTC nas duas contas; ep 051; NASA SOHO/solarscience; atribuição na ligação com manchas e erupções)
 52. A Via Láctea pode bater em Andrômeda? As estrelas quase não batem (feito: ep 052, 31/12 slot 12h, publicado 15:01 UTC no Facebook e 15:00 UTC no TikTok; NASA Hubble 2012: ~4 bilhões de anos; estudo 2025: ~50% em 10 bilhões; estrelas quase não colidem)
+
+53. O Sol já deu cerca de 20 voltas na Via Láctea (em produção, 31/12 slot 15h; ep 053; NASA Sun facts: ~230 milhões de anos por volta, ~720 mil km/h; ESA: ~26 mil anos-luz do centro; contagem de voltas = conta simples)
