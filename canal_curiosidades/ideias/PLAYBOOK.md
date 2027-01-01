@@ -11,6 +11,14 @@ Formato mantido por ordem do dono: vídeos de 80 a 89 s. Dados de 21/12: ~50% sa
 - A cada ~15 s uma virada visual ou uma micropergunta nova (os dados mostram queda contínua até 40 s).
 - Se não houver métricas ainda, siga sem travar. Nunca atrase o post por isso.
 
+## 0g. ORDEM DO DONO (01/01/2027, 17h): TODOS OS VÍDEOS NESTE ESTILO; SEM PLANETA/ESPAÇO
+Esta seção SOBREPÕE qualquer regra anterior de "2 de 4 slots de ciência clássica" e os tipos A/B/C de espaço.
+- Os 4 slots do dia vêm da pauta 0f e 0e: polêmica documentada, artistas e atletas, assunto em alta, futebol/Copa, IA/tecnologia, dinheiro, história e superação, mito x fato de público grande.
+- PROIBIDO até nova ordem: planetas, Sistema Solar, Lua, Sol, Via Láctea, núcleo da Terra e astronomia em geral. O dono disse: "ninguém tá nem aí pra planeta".
+- Modelo aprovado pelo dono: ep 059 "Neymar passou o Pelé? Depende de quem conta" (dois lados com números, fontes atribuídas, fecho "Time X ou time Y? Comenta"). Repetir esse formato com outros temas.
+- Se o Commons (fotos) estiver bloqueado (429), produza só com cartões e números; não pare o slot.
+- Ao escolher o tema, ignorar itens de espaço do backlog (58–70 e afins).
+
 ## 0f. POLÊMICA DOCUMENTADA, ARTISTAS E ASSUNTOS EM ALTA (ordem do dono, 01/01/2027; polêmica gera comentário e compartilhamento)
 FOCO DESTA PAUTA: o que está em alta AGORA, o que divide opinião, e gente famosa (esporte, música, internet). Meta: o espectador para, discorda ou concorda e comenta.
 O QUE PODE (sempre com fonte pública e verificável, datada):
