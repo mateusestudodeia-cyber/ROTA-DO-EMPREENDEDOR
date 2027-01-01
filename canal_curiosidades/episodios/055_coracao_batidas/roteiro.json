@@ -1,0 +1,213 @@
+{
+  "slug": "055_coracao_batidas",
+  "titulo_youtube": "Seu coração bate mais de dois bilhões e meio de vezes na vida",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "calma",
+  "fontes": [
+    "AHA (American Heart Association), citada por hospitais e compilações (2024): cerca de 100 mil batidas por dia e cerca de 2.000 galões de sangue por dia; página primária não aberta, atribuído",
+    "Cleveland Clinic e AHA, citadas em post de divulgação (2025): mais de 2,5 bilhões de batidas na vida; cálculo 100 mil x 365 x 70 anos",
+    "Circulação completa do sangue em cerca de um minuto em repouso: compilações de fisiologia (ScienceInsights, Healthfully, NASCO); valor médio, não exato; página primária não aberta, atribuído"
+  ],
+  "beats": [
+    {
+      "fala": "Quantas vezes o seu coração bate durante a vida? A resposta passa de dois bilhões e meio.",
+      "enfase": [
+        "dois bilhões e meio"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "red_heart",
+        "texto": "2,5 BI",
+        "fundo": "mapa_borrado",
+        "sub": "NA VIDA"
+      },
+      "titulo": "QUANTAS VEZES?"
+    },
+    {
+      "fala": "Em repouso, um coração adulto bate cerca de setenta e duas vezes por minuto.",
+      "enfase": [
+        "setenta e duas"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "red_heart",
+        "texto": "72",
+        "fundo": "mapa_borrado",
+        "sub": "POR MINUTO"
+      }
+    },
+    {
+      "fala": "Multiplique pelos mil e quatrocentos e quarenta minutos de um dia. O resultado é perto de cem mil batidas por dia.",
+      "enfase": [
+        "mil e quatrocentos e quarenta",
+        "cem mil"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "stopwatch",
+        "texto": "100 MIL",
+        "fundo": "mapa_borrado",
+        "sub": "POR DIA"
+      },
+      "titulo": "A CONTA",
+      "broll": {
+        "fonte": "commons",
+        "q": "human heart anatomy illustration",
+        "tipo": "photo",
+        "pick": 1,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "Wikimedia Commons, ilustração anatômica do coração (licença livre, ver creditos_broll.json)"
+      }
+    },
+    {
+      "fala": "Agora, multiplique por trezentos e sessenta e cinco dias e por setenta anos de vida. O total passa de dois bilhões e meio de batidas, em média.",
+      "enfase": [
+        "setenta anos",
+        "dois bilhões e meio"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "hourglass_not_done",
+        "texto": "70 ANOS",
+        "fundo": "mapa_borrado",
+        "sub": "DE VIDA"
+      }
+    },
+    {
+      "fala": "Esse coração também move muito sangue. Em um dia, ele bombeia cerca de sete mil e quinhentos litros, em média.",
+      "enfase": [
+        "sete mil e quinhentos litros"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "droplet",
+        "texto": "7.500 L",
+        "fundo": "mapa_borrado",
+        "sub": "POR DIA"
+      }
+    },
+    {
+      "fala": "E o sangue não demora a dar a volta. Em repouso, uma volta completa pelo corpo leva cerca de um minuto.",
+      "enfase": [
+        "cerca de um minuto"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "stopwatch",
+        "texto": "1 MIN",
+        "fundo": "mapa_borrado",
+        "sub": "UMA VOLTA"
+      },
+      "titulo": "UM MINUTO"
+    },
+    {
+      "fala": "Então, em um dia, o sangue faz cerca de mil e quatrocentas voltas. Conta simples: uma volta por minuto, vezes mil e quatrocentos e quarenta minutos.",
+      "enfase": [
+        "mil e quatrocentas voltas",
+        "uma volta por minuto"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "repeat_button",
+        "texto": "1.440",
+        "fundo": "mapa_borrado",
+        "sub": "VOLTAS"
+      }
+    },
+    {
+      "fala": "Por dentro, o coração tem quatro câmaras. Duas recebem sangue, duas bombeiam: uma para os pulmões, outra para o resto do corpo.",
+      "enfase": [
+        "quatro câmaras",
+        "pulmões"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "red_heart",
+        "texto": "4",
+        "fundo": "mapa_borrado",
+        "sub": "CÂMARAS"
+      },
+      "broll": {
+        "fonte": "commons",
+        "q": "human heart cross section",
+        "tipo": "photo",
+        "pick": 2,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "Wikimedia Commons, corte do coração humano (licença livre, ver creditos_broll.json)"
+      }
+    },
+    {
+      "fala": "Nos pulmões, o sangue larga o gás carbônico e pega oxigênio. Depois volta ao coração, e a volta recomeça.",
+      "enfase": [
+        "pulmões",
+        "oxigênio"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "lungs",
+        "texto": "OXIGÊNIO",
+        "fundo": "mapa_borrado",
+        "sub": "NOS PULMÕES"
+      }
+    },
+    {
+      "fala": "O ritmo vem de um pequeno grupo de células dentro do próprio coração, que manda o sinal para cada batida.",
+      "enfase": [
+        "pequeno grupo de células",
+        "cada batida"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "high_voltage",
+        "texto": "SINAL",
+        "fundo": "mapa_borrado",
+        "sub": "INTERNO"
+      },
+      "titulo": "MARCA-PASSO NATURAL"
+    },
+    {
+      "fala": "Ele muda de velocidade. Fica mais lento quando você dorme, e acelera com exercício, medo ou paixão.",
+      "enfase": [
+        "mais lento",
+        "acelera"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sleeping_face",
+        "texto": "DORMINDO",
+        "fundo": "mapa_borrado",
+        "sub": "MAIS LENTO"
+      }
+    },
+    {
+      "fala": "Então a resposta é esta: em média, seu coração bate mais de dois bilhões e meio de vezes na vida, e cada volta de sangue leva cerca de um minuto. Qual desses números você achou mais surpreendente? Responda nos comentários.",
+      "enfase": [
+        "dois bilhões e meio",
+        "nos comentários"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "COMENTE",
+        "fundo": "mapa_borrado",
+        "sub": "QUAL NÚMERO?"
+      },
+      "titulo": "SUA VEZ"
+    }
+  ]
+}

@@ -1788,6 +1788,42 @@ EPS['054_estacao_nascer_sol'] = {
     ],
 }
 
+EPS['055_coracao_batidas'] = {
+    'slug': '055_coracao_batidas', 'titulo_youtube': 'Seu coração bate mais de dois bilhões e meio de vezes na vida',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'calma',
+    'fontes': ['AHA (American Heart Association), citada por hospitais e compilações (2024): cerca de 100 mil batidas por dia e cerca de 2.000 galões de sangue por dia; página primária não aberta, atribuído',
+               'Cleveland Clinic e AHA, citadas em post de divulgação (2025): mais de 2,5 bilhões de batidas na vida; cálculo 100 mil x 365 x 70 anos',
+               'Circulação completa do sangue em cerca de um minuto em repouso: compilações de fisiologia (ScienceInsights, Healthfully, NASCO); valor médio, não exato; página primária não aberta, atribuído'],
+    'beats': [
+        beat('Quantas vezes o seu coração bate durante a vida? A resposta passa de dois bilhões e meio.',
+             emo('red_heart', '2,5 BI', 'NA VIDA'), enfase=['dois bilhões e meio'], sfx='impact', titulo='QUANTAS VEZES?'),
+        beat('Em repouso, um coração adulto bate cerca de setenta e duas vezes por minuto.',
+             emo('red_heart', '72', 'POR MINUTO'), enfase=['setenta e duas'], sfx='tick'),
+        beat('Multiplique pelos mil e quatrocentos e quarenta minutos de um dia. O resultado é perto de cem mil batidas por dia.',
+             emo('stopwatch', '100 MIL', 'POR DIA'), enfase=['mil e quatrocentos e quarenta', 'cem mil'], sfx='pop', titulo='A CONTA',
+             broll={'fonte': 'commons', 'q': 'human heart anatomy illustration', 'tipo': 'photo', 'pick': 1, 'de': 0.0, 'ate': 0.6, 'credito': 'Wikimedia Commons, ilustração anatômica do coração (licença livre, ver creditos_broll.json)'}),
+        beat('Agora, multiplique por trezentos e sessenta e cinco dias e por setenta anos de vida. O total passa de dois bilhões e meio de batidas, em média.',
+             emo('hourglass_not_done', '70 ANOS', 'DE VIDA'), enfase=['setenta anos', 'dois bilhões e meio'], sfx='subida_tensao'),
+        beat('Esse coração também move muito sangue. Em um dia, ele bombeia cerca de sete mil e quinhentos litros, em média.',
+             emo('droplet', '7.500 L', 'POR DIA'), enfase=['sete mil e quinhentos litros'], sfx='whoosh'),
+        beat('E o sangue não demora a dar a volta. Em repouso, uma volta completa pelo corpo leva cerca de um minuto.',
+             emo('stopwatch', '1 MIN', 'UMA VOLTA'), enfase=['cerca de um minuto'], sfx='impact', titulo='UM MINUTO'),
+        beat('Então, em um dia, o sangue faz cerca de mil e quatrocentas voltas. Conta simples: uma volta por minuto, vezes mil e quatrocentos e quarenta minutos.',
+             emo('repeat_button', '1.440', 'VOLTAS'), enfase=['mil e quatrocentas voltas', 'uma volta por minuto'], sfx='tick'),
+        beat('Por dentro, o coração tem quatro câmaras. Duas recebem sangue, duas bombeiam: uma para os pulmões, outra para o resto do corpo.',
+             emo('red_heart', '4', 'CÂMARAS'), enfase=['quatro câmaras', 'pulmões'], sfx='pop',
+             broll={'fonte': 'commons', 'q': 'human heart cross section', 'tipo': 'photo', 'pick': 2, 'de': 0.0, 'ate': 0.6, 'credito': 'Wikimedia Commons, corte do coração humano (licença livre, ver creditos_broll.json)'}),
+        beat('Nos pulmões, o sangue larga o gás carbônico e pega oxigênio. Depois volta ao coração, e a volta recomeça.',
+             emo('lungs', 'OXIGÊNIO', 'NOS PULMÕES'), enfase=['pulmões', 'oxigênio'], sfx='whoosh'),
+        beat('O ritmo vem de um pequeno grupo de células dentro do próprio coração, que manda o sinal para cada batida.',
+             emo('high_voltage', 'SINAL', 'INTERNO'), enfase=['pequeno grupo de células', 'cada batida'], sfx='tick', titulo='MARCA-PASSO NATURAL'),
+        beat('Ele muda de velocidade. Fica mais lento quando você dorme, e acelera com exercício, medo ou paixão.',
+             emo('sleeping_face', 'DORMINDO', 'MAIS LENTO'), enfase=['mais lento', 'acelera'], sfx='pop'),
+        beat('Então a resposta é esta: em média, seu coração bate mais de dois bilhões e meio de vezes na vida, e cada volta de sangue leva cerca de um minuto. Qual desses números você achou mais surpreendente? Responda nos comentários.',
+             emo('exploding_head', 'COMENTE', 'QUAL NÚMERO?'), enfase=['dois bilhões e meio', 'nos comentários'], sfx='impact', titulo='SUA VEZ'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

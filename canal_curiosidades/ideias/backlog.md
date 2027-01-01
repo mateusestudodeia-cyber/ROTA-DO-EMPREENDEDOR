@@ -66,3 +66,5 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 53. O Sol já deu cerca de 20 voltas na Via Láctea (feito: ep 053, 31/12 slot 15h, publicado 14:58 SP no Facebook e 15:00 SP no TikTok; NASA Sun facts: ~230 milhões de anos por volta, ~720 mil km/h; ESA: ~26 mil anos-luz do centro; contagem de voltas = conta simples)
 
 54. A Estação Espacial vê o nascer do sol cerca de 16 vezes por dia (feito: ep 054, 31/12 slot 18h, publicado 18:00 SP no TikTok e 18:03 SP no Facebook; NASA: órbita de cerca de 90 min, ~400 km)
+
+55. Seu coração bate mais de dois bilhões e meio de vezes na vida (em produção, 01/01 slot 9h; cerca de 100 mil batidas por dia (AHA, via compilações), 72 por minuto em repouso, ~7.500 L/dia (AHA: 2.000 galões), volta completa do sangue em ~1 minuto (compilações de fisiologia); fontes secundárias, atribuído)
