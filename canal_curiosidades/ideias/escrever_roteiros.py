@@ -1820,6 +1820,32 @@ EPS['055_coracao_batidas'] = {
     ],
 }
 
+EPS['056_venus_mais_quente'] = {
+    'slug': '056_venus_mais_quente', 'titulo_youtube': 'O planeta mais perto do Sol não é o mais quente. Vênus é.',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'leve_lenta',
+    'fontes': ['NASA, Planetary Fact Sheet (Vênus): temperatura média da superfície 464 °C (737 K); pressão na superfície 92 bars; atmosfera perto da superfície cerca de 96,5% gás carbônico; trechos de busca da página, não aberta na íntegra',
+               'NASA, Mercury: Facts (science.nasa.gov/mercury/facts): dia de até cerca de 430 °C e noite de cerca de -180 °C; a própria página diz que Mercúrio não é o planeta mais quente, e sim Vênus, por causa da atmosfera densa; trecho de busca, não aberto na íntegra',
+               'NASA, Planetary Fact Sheet (comparativo): média de Mercúrio 167 °C; sem data de corte no trecho obtido, dados de referência estáveis; atribuído'],
+    'beats': [
+        beat('Qual é o planeta mais quente do Sistema Solar? Não é o mais perto do Sol, e isso surpreende muita gente. É Vênus, com média de quatrocentos e sessenta e quatro graus na superfície.',
+             emo('thermometer', '464 GRAUS', 'MÉDIA DE VÊNUS'), enfase=['quatrocentos e sessenta e quatro graus'], sfx='impact', titulo='QUAL É O MAIS QUENTE?'),
+        beat('Mercúrio é o primeiro planeta, o mais perto do Sol. Parece lógico, mas não é assim que funciona. A resposta está no ar.',
+             emo('sun', 'MAIS PERTO', 'DO SOL'), enfase=['Parece lógico', 'está no ar'], sfx='tick'),
+        beat('Mercúrio quase não tem atmosfera. De dia, o chão pode chegar a cerca de quatrocentos e trinta graus. À noite, cai para cerca de menos cento e oitenta. Sem ar para guardar o calor, ele escapa para o espaço.',
+             emo('new_moon', '430 GRAUS', 'DE DIA'), enfase=['quase não tem atmosfera', 'escapa para o espaço'], sfx='whoosh', titulo='SEM AR'),
+        beat('Vênus é o oposto. Tem uma atmosfera grossa, com quase toda a mistura de gás carbônico. Esse gás segura o calor que chega do Sol, como um cobertor que deixa pouco escapar.',
+             emo('cloud', 'GÁS', 'CARBÔNICO'), enfase=['atmosfera grossa', 'cobertor'], sfx='pop', titulo='O COBERTOR'),
+        beat('A pressão na superfície de Vênus é cerca de noventa e duas vezes a da Terra, segundo a NASA. Conta simples: cada dez metros de água somam uma atmosfera. Então isso equivale a quase novecentos metros debaixo d água.',
+             emo('ringed_planet', '92 VEZES', 'A PRESSÃO'), enfase=['noventa e duas vezes', 'quase novecentos metros'], sfx='subida_tensao', titulo='A PRESSÃO'),
+        beat('A explicação mais aceita é o efeito estufa. Os detalhes de como Vênus chegou a esse ponto ainda são estudados.',
+             emo('thinking_face', 'ESTUFA', 'EXPLICAÇÃO'), enfase=['efeito estufa', 'ainda são estudados'], sfx='tick', titulo='A EXPLICAÇÃO'),
+        beat('Agora a comparação. A média de Vênus é quatrocentos e sessenta e quatro graus. A média de Mercúrio é cerca de cento e sessenta e sete. E o pico de Mercúrio, de quatrocentos e trinta, ainda fica abaixo da média de Vênus.',
+             emo('thermometer', '167 GRAUS', 'MÉDIA DE MERCÚRIO'), enfase=['quatrocentos e sessenta e quatro graus', 'ainda fica abaixo'], sfx='impact', titulo='MÉDIA x PICO'),
+        beat('Então a resposta é Vênus. Mercúrio é o mais perto do Sol, mas é o ar de Vênus que acumula o calor. Qual desses dois você teria chutado? Conte nos comentários.',
+             emo('exploding_head', 'VÊNUS OU?', 'QUAL VOCÊ CHUTOU'), enfase=['é o ar de Vênus', 'Conte nos comentários'], sfx='impact', titulo='SUA VEZ'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

@@ -1,0 +1,140 @@
+{
+  "slug": "056_venus_mais_quente",
+  "titulo_youtube": "O planeta mais perto do Sol não é o mais quente. Vênus é.",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "leve_lenta",
+  "fontes": [
+    "NASA, Planetary Fact Sheet (Vênus): temperatura média da superfície 464 °C (737 K); pressão na superfície 92 bars; atmosfera perto da superfície cerca de 96,5% gás carbônico; trechos de busca da página, não aberta na íntegra",
+    "NASA, Mercury: Facts (science.nasa.gov/mercury/facts): dia de até cerca de 430 °C e noite de cerca de -180 °C; a própria página diz que Mercúrio não é o planeta mais quente, e sim Vênus, por causa da atmosfera densa; trecho de busca, não aberto na íntegra",
+    "NASA, Planetary Fact Sheet (comparativo): média de Mercúrio 167 °C; sem data de corte no trecho obtido, dados de referência estáveis; atribuído"
+  ],
+  "beats": [
+    {
+      "fala": "Qual é o planeta mais quente do Sistema Solar? Não é o mais perto do Sol, e isso surpreende muita gente. É Vênus, com média de quatrocentos e sessenta e quatro graus na superfície.",
+      "enfase": [
+        "quatrocentos e sessenta e quatro graus"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thermometer",
+        "texto": "464 GRAUS",
+        "fundo": "mapa_borrado",
+        "sub": "MÉDIA DE VÊNUS"
+      },
+      "titulo": "QUAL É O MAIS QUENTE?"
+    },
+    {
+      "fala": "Mercúrio é o primeiro planeta, o mais perto do Sol. Parece lógico, mas não é assim que funciona. A resposta está no ar.",
+      "enfase": [
+        "Parece lógico",
+        "está no ar"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "sun",
+        "texto": "MAIS PERTO",
+        "fundo": "mapa_borrado",
+        "sub": "DO SOL"
+      }
+    },
+    {
+      "fala": "Mercúrio quase não tem atmosfera. De dia, o chão pode chegar a cerca de quatrocentos e trinta graus. À noite, cai para cerca de menos cento e oitenta. Sem ar para guardar o calor, ele escapa para o espaço.",
+      "enfase": [
+        "quase não tem atmosfera",
+        "escapa para o espaço"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "new_moon",
+        "texto": "430 GRAUS",
+        "fundo": "mapa_borrado",
+        "sub": "DE DIA"
+      },
+      "titulo": "SEM AR"
+    },
+    {
+      "fala": "Vênus é o oposto. Tem uma atmosfera grossa, com quase toda a mistura de gás carbônico. Esse gás segura o calor que chega do Sol, como um cobertor que deixa pouco escapar.",
+      "enfase": [
+        "atmosfera grossa",
+        "cobertor"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "cloud",
+        "texto": "GÁS",
+        "fundo": "mapa_borrado",
+        "sub": "CARBÔNICO"
+      },
+      "titulo": "O COBERTOR"
+    },
+    {
+      "fala": "A pressão na superfície de Vênus é cerca de noventa e duas vezes a da Terra, segundo a NASA. Conta simples: cada dez metros de água somam uma atmosfera. Então isso equivale a quase novecentos metros debaixo d água.",
+      "enfase": [
+        "noventa e duas vezes",
+        "quase novecentos metros"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "ringed_planet",
+        "texto": "92 VEZES",
+        "fundo": "mapa_borrado",
+        "sub": "A PRESSÃO"
+      },
+      "titulo": "A PRESSÃO"
+    },
+    {
+      "fala": "A explicação mais aceita é o efeito estufa. Os detalhes de como Vênus chegou a esse ponto ainda são estudados.",
+      "enfase": [
+        "efeito estufa",
+        "ainda são estudados"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "ESTUFA",
+        "fundo": "mapa_borrado",
+        "sub": "EXPLICAÇÃO"
+      },
+      "titulo": "A EXPLICAÇÃO"
+    },
+    {
+      "fala": "Agora a comparação. A média de Vênus é quatrocentos e sessenta e quatro graus. A média de Mercúrio é cerca de cento e sessenta e sete. E o pico de Mercúrio, de quatrocentos e trinta, ainda fica abaixo da média de Vênus.",
+      "enfase": [
+        "quatrocentos e sessenta e quatro graus",
+        "ainda fica abaixo"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thermometer",
+        "texto": "167 GRAUS",
+        "fundo": "mapa_borrado",
+        "sub": "MÉDIA DE MERCÚRIO"
+      },
+      "titulo": "MÉDIA x PICO"
+    },
+    {
+      "fala": "Então a resposta é Vênus. Mercúrio é o mais perto do Sol, mas é o ar de Vênus que acumula o calor. Qual desses dois você teria chutado? Conte nos comentários.",
+      "enfase": [
+        "é o ar de Vênus",
+        "Conte nos comentários"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "VÊNUS OU?",
+        "fundo": "mapa_borrado",
+        "sub": "QUAL VOCÊ CHUTOU"
+      },
+      "titulo": "SUA VEZ"
+    }
+  ]
+}
