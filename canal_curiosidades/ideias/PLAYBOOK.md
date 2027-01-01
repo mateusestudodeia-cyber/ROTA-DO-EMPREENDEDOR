@@ -6,7 +6,7 @@ Prioridade em conflito: segurança/direitos e ordens explícitas do dono > evid�
 ## PAUTA OBRIGATÓRIA (ordem do dono, 01/01/2027; vale sobre qualquer outra regra deste arquivo e sobre o backlog)
 - FOCO: onde está a multidão. Futebol (seleções, clubes, Copa, jogadores em alta), artistas e música em alta, filmes e séries em alta, polêmicas documentadas, notícias e fofocas públicas verificáveis, e o que está no hype da semana.
 - PROIBIDO como tema principal: curiosidade de ciência, espaço, planetas, Terra, mar, oceano, animais, corpo humano, história antiga, e qualquer "peixe pequeno" que quase ninguém pesquisa. Não publicar mais esses temas, mesmo que estejam no backlog (ep 058 polvo foi um erro de pauta; não repetir).
-- O critério é volume de busca e de público: pergunte "quantas pessoas estão procurando isso agora?". Se a resposta for poucas, o tema não serve.
+- REGRA (ordem do dono, 01/01/2027): só entra tema que esteja EM ALTA e tenha público muito grande. Pergunte "quantas pessoas estão procurando e assistindo isso agora?". Se a resposta for poucas, o tema não serve, mesmo que o fato seja interessante. Tema de nicho, por mais verdadeiro que seja, é descartado.
 - Fato sempre verificável e com fonte clara. Nada de boato, vida privada, saúde ou acusação sem prova. Polêmica = disputa pública documentada (ex.: quem é o maior artilheiro, contagens diferentes, decisões públicas), nunca invenção.
 - Temas em alta: buscar no Tavily, uma busca de termômetro por disparo, "assuntos em alta hoje no Brasil" ou "notícias de futebol e música hoje", e escolher o gancho com fato verificado e data.
 - O backlog de ciência está arquivado para esta rotina: não escolher nenhum item dele. Escolha de um tema novo de grande público.
