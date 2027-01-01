@@ -53,16 +53,7 @@
         "fundo": "mapa_borrado",
         "sub": "POR DIA"
       },
-      "titulo": "A CONTA",
-      "broll": {
-        "fonte": "commons",
-        "q": "human heart anatomy illustration",
-        "tipo": "photo",
-        "pick": 1,
-        "de": 0.0,
-        "ate": 0.6,
-        "credito": "Wikimedia Commons, ilustração anatômica do coração (licença livre, ver creditos_broll.json)"
-      }
+      "titulo": "A CONTA"
     },
     {
       "fala": "Agora, multiplique por trezentos e sessenta e cinco dias e por setenta anos de vida. O total passa de dois bilhões e meio de batidas, em média.",
@@ -136,30 +127,6 @@
         "texto": "4",
         "fundo": "mapa_borrado",
         "sub": "CÂMARAS"
-      },
-      "broll": {
-        "fonte": "commons",
-        "q": "human heart cross section",
-        "tipo": "photo",
-        "pick": 2,
-        "de": 0.0,
-        "ate": 0.6,
-        "credito": "Wikimedia Commons, corte do coração humano (licença livre, ver creditos_broll.json)"
-      }
-    },
-    {
-      "fala": "Nos pulmões, o sangue larga o gás carbônico e pega oxigênio. Depois volta ao coração, e a volta recomeça.",
-      "enfase": [
-        "pulmões",
-        "oxigênio"
-      ],
-      "sfx": "whoosh",
-      "cena": {
-        "tipo": "cartao",
-        "emoji": "lungs",
-        "texto": "OXIGÊNIO",
-        "fundo": "mapa_borrado",
-        "sub": "NOS PULMÕES"
       }
     },
     {

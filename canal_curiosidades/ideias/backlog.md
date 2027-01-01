@@ -67,4 +67,4 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 
 54. A Estação Espacial vê o nascer do sol cerca de 16 vezes por dia (feito: ep 054, 31/12 slot 18h, publicado 18:00 SP no TikTok e 18:03 SP no Facebook; NASA: órbita de cerca de 90 min, ~400 km)
 
-55. Seu coração bate mais de dois bilhões e meio de vezes na vida (em produção, 01/01 slot 9h; cerca de 100 mil batidas por dia (AHA, via compilações), 72 por minuto em repouso, ~7.500 L/dia (AHA: 2.000 galões), volta completa do sangue em ~1 minuto (compilações de fisiologia); fontes secundárias, atribuído)
+55. Seu coração bate mais de dois bilhões e meio de vezes na vida (feito: ep 055, 01/01 slot 9h, publicado 08:58 SP Facebook (reel 122115807681574005) e 08:56 SP TikTok (7725806940663827732); em média; cerca de 100 mil batidas por dia (AHA, via compilações), 72 por minuto em repouso, ~7.500 L/dia (AHA: 2.000 galões), volta completa do sangue em ~1 minuto (compilações de fisiologia); fontes secundárias, atribuído)
