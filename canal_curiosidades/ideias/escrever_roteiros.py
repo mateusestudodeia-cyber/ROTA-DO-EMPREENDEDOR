@@ -1906,6 +1906,34 @@ EPS['058_polvo_tres_coracoes'] = {
     ],
 }
 
+EPS['059_neymar_pele_gols'] = {
+    'slug': '059_neymar_pele_gols', 'titulo_youtube': 'Neymar passou o Pelé? Depende de quem conta',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'tensa',
+    'fontes': ['Lance!, "Por que a CBF considera Pelé e não Neymar como maior artilheiro da Seleção": pela CBF, Pelé tem 95 gols (inclui amistosos contra clubes e combinados); trecho de busca',
+               'Soccerway/Itatiaia/Band (08/09/2023): Neymar chegou a 79 gols ao superar Pelé na vitória por 5 a 1 sobre a Bolívia; pela contagem da FIFA, Pelé tem 77 gols em jogos oficiais entre seleções; atribuído',
+               'Jogos: Pelé 91 jogos oficiais pela FIFA; Neymar 126 a 129 conforme a fonte; por isso a fala diz "mais de cento e vinte"'],
+    'beats': [
+        beat('Neymar passou o Pelé como maior artilheiro da Seleção. Ou não passou. Depende de quem está contando, e essa discussão divide o Brasil há anos.',
+             emo('trophy', 'NEYMAR x PELÉ', 'QUEM É O MAIOR?'), enfase=['Ou não passou', 'quem está contando'], sfx='impact', titulo='NEYMAR PASSOU O PELÉ?'),
+        beat('Em oito de setembro de dois mil e vinte e três, o Brasil venceu a Bolívia por cinco a um. Neymar chegou a setenta e nove gols pela Seleção e ultrapassou a marca de Pelé.',
+             emo('chart_increasing', '79 GOLS', 'NEYMAR, SETEMBRO DE 2023'), enfase=['setenta e nove gols', 'ultrapassou'], sfx='whoosh', titulo='8 DE SETEMBRO DE 2023'),
+        beat('Para entender o tamanho da discussão, lembre que Pelé ganhou três Copas do Mundo, em cinquenta e oito, sessenta e dois e setenta. Neymar nunca ganhou uma. Por isso cada número desses vira briga.',
+             emo('trophy', '3 COPAS', 'PELÉ x NEYMAR: ZERO'), enfase=['três Copas', 'nunca ganhou'], sfx='tick', titulo='AS COPAS'),
+        beat('Segundo a FIFA, Pelé fez setenta e sete gols em jogos oficiais entre seleções. Então, por essa conta, Neymar passou sim.',
+             emo('check_mark_button', '77 x 79', 'CONTAGEM DA FIFA'), enfase=['setenta e sete', 'Neymar passou sim'], sfx='impact', titulo='PELA FIFA'),
+        beat('Mas a CBF conta diferente. Ela inclui amistosos contra clubes e combinados, muito comuns nos anos cinquenta, sessenta e setenta. Nessa conta, Pelé tem noventa e cinco gols.',
+             emo('balance_scale', '95 GOLS', 'CONTAGEM DA CBF'), enfase=['CBF conta diferente', 'noventa e cinco'], sfx='subida_tensao', titulo='PELA CBF'),
+        beat('São dezoito gols de diferença entre uma conta e outra. Por isso o mesmo recorde tem dois donos, dependendo de quem responde.',
+             emo('exploding_head', '18 GOLS', 'DE DIFERENÇA'), enfase=['dezoito gols', 'dois donos'], sfx='pop', titulo='DOIS DONOS'),
+        beat('Quem defende Neymar diz que jogo oficial é jogo oficial, e a FIFA só reconhece partidas entre seleções. Quem defende Pelé diz que aqueles jogos também eram da Seleção, com a camisa amarela, e fazem parte da história.',
+             emo('busts_in_silhouette', 'OS 2 LADOS', 'DA DISCUSSÃO'), enfase=['jogo oficial', 'camisa amarela'], sfx='tick', titulo='OS DOIS LADOS'),
+        beat('Tem outro número. Pelé fez os setenta e sete gols dele em noventa e um jogos oficiais. Neymar precisou de mais de cento e vinte jogos para chegar aos setenta e nove.',
+             emo('stopwatch', '91 x 120+', 'JOGOS PARA CHEGAR LÁ'), enfase=['noventa e um jogos', 'mais de cento e vinte'], sfx='impact', titulo='NÚMERO DE JOGOS'),
+        beat('Então, quem é o maior artilheiro? Pela FIFA, Neymar. Pela CBF, Pelé. E pra você? Time Pelé ou time Neymar? Comenta aqui e defende o seu lado.',
+             emo('thinking_face', 'PELÉ OU NEYMAR?', 'COMENTA AQUI'), enfase=['Pela FIFA, Neymar', 'Time Pelé ou time Neymar'], sfx='impact', titulo='SUA VEZ'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
