@@ -70,3 +70,5 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 55. Seu coração bate mais de dois bilhões e meio de vezes na vida (feito: ep 055, 01/01 slot 9h, publicado 08:58 SP Facebook (reel 122115807681574005) e 08:56 SP TikTok (7725806940663827732); em média; cerca de 100 mil batidas por dia (AHA, via compilações), 72 por minuto em repouso, ~7.500 L/dia (AHA: 2.000 galões), volta completa do sangue em ~1 minuto (compilações de fisiologia); fontes secundárias, atribuído)
 
 56. Vênus é o planeta mais quente, não Mercúrio (feito: ep 056, 01/01 slot 12h, publicado 12:02 SP no Facebook e 12:28 SP no TikTok; ep 056; NASA Planetary Fact Sheet: Vênus média 464 °C, 92 bars; NASA Mercury Facts: dia 430 °C, noite -180 °C)
+
+57. O centro da Terra é quase tão quente quanto o Sol, e ainda assim é sólido (em produção: ep 057, 01/01 slot 15h; estimativa do núcleo interno ~5.200 °C; raio ~1.221 km; pressão ~364 GPa; fontes de busca, atribuído)

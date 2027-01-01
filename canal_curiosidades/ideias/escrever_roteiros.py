@@ -1849,6 +1849,37 @@ EPS['056_venus_mais_quente'] = {
     ],
 }
 
+EPS['057_nucleo_terra_sol'] = {
+    'slug': '057_nucleo_terra_sol', 'titulo_youtube': 'O centro da Terra é quase tão quente quanto o Sol. Por que ele não derrete?',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'suspense',
+    'fontes': ['Núcleo interno: estimativas de cerca de 5.200 °C (faixa de 5.000 a 6.000 °C) a partir de experimentos de laboratório com ferro em alta pressão (Anzellini et al., 2013, citado em World of Physics); trecho de busca, artigo original não aberto; atribuído',
+               'Raio do núcleo interno de cerca de 1.221 km, de estudos sísmicos (NASA, citada em Safeguard e em compilações); trecho de busca, página da NASA não aberta; atribuído',
+               'Superfície do Sol de cerca de 5.772 K (NASA, Sun facts, citada em World of Physics); pressão no centro de cerca de 364 GPa (Ritterbex e Tsuchiya 2020, citados em Safeguard); trechos de busca, páginas não abertas; atribuído'],
+    'beats': [
+        beat('O centro da Terra é tão quente quanto a superfície do Sol? Quase. As estimativas dão cerca de cinco mil e duzentos graus no núcleo.',
+             emo('thermometer', '5.200 °C', 'CENTRO DA TERRA'), enfase=['Quase', 'cinco mil e duzentos'], sfx='impact', titulo='QUASE O SOL?',
+             broll={'fonte': 'nasa', 'q': 'Sun surface solar dynamics observatory', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, superfície do Sol'}),
+        beat('A superfície do Sol fica em torno de cinco mil e quinhentos graus. A diferença é de cerca de trezentos graus, dentro da faixa das estimativas.',
+             emo('sun', '5.500 °C', 'SUPERFÍCIE DO SOL'), enfase=['cinco mil e quinhentos', 'trezentos graus'], sfx='tick',
+             broll={'fonte': 'nasa', 'q': 'Sun surface solar dynamics observatory', 'tipo': 'photo', 'pick': 6, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, imagem do Sol'}),
+        beat('Mas o centro é sólido. Não sabemos isso por uma visita, e sim pelas ondas de terremotos: elas atravessam o centro e mudam de velocidade ao entrar nele. Ninguém chegou lá. Tudo o que sabemos vem de medições e de experimentos em laboratório.',
+             emo('satellite', 'ONDAS', 'DE TERREMOTO'), enfase=['sólido', 'mudam de velocidade'], sfx='whoosh', titulo='COMO SABEMOS?',
+             broll={'fonte': 'nasa', 'q': 'Earth from space blue marble', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, a Terra vista do espaço'}),
+        beat('O centro é uma esfera de ferro e níquel, com cerca de mil duzentos e vinte quilômetros de raio.',
+             emo('ringed_planet', '1.220 KM', 'RAIO DO NÚCLEO'), enfase=['ferro e níquel', 'mil duzentos e vinte'], sfx='pop'),
+        beat('Em volta dele existe um núcleo externo de ferro derretido. Segundo a explicação mais aceita, é esse ferro em movimento que gera o campo magnético da Terra.',
+             emo('globe_showing_americas', 'CAMPO', 'MAGNÉTICO'), enfase=['derretido', 'campo magnético'], sfx='whoosh'),
+        beat('Então a pergunta é simples: se está tão quente, por que o centro não derrete? A resposta está no peso de todo o planeta, e não só na temperatura.',
+             emo('thinking_face', '?', 'POR QUE SÓLIDO?'), enfase=['por que o centro não derrete', 'no peso'], sfx='subida_tensao', titulo='A PERGUNTA'),
+        beat('Essa pressão chega a cerca de trezentos e sessenta gigapascais. É algo como três milhões e seiscentas mil vezes a pressão do ar ao nível do mar.',
+             emo('sparkles', '3,6 MILHÕES', 'DE VEZES O AR'), enfase=['trezentos e sessenta', 'três milhões e seiscentas mil'], sfx='impact', titulo='A PRESSÃO'),
+        beat('Segundo estudos de laboratório, a pressão eleva o ponto em que o ferro derrete. Por isso, mesmo acima de cinco mil graus, o ferro do centro continua sólido. Ou seja, ele não vira líquido só porque está quente.',
+             emo('snowflake', 'SÓLIDO', 'MESMO QUENTE'), enfase=['eleva o ponto', 'continua sólido'], sfx='tick', titulo='MESMO QUENTE'),
+        beat('Então a resposta: o centro da Terra chega perto da temperatura da superfície do Sol, e continua sólido por causa da pressão. Você chutaria que o centro era líquido? Conte nos comentários.',
+             emo('exploding_head', 'LÍQUIDO?', 'VOCÊ CHUTOU?'), enfase=['continua sólido por causa da pressão', 'Conte nos comentários'], sfx='impact', titulo='SUA VEZ'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
