@@ -1,0 +1,68 @@
+[
+  {
+    "beat": 0,
+    "id": "b00",
+    "arquivo": "b00.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2027-01-01T13:27:52",
+    "role": "photo",
+    "title": "Venus Cloud Tops Viewed by Hubble",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA01544",
+    "file_url": "https://images-assets.nasa.gov/image/PIA01544/PIA01544~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "1999-05-18T10:05:11Z",
+      "secondary_creator": "NASA/JPL"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 2,
+    "id": "b02",
+    "arquivo": "b02.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2027-01-01T13:27:54",
+    "role": "photo",
+    "title": "Mercury Cratered Surface",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA10173",
+    "file_url": "https://images-assets.nasa.gov/image/PIA10173/PIA10173~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "2008-01-16T11:00:00Z",
+      "secondary_creator": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington"
+    },
+    "modifications": "sem alteração"
+  },
+  {
+    "beat": 3,
+    "id": "b03",
+    "arquivo": "b03.jpg",
+    "file": "bruto.jpg",
+    "checked_at": "2027-01-01T13:27:55",
+    "role": "photo",
+    "title": "Venus - Multiple Views of High-level Clouds",
+    "source": "nasa",
+    "url": "https://images.nasa.gov/details/PIA00223",
+    "file_url": "https://images-assets.nasa.gov/image/PIA00223/PIA00223~orig.jpg",
+    "license": "NASA, em geral sem direito autoral nos EUA",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "credit": "pedido pela NASA, não exigido",
+    "attribution": null,
+    "evidence": {
+      "center": "JPL",
+      "date_created": "1996-02-08T12:50:59Z",
+      "secondary_creator": "NASA/JPL"
+    },
+    "modifications": "sem alteração"
+  }
+]

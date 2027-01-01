@@ -56,7 +56,7 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 44. O Sol é branco, não amarelo (feito: ep 044, 29/12 18h, publicado 18:03 no Facebook e 18:05 no TikTok; NASA via reportagens, página original não aberta)
 45. Se toda a água da atmosfera caísse de uma vez, cobriria a Terra com uns 2,5 cm (feito: ep 048, 30/12 12h, publicado 12:00 no slot; USGS: ~12.900 km³ no ar, estimativa; 2,5 cm; 0,001% da água total)
 46. A Terra gira mais rápido no equador: quanto? (feito: ep 042, 29/12 12h, publicado 12:00 no slot; NASA/Wikipedia: ~1.674 km/h relativo às estrelas)
-47. A Lua parece maior perto do horizonte, mas não é (em produção, 30/12, slot 9h; ep 047; Kaufman e Rock 1962, NASA: ~meio grau de diâmetro, explicação debatida)
+47. A Lua parece maior perto do horizonte, mas não é (feito: ep 047, 30/12 slot 9h, publicado 12:03 UTC no Facebook e 12:05 UTC no TikTok; ep 047; Kaufman e Rock 1962, NASA: ~meio grau de diâmetro, explicação debatida)
 48. Há mais água doce embaixo da terra do que em rios e lagos (USGS; água subterrânea vs superfície) (feito: ep 043, 29/12 15h, publicado 15:00 no slot; USGS: ~30,1% da água doce é subterrânea, ~0,3% está em lagos e pântanos e rios menos ainda)
 49. A Muralha da China não dá para ver do espaço a olho nu (feito: ep 049, 30/12 15h, publicado 18:03 UTC no Facebook e 18:05 UTC no TikTok; 6,5 m de largura na base, ~400 km: ~18 vezes abaixo do detalhe do olho; Britânica, relatos de astronautas)
 50. Existe uma tempestade maior que a Terra? A Grande Mancha Vermelha de Júpiter (feito: ep 050, 30/12 18h, publicado 18:02 SP no Facebook e 18:05 SP no TikTok; NASA/JPL 2017: 16.350 km de largura, 1,3 vez a Terra; medida de 2017; encolhendo em tempos recentes; Voyager 1979 quase o dobro)
@@ -69,4 +69,4 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 
 55. Seu coração bate mais de dois bilhões e meio de vezes na vida (feito: ep 055, 01/01 slot 9h, publicado 08:58 SP Facebook (reel 122115807681574005) e 08:56 SP TikTok (7725806940663827732); em média; cerca de 100 mil batidas por dia (AHA, via compilações), 72 por minuto em repouso, ~7.500 L/dia (AHA: 2.000 galões), volta completa do sangue em ~1 minuto (compilações de fisiologia); fontes secundárias, atribuído)
 
-56. Vênus é o planeta mais quente, não Mercúrio (em produção, 01/01 slot 12h, prod. 10:2x SP; ep 056; NASA Planetary Fact Sheet: Vênus média 464 °C, 92 bars; NASA Mercury Facts: dia 430 °C, noite -180 °C)
+56. Vênus é o planeta mais quente, não Mercúrio (feito: ep 056, 01/01 slot 12h, publicado 12:02 SP no Facebook e 12:28 SP no TikTok; ep 056; NASA Planetary Fact Sheet: Vênus média 464 °C, 92 bars; NASA Mercury Facts: dia 430 °C, noite -180 °C)

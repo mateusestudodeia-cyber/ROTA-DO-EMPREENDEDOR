@@ -23,12 +23,21 @@
         "fundo": "mapa_borrado",
         "sub": "MÉDIA DE VÊNUS"
       },
-      "titulo": "QUAL É O MAIS QUENTE?"
+      "titulo": "QUAL É O MAIS QUENTE?",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Venus",
+        "tipo": "photo",
+        "pick": 4,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, nuvens de Vênus vistas pelo Hubble",
+        "arquivo": "broll/056_venus_mais_quente/b00.jpg"
+      }
     },
     {
-      "fala": "Mercúrio é o primeiro planeta, o mais perto do Sol. Parece lógico, mas não é assim que funciona. A resposta está no ar.",
+      "fala": "Mercúrio é o primeiro planeta, o mais perto do Sol. A resposta está no ar.",
       "enfase": [
-        "Parece lógico",
         "está no ar"
       ],
       "sfx": "tick",
@@ -54,7 +63,17 @@
         "fundo": "mapa_borrado",
         "sub": "DE DIA"
       },
-      "titulo": "SEM AR"
+      "titulo": "SEM AR",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Mercury planet surface",
+        "tipo": "photo",
+        "pick": 0,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, superfície cheia de crateras de Mercúrio",
+        "arquivo": "broll/056_venus_mais_quente/b02.jpg"
+      }
     },
     {
       "fala": "Vênus é o oposto. Tem uma atmosfera grossa, com quase toda a mistura de gás carbônico. Esse gás segura o calor que chega do Sol, como um cobertor que deixa pouco escapar.",
@@ -70,7 +89,17 @@
         "fundo": "mapa_borrado",
         "sub": "CARBÔNICO"
       },
-      "titulo": "O COBERTOR"
+      "titulo": "O COBERTOR",
+      "broll": {
+        "fonte": "nasa",
+        "q": "Venus",
+        "tipo": "photo",
+        "pick": 9,
+        "de": 0.0,
+        "ate": 0.6,
+        "credito": "NASA, nuvens de Vênus em múltiplas vistas",
+        "arquivo": "broll/056_venus_mais_quente/b03.jpg"
+      }
     },
     {
       "fala": "A pressão na superfície de Vênus é cerca de noventa e duas vezes a da Terra, segundo a NASA. Conta simples: cada dez metros de água somam uma atmosfera. Então isso equivale a quase novecentos metros debaixo d água.",
