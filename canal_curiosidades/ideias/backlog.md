@@ -72,3 +72,19 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 56. Vênus é o planeta mais quente, não Mercúrio (feito: ep 056, 01/01 slot 12h, publicado 12:02 SP no Facebook e 12:28 SP no TikTok; ep 056; NASA Planetary Fact Sheet: Vênus média 464 °C, 92 bars; NASA Mercury Facts: dia 430 °C, noite -180 °C)
 
 57. O centro da Terra é quase tão quente quanto o Sol, e ainda assim é sólido (feito: ep 057, 01/01 slot 15h; Facebook publicado 17:52 UTC, TikTok pendente; estimativa do núcleo interno ~5.200 °C; raio ~1.221 km; pressão ~364 GPa; fontes de busca, atribuído)
+
+## Banco de ideias 01/01/2027 (tipos A escala, B mito, C recorde; TODOS com fatos a verificar com fonte antes do roteiro)
+58. Os anéis de Saturno têm centenas de milhares de km de largura e, em geral, só dezenas de metros de espessura (NASA/Cassini) [A]
+59. A Voyager 1 levaria dezenas de milhares de anos para chegar à estrela mais próxima (Próxima Centauri, ~4,2 anos-luz; NASA/JPL) [A]
+60. O Sol converte milhões de toneladas de matéria em energia por segundo (NASA) [A]
+61. Um dia em Júpiter dura menos de 10 horas, apesar do tamanho (NASA) [C]
+62. Netuno completou só uma órbita desde que foi descoberto (1846; órbita ~165 anos; NASA) [C]
+63. Um raio é mais quente que a superfície do Sol (NOAA/NWS, ~30.000 K contra ~5.800 K) [C]
+64. O Lago Baikal guarda cerca de um quinto da água doce líquida de superfície do planeta (Unesco/USGS) [C]
+65. Mito: "usamos só 10% do cérebro" (fonte: Scientific American, Queen Square/UCL, artigos de neurociência) [B]
+66. Mito: "o céu é azul porque reflete o oceano"; o motivo é o espalhamento da luz (NASA/Rayleigh) [B]
+67. A Lua também treme: os sismógrafos da Apollo registraram terremotos lunares (NASA) [C]
+68. Mito: "no espaço não tem gravidade"; a ISS cai ao redor da Terra o tempo todo (NASA) [B]
+69. Mito: "o verão vem de a Terra estar mais perto do Sol" (já feito como ep 041; não repetir)
+70. Quantas Luas cabem entre a Terra e... (já feito como 029; não repetir)
+

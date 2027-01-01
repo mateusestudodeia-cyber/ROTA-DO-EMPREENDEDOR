@@ -11,6 +11,15 @@ Formato mantido por ordem do dono: vídeos de 80 a 89 s. Dados de 21/12: ~50% sa
 - A cada ~15 s uma virada visual ou uma micropergunta nova (os dados mostram queda contínua até 40 s).
 - Se não houver métricas ainda, siga sem travar. Nunca atrase o post por isso.
 
+## 0d. ESTUDO DE EDIÇÃO, ROTEIRO E FORMATOS (01/01/2027; fontes = blogs de ferramentas e dados do próprio canal; o que vale é testar no canal)
+DADOS NOVOS DO FACEBOOK (30 e 31/12): três posts chegaram a 5,3 mil a 5,6 mil visualizações: "Existe uma tempestade maior que a Terra" (5609; 36 curtidas), "Se toda a água do ar caísse de uma vez, cobriria a Terra com 2,5 cm" (5578; 57 curtidas) e "A Lua parece maior no horizonte. Ela não é." (5339; 38 curtidas; 4 compartilhamentos). Os do dia seguinte caíram para 100 a 1200 visualizações.
+O QUE OS CAMPEÕES TÊM EM COMUM (22/12, 23/12 e 30/12, 8 de 8): (1) COMPARAÇÃO DE ESCALA COM A TERRA ou COM ALGO DO DIA A DIA ("maior que a Terra", "cobriria a Terra com 2,5 cm", "mais longe do centro da Terra"); ou (2) DERRUBAR UM SENSO COMUM que o espectador já carrega ("a Lua parece maior... não é", "o maior deserto não é o Saara"); (3) título que já entrega a surpresa em 6 a 12 palavras; (4) tema com imagem forte (planetas, Lua, Terra).
+OS FRACOS: curiosidade abstrata, sem algo grande para visualizar ou sem crença prévia para derrubar (coração, estação espacial, Via Láctea x Andrômeda, Sol gira). Conclusão de pauta: priorize (A) ESCALA vs Terra, (B) MITO vs FATO de algo que todo mundo acredita, (C) RECORDE superlativo do Sistema Solar ou da Terra. Rebaixe o resto.
+EDIÇÃO (evidência fraca, testar no canal): mudança visual a cada 3 a 5 segundos (corte, zoom, troca de b-roll, cartão de texto), legenda sempre queimada no vídeo (muita gente assiste sem som), primeiros 3 s com o elemento mais forte. Não ficar mais de 5 s com a mesma imagem parada. Conferir no QA a contagem de mudanças visuais por beat.
+FORMATOS PARA ALTERNAR (um por slot, anotar no diário qual formato foi): MITO ("Todo mundo acha X. Não é.") · ESCALA ("Quantas Terras cabem em...") · RECORDE ("O maior/mais quente/mais frio...") · "E SE" ("Se toda a água do ar caísse...") · PERGUNTA-PARADOXO ("Por que o planeta mais perto do Sol não é o mais quente?").
+FECHO: o último quadro devolve a imagem do primeiro com a resposta, e a pergunta final convida ao comentário ("Você achava que era X? Conta aqui.") ou ao envio ("Manda para quem ainda acredita nisso").
+REGRA DE PAUTA: dos 4 slots do dia, pelo menos 3 devem ser dos tipos A, B ou C acima. O slot da manhã é o mais forte (o público acorda e rola o feed).
+
 ## 0c. PESQUISA DE VIRALIZAÇÃO (29/12; fontes: página de transparência da Meta e blogs de marketing, números dos blogs são indicativos, não provados)
 - Oficial (Meta, Reels do Facebook): o ranking prevê a chance de o espectador assistir até o fim, de pular e de esconder. Conclusão: completar e não pular valem mais que curtir.
 - Padrão mais citado nos ganchos de vídeos educativos: AUTORIDADE ou fato concreto + LACUNA DE CURIOSIDADE (a resposta retida) + PROMESSA cumprida no fim. A promessa tem que ser paga; gancho que não se cumpre derruba retenção.
