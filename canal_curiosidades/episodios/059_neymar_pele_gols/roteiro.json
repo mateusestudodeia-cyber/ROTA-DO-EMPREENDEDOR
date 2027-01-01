@@ -1,0 +1,158 @@
+{
+  "slug": "059_neymar_pele_gols",
+  "titulo_youtube": "Neymar passou o Pelé? Depende de quem conta",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "tensa",
+  "fontes": [
+    "Lance!, \"Por que a CBF considera Pelé e não Neymar como maior artilheiro da Seleção\": pela CBF, Pelé tem 95 gols (inclui amistosos contra clubes e combinados); trecho de busca",
+    "Soccerway/Itatiaia/Band (08/09/2023): Neymar chegou a 79 gols ao superar Pelé na vitória por 5 a 1 sobre a Bolívia; pela contagem da FIFA, Pelé tem 77 gols em jogos oficiais entre seleções; atribuído",
+    "Jogos: Pelé 91 jogos oficiais pela FIFA; Neymar 126 a 129 conforme a fonte; por isso a fala diz \"mais de cento e vinte\""
+  ],
+  "beats": [
+    {
+      "fala": "Neymar passou o Pelé como maior artilheiro da Seleção. Ou não passou. Depende de quem está contando, e essa discussão divide o Brasil há anos.",
+      "enfase": [
+        "Ou não passou",
+        "quem está contando"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "trophy",
+        "texto": "NEYMAR x PELÉ",
+        "fundo": "mapa_borrado",
+        "sub": "QUEM É O MAIOR?"
+      },
+      "titulo": "NEYMAR PASSOU O PELÉ?"
+    },
+    {
+      "fala": "Em oito de setembro de dois mil e vinte e três, o Brasil venceu a Bolívia por cinco a um. Neymar chegou a setenta e nove gols pela Seleção e ultrapassou a marca de Pelé.",
+      "enfase": [
+        "setenta e nove gols",
+        "ultrapassou"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "chart_increasing",
+        "texto": "79 GOLS",
+        "fundo": "mapa_borrado",
+        "sub": "NEYMAR, SETEMBRO DE 2023"
+      },
+      "titulo": "8 DE SETEMBRO DE 2023"
+    },
+    {
+      "fala": "Para entender o tamanho da discussão, lembre que Pelé ganhou três Copas do Mundo, em cinquenta e oito, sessenta e dois e setenta. Neymar nunca ganhou uma. Por isso cada número desses vira briga.",
+      "enfase": [
+        "três Copas",
+        "nunca ganhou"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "trophy",
+        "texto": "3 COPAS",
+        "fundo": "mapa_borrado",
+        "sub": "PELÉ x NEYMAR: ZERO"
+      },
+      "titulo": "AS COPAS"
+    },
+    {
+      "fala": "Segundo a FIFA, Pelé fez setenta e sete gols em jogos oficiais entre seleções. Então, por essa conta, Neymar passou sim.",
+      "enfase": [
+        "setenta e sete",
+        "Neymar passou sim"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "check_mark_button",
+        "texto": "77 x 79",
+        "fundo": "mapa_borrado",
+        "sub": "CONTAGEM DA FIFA"
+      },
+      "titulo": "PELA FIFA"
+    },
+    {
+      "fala": "Mas a CBF conta diferente. Ela inclui amistosos contra clubes e combinados, muito comuns nos anos cinquenta, sessenta e setenta. Nessa conta, Pelé tem noventa e cinco gols.",
+      "enfase": [
+        "CBF conta diferente",
+        "noventa e cinco"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "balance_scale",
+        "texto": "95 GOLS",
+        "fundo": "mapa_borrado",
+        "sub": "CONTAGEM DA CBF"
+      },
+      "titulo": "PELA CBF"
+    },
+    {
+      "fala": "São dezoito gols de diferença entre uma conta e outra. Por isso o mesmo recorde tem dois donos, dependendo de quem responde.",
+      "enfase": [
+        "dezoito gols",
+        "dois donos"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "18 GOLS",
+        "fundo": "mapa_borrado",
+        "sub": "DE DIFERENÇA"
+      },
+      "titulo": "DOIS DONOS"
+    },
+    {
+      "fala": "Quem defende Neymar diz que jogo oficial é jogo oficial, e a FIFA só reconhece partidas entre seleções. Quem defende Pelé diz que aqueles jogos também eram da Seleção, com a camisa amarela, e fazem parte da história.",
+      "enfase": [
+        "jogo oficial",
+        "camisa amarela"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "busts_in_silhouette",
+        "texto": "OS 2 LADOS",
+        "fundo": "mapa_borrado",
+        "sub": "DA DISCUSSÃO"
+      },
+      "titulo": "OS DOIS LADOS"
+    },
+    {
+      "fala": "Tem outro número. Pelé fez os setenta e sete gols dele em noventa e um jogos oficiais. Neymar precisou de mais de cento e vinte jogos para chegar aos setenta e nove.",
+      "enfase": [
+        "noventa e um jogos",
+        "mais de cento e vinte"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "stopwatch",
+        "texto": "91 x 120+",
+        "fundo": "mapa_borrado",
+        "sub": "JOGOS PARA CHEGAR LÁ"
+      },
+      "titulo": "NÚMERO DE JOGOS"
+    },
+    {
+      "fala": "Então, quem é o maior artilheiro? Pela FIFA, Neymar. Pela CBF, Pelé. E pra você? Time Pelé ou time Neymar? Comenta aqui e defende o seu lado.",
+      "enfase": [
+        "Pela FIFA, Neymar",
+        "Time Pelé ou time Neymar"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "PELÉ OU NEYMAR?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTA AQUI"
+      },
+      "titulo": "SUA VEZ"
+    }
+  ]
+}
