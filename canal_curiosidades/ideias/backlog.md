@@ -102,3 +102,15 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 81. Corpo: por que bocejar é contagioso (o que a ciência sabe e não sabe; revisão científica) [corpo]
 82. Brasil: a Amazônia e os rios voadores já foram feitos; próxima: a maior ilha fluvial do mundo, Bananal (IBGE/ICMBio) [Brasil]
 
+## Mapa de temas 01/01/2027: veja ideias/MAPA_TEMAS.md (10 categorias, ~45 ideias, pontuação e calendário semanal). Fila prioritária de grande público (fatos a verificar):
+83. A maior goleada da história das Copas não foi o 7 a 1 (Hungria 10 x 1 El Salvador, 1982) [futebol]
+84. O Brasil é a única seleção que jogou todas as Copas [futebol]
+85. O primeiro computador pesava 27 toneladas (ENIAC) [tecnologia]
+86. Os tubarões existem há mais tempo que as árvores [animais]
+87. As formigas não pesam mais que os humanos (mito) [animais]
+88. O Triângulo das Bermudas não tem mais acidentes que outras áreas (mito) [mistério]
+89. Em 1993 a inflação no Brasil passou de 2.000% ao ano [dinheiro]
+90. O Titanic tinha botes para menos da metade de quem estava a bordo [história]
+91. O rio Amazonas leva mais água ao mar que qualquer outro rio [Brasil]
+92. Marta, seis vezes eleita a melhor do mundo [história/futebol]
+
