@@ -11,6 +11,23 @@ Formato mantido por ordem do dono: vídeos de 80 a 89 s. Dados de 21/12: ~50% sa
 - A cada ~15 s uma virada visual ou uma micropergunta nova (os dados mostram queda contínua até 40 s).
 - Se não houver métricas ainda, siga sem travar. Nunca atrase o post por isso.
 
+## 0f. POLÊMICA DOCUMENTADA, ARTISTAS E ASSUNTOS EM ALTA (ordem do dono, 01/01/2027; polêmica gera comentário e compartilhamento)
+FOCO DESTA PAUTA: o que está em alta AGORA, o que divide opinião, e gente famosa (esporte, música, internet). Meta: o espectador para, discorda ou concorda e comenta.
+O QUE PODE (sempre com fonte pública e verificável, datada):
+1. DEBATE COM DADOS: comparação de números oficiais que rende discussão ("Pelé, Maradona e Messi: quem tem mais títulos e gols oficiais?", "Neymar passou o recorde de gols do Pelé? Depende de como se conta: a CBF e a FIFA contam diferente"). Mostrar os dois lados com os números e devolver a pergunta ao público ("Pra você, quem é o maior? Comenta.").
+2. FATO POLÊMICO JÁ DOCUMENTADO: episódios públicos e registrados (ex.: "a mão de Deus" de Maradona em 1986, que ele mesmo admitiu; o 7 a 1; a decisão da União Astronômica Internacional de 2006 que tirou Plutão da lista de planetas; a Bola de Ouro 2024 e a ausência do Real Madrid na cerimônia). Contar o que aconteceu, com data e fonte, sem tomar partido.
+3. ARTISTA OU ATLETA, carreira e recordes: números públicos (premiações, paradas, títulos), "como começou", virada de carreira, com atribuição ("segundo a Billboard", "segundo a FIFA"). Ex.: primeira brasileira a liderar a parada global do Spotify (Anitta, 2022) [V].
+4. MITO SOBRE FAMOSO OU ASSUNTO QUENTE, desmentido com fonte.
+5. TERMÔMETRO DIÁRIO: busca Tavily "assuntos em alta hoje no Brasil" e "polêmica da semana esporte música"; se houver fato verificável de fonte séria, use como gancho do dia (tema quente vale mais nos primeiros 10 dias).
+O QUE NÃO PODE (o canal e as plataformas derrubam, e pode ser crime ou injúria):
+- Boato, fofoca, vida privada, saúde, relacionamentos, processos em andamento sem decisão, acusações. "Segundo fulano" não legitima boato.
+- Política partidária e eleições. Religião. Tragédias com vítimas identificáveis. Menores de idade.
+- Tomar partido em briga ("X é culpado"). Mostrar fatos e os dois lados.
+- Vídeo, áudio ou foto de terceiros sem licença; rosto de pessoa real gerado por IA; fala inventada atribuída a alguém. Usar fotos licenciadas do Wikimedia Commons (com crédito), gráficos e cartões nossos.
+- Qualquer fato sem duas fontes sérias quando envolver uma pessoa real.
+COMO CONTAR: manchete no quadro 1 com a polêmica inteira e uma palavra em destaque; fala em história (situação → conflito → o que dizem os números → o que ficou decidido/em aberto); dois lados com dado; fecho com pergunta que divide ("Time Pelé ou time Messi? Comenta.").
+SELETOR DO DIA: 2 dos 4 slots devem ser desta pauta (polêmica documentada, artistas/atletas, assunto em alta); os outros 2, ciência clássica. Registrar a categoria no diário e comparar comentários, compartilhamentos e retenção depois de 10 episódios.
+
 ## 0e. PAUTA POR DEMANDA DE PÚBLICO E HISTÓRIA COM PERSONAGENS (lição do vídeo viral de referência; análise completa em estudo/REF_VIRAL_001_dissect.md)
 Ordem do dono (01/01/2027): os temas precisam ter muita gente por trás, gente que já quer ver aquele assunto. O conteúdo em si importa tanto quanto edição e roteiro.
 O que o vídeo de referência fez: assunto com fãs prontos (funk, dois artistas famosos), história de gente com conflito e virada (o desconhecido estoura antes do famoso; gratidão; sucesso juntos), manchete com a história inteira no quadro 1, prova em imagem real a cada frase, plano a cada ~2 s, voz rápida (~200 palavras/min), fecho com pergunta pessoal ao espectador.

@@ -114,3 +114,11 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 91. O rio Amazonas leva mais água ao mar que qualquer outro rio [Brasil]
 92. Marta, seis vezes eleita a melhor do mundo [história/futebol]
 
+## Fila de polêmica documentada / artistas (PLAYBOOK 0f; fatos a verificar com 2 fontes sérias)
+93. Pelé, Maradona e Messi: quem tem mais títulos e gols oficiais? [debate]
+94. Neymar passou o recorde de gols do Pelé? Depende de como se conta [debate]
+95. A mão de Deus de Maradona, 1986 [polêmica documentada]
+96. Por que Plutão deixou de ser planeta [debate]
+97. Anitta, a primeira brasileira a liderar a parada global do Spotify [artista]
+98. A Terra é plana? O que dá para provar sozinho [mito]
+

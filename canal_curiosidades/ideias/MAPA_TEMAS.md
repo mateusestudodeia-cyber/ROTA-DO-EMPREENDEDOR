@@ -76,3 +76,14 @@ Política partidária e eleições, religião, crimes reais com vítimas identif
 - Istoé, 10 buscas que mais cresceram: https://istoe.com.br/google-buscas-mais-pesquisadas-brasil-2026-ranking
 - Correio Braziliense, recordes das Copas: https://www.correiobraziliense.com.br/mundo/2026/06/7437834-brasil-messi-klose-e-mais-as-selecoes-e-jogadores-que-detem-recordes-nas-copas-do-mundo.html
 - Metricool, vídeo curto em 2026: https://metricool.com/pt/relatorio-video-curto-redes-sociais/
+
+## Adendo 01/01/2027 (tarde): polêmica documentada, artistas e assuntos em alta (ver PLAYBOOK 0f)
+- Pelé, Maradona e Messi: quem tem mais títulos e gols oficiais (comparar os números, não opinar) [V][debate]
+- Neymar passou o recorde do Pelé? A CBF e a FIFA contam gols de forma diferente [V][debate][⚠ datar]
+- A mão de Deus, 1986: o gol que Maradona admitiu ter feito com a mão [V]
+- Por que Plutão deixou de ser planeta: a votação de 2006 e quem ainda discorda [V][debate]
+- Bola de Ouro 2024: Rodri venceu, Vini Jr. perdeu e o Real Madrid não foi à cerimônia (só fatos públicos, sem tomar lado) [V][⚠]
+- Anitta: a primeira brasileira a liderar a parada global do Spotify (2022) [V]
+- A Terra é plana? As provas que qualquer um pode fazer (mito, alto engajamento em comentários) [V]
+- Copa 2026: o que foi polêmica e o que ficou decidido (consultar o termômetro do dia, fonte FIFA e grandes veículos) [V][⚠]
+
