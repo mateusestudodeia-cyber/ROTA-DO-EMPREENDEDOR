@@ -3,6 +3,14 @@
 Fluxo: pergunta interessante → apuração → promessa precisa → narração natural → prova visual → edição que progride → resposta satisfatória → revisão.
 Prioridade em conflito: segurança/direitos e ordens explícitas do dono > evidência verificável > identidade do canal > clareza > retenção > estética.
 
+## PAUTA OBRIGATÓRIA (ordem do dono, 01/01/2027; vale sobre qualquer outra regra deste arquivo e sobre o backlog)
+- FOCO: onde está a multidão. Futebol (seleções, clubes, Copa, jogadores em alta), artistas e música em alta, filmes e séries em alta, polêmicas documentadas, notícias e fofocas públicas verificáveis, e o que está no hype da semana.
+- PROIBIDO como tema principal: curiosidade de ciência, espaço, planetas, Terra, mar, oceano, animais, corpo humano, história antiga, e qualquer "peixe pequeno" que quase ninguém pesquisa. Não publicar mais esses temas, mesmo que estejam no backlog (ep 058 polvo foi um erro de pauta; não repetir).
+- O critério é volume de busca e de público: pergunte "quantas pessoas estão procurando isso agora?". Se a resposta for poucas, o tema não serve.
+- Fato sempre verificável e com fonte clara. Nada de boato, vida privada, saúde ou acusação sem prova. Polêmica = disputa pública documentada (ex.: quem é o maior artilheiro, contagens diferentes, decisões públicas), nunca invenção.
+- Temas em alta: buscar no Tavily, uma busca de termômetro por disparo, "assuntos em alta hoje no Brasil" ou "notícias de futebol e música hoje", e escolher o gancho com fato verificado e data.
+- O backlog de ciência está arquivado para esta rotina: não escolher nenhum item dele. Escolha de um tema novo de grande público.
+
 ## 0. APRENDIZADO A CADA EPISÓDIO (obrigatório, objetivo do dono: viralizar e monetizar)
 Formato mantido por ordem do dono: vídeos de 80 a 89 s. Dados de 21/12: ~50% saem em 2 s, 5 a 19% chegam a 10 s, ~3% chegam a 50 s. O gargalo é o início.
 - Antes do roteiro: mcp__Zernio__get_post_metrics (profileId 6b1d7bfa230bf6b8d369a5ec, include=retentionCurve, últimos 5 episódios publicados há mais de 6 h). Anote no diario.md 1 linha: qual gancho reteve mais aos 2 s e aos 10 s.
@@ -56,7 +64,7 @@ OS FRACOS: curiosidade abstrata, sem algo grande para visualizar ou sem crença 
 EDIÇÃO (evidência fraca, testar no canal): mudança visual a cada 3 a 5 segundos (corte, zoom, troca de b-roll, cartão de texto), legenda sempre queimada no vídeo (muita gente assiste sem som), primeiros 3 s com o elemento mais forte. Não ficar mais de 5 s com a mesma imagem parada. Conferir no QA a contagem de mudanças visuais por beat.
 FORMATOS PARA ALTERNAR (um por slot, anotar no diário qual formato foi): MITO ("Todo mundo acha X. Não é.") · ESCALA ("Quantas Terras cabem em...") · RECORDE ("O maior/mais quente/mais frio...") · "E SE" ("Se toda a água do ar caísse...") · PERGUNTA-PARADOXO ("Por que o planeta mais perto do Sol não é o mais quente?").
 FECHO: o último quadro devolve a imagem do primeiro com a resposta, e a pergunta final convida ao comentário ("Você achava que era X? Conta aqui.") ou ao envio ("Manda para quem ainda acredita nisso").
-REGRA DE PAUTA: dos 4 slots do dia, pelo menos 3 devem ser dos tipos A, B ou C acima. O slot da manhã é o mais forte (o público acorda e rola o feed).
+REGRA DE PAUTA (SUBSTITUÍDA pela ordem do dono em 01/01/2027, ver bloco "PAUTA OBRIGATÓRIA" no topo): a regra de 3 de 4 slots com A, B ou C não vale mais. O slot da manhã continua sendo o mais forte (o público acorda e rola o feed).
 
 ## 0c. PESQUISA DE VIRALIZAÇÃO (29/12; fontes: página de transparência da Meta e blogs de marketing, números dos blogs são indicativos, não provados)
 - Oficial (Meta, Reels do Facebook): o ranking prevê a chance de o espectador assistir até o fim, de pular e de esconder. Conclusão: completar e não pular valem mais que curtir.
