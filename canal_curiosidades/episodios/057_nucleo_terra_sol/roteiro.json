@@ -32,8 +32,7 @@
         "pick": 0,
         "de": 0.0,
         "ate": 0.6,
-        "credito": "NASA, superfície do Sol",
-        "arquivo": "broll/057_nucleo_terra_sol/b00.jpg"
+        "credito": "NASA, superfície do Sol"
       }
     },
     {
@@ -57,12 +56,11 @@
         "pick": 6,
         "de": 0.0,
         "ate": 0.6,
-        "credito": "NASA, imagem do Sol",
-        "arquivo": "broll/057_nucleo_terra_sol/b01.jpg"
+        "credito": "NASA, imagem do Sol"
       }
     },
     {
-      "fala": "Mas o centro é sólido. Não sabemos isso por uma visita, e sim pelas ondas de terremotos: elas atravessam o centro e mudam de velocidade ao entrar nele. Ninguém chegou lá. Tudo o que sabemos vem de medições e de experimentos em laboratório.",
+      "fala": "Mas o centro é sólido. Sabemos disso pelas ondas de terremotos: elas atravessam o centro e mudam de velocidade ao entrar nele. Ninguém chegou lá. Tudo o que sabemos vem de medições e experimentos.",
       "enfase": [
         "sólido",
         "mudam de velocidade"
@@ -83,8 +81,7 @@
         "pick": 0,
         "de": 0.0,
         "ate": 0.6,
-        "credito": "NASA, a Terra vista do espaço",
-        "arquivo": "broll/057_nucleo_terra_sol/b02.jpg"
+        "credito": "NASA, a Terra vista do espaço"
       }
     },
     {

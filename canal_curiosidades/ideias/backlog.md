@@ -71,4 +71,4 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 
 56. Vênus é o planeta mais quente, não Mercúrio (feito: ep 056, 01/01 slot 12h, publicado 12:02 SP no Facebook e 12:28 SP no TikTok; ep 056; NASA Planetary Fact Sheet: Vênus média 464 °C, 92 bars; NASA Mercury Facts: dia 430 °C, noite -180 °C)
 
-57. O centro da Terra é quase tão quente quanto o Sol, e ainda assim é sólido (em produção: ep 057, 01/01 slot 15h; estimativa do núcleo interno ~5.200 °C; raio ~1.221 km; pressão ~364 GPa; fontes de busca, atribuído)
+57. O centro da Terra é quase tão quente quanto o Sol, e ainda assim é sólido (feito: ep 057, 01/01 slot 15h; Facebook publicado 17:52 UTC, TikTok pendente; estimativa do núcleo interno ~5.200 °C; raio ~1.221 km; pressão ~364 GPa; fontes de busca, atribuído)

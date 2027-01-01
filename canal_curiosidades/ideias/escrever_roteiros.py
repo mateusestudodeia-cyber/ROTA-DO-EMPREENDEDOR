@@ -1862,7 +1862,7 @@ EPS['057_nucleo_terra_sol'] = {
         beat('A superfície do Sol fica em torno de cinco mil e quinhentos graus. A diferença é de cerca de trezentos graus, dentro da faixa das estimativas.',
              emo('sun', '5.500 °C', 'SUPERFÍCIE DO SOL'), enfase=['cinco mil e quinhentos', 'trezentos graus'], sfx='tick',
              broll={'fonte': 'nasa', 'q': 'Sun surface solar dynamics observatory', 'tipo': 'photo', 'pick': 6, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, imagem do Sol'}),
-        beat('Mas o centro é sólido. Não sabemos isso por uma visita, e sim pelas ondas de terremotos: elas atravessam o centro e mudam de velocidade ao entrar nele. Ninguém chegou lá. Tudo o que sabemos vem de medições e de experimentos em laboratório.',
+        beat('Mas o centro é sólido. Sabemos disso pelas ondas de terremotos: elas atravessam o centro e mudam de velocidade ao entrar nele. Ninguém chegou lá. Tudo o que sabemos vem de medições e experimentos.',
              emo('satellite', 'ONDAS', 'DE TERREMOTO'), enfase=['sólido', 'mudam de velocidade'], sfx='whoosh', titulo='COMO SABEMOS?',
              broll={'fonte': 'nasa', 'q': 'Earth from space blue marble', 'tipo': 'photo', 'pick': 0, 'de': 0.0, 'ate': 0.6, 'credito': 'NASA, a Terra vista do espaço'}),
         beat('O centro é uma esfera de ferro e níquel, com cerca de mil duzentos e vinte quilômetros de raio.',
