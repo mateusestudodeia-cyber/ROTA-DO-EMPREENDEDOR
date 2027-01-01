@@ -1880,6 +1880,32 @@ EPS['057_nucleo_terra_sol'] = {
     ],
 }
 
+EPS['058_polvo_tres_coracoes'] = {
+    'slug': '058_polvo_tres_coracoes', 'titulo_youtube': 'Um polvo tem três corações e sangue azul. Por quê?',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'leve',
+    'fontes': ['Polvo: três corações, dois branquiais (um em cada brânquia) e um sistêmico; trechos de busca de Zoological Digest, EduKate, The Prodigious e Sapiens Club (páginas não abertas na íntegra); atribuído, conferir com a NOAA citada em ecoticias',
+               'Hemocianina: proteína com cobre que leva oxigênio no lugar da hemoglobina (ferro); azul quando oxigenada e transparente sem oxigênio; trecho do Museu de História Natural, de Londres, citado em Ecoticias, e trechos de FreshScientific e Morning Overview; funciona melhor na água fria e com pouco oxigênio (mesmo trecho); páginas não abertas na íntegra',
+               'Polvo é molusco, parente de lulas e caracóis (trechos de busca de Morning Overview e Ecoticias); sem ossos: conhecimento geral, sem fonte específica obtida'],
+    'beats': [
+        beat('Um polvo tem três corações, e o sangue dele é azul. Por que um animal precisa de tantos? A resposta começa nas brânquias.',
+             emo('octopus', '3 CORAÇÕES', 'E SANGUE AZUL'), enfase=['três corações', 'sangue dele é azul'], sfx='impact', titulo='TRÊS CORAÇÕES'),
+        beat('Dois desses corações ficam na base das brânquias, um em cada lado. Eles empurram o sangue, que ainda não tem oxigênio, para dentro delas. Cada brânquia tem o seu coração.',
+             emo('fish', '2 CORAÇÕES', 'NAS BRÂNQUIAS'), enfase=['na base das brânquias', 'Cada brânquia tem o seu coração'], sfx='whoosh', titulo='AS BRÂNQUIAS'),
+        beat('Lá, o sangue pega oxigênio da água do mar. Depois, o terceiro coração recebe esse sangue já oxigenado e o manda para o resto do corpo: braços, cérebro e órgãos. Cada um tem uma função diferente, e essa divisão é o segredo.',
+             emo('red_heart', '1 CORAÇÃO', 'PARA O CORPO'), enfase=['pega oxigênio da água do mar', 'resto do corpo'], sfx='tick'),
+        beat('Por que tanto trabalho? O polvo é um molusco, parente de lulas e caracóis, e tem um cérebro grande e oito braços cheios de músculo. Para se mover e caçar, precisa de muito oxigênio circulando.',
+             emo('thinking_face', '?', 'MUITO OXIGÊNIO'), enfase=['cérebro grande', 'muito oxigênio circulando'], sfx='subida_tensao', titulo='POR QUE TANTO?'),
+        beat('E o azul vem do cobre. O sangue usa uma proteína chamada hemocianina, que segura o oxigênio com cobre, e não com ferro como o nosso sangue. Com oxigênio, ela fica azul. Sem oxigênio, fica transparente.',
+             emo('droplet', 'COBRE', 'EM VEZ DE FERRO'), enfase=['cobre', 'fica azul', 'fica transparente'], sfx='impact', titulo='O AZUL'),
+        beat('Segundo o Museu de História Natural, de Londres, essa proteína funciona melhor na água fria e com pouco oxigênio. Lulas e lagostas também usam a mesma proteína. Ou seja, o tipo de sangue depende do lugar onde o animal vive.',
+             emo('ice', 'ÁGUA FRIA', 'POUCO OXIGÊNIO'), enfase=['água fria', 'pouco oxigênio'], sfx='tick', titulo='POR QUE COBRE?'),
+        beat('Então a resposta: dois corações bombeiam para as brânquias, e um manda o sangue para o corpo. E o azul é o cobre.',
+             emo('exploding_head', '2 + 1', 'CORAÇÕES'), enfase=['dois corações', 'o azul é o cobre'], sfx='impact', titulo='A RESPOSTA'),
+        beat('Você sabia que o sangue de um animal podia ser azul? Conta aqui nos comentários.',
+             emo('speech_balloon', 'AZUL?', 'VOCÊ SABIA?'), enfase=['podia ser azul', 'Conta aqui'], sfx='tick', titulo='SUA VEZ'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue

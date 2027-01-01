@@ -95,7 +95,7 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 74. Dinheiro: como o Pix mudou o Brasil em poucos anos (Banco Central, números oficiais com data) [dinheiro]
 75. Dinheiro: por que o dinheiro parado perde valor (inflação, IBGE/Banco Central) [dinheiro]
 76. Games: Minecraft é o jogo mais vendido da história (Mojang/Microsoft, número com data) [games]
-77. Animais: polvos têm três corações (NOAA/Smithsonian) [animais] (em produção: ep 058, 01/01 slot 18h)
+77. Animais: polvos têm três corações (NOAA/Smithsonian) [animais] (feito: ep 058, 01/01 slot 18h, publicado 18:00:26 SP no TikTok e 18:02 SP no Facebook; dois branquiais e um sistêmico; hemocianina com cobre, azul quando oxigenada; Museu de História Natural de Londres, via trecho; NOAA via citação em Ecoticias; sem b-roll: Commons 429 e host do Met bloqueado pelo proxy)
 78. Brasil: o Brasil produz cerca de um terço do café do mundo (USDA/Conab, safra com data) [Brasil]
 79. Superação: Santos Dumont e o voo do 14-Bis em Paris, 1906 (registros históricos; fontes) [história]
 80. Tecnologia: quanto um celular de hoje é mais potente que o computador da Apollo 11 (NASA; comparar com cuidado) [tecnologia]
