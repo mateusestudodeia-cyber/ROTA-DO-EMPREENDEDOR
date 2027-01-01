@@ -11,6 +11,19 @@ Formato mantido por ordem do dono: vídeos de 80 a 89 s. Dados de 21/12: ~50% sa
 - A cada ~15 s uma virada visual ou uma micropergunta nova (os dados mostram queda contínua até 40 s).
 - Se não houver métricas ainda, siga sem travar. Nunca atrase o post por isso.
 
+## 0e. PAUTA POR DEMANDA DE PÚBLICO E HISTÓRIA COM PERSONAGENS (lição do vídeo viral de referência; análise completa em estudo/REF_VIRAL_001_dissect.md)
+Ordem do dono (01/01/2027): os temas precisam ter muita gente por trás, gente que já quer ver aquele assunto. O conteúdo em si importa tanto quanto edição e roteiro.
+O que o vídeo de referência fez: assunto com fãs prontos (funk, dois artistas famosos), história de gente com conflito e virada (o desconhecido estoura antes do famoso; gratidão; sucesso juntos), manchete com a história inteira no quadro 1, prova em imagem real a cada frase, plano a cada ~2 s, voz rápida (~200 palavras/min), fecho com pergunta pessoal ao espectador.
+COMO APLICAR (sem copiar conteúdo de terceiros, sem falsidade):
+1. MIX DE PAUTA: dos 4 slots do dia, 2 devem ser de TEMA DE GRANDE PÚBLICO e 2 dos nossos tipos comprovados (escala contra a Terra, mito contra fato, recorde). Anote no diário a categoria do episódio para comparar depois.
+2. TEMAS DE GRANDE PÚBLICO no Brasil (sempre com dado verificável e fonte): futebol e Copa do Mundo, música e artistas brasileiros (só fatos públicos documentados), dinheiro (Pix, salário, inflação, como bancos e juros funcionam), tecnologia e IA, games, animais, corpo e saúde (sem recomendação médica), histórias de superação de pessoas reais com fonte, grandes mistérios e acontecimentos históricos famosos.
+3. TERMÔMETRO: no disparo, UMA busca extra no Tavily (exceção autorizada ao limite de 4; ~US$ 0,008), do tipo "assuntos em alta hoje no Brasil" ou "curiosidades em alta esta semana", para escolher um gancho de um assunto que já está na boca do povo. Só usar se houver fato verificável e fonte; nunca boato.
+4. NARRATIVA COM PERSONAGENS: sempre que o tema tiver uma pessoa, conte como história (personagem quer algo → obstáculo → virada → resultado com dado) em vez de lista de fatos. Manchete com a história inteira no primeiro quadro, uma palavra em destaque.
+5. FECHO PESSOAL: a pergunta final fala da vida do espectador ("Você já ...? Conta aqui.").
+6. RITMO: mudança de imagem a cada ~2 a 3 s; fala viva, com pitch variado; música de fundo sempre presente, mas sem cobrir a voz.
+LIMITES: não usar vídeo, foto ou áudio de terceiros sem licença (usar Wikimedia Commons, NASA, Met, nossas artes). Pessoas reais: só fatos públicos e documentados, com fonte; nada de boato, vida privada, saúde ou acusação. Nada falso, mesmo que pareça render mais.
+EXPERIMENTO: comparar, depois de 10 episódios de cada categoria, as visualizações e a retenção de "grande público" contra "ciência clássica", e manter o que render mais (registrar no diário como RESULTADO).
+
 ## 0d. ESTUDO DE EDIÇÃO, ROTEIRO E FORMATOS (01/01/2027; fontes = blogs de ferramentas e dados do próprio canal; o que vale é testar no canal)
 DADOS NOVOS DO FACEBOOK (30 e 31/12): três posts chegaram a 5,3 mil a 5,6 mil visualizações: "Existe uma tempestade maior que a Terra" (5609; 36 curtidas), "Se toda a água do ar caísse de uma vez, cobriria a Terra com 2,5 cm" (5578; 57 curtidas) e "A Lua parece maior no horizonte. Ela não é." (5339; 38 curtidas; 4 compartilhamentos). Os do dia seguinte caíram para 100 a 1200 visualizações.
 O QUE OS CAMPEÕES TÊM EM COMUM (22/12, 23/12 e 30/12, 8 de 8): (1) COMPARAÇÃO DE ESCALA COM A TERRA ou COM ALGO DO DIA A DIA ("maior que a Terra", "cobriria a Terra com 2,5 cm", "mais longe do centro da Terra"); ou (2) DERRUBAR UM SENSO COMUM que o espectador já carrega ("a Lua parece maior... não é", "o maior deserto não é o Saara"); (3) título que já entrega a surpresa em 6 a 12 palavras; (4) tema com imagem forte (planetas, Lua, Terra).
