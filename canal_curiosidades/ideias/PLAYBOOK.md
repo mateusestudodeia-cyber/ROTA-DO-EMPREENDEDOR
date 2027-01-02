@@ -32,6 +32,13 @@ O QUE APLICAR (obrigatório a partir do próximo vídeo):
 9. FONTE NO CANTO DO VÍDEO: obrigatório, ver seção 0j (campo 'fonte_tela' no EPS).
 8. Teste pendente (só com render de comparação antes de ligar): música mais alta (cama 3 a 4 dB abaixo da voz) e fala mais rápida (velocidade 1.05 a 1.1).
 
+## 0i-B. MÁXIMO DE IMAGENS REAIS (ordem do dono, 02/01/2027, "é regra"; vale acima de qualquer número menor do prompt)
+- Quantidade: use o MÁXIMO de imagens reais que o tema permitir. Piso 10; meta 20 ou mais por vídeo; 3 a 4 imagens por beat; troca a cada 2 s ou menos quando houver material. Nenhum beat só com cartão se houver foto possível.
+- Tipos: fotos (tipo 'photo') E trechos de vídeo licenciado (tipo 'video') do Wikimedia Commons e da NASA, cortes curtos de 2 a 4 s (de/ate dentro do beat). Em cada beat tente primeiro vídeo licenciado, depois foto.
+- Busca larga: para cada beat, 2 a 3 consultas diferentes em inglês (nome da pessoa, competição, estádio, ano, evento) e use vários picks diferentes da lista, sem repetir a mesma imagem.
+- Só licenciado, com crédito em creditos_broll.json. Nunca mídia de TV, portal, rede social ou YouTube de terceiros.
+- Diário: registre "imagens reais: N (fotos X, vídeos Y)"; cada episódio deve ter mais do que o anterior até esgotar o material do tema.
+
 ## 0j. FONTE NO CANTO DO VÍDEO (ordem do dono, 02/01/2027)
 Todo episódio mostra a fonte principal, pequena, no canto superior esquerdo, durante o vídeo inteiro, no formato "Fonte: link". No EPS coloque o campo 'fonte_tela': 'dominio.com/caminho-curto' (a fonte mais forte do tema, domínio e caminho curtos, até cerca de 45 caracteres, sem https://). O motor (produzir.py -> props.fonteTela -> Episodio.tsx) desenha o texto. Use só a URL real que você abriu ou viu na busca; nunca invente link. As demais fontes continuam em 'fontes' e no diário.
 
