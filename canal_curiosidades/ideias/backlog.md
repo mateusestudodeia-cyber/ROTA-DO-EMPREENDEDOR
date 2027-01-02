@@ -122,3 +122,17 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 97. Anitta, a primeira brasileira a liderar a parada global do Spotify [artista]
 98. A Terra é plana? O que dá para provar sozinho [mito]
 
+## Fila polêmica máxima (PLAYBOOK 0h; todas com fatos a verificar com 2 fontes sérias)
+99. Messi x Cristiano Ronaldo: quem tem mais gols e títulos oficiais? (números por critério)
+100. Pelé x Maradona x Messi: quem ganhou mais Copas e quem fez mais gols em Copas
+101. Maior time do Brasil: títulos brasileiros, Libertadores e Mundiais por clube (dados CBF/Conmebol)
+102. Brasil x Argentina: quem tem mais Copas, mais Copas América e mais jogos vencidos no confronto direto
+103. Quanto ganha um jogador da Seleção por ano x um professor (salário divulgado x dado oficial)
+104. Clube mais rico do Brasil pelo balanço publicado
+105. A IA vai tirar seu emprego? O que dizem os estudos do Fórum Econômico Mundial (dados atribuídos)
+106. Marta x Pelé: títulos e gols por seleção (comparação de recordes oficiais)
+107. Artista mais ouvido do Brasil no Spotify: o ranking muda conforme o ano e o critério
+108. Mito: "o Brasil nunca foi eliminado na fase de grupos de Copa" (verificar contra a história das Copas)
+109. O gol mais polêmico da história das Copas: a "mão de Deus" e o gol fantasma de 1966 (fatos datados, sem tomar partido)
+110. Mito: dinheiro guardado na poupança rende menos que a inflação? (dados do Banco Central)
+

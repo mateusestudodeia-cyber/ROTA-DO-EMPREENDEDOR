@@ -19,6 +19,21 @@ Formato mantido por ordem do dono: vídeos de 80 a 89 s. Dados de 21/12: ~50% sa
 - A cada ~15 s uma virada visual ou uma micropergunta nova (os dados mostram queda contínua até 40 s).
 - Se não houver métricas ainda, siga sem travar. Nunca atrase o post por isso.
 
+## 0h. ESCALA DE POLÊMICA (ordem do dono, 02/01/2027: "temas mais polêmicos, público ainda maior, melhorar a cada vídeo")
+Escolha SEMPRE o tema mais discutido que passe nos limites de 0f. Pontue de 0 a 5 e produza só o de maior nota:
+1. RIVALIDADE: o público já está dividido em dois lados (Pelé x Maradona x Messi x Cristiano Ronaldo; Flamengo x Corinthians x Palmeiras x São Paulo em títulos e torcida; Brasil x Argentina; Marta x Cristiano). Lado A x lado B com números oficiais.
+2. "QUEM É O MAIOR?" de esporte e música, com ranking por critério público (títulos, recordes, vendas certificadas, prêmios, streams oficiais), mostrando que o vencedor muda conforme o critério.
+3. DINHEIRO DE FAMOSO E DE CLUBE: patrimônio/ganhos só de fontes públicas (Forbes, balanços, contratos divulgados). Ex.: quanto ganha um jogador x um professor; clube mais rico do Brasil pelo balanço.
+4. MITO QUE TODO MUNDO REPETE sobre futebol, música, internet, dinheiro, IA, com desmentido.
+5. TEMA DA SEMANA: o que o termômetro (0e/0f) mostrar de mais buscado.
+NOTA: +1 se a pergunta divide o público 50 a 50; +1 se o número surpreende; -5 (proibido) se exigir boato, acusação, política partidária, religião ou vida privada.
+MELHORIA EM CADA VÍDEO (cumulativa):
+- Título = provocação em forma de pergunta de lado ("Pelé ou Messi: quem tem mais gols oficiais?"), até 70 caracteres.
+- Primeiros 2 s: a frase mais forte, sem introdução; cartão de abertura com os dois nomes e o placar do debate.
+- Meio do vídeo: um "virada de número" (o critério que inverte o resultado) por volta de 40 s para segurar a retenção.
+- Fecho: pergunta de lado ("Time A ou time B?") + peça o voto no comentário; na legenda repita a pergunta.
+- Compare no diário o RESULTADO (views, comentários, compartilhamentos, retenção aos 5 e 30 s) com o anterior e mantenha o que subiu.
+
 ## 0g. ORDEM DO DONO (01/01/2027, 17h): TODOS OS VÍDEOS NESTE ESTILO; SEM PLANETA/ESPAÇO
 Esta seção SOBREPÕE qualquer regra anterior de "2 de 4 slots de ciência clássica" e os tipos A/B/C de espaço.
 - Os 4 slots do dia vêm da pauta 0f e 0e: polêmica documentada, artistas e atletas, assunto em alta, futebol/Copa, IA/tecnologia, dinheiro, história e superação, mito x fato de público grande.
