@@ -1,0 +1,160 @@
+{
+  "slug": "060_goleada_copa_7x1",
+  "titulo_youtube": "7 a 1 foi a maior goleada das Copas? Não, e o recorde é de 1982",
+  "voz": "cadu",
+  "velocidade": 1.0,
+  "musica": "tensa",
+  "fontes": [
+    "ge (Globo), \"Alemanha 7 x 1 Curaçao: vitória entra nas maiores goleadas da Copa\", 14/06/2026: recorde da Hungria, 10 x 1 El Salvador, em 15/06/1982; trecho de busca",
+    "Folha, \"Qual foi a maior goleada da história da Copa?\", 13/05/2026: 10 x 1 da Hungria é a maior; o 7 x 1 do Brasil é citado como menor; trecho de busca",
+    "Lance e O Tempo (14/06/2026): Hungria 10 x 1 El Salvador é o recorde; Kiss fez hat-trick, Fazekas e Nyilasi fizeram dois cada; trecho de busca",
+    "Sporting News e Sky Sports (2014, em inglês): 7 x 1 é a maior goleada em semifinal de Copa, a maior derrota do Brasil em Copa e +6 de saldo; 1950 = final perdida para o Uruguai; trechos de busca",
+    "Bolavip (em inglês): margem de 9 gols em 1982 e nenhuma seleção marcou dez gols numa partida de Copa desde então; trecho de busca",
+    "LIMITE: não abrimos a página oficial da Fifa; números vêm de trechos de busca de imprensa (duas brasileiras, duas inglesas)"
+  ],
+  "beats": [
+    {
+      "fala": "Sete a um foi a maior goleada da história das Copas? Não foi. O recorde é de outra seleção, de mais de quarenta anos atrás.",
+      "enfase": [
+        "Não foi",
+        "mais de quarenta anos"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "trophy",
+        "texto": "7 x 1 FOI O MAIOR?",
+        "fundo": "mapa_borrado",
+        "sub": "A RESPOSTA CURTA: NÃO"
+      },
+      "titulo": "MAIOR GOLEADA?"
+    },
+    {
+      "fala": "Em quinze de junho de mil novecentos e oitenta e dois, a Hungria venceu El Salvador por dez a um, na Copa da Espanha. Segundo o ge e a Folha, é o maior placar de Copa.",
+      "enfase": [
+        "dez a um",
+        "maior placar"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "chart_increasing",
+        "texto": "10 x 1",
+        "fundo": "mapa_borrado",
+        "sub": "HUNGRIA x EL SALVADOR, 1982"
+      },
+      "titulo": "15 DE JUNHO DE 1982"
+    },
+    {
+      "fala": "Laszlo Kiss fez três gols, e o time chegou a dez no total. Nenhuma outra seleção fez dez gols numa partida de Copa.",
+      "enfase": [
+        "Nenhuma outra seleção"
+      ],
+      "sfx": "pop",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "exploding_head",
+        "texto": "10 GOLS DE UM TIME",
+        "fundo": "mapa_borrado",
+        "sub": "NINGUÉM MAIS CHEGOU LÁ"
+      },
+      "titulo": "DEZ GOLS"
+    },
+    {
+      "fala": "E o sete a um de dois mil e catorze? Ele entra em outra lista: a maior goleada de uma semifinal de Copa, com seis gols de diferença.",
+      "enfase": [
+        "outra lista",
+        "seis gols"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "check_mark_button",
+        "texto": "7 x 1",
+        "fundo": "mapa_borrado",
+        "sub": "SEMIFINAL DE 2014"
+      },
+      "titulo": "A OUTRA LISTA"
+    },
+    {
+      "fala": "Duas contas. Pelo placar, a Hungria tem nove gols de diferença, e o sete a um ficou com seis. Mas para muita gente no Brasil, o sete a um pesa mais que qualquer número.",
+      "enfase": [
+        "nove gols",
+        "pesa mais"
+      ],
+      "sfx": "tick",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "balance_scale",
+        "texto": "9 x 6",
+        "fundo": "mapa_borrado",
+        "sub": "DIFERENÇA DE GOLS"
+      },
+      "titulo": "DUAS CONTAS"
+    },
+    {
+      "fala": "Em mil novecentos e cinquenta, o Brasil perdeu a final para o Uruguai, no Maracanã. Para muita gente, são as duas piores noites da seleção.",
+      "enfase": [
+        "perdeu a final",
+        "duas piores noites"
+      ],
+      "sfx": "subida_tensao",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "trophy",
+        "texto": "1950 x 2014",
+        "fundo": "mapa_borrado",
+        "sub": "DUAS NOITES EM CASA"
+      },
+      "titulo": "1950"
+    },
+    {
+      "fala": "Um detalhe que pouca gente lembra: na primeira rodada da Copa de dois mil e vinte e seis, a Alemanha também venceu o Curaçao por sete a um.",
+      "enfase": [
+        "também venceu",
+        "sete a um"
+      ],
+      "sfx": "whoosh",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "stopwatch",
+        "texto": "7 x 1 DE NOVO",
+        "fundo": "mapa_borrado",
+        "sub": "ALEMANHA x CURAÇAO, 2026"
+      },
+      "titulo": "EM 2026"
+    },
+    {
+      "fala": "Então a resposta é não. A maior goleada da história das Copas é dez a um, da Hungria. O sete a um do Brasil é o recorde de semifinal, e a maior derrota do país em Copas.",
+      "enfase": [
+        "não",
+        "dez a um"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "trophy",
+        "texto": "DEZ A UM",
+        "fundo": "mapa_borrado",
+        "sub": "O RECORDE É DA HUNGRIA"
+      },
+      "titulo": "A RESPOSTA"
+    },
+    {
+      "fala": "Pra você, qual foi a pior noite do futebol brasileiro: o sete a um de dois mil e catorze, ou o Maracanazo? Time sete a um ou time Maracanazo? Comenta aqui e defende o seu lado.",
+      "enfase": [
+        "sete a um",
+        "Maracanazo"
+      ],
+      "sfx": "impact",
+      "cena": {
+        "tipo": "cartao",
+        "emoji": "thinking_face",
+        "texto": "7 x 1 OU 1950?",
+        "fundo": "mapa_borrado",
+        "sub": "COMENTA AQUI"
+      },
+      "titulo": "SUA VEZ"
+    }
+  ]
+}

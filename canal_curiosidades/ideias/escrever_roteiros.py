@@ -1934,6 +1934,37 @@ EPS['059_neymar_pele_gols'] = {
     ],
 }
 
+EPS['060_goleada_copa_7x1'] = {
+    'slug': '060_goleada_copa_7x1', 'titulo_youtube': '7 a 1 foi a maior goleada das Copas? Não, e o recorde é de 1982',
+    'voz': 'cadu', 'velocidade': 1.0, 'musica': 'tensa',
+    'fontes': ['ge (Globo), "Alemanha 7 x 1 Curaçao: vitória entra nas maiores goleadas da Copa", 14/06/2026: recorde da Hungria, 10 x 1 El Salvador, em 15/06/1982; trecho de busca',
+               'Folha, "Qual foi a maior goleada da história da Copa?", 13/05/2026: 10 x 1 da Hungria é a maior; o 7 x 1 do Brasil é citado como menor; trecho de busca',
+               'Lance e O Tempo (14/06/2026): Hungria 10 x 1 El Salvador é o recorde; Kiss fez hat-trick, Fazekas e Nyilasi fizeram dois cada; trecho de busca',
+               'Sporting News e Sky Sports (2014, em inglês): 7 x 1 é a maior goleada em semifinal de Copa, a maior derrota do Brasil em Copa e +6 de saldo; 1950 = final perdida para o Uruguai; trechos de busca',
+               'Bolavip (em inglês): margem de 9 gols em 1982 e nenhuma seleção marcou dez gols numa partida de Copa desde então; trecho de busca',
+               'LIMITE: não abrimos a página oficial da Fifa; números vêm de trechos de busca de imprensa (duas brasileiras, duas inglesas)'],
+    'beats': [
+        beat('Sete a um foi a maior goleada da história das Copas? Não foi. O recorde é de outra seleção, de mais de quarenta anos atrás.',
+             emo('trophy', '7 x 1 FOI O MAIOR?', 'A RESPOSTA CURTA: NÃO'), enfase=['Não foi', 'mais de quarenta anos'], sfx='impact', titulo='MAIOR GOLEADA?'),
+        beat('Em quinze de junho de mil novecentos e oitenta e dois, a Hungria venceu El Salvador por dez a um, na Copa da Espanha. Segundo o ge e a Folha, é o maior placar de Copa.',
+             emo('chart_increasing', '10 x 1', 'HUNGRIA x EL SALVADOR, 1982'), enfase=['dez a um', 'maior placar'], sfx='whoosh', titulo='15 DE JUNHO DE 1982'),
+        beat('Laszlo Kiss fez três gols, e o time chegou a dez no total. Nenhuma outra seleção fez dez gols numa partida de Copa.',
+             emo('exploding_head', '10 GOLS DE UM TIME', 'NINGUÉM MAIS CHEGOU LÁ'), enfase=['Nenhuma outra seleção'], sfx='pop', titulo='DEZ GOLS'),
+        beat('E o sete a um de dois mil e catorze? Ele entra em outra lista: a maior goleada de uma semifinal de Copa, com seis gols de diferença.',
+             emo('check_mark_button', '7 x 1', 'SEMIFINAL DE 2014'), enfase=['outra lista', 'seis gols'], sfx='impact', titulo='A OUTRA LISTA'),
+        beat('Duas contas. Pelo placar, a Hungria tem nove gols de diferença, e o sete a um ficou com seis. Mas para muita gente no Brasil, o sete a um pesa mais que qualquer número.',
+             emo('balance_scale', '9 x 6', 'DIFERENÇA DE GOLS'), enfase=['nove gols', 'pesa mais'], sfx='tick', titulo='DUAS CONTAS'),
+        beat('Em mil novecentos e cinquenta, o Brasil perdeu a final para o Uruguai, no Maracanã. Para muita gente, são as duas piores noites da seleção.',
+             emo('trophy', '1950 x 2014', 'DUAS NOITES EM CASA'), enfase=['perdeu a final', 'duas piores noites'], sfx='subida_tensao', titulo='1950'),
+        beat('Um detalhe que pouca gente lembra: na primeira rodada da Copa de dois mil e vinte e seis, a Alemanha também venceu o Curaçao por sete a um.',
+             emo('stopwatch', '7 x 1 DE NOVO', 'ALEMANHA x CURAÇAO, 2026'), enfase=['também venceu', 'sete a um'], sfx='whoosh', titulo='EM 2026'),
+        beat('Então a resposta é não. A maior goleada da história das Copas é dez a um, da Hungria. O sete a um do Brasil é o recorde de semifinal, e a maior derrota do país em Copas.',
+             emo('trophy', 'DEZ A UM', 'O RECORDE É DA HUNGRIA'), enfase=['não', 'dez a um'], sfx='impact', titulo='A RESPOSTA'),
+        beat('Pra você, qual foi a pior noite do futebol brasileiro: o sete a um de dois mil e catorze, ou o Maracanazo? Time sete a um ou time Maracanazo? Comenta aqui e defende o seu lado.',
+             emo('thinking_face', '7 x 1 OU 1950?', 'COMENTA AQUI'), enfase=['sete a um', 'Maracanazo'], sfx='impact', titulo='SUA VEZ'),
+    ],
+}
+
 for slug, ep in EPS.items():
     if len(sys.argv) > 1 and slug not in sys.argv[1:]:   # python escrever_roteiros.py 006_olympus_mons: só esse episódio
         continue
