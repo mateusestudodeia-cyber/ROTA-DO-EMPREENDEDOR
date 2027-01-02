@@ -19,6 +19,18 @@ Formato mantido por ordem do dono: vídeos de 80 a 89 s. Dados de 21/12: ~50% sa
 - A cada ~15 s uma virada visual ou uma micropergunta nova (os dados mostram queda contínua até 40 s).
 - Se não houver métricas ainda, siga sem travar. Nunca atrase o post por isso.
 
+## 0i. REGRA DO DONO (02/01/2027): IMAGENS REAIS DO ACONTECIMENTO EM TODO VÍDEO (lições do vídeo de referência MC Livinho/MC Pedrinho)
+O que o vídeo de referência fazia (medido no Dissect, ver estudo/REF_VIRAL_001_dissect.md): 30 planos em 68 s (25,5 cortes por minuto, plano médio de 2,3 s), primeira palavra no segundo 0,0, fala a cerca de 200 palavras por minuto, manchete com a história inteira no quadro 1, IMAGEM REAL DO ACONTECIMENTO em quase todo plano e ilustração só para o que é abstrato, música alta (cama só 1,8 dB abaixo da voz), pergunta pessoal no fim.
+O QUE APLICAR (obrigatório a partir do próximo vídeo):
+1. IMAGEM REAL EM QUASE TODO PLANO: fotos reais das pessoas, jogos, estádios, cidades e eventos do tema. Só fontes LICENCIADAS: Wikimedia Commons (CC, com crédito e licença no creditos_broll.json), NASA, Met. Proibido usar vídeo, foto ou áudio de TV, portais, redes sociais ou YouTube de terceiros: o vídeo de referência usou imagem alheia e isso derruba a conta e corta monetização; NÃO copiar essa parte.
+2. CORTE A CADA 2 A 3 SEGUNDOS: cada beat leva 2 a 3 imagens em sequência (broll como LISTA, cada item com de/ate dentro do beat; o Episodio.tsx aceita lista), beats curtos (20 a 25 palavras), 12 a 16 beats por vídeo, pelo menos 10 imagens reais diferentes. Zoom lento em cada foto (já no motor).
+3. ANTES DE ESCOLHER O TEMA, teste a oferta de imagens: `motor/broll.py <pasta> --listar` ou busca no Commons; se o tema não tiver pelo menos 8 imagens reais utilizáveis (sem marca, de boa resolução, rosto só de pessoa pública citada), TROQUE O TEMA por outro da fila. Prefira temas com boa cobertura no Commons (Copas do Mundo, jogadores em campo, seleções, estádios, cidades, artistas em shows com licença livre).
+4. Cartão/ilustração só para o abstrato (placar, número, comparação). Nunca um beat inteiro de cartão se houver foto possível.
+5. PRIMEIRA PALAVRA EM 0,0 s e manchete com a polêmica inteira no quadro 1.
+6. Se o Commons responder 429: tentar 3 vezes com `sleep 60` entre elas; persistindo, publique com o que tiver (cartões + as fotos já baixadas). Nunca perder o slot por falta de foto.
+7. Registrar no diário quantas imagens reais foram usadas e a fonte; meta: 10 ou mais por vídeo, aumentando a cada episódio.
+8. Teste pendente (só com render de comparação antes de ligar): música mais alta (cama 3 a 4 dB abaixo da voz) e fala mais rápida (velocidade 1.05 a 1.1).
+
 ## 0h. ESCALA DE POLÊMICA (ordem do dono, 02/01/2027: "temas mais polêmicos, público ainda maior, melhorar a cada vídeo")
 Escolha SEMPRE o tema mais discutido que passe nos limites de 0f. Pontue de 0 a 5 e produza só o de maior nota:
 1. RIVALIDADE: o público já está dividido em dois lados (Pelé x Maradona x Messi x Cristiano Ronaldo; Flamengo x Corinthians x Palmeiras x São Paulo em títulos e torcida; Brasil x Argentina; Marta x Cristiano). Lado A x lado B com números oficiais.
