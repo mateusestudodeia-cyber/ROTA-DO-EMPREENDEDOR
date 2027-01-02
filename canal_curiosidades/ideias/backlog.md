@@ -103,7 +103,7 @@ Cada tema precisa de 3 fatos com fonte verificada antes de virar roteiro (use TA
 82. Brasil: a Amazônia e os rios voadores já foram feitos; próxima: a maior ilha fluvial do mundo, Bananal (IBGE/ICMBio) [Brasil]
 
 ## Mapa de temas 01/01/2027: veja ideias/MAPA_TEMAS.md (10 categorias, ~45 ideias, pontuação e calendário semanal). Fila prioritária de grande público (fatos a verificar):
-83. A maior goleada da história das Copas não foi o 7 a 1 (Hungria 10 x 1 El Salvador, 1982) [futebol]
+83. A maior goleada da história das Copas não foi o 7 a 1 (Hungria 10 x 1 El Salvador, 1982) [futebol] (em produção: ep 060_goleada_copa_7x1, disparo 02/01 slot 09h)
 84. O Brasil é a única seleção que jogou todas as Copas [futebol]
 85. O primeiro computador pesava 27 toneladas (ENIAC) [tecnologia]
 86. Os tubarões existem há mais tempo que as árvores [animais]
