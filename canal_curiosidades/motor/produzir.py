@@ -118,6 +118,8 @@ def main(pasta, refazer_voz=False, so_video=False, so_audio=False):
     beats = [{**b, **tb} for b, tb in zip(rot['beats'], tempos['beats'])]
     dur = tempos['duracao']
     props = {'beats': beats, 'palavras': tempos['palavras'], 'duracao': dur}
+    if rot.get('fonte_tela'):   # link curto da fonte, pequeno no canto superior (ordem do dono, 02/01/2027)
+        props['fonteTela'] = rot['fonte_tela']
     (pasta / 'props.json').write_text(json.dumps(props, ensure_ascii=False))
     sys.path.insert(0, str(AQUI))
     import emoji

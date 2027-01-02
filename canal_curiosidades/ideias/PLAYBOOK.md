@@ -31,6 +31,9 @@ O QUE APLICAR (obrigatório a partir do próximo vídeo):
 7. Registrar no diário quantas imagens reais foram usadas e a fonte; meta: 10 ou mais por vídeo, aumentando a cada episódio.
 8. Teste pendente (só com render de comparação antes de ligar): música mais alta (cama 3 a 4 dB abaixo da voz) e fala mais rápida (velocidade 1.05 a 1.1).
 
+## 0j. FONTE NO CANTO DO VÍDEO (ordem do dono, 02/01/2027)
+Todo episódio mostra a fonte principal, pequena, no canto superior esquerdo, durante o vídeo inteiro, no formato "Fonte: link". No EPS coloque o campo 'fonte_tela': 'dominio.com/caminho-curto' (a fonte mais forte do tema, domínio e caminho curtos, até cerca de 45 caracteres, sem https://). O motor (produzir.py -> props.fonteTela -> Episodio.tsx) desenha o texto. Use só a URL real que você abriu ou viu na busca; nunca invente link. As demais fontes continuam em 'fontes' e no diário.
+
 ## 0h. ESCALA DE POLÊMICA (ordem do dono, 02/01/2027: "temas mais polêmicos, público ainda maior, melhorar a cada vídeo")
 Escolha SEMPRE o tema mais discutido que passe nos limites de 0f. Pontue de 0 a 5 e produza só o de maior nota:
 1. RIVALIDADE: o público já está dividido em dois lados (Pelé x Maradona x Messi x Cristiano Ronaldo; Flamengo x Corinthians x Palmeiras x São Paulo em títulos e torcida; Brasil x Argentina; Marta x Cristiano). Lado A x lado B com números oficiais.

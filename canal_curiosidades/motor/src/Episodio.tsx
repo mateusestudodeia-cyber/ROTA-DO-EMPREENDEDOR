@@ -90,7 +90,7 @@ const BRoll: React.FC<{br: any; ini: number; span: number; dt: number; fps: numb
   );
 };
 
-export const Episodio: React.FC<{beats: any[]; palavras: any[]; duracao: number}> = ({beats, palavras}) => {
+export const Episodio: React.FC<{beats: any[]; palavras: any[]; duracao: number; fonteTela?: string}> = ({beats, palavras, fonteTela}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const [hFonte] = useState(() => delayRender('fonte Anton'));
@@ -147,6 +147,8 @@ export const Episodio: React.FC<{beats: any[]; palavras: any[]; duracao: number}
       {cena.nota && <div style={{position: 'absolute', top: 1470, width: W, textAlign: 'center', fontFamily: FONTE, fontSize: 38,
         color: '#d0d6e2', opacity: clamp((dt - 0.5) / 0.3), letterSpacing: 1}}>{cena.nota}</div>}
       <Legenda palavras={palavras} t={t} fps={fps} />
+      {fonteTela && <div style={{position: 'absolute', left: 36, top: 150, maxWidth: 760, fontFamily: 'Arial, sans-serif', fontSize: 24,
+        color: 'rgba(255,255,255,.75)', textShadow: '0 1px 4px rgba(0,0,0,.9)', letterSpacing: 0.5, lineHeight: 1.2}}>Fonte: {fonteTela}</div>}
       <AbsoluteFill style={{background: '#fff', opacity: flash}} />
     </AbsoluteFill>
   );
