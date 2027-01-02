@@ -29,6 +29,7 @@ O QUE APLICAR (obrigatório a partir do próximo vídeo):
 5. PRIMEIRA PALAVRA EM 0,0 s e manchete com a polêmica inteira no quadro 1.
 6. Se o Commons responder 429: tentar 3 vezes com `sleep 60` entre elas; persistindo, publique com o que tiver (cartões + as fotos já baixadas). Nunca perder o slot por falta de foto.
 7. Registrar no diário quantas imagens reais foram usadas e a fonte; meta: 10 ou mais por vídeo, aumentando a cada episódio.
+9. FONTE NO CANTO DO VÍDEO: obrigatório, ver seção 0j (campo 'fonte_tela' no EPS).
 8. Teste pendente (só com render de comparação antes de ligar): música mais alta (cama 3 a 4 dB abaixo da voz) e fala mais rápida (velocidade 1.05 a 1.1).
 
 ## 0j. FONTE NO CANTO DO VÍDEO (ordem do dono, 02/01/2027)
